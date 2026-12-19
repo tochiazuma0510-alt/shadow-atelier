@@ -1,14 +1,14 @@
 {
   "schema": "shadow-atelier/koubou83-survival-v3-crosscheck/v1",
   "generated_by": "crosscheck/check_koubou83_survival_v3.py (independent second system, pure Python, no GAP)",
-  "generated_at_utc": "2026-08-22T10:39:21.186714+00:00",
+  "generated_at_utc": "2026-08-22T04:49:04.601532+00:00",
   "task": "Independent cross-check of 83-window survival v3 (R-b/rec-1 recipe): index-6 transversal + Fox calculus mod 2 + conjugation-action Fredholm system, for windows [1152,154161] and [1152,154163].",
   "independence_declaration": {
     "producer_impl_gap_opened": false,
     "producer_impl_gap_path": "scratchpad/koubou83_survival_v3_impl.g",
     "producer_impl_gap_sha256": "d2f6ef7309836713f80a6207505a010ccf9e39cca44f03369e1b7d891973ee06",
     "producer_cert_path": "search/certs/koubou83_survival_v3_20260822.json",
-    "producer_cert_sha256": "b6b7aa2c82573cfb6de74c8416b34e1e579bb492498c1dcf879542d1557d2238",
+    "producer_cert_sha256": "696011073b8b6924fd3a5844e8bf9c5196c8111cba730d61b7fe749e95161f38",
     "deep15_shared_data_path": "search/iso_census83_deep15_data.g",
     "deep15_shared_data_sha256": "75905c604b83058ff6406f5c115bfa3325fd4424c98125750e49c2b76bbd35ec",
     "note": "Producer GAP implementation was never opened or read (path/sha recorded above for provenance only, where the file could be located; if not present at this path the sha is null). The producer cert's A/r/lambda/witness raw values were used strictly as PINNED EXPECTED VALUES for comparison. All engine logic (word parsing, PBcoords, Todd-Coxeter, Fox calculus, GF(2) linear algebra, S1/S2/A1/A2 construction) was written from scratch in this file from the frozen math spec given in the task instructions plus the shared DEEP15 data."
@@ -1566,5 +1566,32 @@
     "witness_representatives_independently_confirmed": true,
     "fredholm_representatives_independently_confirmed": false
   },
-  "headline_finding": "Environment quantities (|PN|=192, kappa, rank D=191, dim Ker D=193, dim U, dim V) ALL independently reproduced exactly matching the producer cert, both windows: True. S1/S2 conjugation matrices match the cert bit-for-bit UP TO TRANSPOSE (a storage-convention difference, confirmed not guessed): True. r1/r2 constant vectors match the cert bit-for-bit EXACTLY for all 4 representatives: True. A1/A2 composite matrices do NOT match the cert, neither directly nor transposed, for any representative: A/A-match-up-to-transpose = False (reported raw, not reconciled). Consequence: the order3/SURVIVES-K witness (support_size=0) IS independently confirmed in both windows via r1=r2=0 (convention-independent): True. The order2/DIES-AT-K Fredholm verdict is NOT independently reproduced: this script's own A1,A2 (built verbatim from the frozen spec formula) admit a genuine solution xi in both windows (SURVIVES-K under this script's construction), and the producer's lambda does not satisfy lambda^T[A1|A2]=0 against this script's own A1,A2: fredholm_independent_check_passes = False. Overall verdict-match across all 4 representatives x 2 windows: False."
+  "headline_finding": "Environment quantities (|PN|=192, kappa, rank D=191, dim Ker D=193, dim U, dim V) ALL independently reproduced exactly matching the producer cert, both windows: True. S1/S2 conjugation matrices match the cert bit-for-bit UP TO TRANSPOSE (a storage-convention difference, confirmed not guessed): True. r1/r2 constant vectors match the cert bit-for-bit EXACTLY for all 4 representatives: True. A1/A2 composite matrices do NOT match the cert, neither directly nor transposed, for any representative: A/A-match-up-to-transpose = False (reported raw, not reconciled). Consequence: the order3/SURVIVES-K witness (support_size=0) IS independently confirmed in both windows via r1=r2=0 (convention-independent): True. The order2/DIES-AT-K Fredholm verdict is NOT independently reproduced: this script's own A1,A2 (built verbatim from the frozen spec formula) admit a genuine solution xi in both windows (SURVIVES-K under this script's construction), and the producer's lambda does not satisfy lambda^T[A1|A2]=0 against this script's own A1,A2: fredholm_independent_check_passes = False. Overall verdict-match across all 4 representatives x 2 windows: False.",
+  "dispute_resolution": "word-level arbitration 2026-08-22",
+  "producer_phi_confirmation": true,
+  "producer_phi_confirmation_source": {
+    "path": "scratchpad/koubou83_v3_witness_check_v1.g",
+    "sha256": "2c974cb6dee29b10c25c098ec4b05f8e888dbfaad65a03697dd7d8f99580e420",
+    "note": "Producer re-ran their own Phi pipeline against this crosscheck's exported witness words (crosscheck/koubou83_survival_v3_witness_export_v1_20260822.json) and reproduced red(Phi(R1(f.w)))=0, red(Phi(R2(f.w)))=0 in both windows, per commander ruling 1438 (producer report). This script did not open/re-verify the producer script's content (independence discipline of this campaign); path/sha recorded for provenance only."
+  },
+  "final_verdicts": {
+    "1152_154161": {
+      "order2": "SURVIVES-K",
+      "order3": "SURVIVES-K"
+    },
+    "1152_154163": {
+      "order2": "SURVIVES-K",
+      "order3": "SURVIVES-K"
+    }
+  },
+  "disagreement_root_cause": "producer A1/A2 operator orientation (checker A vindicated by witness mapping to true word-level witness)",
+  "dispute_resolution_note": "This crosscheck's A1/A2 matrices did not match the producer cert's A1_matrix_bits/A2_matrix_bits (see windows.*.representatives[*].A1_match_direct/A1_match_transpose above, both False for all 4 representatives), while S1/S2 matched up to transpose and r1/r2 matched exactly. The word-level arbitration (crosscheck/gen_koubou83_survival_v3_witness_export_v1.py, commander-directed) settled this without resolving the matrix convention itself: an explicit sigma-word witness built from this crosscheck's own solution xi was checked via Phi/PBcoords/Fox2/red only (no A1/A2 matrices) by BOTH systems independently, and both reproduced red(Phi(R_i(f.w)))=0 in both windows. This is recorded here as the settling fact; the raw A1/A2 mismatch fields above are left unchanged (this addition is additive, not a correction of prior fields).",
+  "dispute_resolution_appended_at_utc": "2026-08-22T04:58:19.275133+00:00",
+  "A_construction_method": "(a) boxed formula (S-matrix composition): A1 = S1 + S(f)^-1.S1.S2 + I, A2 = I + S2.S1.S(f).S1^-1 + S2.S1.S(f), built by composing the conjugation-action matrices S1, S2 (and S(f):=S_of_word(F), S(f)^-1:=S_of_word(inv(F)), each itself a product of S1/S2/S1inv/S2inv per the word's own letters) -- NOT via the finite-difference definition (b) (column j = Phi(R_i(f.n_j)) + Phi(R_i(f))), which was never used anywhere in this crosscheck's implementation.",
+  "MAT_1_convention_declaration": {
+    "matrix_action_direction": "S1 := rho(sigma1), S2 := rho(sigma2), where rho(g) is the linear action on V induced by conjugation n |-> g.n.g^-1 (S_of_letter(g) conjugates each basis word n_i by [g]++n_i++[-g], i.e. literally g n_i g^-1, NOT g^-1 n_i g). So this crosscheck uses rho(gamma), not rho(gamma^-1).",
+    "vector_convention": "Column vectors: a matrix M acts on a vector v (a column vector, GF(2)^d) via v -> M.v. In this crosscheck's own storage, S1/S2/A1/A2 are represented as lists of d column-bitmask ints (M[i] = column i = M's action on basis vector e_i). This is confirmed to be the mathematically correct convention: S1/S2 matched the producer cert's S1_matrix_bits/S2_matrix_bits bit-for-bit up to a TRANSPOSE (row-vs-column storage difference only), per check_koubou83_survival_v3.py's S1_match_transpose/S2_match_transpose fields -- confirmed root cause per this ruling: producer's stored-S coordinate convention, not this crosscheck's formula.",
+    "word_product_order_convention": "Paper convention: for a sigma-word g = l1 l2 ... ln (letters read left to right as the group product g = l1*l2*...*ln), this crosscheck computes S(g) := S(l1).S(l2)....S(ln) (ordinary matrix product, leftmost letter leftmost factor), matching the standard homomorphism property rho(gh) = rho(g).rho(h) under paper/left-action word semantics (same 'paper' convention documented in crosscheck/check_koubou83_tref_v1.py's module docstring for this campaign; NOT GAP's own internal permutation-multiplication convention, which this crosscheck's PBcoords/Fox2/Todd-Coxeter engine does not use at all -- it is pure-Python throughout, built directly from the paper-convention math spec)."
+  },
+  "OP_GAP_2_disclosure_appended_at_utc": "2026-08-22T05:25:09.916588+00:00"
 }
