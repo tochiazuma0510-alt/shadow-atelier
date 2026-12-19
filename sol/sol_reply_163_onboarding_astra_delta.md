@@ -11265,4 +11265,624 @@ if __name__=='__main__':
 
 CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; DELTA900=W_ONE_TWO_SATURATED_RANK40023_PAPER_SYMBOLIC_PURE_RESIDUAL_UNKNOWN; verified=false
 
+### F8.364 / Delta901 — 2026-12-19　導手229の五次。純部分と混合核の所属判定を六つの差の挿入和に移す
+
+**到達点。** (900.14) の全出力のうち、**$Y_aY_bT_cT_dT_e$ の係数だけで、全ての精度で判定できる**という証明案を得た。純部分にも混合核にも同じ射影を用いる。右辺にも適用する根拠を §1 に記す。六つの差の多重集合ごとの処理は最大60列。そこを通した後の、異なる多重集合を結ぶ法3の所属判定は未了である。**$\delta$ の値、(867.3–4) の $\ell$ の存在とも UNKNOWN**。局所条件の通過を全体の消滅と数えていない。
+
+**格。** 司令塔より Delta899 は甲乙・機械照合（約61万件、不一致0）PASS、前提パッケージ相対で独立審査済み、verified=false との伝達を受けた。Delta900 の独立審査は司令塔側。ここではその (900.1–14) を前提に使う。以下はその前提に相対的な **candidate、紙上の論証と同一著者による有限の記号展開、独立審査・Lean 証明書なし、verified=false**。
+
+#### 1　右辺の出所と主張の正確な範囲
+
+$N=229$、係数環は $\mathbf Z_3$、射影は (835.1) の $\Pi$。$P,F,p_L,b_P$ は (899.6–10)、$p_j,z,b_0,K_{\rm mix},B_0,Y_0$ は (900.1)、(900.13) のもの。$J$ は第四糸の自由核を結合代数に入れて $YYTTT$ の係数を全添字で抜く写像。今回は $J$ を対合の意味では使わない。$D_0=L_{\rm pure}\oplus K_{\rm mix}$ と置く。
+
+$$
+ \boxed{\begin{aligned}
+ &y\in Y_0\cap B_0(D_{0,\mathbf Q_3}),\quad r\ge1
+    \quad\Longrightarrow\quad
+    (y\in3^rY_0\iff Jy\equiv0\bmod3^r),\\
+ & b_P\in P(L)+3^rY_P
+    \quad\Longleftrightarrow\quad
+    Jb_0\in JB_0(D_0)+3^r\,\mathbf Z_3^{\,N^5}.
+ \end{aligned}}                                                   \tag{901.1}
+$$
+
+第一行はこの有理像の飽和格子に限る。$J$ は出力全体の単射とは限らない。第二行は整係数での厳密な所属についても成り立つ。特に分離に必要な最小分母指数を保つ。
+
+**審査用の区別。** Delta900 は整数基底の列挙を行っていない。(900.4) の整数同型、(900.8) の整数上の全射、(900.11) と (900.2) による分数体上の核の比較、§6 の整な原像への復帰を使った。$L_{\rm mix}$ の分数体上の任意の基底を法3へ落とすと、同じ結論は保証されない。今回も格子は整数核から取る。§6 の軌道計算で法3を先に使える理由は個別に示す。
+
+同様に、Delta900 と本便は $b_P\bmod3$ の数値列を作っていない。使う右辺は F8.362 §6 の**四次まで整な解**を自由群で整に延ばした $h$ から、(864.1) の六次と混合五角形の五次の残差（左辺を右辺で割った向き）を負号付きで取り、必要なら $\Pi$ を施した $F(u),Pu$ で指定する。$b_P=Pu-Ps_FF(u)$ を整数上で作り、$p_{12}Pz=p_{12}b_P$ も整数上で合わせ、$b_0=p_0(b_P-Pz)$ としてから還元する。法3だけの低次解を任意に取る手続きは使わない。
+
+この指定で $b_0$ は整で、$p_Lu-z$ の混合成分は分数体上で $\ker D_{12}$ に属する。従って $b_0\in B_0(D_{0,\mathbf Q_3})$。さらに $3b_0\in B_0(D_0)$ は F8.363 §6。第一行を $y=b_0-B_0x$ に適用すれば (900.14) と合わせて第二行を得る。以下では第一行と、縮小後の表現を示す。
+
+#### 2　六点、六差と一文字の挿入
+
+$t=(a,b,c,d,e)$ とし、点列 $(0,a,b,c,d,e)$ の六差を
+$$
+       d(t)=(a,b-a,c-b,d-c,e-d,-e)=(d_0,\ldots,d_5)
+$$
+とする。和零の六差から最初の五つの部分和で $t$ を復元する。$f(t)$ を純入力の結合代数係数とする。(899.8) の $L_U(x_0)=0$ は、六点を巡回し先頭を再び零にしたときの不変性である。Lie の五文字の逆順対称性と $\chi(-1)=1$ から、差の係数 $g(d(t))=f(t)$ は巡回・逆順・同時符号で不変である。
+
+$\mathcal D$ を和零の六差に対する二面体群不変の係数の $\Pi$ 成分とする。六点も重心を引けば和零で、$6$ は法229で可逆である。点から差への写像は巡回を保ち、逆順を符号と巡回を除いて保つ。従って点側と差側の二面体群不変係数は同じ $\mathcal D$ で扱える。
+
+- $\mathcal L\subset\mathcal D$ は点側の $L_{\rm pure}$ の像。点を一つ先頭に置いた残り五文字の Lie 条件を課す。
+- $\mathcal R\subset\mathcal D$ は差側で、六差の一つを先頭に置いた残り五文字の Lie 条件を課す。どちらも文字を区別するのは値による。重複を許す。
+- $\mathcal I g$ は $d_1$ を除いた巡回列 $(d_0,d_2,d_3,d_4,d_5)$ の五つの隙間に $d_1$ を入れ直し、$g$ を足したもの。重複はそのまま加算する。
+
+次を得る。
+$$
+             J P(x_0)=-\mathcal I g,\qquad
+       \ker\mathcal I=\mathcal R,\qquad
+       \mathcal I(\mathcal D)\text{ は3飽和}.                    \tag{901.2}
+$$
+第一式は §3。残る二式を先に示す。
+
+**区別した六ラベル。** 巡回・逆順を除くと $6!/12=60$ 通り。全720順序で上の五項和を取る行列の階数は法3で36（付録の testloc または sizes）。五文字の Lie 条件は一文字を他の四文字に挿入したシャッフル和を殺す。さらにこの行列の核には、六つの異なる文字を一度ずつ使う
+$$
+      \ker\bigl(V\otimes\operatorname{Lie}_5 V
+                   \xrightarrow{[\, ,\, ]}\operatorname{Lie}_6 V\bigr)
+$$
+の多重線形成分が入る。実際、括弧零は六文字の巡回不変性で、残る五文字の逆順は Lie から従う。Jacobi でこの括弧は全射、多重線形の自由 Lie の階数は末字を固定した右入れ子基底で $(m-1)!$。従って $6\cdot4!-5!=24$ 次元が入る。これで法3でも標数零でもちょうどこの核である。
+
+**重複時の扱い。** 実際の六差を区別したラベル上へ引き戻すと、挿入和零なら上の核に入る。従って全ての非自明なシャッフル和が零。値を戻せば重複度込みで同じ式が成立する。これは残る五文字が原始元である条件で、Dynkin 写像が原始元上で5倍なので法3でも Lie 元となる。安定化群の位数で割っていない。
+
+この法3の核は整数核から来る。実際、値を文字とする上の括弧全射を六文字の各多重次数に制限しても全射であり、標的は自由だからその核の還元は法3の核になる。和零の多重次数を集めて $\Pi$ を施すのは直和因子を取る操作。よって $\ker(\mathcal I\bmod3)=\mathcal R/3\mathcal R$。これが3飽和性を与える。点側では平行移動を法としているが、重心零の多重集合で代表を取ると全く同じ括弧核の記述となる。従って $\mathcal L$ と $\mathcal R$ は添字倍率の加群として同型である。二つの部分格子が $\mathcal D$ 内で一致するとは仮定しない。
+
+#### 3　純部分と混合核で共通に使える行の関係
+
+$E=B_0x$ とする。$E$ は $Y,T$ の混合 Lie 元である。第1・第5因子で基底側は消える。$T$ を殺すと第1と第4の自由核成分が一致し、$Y$ を殺すと第2と第4が一致する（F8.304 §1 で $W$ も零にする）。第3は $\Pi$ で零。
+
+$E_s$ を型 $s$ の結合代数係数とし $j=E_{YYTTT}$ とする。$j[h;l]$ は $t$ をまず五桁 $l$ の順に並べ替え、六差を取って六桁 $h$ の順に並べ替え、部分和に戻した点での $j$。桁は0始まり。省略した $l,h$ は元の順とする。次の関係が成り立つ。
+
+$$
+ \begin{aligned}
+ E_{YTTTT}&=0,\qquad E_{YYYYT}=j[051234],\\
+ E_{YTYTT}&=-j[021345;10234]
+             -\sum_{l\in\{02341,02314,02134\}}j[012345;l],\\
+ E_{YYYTT}&=\sum_{h\in\{051234,031245,034125,031425\}}j[h]\\
+           &\quad-\sum_{h\in\{013245,013425,014325,041253,041235\}}j[h].
+ \end{aligned}                                                     \tag{901.3}
+$$
+
+さらに $j$ は $\mathcal I(\mathcal D)$ に入る。以下、付録が示す有限恒等式とその使用範囲を記す。
+
+**純部分。** 第1因子では各 $U_i$ を $L_i+$ 左乗算 $Y_i$ として単位元に作用させる（F8.363 §5）。転置して出力語から読む手順は次の二つで尽きる。
+
+1. 先頭が $Y_p$ ならこれを除き、入力の先頭を $U_p$ とする。
+2. 隣接する $Y_p,T_q$ がどちらの順でも、入力の先頭を $U_{p-q}$ とする。右の文字を除く項は正、左を除く項は負。これは $L_iY_p=[Y_p,T_{p-i}]$ と $L_iT_q=[T_q,Y_{q+i}]$ の展開である。
+
+空語まで辿り、第4因子の $f(t)$ を引く。得た各入力語は六点の巡回、平行移動と同時符号で正規化する。五文字のうち末尾に固定したい一文字 $m$ が $A m B$ と現れたら
+$$
+           f(A m B)=(-1)^{|B|}
+                \sum_{C\in A\shuffle\operatorname{rev}B} f(C m)    \tag{901.4}
+$$
+を用いる。異なる文字では末字 $m$ の右入れ子基底を展開すればよい。重複時もシャッフル恒等式による。具体的には $A m$ と $B$ のシャッフル和零に、$m$ の後の長さに関する帰納を使うと、空でない列の順列と逆順列の交代シャッフル和が相殺する。あるいは、重複する値の各文字を区別した文字の和に置き換え、指定した各文字を一回ずつ含む成分を取れば、元の係数を重複なしで読むことができる。
+
+付録の collect と row は五つの形式変数に対してこの操作を行う。$YYTTT$ で残るのは六差の順を
+$$
+             012345,\ 021345,\ 023145,\ 023415,\ 023451
+$$
+とした五項それぞれの負号倍である。他の四行では (901.3) との差が零。比較は整数一次式のままなので法229での特殊化に制限はない。
+
+**混合核。** (899.17) により $x_4$ を合わせて分数体上で $\Pi E_5$ の元を引ける。$x_3$ も一致し、$P$ の全出力を保つ。残るのは純部分と $L_{21}$ の同時核である。(900.10) により後者では $t'=(p,q,r)^t$ を任意の色、$H=z_i z_j$ を六単項式とした生成元で示せばよい。ここでの分数体の使用は恒等式の証明のためである。$K_{\rm mix}$ の整数基底をこの生成族で置き換えない。
+
+$X=x_2,\ [R,J_0]=L_U(X)$ とし、$J_0=2x_1$ とする。付録の cycleX と expandX で (900.10) を展開する。入力に $2R$ を用い、$X$ で二度、$J_0$ で一度この代入を行うと $4(x_2+x_1)$ を評価することになる。$W$ を殺した後の $2R$ の作用を示す。$\Sigma Y=\sum_iY_i,\ \Sigma T=\sum_i T_i$ とし、表の後二列はその文字に対する右括弧の相手である。
+
+| 因子 | 左乗算 | $Y$ への導分 | $T$ への導分 |
+|---|---|---|---|
+| 1 | $\Sigma Y$ | $2\Sigma Y+\Sigma T$ | $\Sigma Y$ |
+| 2 | $\Sigma T$ | $2\Sigma T$ | $2\Sigma Y+2\Sigma T$ |
+| 4 | $\Sigma Y+\Sigma T$ | $2\Sigma Y+2\Sigma T$ | $2\Sigma Y+2\Sigma T$ |
+
+これは F8.304 §1 の $2B+\sum_i L_i,2C,2(B+C)$ から従う。$U_i$ は F8.363 §5 の表通り。転置した展開では左乗算は先頭を除く操作、導分は隣接二文字の片方を除く操作で、和を走る添字は除いた文字で決まる。$J_0$ の語 $w$ の係数は $Rw$ での $L_U(X)$ の係数に、$w$ が $R$ で終わるときだけその末尾を先頭へ移した語での $J_0$ の係数を加えて得る。これは $RJ_0=L_U(X)+J_0R$。先頭が $R$ の $L_U(X)$ には負の項 $-(\tau_m X)U_m$ だけが来る。以上が inv と comp である。
+
+$X$ の各語で三つの添字は $g t'$、$g\in\mathrm{GL}_3(\mathbf Z)$。従って出力の五添字を形式変数として、必要な入力添字を $g^{-1}$ で戻すと、どの $t'$ からどの係数で来るかを三本の整数一次式で記録できる。testmix はこの指示関数の係数ごとに (901.3) を比較する。testloc は同じ指示関数を右辺とし、六差を全720通りに並べた $j$ が §2 の60列の挿入行列の像に入ることを消去で確かめる。ピボットは全て $\pm1$、係数行列の階数は36、零行で右辺の残りは全て零。$t'$ と出力添字の任意の特殊化に有効である。
+
+| $ij$ | $j$ の非零項数 | $YTTTT$ | $YYYYT$ | $YTYTT$ | $YYYTT$ | (901.3) の差 |
+|---|---:|---:|---:|---:|---:|---:|
+| 00, 11 | 480 | 0 | 480 | 992 | 576 | 0 |
+| 01 | 240 | 0 | 240 | 672 | 288 | 0 |
+| 02, 12 | 160 | 0 | 160 | 544 | 192 | 0 |
+| 22 | 480 | 0 | 480 | 1104 | 576 | 0 |
+
+特殊化で差の値に重複が生じた場合、まず分数体で同じ値のラベルの置換について原像を平均できる。これで各多重集合上の原像を得て、最後に $\Pi$ を施す。**整数への復帰にはこの平均を使わない。** $y\in Y_0\cap B_0(D_{0,\mathbf Q_3})$ なら $j=Jy$ は整で、(901.2) の3飽和性から $\mathcal I(\mathcal D)$ に入る。(901.3) は分母のない恒等式なのでそのまま還元できる。
+
+#### 4　残った交互の行を四本の糸で消す
+
+**関係の由来。** 移動する糸を $1,2,3,4$ と番号付けする。原点は別に置く。添字付きの対の文字を $t_{ij}(p)$、原点の文字を $A_i$ とする。対の向きは小さい番号から大きい番号へ取り、全てのブロックをこの順に並べる。互いに素なブロック $I,J$ に対して $X_{I,J}(p)=\sum_{i\in I,j\in J}t_{ij}(p)$、$A_I$ はその中の原点文字の和と内部の各対の全添字和の合計。$A_\emptyset=0$。先に原点に併合した糸の集合を $O$ とし
+$$
+          u_O(I,J)=x(A_{O\cup I}-A_O,\ X_{I,J}(\cdot))
+$$
+と書く。F8.302 の第3因子は $\Pi$ で零、第4の $-NX_0$ は可換性で無効。従って $P(x)$ の三ブロックへの代入は、$IJ$ を併合と書いて
+$$
+    E_O(I,J,K)=u_O(I,JK)+u_{OI}(J,K)-u_O(IJ,K)-u_O(I,J).
+$$
+この記法は被覆の一次の加算を使う。糸を小さい平行な束に替えると外との周回は対ごとの和、束が原点を一周すると内部の全対の全回転も一度ずつ加わる。原点側を先に太くした場合はその内部の回転を引く。従って二度の併合も同じ和となる。これは F8.302 の表を反復したもので、内部の全回転は束から外へ出る対の和と可換である。具体的に $E_1(2,3,4)-E_\emptyset(12,3,4)+E_\emptyset(1,23,4)-E_\emptyset(1,2,34)+E_\emptyset(1,2,3)$ を展開すると、$u$ の各項が二度ずつ逆符号で現れる。
+
+ここで $x\in D_0$ なら $E=P(x)$ は原点文字を含まない。$Y,V,T$ は第四糸と順に第1,2,3糸の対、$X,D$ は第1,2糸とそれぞれ第3糸の対とする（この節の $D$ は対の文字）。上の交代和は
+$$
+      E(V,T)-E(Y+V,T)+E(Y,V+T)
+             -E(X+Y,D+V)+E(X,D)=0 .                             \tag{901.5}
+$$
+特に第1項は原点に第1糸を併合した値で、$E$ に原点文字がないため表示通りとなる。この式は有理像の整な元にも成立する。以下では第四糸の自由核だけを読むので末項の寄与は零。
+
+**残る型。** $Jy=0\bmod3^r$ とし、以下 $E=y$ の法 $3^r$ 像を使う。(901.3) の四行も零である。一方の文字が一つだけの成分は残りの文字の右入れ子作用で書け、少数側を末尾にした語で読めるため零。$T$ が二つの成分は Jacobi で、二つの $T$ に $Y$ の右入れ子作用を分けてから括弧を取った形の和にできる。分け方 $3+0$ の係数は $YYYTT$ から読めて零。$2+1$ の係数は $YYTYT$ からそのまま読める。$Y$ が二つの場合も同様で、$TTTYY,TTYTY$ は逆順により $YYTTT,YTYTT$ である。これで残りは一意に
+$$
+  E=\sum A(a,b,c,d,e)
+               [[Y_a,[Y_b,T_c]],[Y_d,T_e]] .                    \tag{901.6}
+$$
+ここまでに3での除算はない。
+
+**四つの係数。** (901.5) の第4項で $X_p$ は $Y_i$ に $[Y_i,T_{i-p}]$、$T_j$ に $[T_j,Y_{j+p}]$、$V$ に零で作用する。$D_p$ は $Y,V$ を交換した式。従って §3 の転置展開で、先頭の $Y,V$ を取るか、$T$ と $Y$ または $V$ の隣接対を縮める。付録の relation はこの第4項の自由核成分に第2の代入を足し第3の代入を引く。第1の代入は以下の全ての語で零。順に $YYVYT,VYYYT,YYTVT,YVTVT$ を取り、二行目では添字を呼び直すと
+$$
+ \begin{aligned}
+ A(a,b,c,d,e)&= A(a,b,c,d-e,c-e),\\
+              &=-A(a,d,e,b,c),\\
+              &=-A(a,a-e,d-e,b-c,d-c),\\
+              &=-A(a,a-e,d-e,a-c,b-c).
+ \end{aligned}                                                    \tag{901.7}
+$$
+
+第一式を二回使うと $d\mapsto d-c$ が可能。従って $c\ne0$ なら $d$ に依存しない。第二式により $e\ne0$ なら $b$ に依存しない。ここで導手229が素数であることを使う。
+
+- $ce\ne0$ のときは $d-e=b-c\ne0$ と選んで第四式を使う。右辺では第三・第五添字が等しく非零なので、第二・第四添字を等しく取り直せる。第二式と2の可逆性で零となる。
+- $c\ne0,e=0$ なら $d\ne0,c$ と選んで第三式を使うと前の場合に移る。$c=0,e\ne0$ は交換で従う。
+- $c=e=0$ で $d\ne0$ なら第三式、$b\ne0$ なら交換の後に同じ式。$b=c=d=e=0$ なら第二式で足りる。
+
+これで $A=0$。出力の自由 Lie 格子は結合代数の直和因子である（次数5で Dynkin 写像を5で割れる）。従って (901.1) が従う。逆向きは係数を抜くだけである。
+
+#### 5　圧縮後の所属判定
+
+$\mathcal Q=\mathcal D/\mathcal R$ と置く。(901.2) の $\mathcal I$ が誘導する単射を $\iota$ とする。§3 により次は整係数で定義できる。
+$$
+ \begin{aligned}
+     \gamma&=\iota^{-1}(-Jb_0),\qquad
+     C(k)=\iota^{-1}(-Jp_0Pk),\\
+     A_*:\mathcal L\oplus K_{\rm mix}&\longrightarrow\mathcal Q,\qquad
+              (g,k)\longmapsto (g\bmod\mathcal R)+C(k).
+ \end{aligned}                                                     \tag{901.8}
+$$
+負号は (901.2) に合わせた。$\mathcal Q$ は自由な整数格子である。$\iota$ の像は3飽和なので、(901.1) から
+$$
+ \boxed{\quad b_P\in P(L)+3^rY_P
+       \iff \gamma\in\operatorname{im}A_*+3^r\mathcal Q,\qquad
+       \delta=0\iff\gamma\in\operatorname{im}A_* .\quad}         \tag{901.9}
+$$
+$3\gamma$ は像に入る。$z$ の選択を替えても $\gamma$ の類は変わらない。これは $\mathcal D$ で、$-Jb_0$ の挿入和原像を点側と差側の二つの Lie 格子の和、さらに混合核の原像を加えたものに照合する問題ともいえる。
+
+**実行単位。** 六差の多重集合ごとに異なる巡回順を逆順まで取る。最大60個。ラベルの重複時は値の等しい列をまとめ、挿入の重複は係数として残す。この整数行列に対して単元ピボットで像の座標とその逆を取れる。実際 §2 の括弧核の証明は $\Pi$ の前の各多重集合で成り立つ。$\Pi$ には最後に76で割る平均を使える。点側の局所基底は同じ計算で得られる。点から差へは添字の付け替えで、そこで別の多重集合に移る。$C(k)$ には §3 の転置展開と F8.302 の代入を使う。四つの $R$ をもつ整な元を評価するときは元の $P$ を用いる。(899.17) の分数体上の消去を整数の基底変換として使わない。このように $A_*$ とその転置の積を局所表から計算できる。全域の核や右辺の巨大な係数表を既に得たという意味ではない。
+
+**階数。** $n=229$。六差の置換 $\omega$ と倍率 $h\in H_s$ による固定数は、長さ $l$ の巡回で $h^l=1$ となるものの個数を $m$ として $n^{m-\mathbf1_{h=1}}$。和零条件は $h=1$ のときだけ一条件を課す。二面体群の巡回型 $1^6,6,3^2,2^3,1^2 2^2$ は順に $1,2,2,4,3$ 個。$h\ne\pm1$ の固定数は1で、$\chi$ による重みの総和は零。従って (899.9) と §2 から
+$$
+ \begin{aligned}
+  \operatorname{rank}\mathcal D
+     &=(n^5+7n^3+7n^2+4n-19)/(12\cdot76)=690\,622\,613,\\
+  \operatorname{rank}\mathcal Q
+     &=690\,622\,613-276\,238\,464=414\,384\,149,\\
+  \operatorname{rank}D_0&=276\,238\,464+39\,333=276\,277\,797.
+ \end{aligned}                                                      \tag{901.10}
+$$
+
+#### 6　位数3の添字作用。例外を含む整数加群
+
+$S=S_s$、$s=3^{19}\bmod229$（$3$ の位数57）。$H_s$ の外の位数3の倍率である。$\mathscr A=\mathbf Z_3[S]/(S^3-1)$、$\mathscr O=\mathbf Z_3[\xi],\ \xi^2+\xi+1=0$、$\pi=1-\xi$。$\mathscr O$ 上で $S$ は $\xi$ 倍、$\mathbf Z_3$ 上では恒等。全ての斉次写像はこの作用と可換である。右辺そのものに $S$ 不変性は仮定しない。
+
+$$
+ \boxed{\begin{aligned}
+ \mathcal L&\simeq\mathscr A^{92\,079\,450}\oplus\mathbf Z_3^{114},\\
+ K_{\rm mix}&\simeq\mathscr A^{13\,111},\\
+ \mathcal Q&\simeq\mathscr A^{138\,128\,011}
+                         \oplus\mathbf Z_3^{40}\oplus\mathscr O^{38}.
+ \end{aligned}}                                                     \tag{901.11}
+$$
+
+**整数分解の理由。** 有限自由 $\mathbf Z_3$ 格子 $M$ に $S^3=1$ が作用するとき、有理空間を $S=1$ と $S=\xi$ に分け、各射影の像を $M_1,M_\xi$ とする。前者は $\mathbf Z_3$ 上、後者は $\mathscr O$ 上自由である。$\pi^2=-3\xi$、剰余体は $\mathbf F_3$ で、$\mathscr O$ では $\pi$ を単元になるまで括り出せる。$1+S+S^2,1-S$ を作用させれば
+$$
+       3M_1\oplus\pi M_\xi\subset M\subset M_1\oplus M_\xi .
+$$
+残る剰余部分空間は両方に全射。片側だけにある部分をそれぞれ基底に入れ、残りは二商の間の同型のグラフなので対応する基底を選ぶ。基底を持ち上げると、結合した一対は (836.2) と同じく $\mathscr A$、片側だけなら $\mathbf Z_3$ または $\mathscr O$。法3で $t=S-1$ の Jordan ブロックの長さは順に3,1,2。従って $1,t,t^2$ の階数を $a,b,c$ とすれば長さ1,2,3の個数は $a-2b+c,b-2c,c$。ここでだけ剰余体の計算から整数型が読める。
+
+**六差の軌道。** $S$ が多重集合の $H_s$ 軌道を固定すれば、ある $h^{-1}s$ がその多重集合を保つ。76乗で $s$ 自身が保つ。固定されない軌道は三つずつ巡り、対応する各加群は $\mathscr A$ 上自由。固定される非零多重集合は次の三型である。非零の三元軌道は76個で、$H_s$ はこれに自由かつ推移的に作用する。
+
+- 異なる三元軌道二つ。互いに負のものは38対で一軌道（安定化群は $\{\pm1\}$）、他は $(\binom{76}2-38)/76=37$ 軌道。後者の安定化群は自明。
+- 一つの三元軌道を二回。または一つと零三個。それぞれ一軌道で安定化群は自明。
+
+全て和零。零六個は $\Pi$ で消える。点側も重心零で同じ計算となる。次は §2 の挿入行列の核と像への $1,t,t^2$ の法3階数。$S=(012)(345)$、6は固定ラベル。負の対の場合は $(03)(14)(25)$ の不変成分に制限する（$\chi(-1)=1$）。
+
+| 代表 | 軌道数 | 核 | 像 |
+|---|---:|---|---|
+| 012345 | 37 | 24,14,7 | 36,23,11 |
+| 012345、負の対 | 1 | 16,10,5 | 22,14,7 |
+| 001122 | 1 | 4,2,1 | 7,4,2 |
+| 012666 | 1 | 4,2,1 | 6,3,1 |
+
+付録の sizes では挿入行列を $B$ とし、像では $Bt^i$ の階数、核では縦に積んだ $(B,t^i)$ の階数と $B$ の階数の差を取った。負の対は入力に $1+$ 交換を作用させる。§2 の3飽和性により法3でこの計算が可能。長さ1,2の個数の合計は核で $(114,0)$、像で $(40,38)$。残りは (901.10) で決まる。
+
+**混合核。** (900.8) で $\Pi M_2^D$ は $\mathscr A$ 上自由。非零三つ組の $\Pi M_2$ は自由であり、位数16での平均で直和因子に取れるからである。$\mathscr A$ は法3で $\mathbf F_3[t]/t^3$ になる局所環なので有限生成射影加群は自由である。
+
+両頂点の $\Pi M_2^{G_l},\Pi M_2^{G_r}$ も自由である。まず $G=G_l,G_r$ の軌道で考え、$S$ が三つの軌道を巡る部分は自由。非零三つ組 $v$ の軌道を保つ場合、$g v=s v$ となる $g\in G$ がある。$g$ の位数は3または6で、$g^4$ は位数3で同じ作用。$v$ の安定化群は $g^4$ で正規化され、これと合わせると位数が三倍になる。$|G|=48$ は9で割れないので安定化群の位数は単元。その平均は $g^4$ と可換である。二次多項式上で $g^4$ は (900.8) の二つの自由軌道を持つ。従って当該軌道の不変係数も自由加群の直和因子となる。最後に $\Pi$ を施せばよい。
+
+(900.8) の全射は従って $\mathscr A$ 上分裂し、同時核は自由階数 $39\,330/3$。(900.11) によりこれは $K_{\rm mix}\cap L_{21}$。$K_{\rm mix}\to L_{43}$ は F8.363 §6 で整に全射である。$L_{43}$ 自体は $x_4$ の列を介して階数3の正則格子となる。実際 $\Pi$ 一次のどの列にも $x_4$ を置ける。非零添字で $U_p$ を一つだけ持つ $x_4$ に対し $L_U(x_4)$ を $E$ 文字二つの指数変数 $u,v$ で読むと、添字 $i,j$ で $a_{j-i}v^4-a_{i-j}u^4$。$a$ は偶なので $2(u+v)$ で整に割れる。商は交代的な二文字 Lie 元で平行移動不変、これが $x_3$。従って射影先は (833.1) と同じ自由階数1で、列への全射も分裂する。これで (901.11) を得る。
+
+#### 7　残った法3判定と、全精度に戻す条件
+
+$m=92\,092\,561,\ n'=138\,128\,011$ と置く。(901.11) により $A_*$ の法3の入力は
+$\mathbf F_3[t]/(t^3)$ の $m$ 列と長さ1の114列。出力は長さ3,2,1がそれぞれ $n',38,40$ 個である。法3を取った後で $t=S-1$ として展開する。自由部分から各出力への係数を順に $A_i,D_i,E_0$、114列から各出力の最上冪への係数を $C_2,C_1,C_0$ と書く。右辺 $\bar\gamma$ を各冪の順に $(a_0,a_1,a_2),(d_0,d_1),e_0$ と書くと、求める法3の所属は次の連立条件と同値である。
+$$
+ \boxed{\begin{aligned}
+ A_0u_0&=a_0,&D_0'u_0&=d_0,& E_0u_0+C_0v&=e_0,\\
+ A_0u_1+A_1u_0&=a_1,&D_0'u_1+D_1u_0+C_1v&=d_1,\\
+ A_0u_2+A_1u_1+A_2u_0+C_2v&=a_2.
+ \end{aligned}}                                                     \tag{901.12}
+$$
+$D_0'$ は長さ2への定数項で、§1 の入力格子と区別した。$u_i$ は各 $m$ 成分、$v$ は114成分。これは $\mathscr A$ 線形性と、長さ1の元が $t$ で消えることから従う。最大の反復部分 $A_0$ は $n'\times m$。第一式で $a_0$ がその像から外れれば直ちに分離。入っても、前段の解の核を後段で動かす必要がある。各段を任意の特解で固定しない。
+
+**全精度。** 法3で所属した場合に残る条件も書いておく。(836.2) と §6 の整数分解で、入力を $\mathbf Z_3^{m+114}$ と $\mathscr O^m$ に、出力を $\mathbf Z_3^{n'+40}$ と $\mathscr O^{n'+38}$ に射影する。この二式を $A_1' x_1=\gamma_1,\ A_\xi' x_\xi=\gamma_\xi$ と書く。$A_1'$ は (901.12) の係数 $A_1$ と別である。両式とも各環で解け、かつ各一特解 $x_1^*,x_\xi^*$ に対し
+$$
+   \overline{\operatorname{pr}x_1^*}-\overline{x_\xi^*}
+       \in \overline{\operatorname{pr}\ker A_1'}
+                        +\overline{\ker A_\xi'}\subset\mathbf F_3^m       \tag{901.13}
+$$
+が成り立つことが $\delta=0$ と同値。$\operatorname{pr}$ は114個の単独座標を除く。左側は法3、$\xi$ 側は法 $\pi$。核は各整数環で取った後に還元する。二つの特解を動かして入力が同じ格子に戻るための条件であり、出力は両射影を合わせれば単射である。法3の式 (901.12) にこの標数零の二射影を別々に還元した式を代用していない。
+
+**右辺の算術対称性と必要桁数。** (833.3) から $(1-S)w$ は算術像に入る。$S$ を実現する3進成分1の算術共役で $q$ を移し、$q$ とその像との商から一次 $(1-S)w$ の算術元を引くと $H_0$ に入る。F8.322 の $B$ の加法性、次数5の中心差で共役が $S$ になること、(899.1) の $I=0$ により $(1-S)\Pi B(q)=0$。従って $(1-S)u$ は整な元と $\Pi E_5$ の元の和である。$p_L$ 自体の $S$ 同変性は不要で、$(1-S)p_Lu$ も同じ形であり $L_{\mathbf Q_3}$ に入るから整な部分を $L$ に取れる。そこから $(1-S)z$ を引くと、$P$ による出力は $W$ を含まず、整な部分は $D_0$ に入る。よって
+$$
+                (1-S)\gamma,\ 3\gamma\in\operatorname{im}A_* .    \tag{901.14}
+$$
+これは類の不変性であり、右辺を3で平均する根拠にはならない。
+
+従って (901.13) には F8.300 の次の精度を使える。$A_1'p=3\gamma_1,\ A_\xi'q=\pi\gamma_\xi$ の整な特解がそれぞれ存在する（ここでの $q$ は特解の記号）。整数核から $k,l$ を選んで
+$$
+ \begin{gathered}
+   p+k=0\bmod3,\qquad q+l=0\bmod\pi,\\
+   \operatorname{pr}((p+k)/3)\bmod3=((q+l)/\pi)\bmod\pi
+ \end{gathered}                                                   \tag{901.15}
+$$
+とできることが必要十分。実際、解に3と $\pi$ を掛ければこうなり、逆に割った二つの解を (901.13) の条件で戻せる。整数核と特解を確定した後、その像は法9と法 $\pi^2$ までで足りる。元の行列をこの精度だけで解くと整数核を過大に取る可能性がある。
+
+**分離への効き方。** (901.12) が不成立なら、$A_*$ の法3像を殺し $\gamma$ に1を返す形式を取れる。$\iota$ の像は直和因子なので、$-\iota^{-1}$ と合成して全 $YYTTT$ 座標へ延ばし、$J$ で引き戻せば (900.13) に対する $y_0$ となる。F8.363 §6 と (899.13) で分母指数1の $\ell$ になる。より高い精度で初めて失敗する場合も $3\gamma\in\operatorname{im}A_*$ と (899.13) の有限加群の議論が使える。
+
+**残務。** (901.9) は写像の大きな表を作らずに局所基底・添字の置換・挿入和で評価するための同値変形である。実際の四次整解の残差の数値化、$\bar\gamma$ と (901.12) の全域での照合、必要時の (901.13–15) による整数核の照合は未実行。特に $(\mathcal L+\mathcal R)$ の3飽和性も $C(K_{\rm mix})$ の吸収も結論していない。一つの多重集合での解は他の多重集合での同じ入力と両立する必要がある。今回の局所的な像の飽和性や有限の記号計算だけから五次整化、真の GT への延長、井原予想を判定しない。
+
+**独立審査の優先点。** (901.2) の重複時の原始元と整数核、(901.3) の混合入力での $2R$ の係数、(901.5) の原点への併合と第4代入、(901.7) の符号、(901.11) の負の対と114列の扱い。
+
+#### 付録　記号恒等式と局所階数の再現
+
+Python 3.12.16、標準ライブラリのみ。リポジトリ直下から次のコマンドで実行する。cycleX、expandX は F8.363 付録の生成法をこの三添字の表記に直した。最初の二行は純入力と四本の糸の恒等式、次の六行は §3 の表と挿入行列の階数、最後の四行は §6 の表に対応する。
+
+```sh
+awk '/^# BEGIN DELTA901$/{inside=1;next}/^# END DELTA901$/{exit} inside' sol/sol_reply_163_onboarding_astra_delta.md | ~/.local/bin/python3.12 -
+```
+
+```python
+# BEGIN DELTA901
+from collections import Counter
+from itertools import permutations
+if not __debug__:
+    raise RuntimeError("Assertions required")
+z=(0,)*5
+t=tuple(tuple(int(i==j) for j in range(5)) for i in range(5))
+a,b,c,d,e=t
+
+def sub(x,y):
+    return tuple(i-j for i,j in zip(x,y))
+
+def perm(x,p):
+    return tuple(x[int(i)] for i in p)
+
+def plus(A,k,v):
+    A[k]+=v
+    if not A[k]: del A[k]
+
+def shuffle(x,y):
+    if not x or not y:
+        yield x+y
+        return
+    for w in shuffle(x[1:],y): yield x[:1]+w
+    for w in shuffle(x,y[1:]): yield y[:1]+w
+
+def collect(A,w,v):
+    # Translate, use simultaneous sign, then fix an end letter by shuffling.
+    x=(z,)+w
+    opts=[]
+    for i in range(6):
+        u=tuple(sub(q,x[i]) for q in x[i:]+x[:i])
+        for g in (u,tuple(sub(z,q) for q in u)):
+            opts.append((tuple(sorted(g)),g[1:]))
+    _,h=min(opts)
+    assert len(set(h+(z,)))==6
+    k=h.index(max(h))
+    for p in shuffle(h[:k],h[:k:-1]):
+        plus(A,p+(h[k],),(-1)**(4-k)*v)
+
+def expand(s,x):
+    # Prefix or contract an adjacent unequal pair with exactly one T.
+    if not s:
+        yield '',(),1
+        return
+    if s[0]!='T':
+        for u,p,v in expand(s[1:],x[1:]):
+            yield s[0]+u,x[:1]+p,v
+    for i in range(len(s)-1):
+        if (s[i]=='T')==(s[i+1]=='T'): continue
+        j,k=(i+1,i) if s[i]=='T' else (i,i+1)
+        for l in (i,i+1):
+            for u,p,v in expand(s[:l]+s[l+1:],x[:l]+x[l+1:]):
+                yield s[j]+u,(sub(x[j],x[k]),)+p,(v if l==i+1 else -v)
+
+def row(s,l='01234',h='012345'):
+    x=perm(t,l)
+    r=perm(tuple(sub(i,j) for i,j in zip(x+(z,),(z,)+x)),h)
+    y=z
+    w=()
+    for j in r[:-1]:
+        y=sub(y,sub(z,j))
+        w+=(y,)
+    A=Counter()
+    for _,p,v in expand(s,w): collect(A,p,v)
+    collect(A,w,-1)
+    return A
+
+def J(h,l='01234'): return row('YYTTT',l,h)
+A=Counter()
+for h in ('012345','021345','023145','023415','023451'):
+    x=perm(tuple(sub(i,j) for i,j in zip(t+(z,),(z,)+t)),h)
+    y=z
+    w=()
+    for j in x[:-1]:
+        y=sub(y,sub(z,j))
+        w+=(y,)
+    collect(A,w,-1)
+assert A==J('012345') and not row('YTTTT')
+assert J('051234')==row('YYYYT')
+A=row('YYYTT')
+for h in '013245 013425 014325 041253 041235'.split(): A.update(J(h))
+for h in '051234 031245 034125 031425'.split(): A.subtract(J(h))
+assert not any(A.values())
+A=row('YTYTT')
+for l in '02341 02314 02134'.split(): A.update(J('012345',l))
+A.update(J('021345','10234'))
+assert not any(A.values())
+print("five row identities OK")
+
+# Expand [[0,[1,2]],[3,4]] with labels YYTYT.
+def br(X,Y):
+    return [(w+u,v*n) for w,v in X for u,n in Y]+[(u+w,-v*n) for w,v in X for u,n in Y]
+I,J1,K,L,M=[[(str(i),1)] for i in range(5)]
+basis=br(br(I,br(J1,K)),br(L,M))
+def value(A,s,x,v):
+    for w,k in basis:
+        if ''.join(perm('YYTYT',w))==s:
+            plus(A,tuple(x[w.index(i)] for i in '01234'),v*k)
+def relation(s):
+    A=Counter()
+    for u,p,v in expand(s,t): value(A,u.replace('V','T'),p,v)
+    value(A,s.replace('V','Y'),t,1)
+    value(A,s.replace('V','T'),t,-1)
+    return A
+assert relation('YYVYT')=={(a,b,c,sub(d,e),sub(c,e)):1,t:-1}
+assert relation('VYYYT')=={(c,b,a,d,e):-1,(c,d,e,b,a):-1}
+assert relation('YYTVT')=={(a,sub(a,e),sub(d,e),sub(b,c),sub(d,c)):1,t:1}
+assert relation('YVTVT')=={(a,sub(a,e),sub(d,e),sub(a,c),sub(b,c)):1,t:1}
+print("four relations OK")
+
+from math import comb
+from itertools import product
+def cycleX(i,j):
+    a,b,c=((1,0,0),(0,1,0),(0,0,1))
+    zero=(0,0,0)
+    F = Counter()
+    p,q = a,b
+    for _ in range(6):
+        for s in (1,-1):
+            P = [zero,p,q,c] if s == 1 else [zero,q,p,c]
+            for k,step in product(range(4),(1,-1)):
+                rows = [sub(P[(k+l*step)%4],P[k]) for l in (1,2,3)]
+                for e in (1,-1):
+                    t = [tuple(e*u for u in row) for row in rows]
+                    for m,n in product(range(3),repeat=2):
+                        h = tuple((l==m)+(l==n) for l in range(3))
+                        F[tuple(zip(t,h))] += s*t[m][i]*t[n][j]
+        p,q = sub(p,q),p
+    return {w:n for w,n in F.items() if n}
+
+def expandX(F):
+    R=("R",None)
+    X = Counter()
+    for t,m in F.items():
+        A = {():m}
+        for p,n in t:
+            B = Counter()
+            for w,v in A.items():
+                for k in range(n+1):
+                    B[w+(R,)*(n-k)+(('U',p),)+(R,)*k] += v*(-1)**k*comb(n,k)
+            A = B
+        X.update(A)
+    return {w:n for w,n in X.items() if n}
+
+
+from functools import lru_cache
+@lru_cache(None)
+def inv(slot,s,x,k):
+    if k<0 or k>len(s): return {}
+    if not s:return {():1}
+    A=Counter()
+    def rec(j,u,v):
+        if v:
+            for w,n in inv(slot,s[:j]+s[j+1:],x[:j]+x[j+1:],k-(u is None)).items():
+                plus(A,(u,)+w,v*n)
+    if (slot,s[0]) not in ((1,'T'),(2,'Y')):
+        rec(0,x[0],1)
+        rec(0,None,1)
+    for j in range(len(s)-1):
+        if slot==1 and s[j]!=s[j+1]:
+            p,q=(j,j+1) if s[j]=='Y' else (j+1,j)
+            rec(j+1,sub(x[p],x[q]),1)
+            rec(j,sub(x[p],x[q]),-1)
+        for i in (j,j+1):
+            v=s[i]+s[2*j+1-i]
+            m={1:{'YY':2,'YT':1,'TY':1},2:{'TT':2,'TY':2,'YT':2},4:{'YY':2,'TT':2,'TY':2,'YT':2}}[slot].get(v,0)
+            rec(2*j+1-i,None,m if i==j else -m)
+    return A
+
+def comp(s):
+    A=Counter()
+    for slot in (1,2,4):
+        for k in (1,2):
+            for w,v in inv(slot,s,t,k).items():
+                v*=(-1 if slot==4 else 1)
+                if k==2:plus(A,w,v)
+                else:
+                    # [R,J0]=sum[U_i,tau_i X]
+                    h=(None,)+w
+                    while h[0] is None:
+                        if h[-1] is not None:
+                            plus(A,tuple(None if q is None else sub(q,h[-1]) for q in h[:-1]),-v)
+                        h=(h[-1],)+h[:-1]
+    return A
+
+# Generate x2 word of each of 6 cycles; read preimages of any triple.
+def apply(p,x):
+    return tuple(sum(j*v for j,v in zip(p,y)) for y in zip(*x))
+def cross(p,q):
+    return tuple(p[j]*q[k]-p[k]*q[j] for j,k in [(1,2),(2,0),(0,1)])
+def inverse(x):
+    r=[cross(x[j],x[k]) for j,k in [(1,2),(2,0),(0,1)]]
+    m=sum(j*k for j,k in zip(x[0],r[0]))
+    assert abs(m)==1
+    return tuple(tuple(j*m for j in p) for p in zip(*r))
+def testmix(i,j):
+    X=expandX(cycleX(i,j))
+    D={}
+    for word,n in X.items():
+        h=tuple(u for u,(l,q) in enumerate(word) if l=='R')
+        y=tuple(q[:3] for l,q in word if l!='R')
+        D.setdefault(h,[]).append((inverse(y),n))
+    def get(s):
+        out=Counter()
+        for w,v in comp(s).items():
+            h=tuple(i for i,l in enumerate(w) if l is None)
+            x=tuple(q for q in w if q is not None)
+            for B,n in D.get(h,[]):
+                plus(out,tuple(apply(p,x) for p in B),v*n)
+        return out
+    Jj=get('YYTTT')
+    counts=[len(Jj)]
+    def jadd(A,coef,h,l='01234'):
+        x=perm(t,l)
+        r=perm(tuple(sub(i,j) for i,j in zip(x+(z,),(z,)+x)),h)
+        y=z
+        w=()
+        for j in r[:-1]:
+            y=sub(y,sub(z,j))
+            w+=(y,)
+        for k,v in Jj.items():plus(A,tuple(apply(p,w) for p in k),coef*v)
+    for s in ('YTTTT','YYYYT','YTYTT','YYYTT'):
+        A=get(s)
+        n=len(A)
+        if s=='YYYYT':jadd(A,-1,'051234')
+        if s=='YTYTT':
+            for l in '02341 02314 02134'.split(): jadd(A,1,'012345',l)
+            jadd(A,1,'021345','10234')
+        if s=='YYYTT':
+            for h in '013245 013425 014325 041253 041235'.split(): jadd(A,1,h)
+            for h in '051234 031245 034125 031425'.split(): jadd(A,-1,h)
+        assert not A
+        counts.append(n)
+    print(i,j,counts,end=' ',flush=True)
+    return Jj
+
+def di(w):
+    return min(q[i:]+q[:i] for q in (w,w[::-1]) for i in range(6))
+def permrow(h):
+    return {di(h[:1]+h[2:j]+h[1:2]+h[j:]):1 for j in range(2,7)}
+def opt(h):
+    # index w linear forms on t, pulled back by permutation of six differences
+    def transform(q):
+        raw=[0]*6
+        acc=0
+        for j in range(4,-1,-1):
+            acc+=q[j]
+            raw[h[j]]=acc
+        return tuple(raw[i]-raw[i+1] for i in range(5))
+    return transform
+def testloc(Jj):
+    B={}
+    for h in permutations(range(6)):
+        R=Counter(permrow(h))
+        f=opt(h)
+        C=Counter({tuple(f(p) for p in k):v for k,v in Jj.items()})
+        while R:
+            q=min(R)
+            x=R[q]
+            if q not in B:
+                assert abs(x)==1, x
+                B[q]=({p:x*v for p,v in R.items()},{p:x*v for p,v in C.items()})
+                break
+            for p,v in B[q][0].items():plus(R,p,-x*v)
+            for p,v in B[q][1].items():plus(C,p,-x*v)
+        assert R or not C
+    assert len(B)==36
+    print('rank',len(B),flush=True)
+if __name__=='__main__':
+    for i in range(3):
+        for j in range(i,3):
+            testloc(testmix(i,j))
+
+def rank(rows):
+    B={}
+    for r in rows:
+        A={k:v%3 for k,v in r.items() if v%3}
+        while A:
+            i=min(A)
+            if i not in B:
+                B[i]={k:v*A[i]%3 for k,v in A.items()}
+                break
+            c0=A[i]
+            for k,v in B[i].items():
+                A[k]=(A.get(k,0)-v*c0)%3
+                if not A[k]: del A[k]
+    return len(B)
+
+def sizes(w,paired=False):
+    # Columns of the insertion map, indexed by dihedral words.
+    C={}
+    for h in sorted(set(permutations(w))):
+        h=''.join(h)
+        for j in range(2,7):
+            k=di(h[:1]+h[2:j]+h[1:2]+h[j:])
+            C.setdefault(k,Counter())[h]+=1
+    S=str.maketrans('0123456','1204536')
+    H=str.maketrans('012345','345012')
+    def move(A,T):
+        return Counter({di(k.translate(T)):v for k,v in A.items()})
+    def image(A):
+        g=Counter()
+        for k,v in A.items():
+            for p,n in C[k].items(): plus(g,p,v*n)
+        return g
+    V=[]
+    for k in C:
+        g=Counter({k:1})
+        if paired: g.update(move(g,H))
+        V.append(g)
+    B=[image(v) for v in V]
+    ker,im=[],[]
+    for j in range(3):
+        im.append(rank(map(image,V)))
+        stack=[{**{'J'+p:v for p,v in b0.items()},**v0} for b0,v0 in zip(B,V)]
+        ker.append(rank(stack)-im[0])
+        for i,v in enumerate(V):
+            u=move(v,S)
+            u.subtract(v)
+            V[i]=u
+    print(w,paired,ker,im)
+for word in ('012345','001122','012666'): sizes(word)
+sizes('012345',True)
+# END DELTA901
+```
+
+**v220 内進捗**　CLOSED の追加なし。ADVANCED は (901.1–3)、(901.7–15) の紙上・記号計算による候補。一次 $w$ の五次障害の値と全段は未決。UNCHANGED は前提パッケージ相対の972屋根決着、A0 actual **0/1**、2,016 → 54,432 の **1/6**、grade 2 NOT_DECIDED、rank 2,602 / generation 9,307（限定8条）、A1 **4/4**、A2 **2/3**、A3 **3/3**、A4 **1/3**。compact A5 以降、B・C・W・F の完了数は据置。新規 GHA・対応 run ID なし。Delta901 の独立照合・Lean 証明書なし。
+
+CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; DELTA900=W_ONE_TWO_SATURATED_RANK40023_PAPER_SYMBOLIC_PURE_RESIDUAL_UNKNOWN; DELTA899_REVIEW=PASS_PACKAGE_RELATIVE; DELTA901=FIFTH_YYTTT_INSERTION_C3_REDUCTION_PAPER_SYMBOLIC_GLOBAL_MEMBERSHIP_UNKNOWN; verified=false
+
 AUDIT_163_VERDICT: 条件付き
