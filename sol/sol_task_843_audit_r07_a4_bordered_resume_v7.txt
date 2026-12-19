@@ -1,0 +1,26 @@
+# Sol Task 843 — narrow A4 bordered-resume v7 re-audit
+
+Role: Sol(max), adversarial code auditor.  Read the complete Task830 audit,
+Task836 commission and Luna Reply836, then the complete v31->v32,
+v41->v42 and v53->v54 diffs.  Audit exactly the five Task830 blockers; do not
+add unrelated hardening.
+
+1. RESOURCE must bind an injective equality of the same ordinary/physical
+   prefix, not self-seal unrelated digest triplets.
+2. Complete terminal bodies, including coefficients, boundary_Q,
+   K_coefficients and extra-key rejection, must be bound and mutation-tested.
+3. The producer result path must make only one O(B) metadata traversal and
+   retain no duplicate full roster/combined dense map.
+4. RESOURCE replay must not construct or serialize K, even transiently.
+5. The nonempty-K fixture must genuinely reach the independent positive
+   recurrence/comparison path with nonzero counters and scale two.
+
+Retain the two already-passing gates: authenticated row-27 origin/arbitrary
+row-28 continuation and genuine EOF.  Inspect production call paths and run
+only bounded fixtures, py_compile, GAP driver generation and generated
+`bash -n`.  Do not open the production archive, run GHA, commit, or push.
+
+Write only `sol/sol_reply_843_audit_r07_a4_bordered_resume_v7.md`.  End with
+`PASS / SAFE_TO_DISPATCH_GHA=yes` or `FAIL` plus the smallest exact blockers.
+Even PASS leaves A4 at `1/3 THROUGH ROW26` until an actual cross-checked
+production terminal and proves no compatible lift/fake/Ihara/verified claim.

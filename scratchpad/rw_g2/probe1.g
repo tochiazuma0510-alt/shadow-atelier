@@ -1,0 +1,12 @@
+Read("search/probe/wac_v1/gap_output_prelude.g");
+p := 691;;
+H := ExtraspecialGroup(p^3, "+");;
+Print("H order: ", Size(H), "\n");
+Print("H is PcGroup: ", IsPcGroup(H), "\n");
+pcgs := Pcgs(H);;
+Print("pcgs: ", pcgs, "\n");
+f1 := pcgs[1];; f2 := pcgs[2];; f3 := pcgs[3];;
+Print("Comm(f1,f2) = ", Comm(f1,f2), "\n");
+Print("f3 central: ", f3 in Center(H), "\n");
+Print("Center(H): ", Center(H), " size ", Size(Center(H)), "\n");
+Print("Exponent(H): ", Exponent(H), "\n");

@@ -1,0 +1,44 @@
+{
+  "all_checks_agree_with_cert": true,
+  "checked_cert": "search/certs/koubou157f_iota_v3_20260821.json",
+  "generated_at_utc": "2026-08-21T12:56:35.313222+00:00",
+  "grade": "cross-checked (independent re-implementation, separate from the producer's code); NOT Lean-verified; scope limited to koubou157f_iota_v2 cert per this pass (analytics/profile/colgen-selftest certs not yet covered)",
+  "independent_recomputation": {
+    "S0_match": true,
+    "X2_match": true,
+    "X3_match": true,
+    "distinct_word_blob_counts_match": true,
+    "h_values_match": true,
+    "iota_h_values_match": true,
+    "j_identity_match": true
+  },
+  "input_provenance": {
+    "gap_iota_rewrite_output": {
+      "bytes": 2057,
+      "path": "ci/out/koubou157f_iota_rewrite_v1.json",
+      "sha256": "651291a073a33632301e17965a7212bca9f00c86bbc66ad5e9a61536c92ef48f"
+    },
+    "koubou157f_iota_v2_cert_under_check": {
+      "bytes": 11714,
+      "path": "search/certs/koubou157f_iota_v3_20260821.json",
+      "sha256": "0114d4b5fcb3d19c9c18ebad1f7e289ebbdea75739112b4bdcf852c9c78caec8"
+    },
+    "lexfirst_block_target6_v2": {
+      "bytes": 1314365,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json",
+      "sha256": "746ca938a962f4d918c07ee270d4e03c3e4f75e40689f3a0507c8daff9d57053"
+    },
+    "q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    }
+  },
+  "not_yet_covered": [
+    "search/certs/koubou157f_analytics_v1_20260821.json",
+    "search/certs/koubou157f_profile_v1_20260821.json",
+    "search/certs/koubou157f_colgen_iota_v1_selftest_20260821.json",
+    "search/certs/koubou157f_iota_v1_20260821.json (well-definedness gate itself; this checker only re-verifies iota_v2's Step-2 canaries, which presuppose well-definedness already passed)"
+  ],
+  "schema": "check-koubou157f/v1"
+}

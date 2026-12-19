@@ -1,0 +1,132 @@
+{
+ "makedn_relation": true,
+ "block_types": [
+  [
+   [
+    9
+   ],
+   [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    2,
+    1
+   ]
+  ],
+  [
+   [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   [
+    9
+   ],
+   [
+    2,
+    2,
+    2,
+    2,
+    1
+   ]
+  ],
+  [
+   [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   [
+    9
+   ]
+  ]
+ ],
+ "ben2_is_block1": true,
+ "belyi_tau_conjugators": 1,
+ "dih_tau_block_perms": [
+  [
+   1,
+   2,
+   0
+  ]
+ ],
+ "belyi_theta_conjugators": 1,
+ "simultaneous_inverter_count": 1,
+ "simultaneous_inverter_is_rmir": true,
+ "a_with_L_m0": [
+  [
+   0
+  ],
+  [
+   1
+  ],
+  [
+   2
+  ],
+  [
+   3
+  ],
+  [
+   4
+  ],
+  [
+   5
+  ],
+  [
+   6
+  ],
+  [
+   7
+  ],
+  [
+   8
+  ]
+ ],
+ "a_with_Lp_m0": [
+  [
+   0
+  ],
+  [
+   0
+  ],
+  [
+   0
+  ],
+  [
+   0
+  ],
+  [
+   0
+  ],
+  [
+   0
+  ],
+  [
+   0
+  ],
+  [
+   0
+  ],
+  [
+   0
+  ]
+ ]
+}

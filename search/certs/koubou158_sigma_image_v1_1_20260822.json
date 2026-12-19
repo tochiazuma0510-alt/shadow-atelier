@@ -1,0 +1,75 @@
+{
+  "schema": "shadow-atelier/koubou158-sigma-image/v1.1",
+  "generated_by": "search/koubou158_sigma_image_v1_1_wording_fix.py",
+  "generated_at_unix": 1787337466.39212,
+  "field_status": "PRIMARY as of v1.1 -- supersedes v1's INTERPRETATION only, not its measurements (numbers below are re-read verbatim from v1, not recomputed).",
+  "v1_source": {
+    "path": "search/certs/koubou158_sigma_image_v1_20260822.json",
+    "sha256": "2cbf4e61e5d1b3cecde11e8ce3a3299714ee95266d86c69906a85f862aeb7fd2",
+    "status": "FROZEN, unmodified (no-rename/no-delete policy). v1's own numeric measurements (|Delta|, dim_V, dim_V_plus_imD2, verdict per block) are UNCHANGED and correct; only v1's natural-language INTERPRETATION is corrected here."
+  },
+  "mathematician_ruling_2026_08_22_verbatim": {
+    "soundness_direction": "over-approximation is valid ONLY on the NON-membership (NO) side: V_true subseteq V_over, so NO at V_over (target not in V_over + im D2bar) implies NO at V_true. YES at V_over (target IS in V_over + im D2bar) implies NOTHING about V_true -- V_true could still exclude the target.",
+    "relaxations_are_double_not_single": "(1) contexts_31_to_3: Delta was built from only 3 of the 31 registered contexts (xy, xz, yz), not all 31. (2) group_E4_to_barE: Delta lives in Ebar_B (the L1-level quotient), not in E4 itself -- a correction word that is genuinely ILLEGAL in E4 can still survive the projection to Ebar_B and appear as a legitimate element of Delta. The measured |Delta| being tiny (18 to 2916, versus what a true legal-correction subgroup of E4 would need to be) is a direct symptom of this second relaxation."
+  },
+  "corrected_fields": {
+    "over_approximated_seed_space": true,
+    "relaxations": [
+      "contexts_31_to_3",
+      "group_E4_to_barE"
+    ],
+    "membership_at_over_approximation_is_inconclusive": true,
+    "membership_at_over_approximation_is_inconclusive_note": "YES at V_over does NOT imply YES at V_true; this construction is sound ONLY for reporting NON-membership.",
+    "C11_unaffected": true,
+    "branch_verdict_unchanged": "DEAD"
+  },
+  "verdict": "RESCUE_INCONCLUSIVE_OVERAPPROX",
+  "per_block_measurements_reread_from_v1": {
+    "36": {
+      "start": 36,
+      "size_Ebar": 18,
+      "n_Delta": 324,
+      "n_schreier_generators": 325,
+      "dim_V": 18,
+      "dim_V_plus_imD2": 86,
+      "raw_v1_predicate (pi_*nabla_b in V_over+imD2bar)": true,
+      "verdict_this_block": "RESCUE_INCONCLUSIVE_OVERAPPROX"
+    },
+    "45": {
+      "start": 45,
+      "size_Ebar": 18,
+      "n_Delta": 2916,
+      "n_schreier_generators": 2917,
+      "dim_V": 18,
+      "dim_V_plus_imD2": 86,
+      "raw_v1_predicate (pi_*nabla_b in V_over+imD2bar)": true,
+      "verdict_this_block": "RESCUE_INCONCLUSIVE_OVERAPPROX"
+    },
+    "54": {
+      "start": 54,
+      "size_Ebar": 18,
+      "n_Delta": 324,
+      "n_schreier_generators": 325,
+      "dim_V": 18,
+      "dim_V_plus_imD2": 86,
+      "raw_v1_predicate (pi_*nabla_b in V_over+imD2bar)": true,
+      "verdict_this_block": "RESCUE_INCONCLUSIVE_OVERAPPROX"
+    },
+    "0": {
+      "start": 0,
+      "size_Ebar": 504,
+      "n_Delta": 504,
+      "n_schreier_generators": 505,
+      "dim_V": 406,
+      "dim_V_plus_imD2": 2418,
+      "raw_v1_predicate (pi_*nabla_b in V_over+imD2bar)": true,
+      "verdict_this_block": "RESCUE_INCONCLUSIVE_OVERAPPROX"
+    }
+  },
+  "withdrawn_v1_language": [
+    "\u5931\u52b9 (expired/lapsed-power framing)",
+    "\u6bba\u3059\u529b (kill-power framing)",
+    "DEAD->\u672a\u6c7a (DEAD-to-undecided framing)"
+  ],
+  "claim_boundary_same_line_as_verdict": "RESCUE_INCONCLUSIVE_OVERAPPROX: all 4 NM blocks measured pi_*(nabla_b) in V_over+im(D2bar_B) (YES) under a DOUBLY-relaxed construction (31->3 contexts AND E4->Ebar_B group collapse). Per the mathematician's soundness ruling, a YES result here proves NOTHING -- it is neither a rescue nor a further death, only INCONCLUSIVE. branch_verdict_unchanged=DEAD, C11_unaffected=true. See R1 (search/certs/koubou158_sigma_image_r1_v1_*.json) for the context-31 tightening that removes relaxation (1)."
+}

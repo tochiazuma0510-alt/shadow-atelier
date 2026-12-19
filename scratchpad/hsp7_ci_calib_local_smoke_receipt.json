@@ -1,0 +1,64 @@
+{
+  "candidates": [
+    {
+      "agree": true,
+      "candidate": "m=0,f=h4^0",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "m=0,f=h4^1",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "m=0,f=h4^2",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "m=0,f=h4^3",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "m=0,f=h4^4",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "m=0,f=h4^5",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "m=0,f=h4^6",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "m=0,f=h3",
+      "expected_verdict": "FAIL",
+      "observed_verdict": "FAIL"
+    }
+  ],
+  "commit_sha": "LOCAL-SMOKE-PLACEHOLDER",
+  "driver_digest": "LOCAL-SMOKE-PLACEHOLDER",
+  "fixture_source_cert": {
+    "path": "search/certs/hsp7_cond4_laneS_20260804.json",
+    "sha256": "f5c53c9fa6e84c5528c5da6448cac3937d70c5e5a261ca9beae01ebbf0e62f86"
+  },
+  "lane": "S",
+  "note": "LOCAL SCHEMA SMOKE (not a GHA run) -- run_id/commit_sha/driver_digest are placeholders. observed_verdict is copied from the Lane S cert's own recorded hexagon_verdict (no fresh GAP execution here); this test validates only that the receipt schema round-trips through disk byte-identically.",
+  "overall_pass": true,
+  "run_attempt": "0",
+  "run_id": "LOCAL-SMOKE-NOT-A-GHA-RUN",
+  "schema": "hsp7-ci-calib-receipt/v1"
+}

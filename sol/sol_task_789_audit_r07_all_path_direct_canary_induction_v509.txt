@@ -1,0 +1,57 @@
+Sol(max) Task789: hostile audit of R07 all-path direct-canary induction v509
+
+Role: mathematical auditor only.  Do not implement, dispatch GHA, run a large
+computation, or edit any file except the requested reply.  Read every numbered
+section and reply only to
+sol/sol_reply_789_audit_r07_all_path_direct_canary_induction_v509.md.
+
+1. Read at minimum:
+   - sol/proof_r07_all_path_direct_canary_induction_v509.md
+   - sol/proof_r07_direct_all_seven_signature_bucket_replay_v500.md
+   - sol/proof_r07_signature_bucket_source_ancestry_split_v507.md
+   - the actual v14 producer/checker/driver and the accepted mathematical
+     inputs which define `direct_column`, `occurrence_column`, the eleven
+     typed slots, exponent coordinates, reached seeds, signature atoms, trie,
+     exact-key collection and precision-two aggregation.
+   Pin exact filenames and hashes/sizes in the reply.
+
+2. Re-derive independently the exact crossed-Fox identity for
+   `P r_s P^-1` in each typed occurrence.  Check every hypothesis actually
+   used: endpoint-one for the seed in all eleven slots, endpoint of the
+   conjugate, semilinear left action, prefixes, signs, inverse occurrences,
+   repeated pentagon occurrence, and both exponent coordinates.  Do not infer
+   this from producer/checker agreement.
+
+3. Expand the two printed hexagons and the five-factor pentagon as the actual
+   `direct_column` does.  Decide whether subtracting the current-word row
+   leaves exactly the registered eleven-occurrence sum for every actor path,
+   including any dependence on the fixed current correction `g`.  Identify
+   the first mismatched term if v509 equation (2.1) is incomplete.
+
+4. Audit the all-path propagation.  Verify the exact convention for right
+   extension, product order, inverse atom, and noncommuting multiplication.
+   Decide whether independent authentication of four actor atoms plus the full
+   exact trie proves every reached signature, or whether another anchor is
+   required.  Check that equality of signatures is used only after exact-key
+   cancellation and never as source-word equality.
+
+5. Audit the proposed executable certificate against the actual v14 data.
+   Determine whether one generic direct/occurrence comparison at the empty
+   path for each reached seed (actual count 23) is sufficient, while retaining
+   the full precision-two aggregate over all 21,287 nonzero buckets.  State
+   precisely which existing direct calls may be removed and which complete
+   loops/gates must remain.  Check producer and checker independence and give
+   at least one required hostile mutation for actor order and one for a typed
+   occurrence/sign/prefix.
+
+6. Return one decisive verdict:
+   PASS_ALL_PATH_DIRECT_CANARY_INDUCTION_V509,
+   PASS_WITH_EXPLICIT_FINITE_REPAIR, or
+   REJECT_ALL_PATH_DIRECT_CANARY_INDUCTION_V509.
+   Include a compact table for FOX_CONJUGATE_IDENTITY,
+   PRINTED_ALL_SEVEN_TO_ELEVEN_SUM, EXPONENT_COORDINATES,
+   FOUR_ACTOR_TRIE_INDUCTION, 23_BASE_ANCHORS_SUFFICIENT,
+   FULL_PRECISION2_AGGREGATE_RETAINED, SAFE_GENERIC_CALL_REDUCTION,
+   EXPECTED_CALL_REDUCTION, A0_IMPACT, verified.  If repairable, give exact
+   replacement equations/text and the smallest implementation delta.  Do not
+   promote fresh rho2, A0, COMMON, compatible lift, fake, or Ihara.

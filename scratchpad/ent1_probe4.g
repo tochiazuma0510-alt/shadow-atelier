@@ -1,0 +1,16 @@
+LoadPackage("lins");;
+F := FreeGroup("s1","s2");;
+s1 := F.1;; s2 := F.2;;
+B3 := F / [ s1*s2*s1*(s2*s1*s2)^-1 ];;
+gr := LowIndexNormalSubgroupsSearchForIndex(B3, 108, infinity);;
+subs := List(gr);;
+Print("count=", Length(subs), "\n");
+node := subs[1];;
+Print("node type = ", TypeObj(node), "\n");
+H := Grp(node);;
+Print("H = ", H, "\n");
+Print("Index(node) = ", Index(node), "\n");
+Q := B3/H;;
+Print("|Q| = ", Size(Q), "\n");
+Print("PROBE4_DONE\n");
+QUIT;

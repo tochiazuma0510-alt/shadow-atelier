@@ -1,0 +1,127 @@
+{
+ "schema": "pilot2-ben6-g-controls/v1",
+ "arithmetic": "exact over Q",
+ "baseline": {
+  "phi_P0": "0",
+  "phi_P1": "1",
+  "B_at_Pinf": "0",
+  "X4cubed_at_Pinf": "-512",
+  "phi_at_A_P0": "1"
+ },
+ "MU_S_prime_exact": {
+  "what": "the ben6 analogue of spec sec.4.6 MU-S' (kappa perturbed by relative 1e-3/1e-6/1e-9).  ben5's phi was NOT built from the Delta-side series, so kappa never entered; the exact quantity playing kappa's role is the overall scale of phi (fixed by phi(P_1)=1) and the coefficients of B.  Both are perturbed here.",
+  "rows": [
+   {
+    "eps": "1/1000",
+    "phi(P1)-1": "1/1000",
+    "phi(P1)-1 over eps": "1",
+    "S3_relation_residual_at_P0": "1/1000",
+    "residual over eps": "1",
+    "B_eps(P_inf)": "-64/125",
+    "B_eps(P_inf) over eps": "-512",
+    "ord_Pinf_B_eps": 0
+   },
+   {
+    "eps": "1/1000000",
+    "phi(P1)-1": "1/1000000",
+    "phi(P1)-1 over eps": "1",
+    "S3_relation_residual_at_P0": "1/1000000",
+    "residual over eps": "1",
+    "B_eps(P_inf)": "-8/15625",
+    "B_eps(P_inf) over eps": "-512",
+    "ord_Pinf_B_eps": 0
+   },
+   {
+    "eps": "1/1000000000",
+    "phi(P1)-1": "1/1000000000",
+    "phi(P1)-1 over eps": "1",
+    "S3_relation_residual_at_P0": "1/1000000000",
+    "residual over eps": "1",
+    "B_eps(P_inf)": "-1/1953125",
+    "B_eps(P_inf) over eps": "-512",
+    "ord_Pinf_B_eps": 0
+   }
+  ],
+  "reading": "every gate residual is EXACTLY linear in eps (the 'over eps' columns are constants), and the polar-divisor gate collapses from ord_{P_inf}=9 to 0 for every eps != 0.",
+  "linear_response_exact": true,
+  "caveat": "this is NOT the literal series-side kappa perturbation of spec sec.4.6; that control belongs to a series layer which ben6 does not run.  Declared, not hidden."
+ },
+ "MU_A_and_B_prime_exact": [
+  {
+   "tag": "baseline A (order 3)",
+   "order_3_or_2": "0/sqrt(269281)/192",
+   "preserves_Q_up_to_scalar": true,
+   "Q_o_M_minus_Q_is_zero": true,
+   "C_o_M_minus_C_in_Q_times_linear": true,
+   "permutes_{P0,P1,Pinf}": true,
+   "ALL_GATES_PASS": true
+  },
+  {
+   "tag": "baseline iota (order 2)",
+   "order_3_or_2": "2*sqrt(2)/0",
+   "preserves_Q_up_to_scalar": true,
+   "Q_o_M_minus_Q_is_zero": true,
+   "C_o_M_minus_C_in_Q_times_linear": true,
+   "permutes_{P0,P1,Pinf}": true,
+   "ALL_GATES_PASS": true
+  },
+  {
+   "tag": "MU-A'(exact): A -> A^T (index/convention flip)",
+   "order_3_or_2": "0/sqrt(269281)/192",
+   "preserves_Q_up_to_scalar": false,
+   "Q_o_M_minus_Q_is_zero": false,
+   "C_o_M_minus_C_in_Q_times_linear": false,
+   "permutes_{P0,P1,Pinf}": false,
+   "ALL_GATES_PASS": false
+  },
+  {
+   "tag": "reference: A -> A^{-1} (NOT a defect: the other C_3 generator)",
+   "order_3_or_2": "0/sqrt(269281)/192",
+   "preserves_Q_up_to_scalar": true,
+   "Q_o_M_minus_Q_is_zero": true,
+   "C_o_M_minus_C_in_Q_times_linear": true,
+   "permutes_{P0,P1,Pinf}": true,
+   "ALL_GATES_PASS": true
+  },
+  {
+   "tag": "MU-B'(exact): wrong involution diag(1,-1,-1,1)",
+   "order_3_or_2": "2*sqrt(2)/0",
+   "preserves_Q_up_to_scalar": false,
+   "Q_o_M_minus_Q_is_zero": false,
+   "C_o_M_minus_C_in_Q_times_linear": false,
+   "permutes_{P0,P1,Pinf}": false,
+   "ALL_GATES_PASS": false
+  },
+  {
+   "tag": "MU-B'(exact): wrong involution diag(-1,-1,1,1)",
+   "order_3_or_2": "2*sqrt(2)/0",
+   "preserves_Q_up_to_scalar": false,
+   "Q_o_M_minus_Q_is_zero": false,
+   "C_o_M_minus_C_in_Q_times_linear": false,
+   "permutes_{P0,P1,Pinf}": false,
+   "ALL_GATES_PASS": false
+  },
+  {
+   "tag": "MU-B'(exact): a random order-3 permutation matrix (not in Aut(X))",
+   "order_3_or_2": "0/sqrt(6)",
+   "preserves_Q_up_to_scalar": false,
+   "Q_o_M_minus_Q_is_zero": false,
+   "C_o_M_minus_C_in_Q_times_linear": false,
+   "permutes_{P0,P1,Pinf}": false,
+   "ALL_GATES_PASS": false
+  }
+ ],
+ "MU_A_B_verdict": {
+  "baseline_A_passes": true,
+  "baseline_iota_passes": true,
+  "A_transpose_fails": true,
+  "A_inverse_passes_as_expected": true,
+  "wrong_involutions_fail": true,
+  "random_order3_fails": true
+ },
+ "vacuous_by_pre_registration": {
+  "MU-1'": "T-a/T-b swap: declared vacuous in spec sec.4.6 BEFORE any computation (sec.2.2: the stored triple satisfies lam3*lam2*lam1=id, so T-a/T-b are not even homomorphisms).  Not run.",
+  "MU-P'": "relabelling of the target: declared vacuous in spec sec.4.6 BEFORE any computation (sec.3.2 proves the 12 readings all give member #2).  Not run.",
+  "discipline": "both were declared vacuous in the frozen spec; they are not post-hoc excuses."
+ }
+}

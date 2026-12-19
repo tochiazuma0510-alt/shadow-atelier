@@ -1,0 +1,51 @@
+Task 821 — Sol(max) hostile audit / unaggregated actor-transfer schema v524
+
+Role: Sol mathematics auditor. Read this mail and every commissioned input
+fully, first line to last. Do not implement code, run production/GHA, or use
+git. Modify only the reply below. Small read-only checks are allowed.
+
+Reply only to:
+
+  sol/sol_reply_821_audit_r07_unaggregated_actor_transfer_schema_v524.md
+
+Commissioned inputs:
+
+  sol/proof_r07_unaggregated_actor_transfer_schema_v524.md
+  sol/proof_r07_finite_physicalized_actor_transfer_closure_v523.md
+  sol/sol_reply_817_audit_r07_finite_physicalized_actor_transfer_v523.md
+  sol/proof_r07_commutator_subtraction_connection_lift_v398.md
+  sol/proof_r07_semilinear_instruction_section_v397.md
+  sol/proof_r07_physical_jet_instruction_newton_lift_v504.md
+  sol/sol_reply_770_audit_r07_physical_jet_newton_v504.md
+
+Audit, adversarially and in order:
+
+1. Verify that v524 really replaces the prematurely aggregated target by a
+   typed eleven-slot pre-aggregation state and never assumes an actor action
+   descends through the printed aggregate.
+2. Type-check every displayed map and composition. In particular verify that
+   `K_tilde_j : U -> E_tilde` is used only on retained source records and that
+   Propositions 3.1 and 3.2 do not silently treat it as an endomorphism.
+3. Audit the exact subtraction and factor order, including coefficient two,
+   inverse spelling, actor/path semilinearity, source invariance, filtration
+   shifts, and literal ancestry. Detect any hidden use of the preimage being
+   constructed.
+4. Compare Section 4 line-by-line with the six required v504 constructor
+   families. Decide whether the listed data are an exact finite positive ABI
+   or whether a load-bearing constructor/path term is still omitted.
+5. Type-check all reduction squares in (5.1), including direction of maps,
+   alpha/aggregation, K and H. Decide whether Theorem 6.1 genuinely handles
+   every cofinal refinement or merely renames PHYSICAL-JET-SATURATION.
+   Distinguish a useful finite refactoring/specification from a new existence
+   theorem.
+6. Audit Section 7's exact boundary: when one accepted A0 member is enough,
+   what typed cyclic/finitely generated receipts are additionally required,
+   and whether the text accidentally assumes compatible `u_0,n` before the
+   Newton construction creates it.
+7. State the exact corrected theorem that is citation-ready, or give the
+   smallest explicit repairs if it is not. Do not promote any actual A0,
+   A4/P1 table, coherent lift, fake, or Ihara witness.
+
+The desired output is a mathematical ruling, not stylistic commentary.
+Classify actual/candidate/cross-checked/verified honestly; no Lean certificate
+means `verified=false`. End with an explicit verdict token.

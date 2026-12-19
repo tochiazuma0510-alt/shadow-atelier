@@ -12,7 +12,7 @@
   "branch_result_T6": {
     "target": "T6_hexagon_1_coface_0",
     "r108": 2012,
-    "wall_seconds": 18.799628973007202,
+    "wall_seconds": 18.459253311157227,
     "r109": 2013,
     "r109_note": "r109 is a DERIVED value (r108+1 if NM else r108), not an independent rank measurement -- see the 'separator' block below (present when NM=True) for the direct, independent evidence (phi.v==0 for every raw column, phi.target!=0).",
     "NM": true,
@@ -47,5 +47,5 @@
     "r109": 2013,
     "NM": true
   },
-  "wall_seconds": 38.2035346031189
+  "wall_seconds": 37.7289936542511
 }

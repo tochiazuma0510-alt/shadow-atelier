@@ -1,0 +1,46 @@
+{
+  "generated_at_utc": "2026-08-21T12:39:41.736656+00:00",
+  "gha_dispatch_authorized": false,
+  "grade": "candidate; skeleton, bounded self-test only. Does NOT yet reproduce T-63 (rank 54 / inconsistent / contradictory coordinate) on the full system -- reported honestly as a gap, not silently narrowed.",
+  "input_provenance": {
+    "gap_iota_rewrite_output": {
+      "bytes": 2057,
+      "path": "ci/out/koubou157f_iota_rewrite_v1.json",
+      "sha256": "651291a073a33632301e17965a7212bca9f00c86bbc66ad5e9a61536c92ef48f"
+    },
+    "lexfirst_block_target6_v2": {
+      "bytes": 1314365,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json",
+      "sha256": "746ca938a962f4d918c07ee270d4e03c3e4f75e40689f3a0507c8daff9d57053"
+    },
+    "q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "lane": "koubou157f-colgen-iota-v1",
+  "matches_receipt_rank_gain_11_of_11": true,
+  "mode": "selftest",
+  "not_yet_implemented": [
+    "full 108-variable target6 affine system e+/e- split (requires word provenance for the 108 registered rows' translations, not yet wired)",
+    "T-63 calibration target (rank 54 / inconsistent / a specific contradictory coordinate) on the FULL system -- only the 11-base-column elementary rank-additivity self-test is implemented here",
+    "checkpoint mode (157en artifact not landed; CHECKPOINT_PINS deliberately left unset)",
+    "batch/generation loop structure (select-all-active, batch precompute) from 157en -- not reproduced; this file only exercises the e+/e- insertion point in isolation"
+  ],
+  "rank_W_minus": 11,
+  "rank_W_original_11_columns": 11,
+  "rank_W_plus": 11,
+  "rank_additivity_caveat": "IMPORTANT (found while implementing this self-test, not a pre-existing design note): Corollary C3's W = W+ (+) W- claim is about the TRANSLATE-CLOSED submodule im(D2^full) (span of the 11 base columns AND all their E4-translates), not the bare 11-dimensional span of the untranslated base columns computed here. iota_col(c_k) is generally a left-translate of a DIFFERENT base column c_l (Corollary C2's proof: sum of translated conjugate columns), which introduces (component,element) coordinates absent from every one of the 11 raw columns. So e+(c_k)/e-(c_k) as computed here are NOT generally elements of span(c_1..c_11) at all, and rank(W+)+rank(W-) != rank(W) at this granularity is EXPECTED, not a finding against iota_col or Corollary C3. A valid additivity self-test needs the base columns closed under E4-translates FIRST (design rule SK-A, docs/notes/lift_algo_screening_v1.md section 1.2) -- NOT implemented in this skeleton pass; flagged as the concrete next step rather than silently building it under time pressure.",
+  "rank_additivity_rank_W_equals_rank_Wplus_plus_rank_Wminus": false,
+  "schema": "koubou157f-colgen-iota/v1",
+  "self_test_scope": "11 frozen D2 relator base columns only (elementary e+/e- rank-additivity check); NOT the full 108-variable target6 T-63 calibration -- see not_yet_implemented",
+  "spec_source": "commander instruction 2026-08-21 (task B)",
+  "status": "falsifier-preflight-pending; local self-test only, no dispatch",
+  "t63_full_calibration_reached": false
+}

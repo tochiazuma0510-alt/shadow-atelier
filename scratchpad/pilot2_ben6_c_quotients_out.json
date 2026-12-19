@@ -1,0 +1,167 @@
+{
+ "schema": "pilot2-ben6-c-quotients/v1",
+ "arithmetic": "exact over Q",
+ "S3_matrix_group_order_in_GL4": 6,
+ "C_sym_printed": "(64*X1**2*X4 - 32*X1*X2*X3 - 72*X1*X3*X4 - 32*X2**3 - 48*X2**2*X4 - 24*X2*X3**2 - 126*X2*X4**2 + 54*X3**2*X4 - 9*X4**3)/2",
+ "C_sym_is_S3_invariant": true,
+ "Q_is_S3_invariant": true,
+ "C_sym_minus_C_in_Q_times_linear": true,
+ "chart": "X_4 = 1 ; a=X1/X4, v=X2/X4, b=X3/X4 ; iota: (a,b,v)->(-a,-b,v)",
+ "Q_affine": "8*a*b + 6*b**2 - 8*v**2 + 6*v - 9",
+ "C_affine": "32*a**2 + 54*b**2 - 32*v**3 - 48*v**2 - 54*v - 45",
+ "Q_affine_even_in_(a,b)": true,
+ "C_affine_even_in_(a,b)": true,
+ "Q_in_(a2,ab,b2)": [
+  "0",
+  "8",
+  "6",
+  "-8*v**2 + 6*v - 9"
+ ],
+ "C_in_(a2,ab,b2)": [
+  "32",
+  "0",
+  "54",
+  "-32*v**3 - 48*v**2 - 54*v - 45"
+ ],
+ "C2_relation_in_B2": "(144*B2**2 - 64*B2*v**3 - 192*B2*v**2 - 36*B2*v - 198*B2 + 64*v**4 - 96*v**3 + 180*v**2 - 108*v + 81)/64",
+ "C2_discriminant_raw": "(32*v**3 + 90*v - 9)*(32*v**3 + 192*v**2 - 54*v + 207)/1024",
+ "C2_model": {
+  "form": "Y = X/C_2 :  y^2 = f6(v)",
+  "f6": "(32*v**3 + 90*v - 9)*(32*v**3 + 192*v**2 - 54*v + 207)/1024",
+  "f6_expanded": "v**6 + 6*v**5 + 9*v**4/8 + 369*v**3/16 - 1647*v**2/256 + 4779*v/256 - 1863/1024",
+  "degree": 6,
+  "squarefree": true,
+  "y_in_terms_of_the_model": "y = 2*alpha*B2 + beta with B2 = (X3/X4)^2, alpha,beta as above",
+  "alpha": "9/4",
+  "beta": "-v**3 - 3*v**2 - 9*v/16 - 99/32",
+  "gamma": "v**4 - 3*v**3/2 + 45*v**2/16 - 27*v/16 + 81/64"
+ },
+ "C2_model_relation_lies_in_ideal_of_X": true,
+ "C2_model_check": "(2*alpha*b^2+beta)^2 - disc(v) reduces to 0 modulo <Q_aff, C_aff>",
+ "adapted_basis_rows_(Y1_triv,Y2_sign,W1,W2)": [
+  [
+   "0",
+   "-12",
+   "0",
+   "9"
+  ],
+  [
+   "4",
+   "0",
+   "9",
+   "0"
+  ],
+  [
+   "-12",
+   "0",
+   "9",
+   "0"
+  ],
+  [
+   "0",
+   "4",
+   "0",
+   "9"
+  ]
+ ],
+ "adapted_basis_invertible": true,
+ "Q_in_adapted_coords": "-(4*W1**2 + 27*W2**2 + 21*Y1**2 - 36*Y2**2)/432",
+ "C_in_adapted_coords": "W1**2*W2/54 + W1**2*Y1/216 - W2**3/24 + W2**2*Y1/32 + 11*Y1**3/2592 + Y1*Y2**2/72",
+ "A_in_adapted_coords": [
+  [
+   "1",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "0",
+   "1",
+   "0",
+   "0"
+  ],
+  [
+   "0",
+   "0",
+   "-1/2",
+   "-9/4"
+  ],
+  [
+   "0",
+   "0",
+   "1/3",
+   "-1/2"
+  ]
+ ],
+ "iota_in_adapted_coords": [
+  [
+   "1",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "0",
+   "-1",
+   "0",
+   "0"
+  ],
+  [
+   "0",
+   "0",
+   "-1",
+   "0"
+  ],
+  [
+   "0",
+   "0",
+   "0",
+   "1"
+  ]
+ ],
+ "A_is_block_diag_1_1_R": true,
+ "iota_is_diag_1_m1_on_Y": true,
+ "dim_invariant_quadratics_on_std": 1,
+ "dim_invariant_cubics_on_std": 1,
+ "dim_alternating_cubics_on_std": 1,
+ "N_quadratic": "4*W1**2 + 27*W2**2",
+ "K_cubic": "-4*W1**2*W2 + 9*W2**3",
+ "L_alt_cubic": "-4*W1**3 + 81*W1*W2**2",
+ "relation_L2_eq_mu_N3_plus_nu_K2": {
+  "mu": "1/4",
+  "nu": "-243/4",
+  "verified": true
+ },
+ "Q_normal_form_check": {
+  "a": "-7/144",
+  "b": "1/12",
+  "c": "-1/432",
+  "matches": true
+ },
+ "C_normal_form_solvable": true,
+ "C_normal_form": {
+  "c1": "11/2592",
+  "c2": "1/72",
+  "c3": "1/864",
+  "c4": "-1/216",
+  "c5": "0",
+  "c5_is_zero": true,
+  "verified": true
+ },
+ "ell_squared_as_function_of_s": "27*(432*s**6 - 1080*s**4 + 675*s**2 - 128)",
+ "Psi_numerator": "27*(432*sigma**3 - 1080*sigma**2 + 675*sigma - 128)",
+ "Psi_denominator": "1",
+ "deg_Psi_in_sigma": 3,
+ "C3_model": {
+  "form": "X/C_3 :  V^2 = h(s) with h(s) = Psi_num(s^2)*Psi_den (even in s)",
+  "h_in_s": "27*(432*s**6 - 1080*s**4 + 675*s**2 - 128)",
+  "degree_in_s": 6
+ },
+ "S3_model": {
+  "form": "X/S_3 :  U^2 = sigma * Psi_num(sigma) * Psi_den,  sigma = s^2, U = s*V",
+  "quartic": "27*sigma*(432*sigma**3 - 1080*sigma**2 + 675*sigma - 128)",
+  "quartic_expanded": "11664*sigma**4 - 29160*sigma**3 + 18225*sigma**2 - 3456*sigma",
+  "degree": 4
+ },
+ "C3_model_relation_lies_in_ideal_of_X": true
+}

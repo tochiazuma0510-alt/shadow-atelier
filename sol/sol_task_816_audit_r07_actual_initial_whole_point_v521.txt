@@ -1,0 +1,44 @@
+# Task 816 — hostile audit of actual initial whole-point factorization v521
+
+Role: independent Sol(max) mathematical auditor.  Read every listed file in
+full, first to last, and write only
+`sol/sol_reply_816_audit_r07_actual_initial_whole_point_v521.md`.
+Do not edit proofs/code/workflows, run GHA, or perform git operations.
+
+Read:
+
+1. `sol/proof_r07_actual_initial_whole_point_return_factorization_v521.md`
+2. `sol/proof_r07_conservative_source_exactification_v520.md`
+3. `sol/proof_r07_recursive_affine_return_source_lift_v519.md`
+4. `sol/sol_reply_807_audit_r07_recursive_affine_source_v519.md`
+5. `sol/proof_r07_affine_return_whole_point_newton_v517.md`
+6. `sol/sol_reply_805_audit_r07_affine_return_newton_v517.md`
+7. `sol/proof_r07_return_midpoint_psl_cycle_onto_v77.md`
+8. `sol/proof_r07_a0_batch_positive_to_task193_a2_carrier_v416.md`
+9. `sol/proof_r07_normal_closure_reached_dag_relative_owner_v511.md`
+10. `sol/sol_reply_639_audit_r07_task625_success_artifact.md`
+11. `sol/sol_reply_549_audit_r07_a0_order2016_literal_member_v1.md`
+
+Audit all numbered sections.  In particular decide:
+
+1. whether the actual whole-point convention is indeed
+   `W0=Compose(G760,C_A0)` and whether present `C_1` is only a correction
+   prefix, so v521 neither omits `g760` nor promotes grade one to full A0;
+2. whether the anti-involution order in (3.2)--(3.3) is exact;
+3. whether `g760` is sufficiently bound to the R07/row-36 carrier for
+   `DeltaG` to lie in the initial group kernel, or exactly which finite
+   receipt is still missing;
+4. whether adjoining only `DeltaG` and its return is conservative and
+   whether Proposition 3.2 genuinely constructs the later full-base defect
+   from an accepted typed `C_A0` without a reverse source-membership solve;
+5. whether return, conjugation, normalized/side tags and reductions are
+   carried at the right type, with physical equality never substituted for
+   source-grade exactness; and
+6. whether any statement silently assumes the still-open full A0 or
+   PHYSICAL-JET-SATURATION gate.
+
+Give exact file receipts and a hostile PASS/FAIL terminal.  A PASS may be
+conditional on the explicitly open final A0 and finite serialization gates,
+but must say whether v521 correctly removes a *separate post-A0 base-source
+search*.  Retain `verified=false` and do not claim a compatible lift, fake or
+Ihara witness.

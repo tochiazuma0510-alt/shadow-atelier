@@ -1,0 +1,174 @@
+{
+ "schema": "pilot2-ben6-d-invariants/v1",
+ "definitions": "PILOT-2 ben6 [G6'-e]: exact basis-free invariants of the quotient curves + MU-Q'.\n\nIgusa-Clebsch invariants are computed from their CLASSICAL root-difference definitions,\nevaluated EXACTLY (no floating point) via Newton power sums + the augmented-monomial\nsymmetric-function recursion.  Definitions used (a0 = leading coefficient of the sextic,\n(ij) := alpha_i - alpha_j):\n\n  I2  = a0^2  * sum over the 15 partitions of {1..6} into 3 pairs   of (12)^2(34)^2(56)^2\n  I4  = a0^4  * sum over the 10 partitions into 2 triples           of prod of the 6 inner (ij)^2\n  I6  = a0^6  * sum over the 60 (partition into 2 triples + bijection) of those 6 and the 3 cross (ij)^2\n  I10 = a0^10 * prod_{i<j} (ij)^2          [ = discriminant of the sextic ]\n\nAbsolute (weight-0) invariants: i1 = I2^5/I10 , i2 = I2^3 I4/I10 , i3 = I2^2 I6/I10.",
+ "unit_test_roots_1_to_6": {
+  "I2_ok": true,
+  "I4_ok": true,
+  "I6_ok": true,
+  "I10_ok": true,
+  "values": [
+   "3110",
+   "165952",
+   "159056000",
+   "1194393600"
+  ]
+ },
+ "baseline": {
+  "tag": "baseline (ben5 coordinates)",
+  "S3_order": 6,
+  "C2_square_factor_stripped": "1",
+  "C2_sextic": "-4*(9*vv**3 - 90*vv**2 - 32)*(207*vv**3 - 54*vv**2 + 192*vv + 32)",
+  "C2_sextic_degree": 6,
+  "C2_sextic_squarefree": true,
+  "C2_IgusaClebsch": [
+   "137976348672",
+   "461236771305962864640",
+   "21073696775042041580087131766784",
+   "1126239740181307235267405206605698833543927431168"
+  ],
+  "C2_absolute": {
+   "i1_I2^5/I10": "1489849100645643/33554432",
+   "i2_I2^3I4/I10": "577533118091355/536870912",
+   "i3_I2^2I6/I10": "764978167197891/2147483648"
+  },
+  "dims_(N,K,L)": [
+   1,
+   1,
+   1
+  ],
+  "c5_is_zero": true,
+  "C3_square_factor_stripped": "1",
+  "C3_sextic": "27*(432*s**6 - 1080*s**4 + 675*s**2 - 128)",
+  "C3_sextic_degree": 6,
+  "C3_sextic_squarefree": true,
+  "C3_IgusaClebsch": [
+   "18177644160",
+   "467392012301214720",
+   "2677792159284917585437163520",
+   "2727949311443578704670596151540809990144"
+  ],
+  "C3_absolute": {
+   "i1_I2^5/I10": "80459143207503125/110592",
+   "i2_I2^3I4/I10": "202329387918125/196608",
+   "i3_I2^2I6/I10": "765240938642375/2359296"
+  },
+  "S3_square_factor_stripped": "1",
+  "S3_quartic": "27*sigma*(432*sigma**3 - 1080*sigma**2 + 675*sigma - 128)",
+  "S3_quartic_squarefree": true,
+  "S3_quartic_I_J": [
+   "29819745",
+   "661570706142"
+  ],
+  "S3_j_route_quartic": "-1159088625/2097152",
+  "S3_j_route_cubic": "-1159088625/2097152",
+  "S3_j_two_routes_agree": true
+ },
+ "MU_Q_prime": [
+  {
+   "tag": "MU-Q' random GL_4 #1",
+   "S3_order": 6,
+   "C2_square_factor_stripped": "13*vv + 8",
+   "C2_sextic": "2401490025*(60277*vv**3 + 21876*vv**2 - 29184*vv - 16384)*(475549*vv**3 + 785364*vv**2 + 503040*vv + 118784)",
+   "C2_sextic_degree": 6,
+   "C2_sextic_squarefree": true,
+   "C2_IgusaClebsch": [
+    "4110643867282324444656466663782481920000",
+    "409387268850330101864789153737617393745087886003384015555266131001344000000000",
+    "557258037231572853266037553868617449963865472103809095785951870325818571710352006593113982525163180130304000000000000",
+    "26433633927198982287593648999719953864297972372566708013716918080488113686812406453576550420267576429124668647928364206669810657891723934481468115112797229298226085809356800000000000000000000"
+   ],
+   "C2_absolute": {
+    "i1_I2^5/I10": "1489849100645643/33554432",
+    "i2_I2^3I4/I10": "577533118091355/536870912",
+    "i3_I2^2I6/I10": "764978167197891/2147483648"
+   },
+   "dims_(N,K,L)": [
+    1,
+    1,
+    1
+   ],
+   "c5_is_zero": true,
+   "C3_square_factor_stripped": "1",
+   "C3_sextic": "(813189888*s**6 - 3744407520*s**4 + 4310367075*s**2 - 1505468192)/27",
+   "C3_sextic_degree": 6,
+   "C3_sextic_squarefree": true,
+   "C3_IgusaClebsch": [
+    "6815455515296995840/9",
+    "7300512627441877819265769074606080/9",
+    "47046517421301397207652468048620847106950576377692160/243",
+    "748615787813792154768521954498406474316615618363582331313278990617819129554403328/2187"
+   ],
+   "C3_absolute": {
+    "i1_I2^5/I10": "80459143207503125/110592",
+    "i2_I2^3I4/I10": "202329387918125/196608",
+    "i3_I2^2I6/I10": "765240938642375/2359296"
+   },
+   "S3_square_factor_stripped": "1",
+   "S3_quartic": "sigma*(813189888*sigma**3 - 3744407520*sigma**2 + 4310367075*sigma - 1505468192)/27",
+   "S3_quartic_squarefree": true,
+   "S3_quartic_I_J": [
+    "20592655105027705/9",
+    "12005738992420680438695834/27"
+   ],
+   "S3_j_route_quartic": "-1159088625/2097152",
+   "S3_j_route_cubic": "-1159088625/2097152",
+   "S3_j_two_routes_agree": true
+  },
+  {
+   "tag": "MU-Q' random GL_4 #2",
+   "S3_order": 6,
+   "C2_square_factor_stripped": "10*vv + 3",
+   "C2_sextic": "-3243773898304*(18032*vv**3 - 122940*vv**2 - 56160*vv - 119907)*(214288*vv**3 + 52956*vv**2 + 400896*vv + 235899)",
+   "C2_sextic_degree": 6,
+   "C2_sextic_squarefree": true,
+   "C2_IgusaClebsch": [
+    "1163950201331969771241362241337380958124258623488",
+    "32823389567522371764695766158635268912990526213697761010248716850332298888038591043704444682240",
+    "12651149346212477817154289077705773695608616360058299442339887380941713013968206893409500524234829982801124151854745616980900684654127639166976",
+    "48114902196630499819995763099513403070492906845674822240003541008506956592071953528122091709671989382414640533304791019438280433752068355805332187247005364178611641828553275154977465624885558597558920233534704698095570864001653932032"
+   ],
+   "C2_absolute": {
+    "i1_I2^5/I10": "1489849100645643/33554432",
+    "i2_I2^3I4/I10": "577533118091355/536870912",
+    "i3_I2^2I6/I10": "764978167197891/2147483648"
+   },
+   "dims_(N,K,L)": [
+    1,
+    1,
+    1
+   ],
+   "c5_is_zero": true,
+   "C3_square_factor_stripped": "1",
+   "C3_sextic": "16*(47045881*s**6 - 3389649210*s**4 + 61055939025*s**2 - 333677753856)",
+   "C3_sextic_degree": 6,
+   "C3_sextic_squarefree": true,
+   "C3_IgusaClebsch": [
+    "1812196040645629654179840",
+    "4645328652823161035797132729631363025831198720",
+    "2653258746411721501635977571494392982994627681744950463230802112020480",
+    "26864217477583390013631812069044336259051000008864297187012707745552113348700739161381996416199846634618617856"
+   ],
+   "C3_absolute": {
+    "i1_I2^5/I10": "80459143207503125/110592",
+    "i2_I2^3I4/I10": "202329387918125/196608",
+    "i3_I2^2I6/I10": "765240938642375/2359296"
+   },
+   "S3_square_factor_stripped": "1",
+   "S3_quartic": "16*sigma*(47045881*sigma**3 - 3389649210*sigma**2 + 61055939025*sigma - 333677753856)",
+   "S3_quartic_squarefree": true,
+   "S3_quartic_I_J": [
+    "85677078007506787672320",
+    "101886665396141954808278711138377728"
+   ],
+   "S3_j_route_quartic": "-1159088625/2097152",
+   "S3_j_route_cubic": "-1159088625/2097152",
+   "S3_j_two_routes_agree": true
+  }
+ ],
+ "MU_Q_prime_verdict": {
+  "C2_absolute_invariant_under_GL4": true,
+  "C3_absolute_invariant_under_GL4": true,
+  "S3_j_invariant_under_GL4": true,
+  "C2_sextic_coefficients_changed": true
+ }
+}

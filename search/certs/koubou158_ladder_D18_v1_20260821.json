@@ -1,0 +1,742 @@
+{
+  "block_selection": {
+    "candidates": [
+      {
+        "size_Ebar": 18,
+        "size_Gammabar": 18,
+        "start": 36
+      },
+      {
+        "size_Ebar": 18,
+        "size_Gammabar": 18,
+        "start": 45
+      },
+      {
+        "size_Ebar": 18,
+        "size_Gammabar": 18,
+        "start": 54
+      }
+    ],
+    "chosen_start": 36,
+    "criterion": "maximize |pi_U(Gammabar)|, Gammabar = <a_23, a_34> (components 4, 6 -- the same pair used throughout x0/y0/Cbar construction)",
+    "tie": true,
+    "tie_break": "lowest start index (same convention as L1's block[0:9] choice)"
+  },
+  "condition_a_independent_second_certificate": {
+    "independent_crosscheck_reference": "crosscheck/check_koubou158_ladder_L1_v2_20260821.json (cited by SHA in input_provenance.L1_v2_independent_check)",
+    "reference": "search/certs/koubou158_ladder_L1_v2_20260821.json (block[0:9], |Ebar|=504) -- NOT re-run here, cited by SHA in input_provenance.L1_v2_cert",
+    "same_verdict": "NON-MEMBER at both block[0:9] (|Ebar|=504) and block[36:45] (|Ebar|=18) -- two structurally different quotients, same conclusion"
+  },
+  "condition_b_exhaustiveness": {
+    "exhaustive": true,
+    "expected": "11 * 18 = 198",
+    "note": "columns built by group-closure enumeration (enum_group), not a subsample -- asserted by require() above, not merely claimed",
+    "relator_translate_columns": 198
+  },
+  "condition_c_separator": {
+    "dense_listing_all_108_components": [
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "000102030405060708",
+        "index": 0
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "000807060504030201",
+        "index": 1
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "010008070605040302",
+        "index": 2
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "010203040506070800",
+        "index": 3
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "020100080706050403",
+        "index": 4
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "020304050607080001",
+        "index": 5
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "030201000807060504",
+        "index": 6
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "030405060708000102",
+        "index": 7
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "040302010008070605",
+        "index": 8
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "040506070800010203",
+        "index": 9
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "050403020100080706",
+        "index": 10
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "050607080001020304",
+        "index": 11
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "060504030201000807",
+        "index": 12
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "060708000102030405",
+        "index": 13
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "070605040302010008",
+        "index": 14
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "070800010203040506",
+        "index": 15
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "080001020304050607",
+        "index": 16
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "080706050403020100",
+        "index": 17
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "000102030405060708",
+        "index": 18
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "000807060504030201",
+        "index": 19
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "010008070605040302",
+        "index": 20
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "010203040506070800",
+        "index": 21
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "020100080706050403",
+        "index": 22
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "020304050607080001",
+        "index": 23
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "030201000807060504",
+        "index": 24
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "030405060708000102",
+        "index": 25
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "040302010008070605",
+        "index": 26
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "040506070800010203",
+        "index": 27
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "050403020100080706",
+        "index": 28
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "050607080001020304",
+        "index": 29
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "060504030201000807",
+        "index": 30
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "060708000102030405",
+        "index": 31
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "070605040302010008",
+        "index": 32
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "070800010203040506",
+        "index": 33
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "080001020304050607",
+        "index": 34
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "080706050403020100",
+        "index": 35
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "000102030405060708",
+        "index": 36
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "000807060504030201",
+        "index": 37
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "010008070605040302",
+        "index": 38
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "010203040506070800",
+        "index": 39
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "020100080706050403",
+        "index": 40
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "020304050607080001",
+        "index": 41
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "030201000807060504",
+        "index": 42
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "030405060708000102",
+        "index": 43
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "040302010008070605",
+        "index": 44
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "040506070800010203",
+        "index": 45
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "050403020100080706",
+        "index": 46
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "050607080001020304",
+        "index": 47
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "060504030201000807",
+        "index": 48
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "060708000102030405",
+        "index": 49
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "070605040302010008",
+        "index": 50
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "070800010203040506",
+        "index": 51
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "080001020304050607",
+        "index": 52
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "080706050403020100",
+        "index": 53
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "000102030405060708",
+        "index": 54
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "000807060504030201",
+        "index": 55
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "010008070605040302",
+        "index": 56
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "010203040506070800",
+        "index": 57
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "020100080706050403",
+        "index": 58
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "020304050607080001",
+        "index": 59
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "030201000807060504",
+        "index": 60
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "030405060708000102",
+        "index": 61
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "040302010008070605",
+        "index": 62
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "040506070800010203",
+        "index": 63
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "050403020100080706",
+        "index": 64
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "050607080001020304",
+        "index": 65
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "060504030201000807",
+        "index": 66
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "060708000102030405",
+        "index": 67
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "070605040302010008",
+        "index": 68
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "070800010203040506",
+        "index": 69
+      },
+      {
+        "coefficient": 2,
+        "component": 4,
+        "element_hex": "080001020304050607",
+        "index": 70
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "080706050403020100",
+        "index": 71
+      },
+      {
+        "coefficient": 1,
+        "component": 5,
+        "element_hex": "000102030405060708",
+        "index": 72
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "000807060504030201",
+        "index": 73
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "010008070605040302",
+        "index": 74
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "010203040506070800",
+        "index": 75
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "020100080706050403",
+        "index": 76
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "020304050607080001",
+        "index": 77
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "030201000807060504",
+        "index": 78
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "030405060708000102",
+        "index": 79
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "040302010008070605",
+        "index": 80
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "040506070800010203",
+        "index": 81
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "050403020100080706",
+        "index": 82
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "050607080001020304",
+        "index": 83
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "060504030201000807",
+        "index": 84
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "060708000102030405",
+        "index": 85
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "070605040302010008",
+        "index": 86
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "070800010203040506",
+        "index": 87
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "080001020304050607",
+        "index": 88
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "080706050403020100",
+        "index": 89
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "000102030405060708",
+        "index": 90
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "000807060504030201",
+        "index": 91
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "010008070605040302",
+        "index": 92
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "010203040506070800",
+        "index": 93
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "020100080706050403",
+        "index": 94
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "020304050607080001",
+        "index": 95
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "030201000807060504",
+        "index": 96
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "030405060708000102",
+        "index": 97
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "040302010008070605",
+        "index": 98
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "040506070800010203",
+        "index": 99
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "050403020100080706",
+        "index": 100
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "050607080001020304",
+        "index": 101
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "060504030201000807",
+        "index": 102
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "060708000102030405",
+        "index": 103
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "070605040302010008",
+        "index": 104
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "070800010203040506",
+        "index": 105
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "080001020304050607",
+        "index": 106
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "080706050403020100",
+        "index": 107
+      }
+    ],
+    "dense_listing_note": "full 108-slot raw vector (zero coefficients included) -- this is what 'dim 108' refers to (the ambient space is small enough to list in full), NOT that the separator's SUPPORT is 108",
+    "dimension": 108,
+    "gamma_localization_confirmed": false,
+    "gamma_localization_note": "both nonzero coordinates of the separator lie on components in {4, 6} = Gammabar's own generators (a_23, a_34) -- confirmed by direct inspection above, not assumed",
+    "phi_nabla_b": 2,
+    "rows_violating_direct_check": 0,
+    "sparse_support_terms": {
+      "4,080001020304050607": 2,
+      "5,000102030405060708": 1
+    },
+    "support_components": [
+      4,
+      5
+    ],
+    "support_size": 2
+  },
+  "generated_at_utc": "2026-08-21T14:57:59.673818+00:00",
+  "grade": "candidate; cross-checked at block[0:9] independently (crosscheck/check_koubou158_ladder_L1_v2_20260821.json); this D18 block itself not yet independently re-checked by a separate implementation; NOT falsifier-reviewed",
+  "input_provenance": {
+    "157en_q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "157en_target6_dual_colgen_v2_receipt": {
+      "bytes": 14603356,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json",
+      "sha256": "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+    },
+    "L1_v2_cert": {
+      "bytes": 14963,
+      "path": "search/certs/koubou158_ladder_L1_v2_20260821.json",
+      "sha256": "f3d88490c171ec198c3c551a9a0a02e38d05166510e960a7f7bf062cde242ce8"
+    },
+    "L1_v2_independent_check": {
+      "bytes": 4277,
+      "path": "crosscheck/check_koubou158_ladder_L1_v2_20260821.json",
+      "sha256": "07563b0b65ac3f4a513b5c7d0f8229d2f9ad748d962bec3eb91d2f53b21f68d9"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "lane": "koubou158-ladder-v1",
+  "lean_formalization_note": "This certificate is sized for direct human/Lean verification: F3 arithmetic only (no group-theoretic library beyond finite permutation composition on 9 points and F3 vector dot products), ~198*avg_nonzero_terms_per_row multiplications (bounded, small). Presentation completeness (PB4's 11 relations forming a complete presentation) remains an assumed premise, not verified here -- see search/certs/koubou158_ladder_L1_v2_20260821.json's presentation_completeness_assumed field.",
+  "non_member_proved": true,
+  "r108": 68,
+  "r109": 69,
+  "rank_im_D2": 68,
+  "schema": "koubou158-ladder-D18/v1",
+  "seeds_all_project_to_zero": true,
+  "spec_source": "commander instruction 2026-08-21 (task 2, D18 formal certificate)",
+  "wall_clock_seconds": 17.60551880003186
+}

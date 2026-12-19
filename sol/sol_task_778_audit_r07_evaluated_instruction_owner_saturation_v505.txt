@@ -1,0 +1,50 @@
+# Sol Task778 — hostile audit of evaluated-instruction saturation v505
+
+You are Sol(max).  Read each input completely and write only
+`sol/sol_reply_778_audit_r07_evaluated_instruction_owner_saturation_v505.md`.
+
+Inputs:
+
+1. `sol/proof_r07_evaluated_instruction_owner_saturation_v505.md`
+2. `sol/proof_r07_physical_jet_instruction_newton_lift_v504.md`
+3. `sol/sol_reply_770_audit_r07_physical_jet_newton_v504.md`
+4. `sol/proof_r07_instruction_tree_relative_layer_lift_v395.md`
+5. `sol/proof_r07_commutator_subtraction_connection_lift_v398.md`
+
+Audit with no charitable inference.  The intended gain is to replace full A4
+successor enumeration by a finite typed-constructor/evaluator audit.  Reject
+it if it merely defines the missing preimage into existence.
+
+1. Check that the complete finite state is genuinely a congruence for every
+   word, Fox, moving-prefix and eleven-occurrence operation, and that
+   finiteness plus reuse of one global syntax really gives surjective natural
+   reductions.
+2. Check the depth filtration, terminal-null quotient, finite-type condition,
+   induced augmentation action, completeness/separation, and Lemma 2.2's
+   filtered section.  V504's Newton proof may use the replacement filtration
+   only if every needed property is actually supplied.
+3. Most importantly, distinguish an actual legal correction instruction from
+   a formal universal-derivative expression.  Does pre-registering a
+   `remainder constructor` prove that its value is the Fox image of a
+   materializable legal correction, or does it circularly enlarge the source
+   by the desired target?  Test the commutator connection, product, inverse,
+   cube and moving-prefix cases.
+4. Check whether passing to the redundant free state owner preserves the
+   *actual* allowed correction image.  A larger linear source is harmless only
+   if every basis record has a literal legal materialization; endpoint/jet
+   state equality is not enough.
+5. Check Section 6's link from exact `(seed,path)` buckets and canonical P1
+   DAG ancestry to a full path-bearing rho2 member.  Bucket representatives
+   must not erase the exact coefficient-source lift.
+6. Rule explicitly whether a finite generator audit can replace A4 entirely,
+   can replace only the closure part while leaving one word-bearing value
+   preimage gate, or cannot replace it.  If v505 fails, state the smallest
+   noncircular repair (for example a restricted-Lie/Hall materialization
+   theorem or v398 same-owner value lift), without asking for an unbounded new
+   program.
+
+No implementation, GHA, git, network or delegation.  This is a paper ruling;
+do not promote A0, A4, compatible lift, fake or Ihara.
+
+End with an exact finite blocker or all applicable verdict lines, including
+`SAFE_TO_REPLACE_A4_SUCCESSOR_ENUMERATION=yes/no` and `verified=false`.

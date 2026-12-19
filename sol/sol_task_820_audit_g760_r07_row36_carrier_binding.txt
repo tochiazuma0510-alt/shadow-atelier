@@ -1,0 +1,70 @@
+Task 820 — Sol(max) audit / exact g760-to-R07-row36 carrier binding
+
+Role: Sol mathematics auditor.  Read this mail in full, first line to last.
+Do not implement production code, run heavy computation, use GHA, or modify any
+file except the reply named below.  Small read-only/local finite replays are
+allowed.  The working tree is shared and dirty; preserve all unrelated work.
+
+Reply only to:
+
+  sol/sol_reply_820_audit_g760_r07_row36_carrier_binding.md
+
+Context and exact requested statement
+-------------------------------------
+
+Task 816 passed v521 conditionally and identified one narrow missing receipt:
+bind the exact 760-letter word g760, SHA-256
+
+  518f09820b8d7baee6b58ebf366cebf7b02a9a945cd1350cf8c701a4e6bc2b4d
+
+to the exact R07 / zero-based row 36 midpoint owner, and then to the registered
+return/DeltaG data.  Relevant known sources include, but are not limited to:
+
+  scratchpad/a0_paper_words_v1.json
+  search/d972_r07_616_to_760_commutator_affine_rhs_v3.py
+  search/check_d972_r07_616_to_760_commutator_affine_rhs_v3.py
+  search/certs/d972_r07_616_to_760_commutator_affine_rhs_preflight_v3_20260826.json
+  crosscheck/check_d972_r07_p23_joint_literal_v1.py
+  sol/proof_r07_return_midpoint_psl_cycle_onto_v77.md
+  sol/luna_reply_159o_ordinary_idx3_crosscheck_v1.md
+  sol/proof_r07_actual_initial_whole_point_v521.md
+  sol/sol_reply_816_audit_r07_actual_initial_whole_point_v521.md
+
+The row-36 roof key previously reported is
+
+  [0, [[4,0],[5,0],[0,0]], [1,2,3,4,5,6,7,8,9]]
+
+with target-key SHA
+
+  3940557e...42ac
+
+and full-row SHA
+
+  31d19295...4cd8.
+
+Audit all of the following, without assuming a Boolean receipt proves them:
+
+1. Identify the canonical 760 signed letters and recompute length, exponent
+   sums, and exact canonical hash.  State the serialization/hash convention.
+2. Locate the marked evaluator, side/order conventions, and directly decide
+   whether those exact letters evaluate to the exact R07 zero-based row-36
+   owner/key.  Distinguish the G36 lift (reported [[4,0],[32,0],[0,0]]) from
+   the reduced G9 roof key ([[4,0],[5,0],[0,0]]).
+3. Decide whether the same exact letters are already bound to the registered
+   return construction, returned leaf word/DAG, DeltaG, and their digests and
+   tags.  Name exact files/fields if yes; if not, isolate the smallest honest
+   missing receipt and do not invent one.
+4. Decide what is proved by v77 return-fixed midpoint uniqueness versus what
+   still requires literal word/DAG replay.
+5. Give a minimal citation-ready carrier-binding proposition, with precise
+   hypotheses and conclusion, and classify each part as candidate,
+   cross-checked, or open.  No Lean certificate exists unless actually found;
+   use verified=false accordingly.
+
+This task is an independent hostile audit.  Do not trust producer helper code
+as an independent checker merely because both files import it.  If a bounded
+direct replay is possible, report exact command, outputs, and hashes.  If not,
+report UNKNOWN and the exact missing constructor/evaluator rather than broadening
+the search.
+
+End the reply with an explicit verdict token and `verified=false`.

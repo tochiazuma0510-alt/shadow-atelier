@@ -1,0 +1,7 @@
+{'n': 3, 'alpha': 1, 'nblocks': 2, 'blocks': [3, 3], 'X2_in_AH': True, 'F0img_size': 3, 'any_element_swaps_blocks': False, 'block_character_trivial': True}
+{'n': 7, 'alpha': 1, 'nblocks': 2, 'blocks': [7, 7], 'X2_in_AH': True, 'F0img_size': 7, 'any_element_swaps_blocks': False, 'block_character_trivial': True}
+{'n': 7, 'alpha': 2, 'nblocks': 2, 'blocks': [7, 7], 'X2_in_AH': True, 'F0img_size': 7, 'any_element_swaps_blocks': False, 'block_character_trivial': True}
+{'n': 7, 'alpha': 3, 'nblocks': 2, 'blocks': [7, 7], 'X2_in_AH': True, 'F0img_size': 7, 'any_element_swaps_blocks': False, 'block_character_trivial': True}
+--- F ---
+n=3 cal: {'u': '-4', 'sign': -1, 'places': {'2': {'e': 2, 'f': 2, 'g': 1, 'v_Q': 2, 'w_frak_p': 4}}, 'w_nonzero_places': ['p|2 (g=1 primes, w=4)'], 'minus_one_is_Mth_power_in_F': True, 'u_in_F_square': True, 'u_not_in_F_nth_power': True, 'u_not_in_F_Mth_power': True, 'u_not_in_Q_nth_power': True, 'exists_p_w_not_div_n': [2], 'ord_of_class_mod_M': '7'}
+n=7    : {'u': '-4', 'sign': -1, 'places': {'2': {'e': 2, 'f': 3, 'g': 2, 'v_Q': 2, 'w_frak_p': 4}}, 'w_nonzero_places': ['p|2 (g=2 primes, w=4)'], 'minus_one_is_Mth_power_in_F': True, 'u_in_F_square': True, 'u_not_in_F_nth_power': True, 'u_not_in_F_Mth_power': True, 'u_not_in_Q_nth_power': True, 'exists_p_w_not_div_n': [2], 'ord_of_class_mod_M': '7'}

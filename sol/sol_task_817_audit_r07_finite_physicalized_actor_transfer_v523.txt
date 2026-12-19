@@ -1,0 +1,75 @@
+# Task 817 — hostile audit of finite physicalized actor-transfer closure v523
+
+Role: Sol(max) mathematical auditor.  Audit only; do not edit proofs or
+implementation, run production computation, use GHA, or perform git actions.
+
+Read in full, first to last:
+
+1. `sol/proof_r07_primitive_connection_cover_implies_physical_jet_saturation_v522.md`
+2. `sol/proof_r07_finite_physicalized_actor_transfer_closure_v523.md`
+3. `sol/proof_r07_commutator_subtraction_connection_lift_v398.md`
+4. `sol/proof_r07_semilinear_instruction_section_v397.md`
+5. `sol/proof_r07_free_seed_filtered_commutator_materialization_v369.md`
+6. `sol/proof_r07_physical_jet_instruction_newton_lift_v504.md`
+7. `sol/sol_reply_770_audit_r07_physical_jet_newton_v504.md`
+
+Write only:
+
+- `sol/sol_reply_817_audit_r07_finite_physicalized_actor_transfer_v523.md`
+
+Process all numbered sections below in order.
+
+## 1. Type and owner audit
+
+Check every domain/codomain in v523, especially `q:U->E`, `A_j:E->E`,
+`K_j:U->E`, `T_j,H_j:U_*->U_*`, and all compositions.  Decide whether the
+finite typed state `E` can honestly retain the occurrence/path information
+needed for `A_j` to be an endomorphism without imposing a false common
+action.  Reject any hidden endpoint quotient or owner switch.
+
+## 2. Non-circularity audit
+
+Check whether `q T_j=A_j q` is an independently finite positive certificate
+or merely restates the desired all-depth lift.  In particular, determine
+whether defining `H_j=C_j-T_j` really repairs v522, and whether later use of
+`T_j/H_j` ever assumes the same connection preimage it is constructing.
+
+## 3. Composition and semilinearity audit
+
+Audit Proposition 3.1 under eleven occurrence-specific semilinear actions.
+Check factor order, typed output/input closure, coefficient two, and whether
+`K_j` can be composed as stated.  Identify the smallest correction if a
+separate enriched-state operator or indexed family is required.
+
+## 4. Constructor-completeness audit
+
+Compare v523 Section 4 term-by-term with v504 (3.5)--(3.9), including fixed
+conjugation and moving prefixes.  Decide whether the hypotheses are a
+strictly smaller finite generator table or merely rename all five clauses of
+`PHYSICAL-JET-SATURATION`.  Reject any use of formal remainder symbols as
+preimages.  State the exact extra finite table, if any, needed for a valid
+implication.
+
+## 5. One-member/cyclic audit
+
+Check Corollary 5.1.  Decide whether actual identities
+`b_a=f_a(A)rho` plus `qT_j=A_jq` really turn one A0 word-bearing member into
+all required primitive values/connections, with reductions and degrees
+preserved.  Check whether the constant term and noncyclic fallback are
+correct.  Do not infer cyclicity from dimensions or an abstract Lambda
+orbit.
+
+## 6. Inverse-system and claim-boundary audit
+
+Check whether a finite table at one owner is enough for all registered
+refinements, or whether a functorial/reduction-natural schema at every owner
+is still an explicit premise.  Ensure v523 does not claim fake/Ihara or an
+actual lift.  Distinguish paper implication, candidate finite receipt,
+cross-checked, and verified.
+
+## 7. Verdict
+
+Give one terminal verdict: `PASS`, `PASS_WITH_EXPLICIT_NARROW_REPAIRS`, or
+`FAIL`.  List every load-bearing defect and the smallest mathematical repair.
+If PASS, state exactly what finite output A4/P1 must emit.  End with
+`verified=false` and a single machine-readable verdict line.

@@ -4,8 +4,8 @@
 
 After any context compaction or session handoff, read this section before any
 older reply.  This section is the current-state authority for the active B4-B
-route.  Older conditional/blocker audits must not be promoted back into the
-current state when they conflict with the frozen decisions below.
+route.  A task instruction or conversational freeze is not mathematical
+evidence: proof replies and checked receipts control the status below.
 
 Maintenance rule: whenever a material conclusion, active implementation
 stage, commit, workflow run, or terminal result changes, parent Sol must
@@ -13,22 +13,25 @@ update this section before proceeding.  Keep it as a current-state snapshot,
 not a chronological log; replace stale pointers instead of making a reader
 reconstruct the present state from old entries.
 
-Frozen, non-regressible conclusions:
+Audited, non-regressible conclusions (2026-08-18 provenance re-audit):
 
 1. The target is zero-based roof row 18, with pure axis `(1,0)`, and its
    arithmetic-outside status is accepted.
-2. It is enough to produce one actual typed lift of this fixed target at each
-   member of a downward-directed cofinal isolated family.  A preselected
-   parent lift does not have to be preserved; stage seeds may differ.
-3. Common isolated refinements give the finite-intersection property for the
-   exact row-18 fibres.  Finite-fibre compactness then gives a coherent global
-   lift and the accepted Main-Line theorem gives B4-B.
-4. The stronger 325-distinct-lifts route remains sufficient but is not
-   required once the fixed row-18 lift is implemented.
-5. The accepted construction engine is surgery + torsor + power.  Do not
-   restart a proof-gap, cofinality, parent-preservation, arithmetic-detector,
-   Brunnian/horn, or universal-scalar audit.  Remaining work is literal typed
-   implementation, independent replay, and GHA execution only.
+2. The conditional terminal theorem is proved: if this one fixed target has a
+   nonempty exact typed fibre at every member of a downward-directed cofinal
+   isolated family, common refinements and finite-fibre compactness give a
+   coherent global lift and hence B4-B.  A preselected parent lift need not be
+   preserved once stagewise image fullness/nonempty fixed fibres are known.
+3. A hypothetical bad refinement can be compressed to a first bad
+   B4-stable chief step.  This compression does not prove that the chief-step
+   obstruction is absorbable.
+4. The missing antecedent is still global: no proof currently gives a typed
+   row-18 lift (or 325 typed roof values) at every isolated refinement, and no
+   theorem absorbs every possible abelian and nonabelian first-bad chief
+   factor.  This is the exact `SINGLE(row18)` / no-bad-refinement gap.
+5. Surgery + torsor + power is a construction candidate, not a proved uniform
+   engine.  Finite-stage implementation and GHA receipts may test a selected
+   stage, but cannot by themselves discharge item 4 or claim B4-B.
 
 Current implementation pointer (2026-08-18 JST):
 
@@ -176,7 +179,7 @@ Current implementation pointer (2026-08-18 JST):
   passed, but the emitted `EXACT_FINITE_STAGE_OBSTRUCTION` is invalid and must
   not be reused: both programs incorrectly tested original-B4 charmingness by
   requiring zero exponent sums of the chosen raw free representative.  The
-  fixed row-18 word has exponent sums `(6,-4)` and all six corrections have
+  fixed row-18 word has exponent sums `(6,-2)` and all six corrections have
   `(0,0)`, so that over-strong test forced all 128 candidates to fail before
   transport.  Definition 2.19 of 2008.00066 instead requires the coset to have
   a representative in `[F2,F2]`, equivalently membership in the derived
@@ -206,14 +209,17 @@ Current implementation pointer (2026-08-18 JST):
   all-128-candidate decomposition of the remaining cheap gates
   (roof/charming/hexagon/literal-relation coefficient), before changing the
   universe or proof design.  No local GAP or heavy Python is authorized.
-- Tasks `157cs` and `157ct` are cancelled/superseded and must not be resumed.
+- Tasks `157cs` and `157ct` were cancelled without replies under the erroneous
+  "implementation only" freeze.  Their cancellation is not evidence that the
+  universal typed-lift antecedent was proved; resume or replace them only by
+  an explicit new instruction.
 
 The terminal objective remains B4-B, not a partial finite result.
 
-## Role and frozen mathematics
+## Role and audited mathematical boundary
 
-You are Luna.  This is implementation work only.  Do not reopen, weaken, or
-reaudit the following accepted proof chain:
+You are Luna.  The following implication is accepted, but its first line is
+an unproved hypothesis, not a completed construction:
 
 ```text
 one fixed outside roof target lifted at every cofinal isolated stage
@@ -223,10 +229,11 @@ one fixed outside roof target lifted at every cofinal isolated stage
 ```
 
 The fixed target is zero-based roof row 18, the pure axis `(1,0)`, and is
-accepted as arithmetic-outside.  A preselected parent lift is not required.
-The construction engine is the accepted surgery + torsor + power design.
-The current job is to turn the present C2^24 and literal-A.18 artifacts into
-one actual typed finite-stage lift/correction receipt.
+accepted as arithmetic-outside.  A preselected parent lift is not required
+after stagewise nonempty fixed fibres are established.  The present C2^24 and
+literal-A.18 job constructs or obstructs one finite-stage lift only.  Do not
+promote a successful one-stage receipt, a bounded all-pass scan, or the
+first-bad compression lemma to the missing all-refinement antecedent.
 
 Read these files in full before editing:
 

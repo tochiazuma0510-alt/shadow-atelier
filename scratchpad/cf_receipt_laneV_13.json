@@ -1,0 +1,93 @@
+{
+  "candidates": [
+    {
+      "agree": true,
+      "candidate": "cand_1",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "cand_2",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "cand_3",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "cand_4",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "cand_5",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "cand_6",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "cand_7",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    },
+    {
+      "agree": true,
+      "candidate": "cand_8",
+      "expected_verdict": "FAIL",
+      "observed_verdict": "FAIL"
+    },
+    {
+      "agree": true,
+      "candidate": "msweep_m1",
+      "expected_verdict": "FAIL",
+      "observed_verdict": "FAIL"
+    },
+    {
+      "agree": true,
+      "candidate": "msweep_m2",
+      "expected_verdict": "FAIL",
+      "observed_verdict": "FAIL"
+    },
+    {
+      "agree": true,
+      "candidate": "msweep_m4",
+      "expected_verdict": "FAIL",
+      "observed_verdict": "FAIL"
+    },
+    {
+      "agree": true,
+      "candidate": "msweep_m5",
+      "expected_verdict": "FAIL",
+      "observed_verdict": "FAIL"
+    },
+    {
+      "agree": true,
+      "candidate": "msweep_m6",
+      "expected_verdict": "PASS",
+      "observed_verdict": "PASS"
+    }
+  ],
+  "commit_sha": "localtest",
+  "driver_digest": "localtest-digest",
+  "fixture_source_cert": {
+    "path": "search/certs/hsp7_cond4_summary_v2_20260805.json",
+    "sha256": "467e4d41ba704af1aa055698aeb1c71215ecc5906ed9ea1a4b2a98177dc6e0b8"
+  },
+  "lane": "laneV_13",
+  "overall_pass": true,
+  "run_attempt": "1",
+  "run_id": "local-cf-test",
+  "schema": "hsp7-ci-calib-receipt/v1"
+}

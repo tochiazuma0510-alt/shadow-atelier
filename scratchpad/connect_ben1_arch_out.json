@@ -1,0 +1,279 @@
+{
+ "G-C0": {
+  "pass": true,
+  "group_order": 504,
+  "centraliser_S9": 1,
+  "selftest": {
+   "orders_9_9_9": true,
+   "XYZ_ben1_is_id": true,
+   "zyx_census_is_id": true,
+   "Zben1_ne_zcensus": true,
+   "L_pin_i_SH_to_Xbar": true,
+   "L_pin_ii_INV_to_RMIR": true,
+   "X_geom_is_SH": true,
+   "Y_geom_value": true,
+   "Zgeom_Ygeom_SH_is_id": true
+  }
+ },
+ "G-C5prime": {
+  "pass": true,
+  "kappa_from_Thm43": {
+   "0": 0,
+   "2": 7,
+   "3": 4,
+   "5": 6,
+   "6": 3,
+   "8": 1,
+   "9": 1,
+   "11": 3,
+   "12": 6,
+   "14": 4,
+   "15": 7,
+   "17": 0
+  },
+  "kappa_from_census": {
+   "0": [
+    0
+   ],
+   "2": [
+    7
+   ],
+   "3": [
+    4
+   ],
+   "5": [
+    6
+   ],
+   "6": [
+    3
+   ],
+   "8": [
+    1
+   ],
+   "9": [
+    1
+   ],
+   "11": [
+    3
+   ],
+   "12": [
+    6
+   ],
+   "14": [
+    4
+   ],
+   "15": [
+    7
+   ],
+   "17": [
+    0
+   ]
+  },
+  "X_18_rederived": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   8,
+   9,
+   11,
+   12,
+   14,
+   15,
+   17
+  ],
+  "full_product_structure": true
+ },
+ "four_readings": {
+  "B_dir1": {
+   "one_hit_cells": 108,
+   "zero_hit_cells": 0
+  },
+  "B_dir2": {
+   "one_hit_cells": 36,
+   "zero_hit_cells": 72
+  },
+  "A_dir1": {
+   "one_hit_cells": 12,
+   "zero_hit_cells": 96
+  },
+  "A_dir2": {
+   "one_hit_cells": 4,
+   "zero_hit_cells": 104
+  }
+ },
+ "K19": {
+  "B_dir1_gives_a_plus_e0": true,
+  "B_dir2_gives_a_minus_e0": false
+ },
+ "K20_pin": {
+  "1": {
+   "rho_inv_SH_rho": "SH^1",
+   "rho_SH_rho_inv": "SH^1",
+   "selected": "dir1/dir2"
+  },
+  "2": {
+   "rho_inv_SH_rho": "SH^2",
+   "rho_SH_rho_inv": "SH^5",
+   "selected": "dir1"
+  },
+  "4": {
+   "rho_inv_SH_rho": "SH^4",
+   "rho_SH_rho_inv": "SH^7",
+   "selected": "dir1"
+  },
+  "5": {
+   "rho_inv_SH_rho": "SH^5",
+   "rho_SH_rho_inv": "SH^2",
+   "selected": "dir1"
+  },
+  "7": {
+   "rho_inv_SH_rho": "SH^7",
+   "rho_SH_rho_inv": "SH^4",
+   "selected": "dir1"
+  },
+  "8": {
+   "rho_inv_SH_rho": "SH^8",
+   "rho_SH_rho_inv": "SH^8",
+   "selected": "dir1/dir2"
+  }
+ },
+ "K20_e0_cancels": true,
+ "DC-21": {
+  "pass": true,
+  "control_layers": [
+   2,
+   3,
+   5,
+   6,
+   11,
+   12,
+   14,
+   15
+  ],
+  "dir1_one_hit_per_layer": {
+   "2": 9,
+   "3": 9,
+   "5": 9,
+   "6": 9,
+   "11": 9,
+   "12": 9,
+   "14": 9,
+   "15": 9
+  },
+  "dir2_one_hit_per_layer": {
+   "2": 0,
+   "3": 0,
+   "5": 0,
+   "6": 0,
+   "11": 0,
+   "12": 0,
+   "14": 0,
+   "15": 0
+  },
+  "dir2_zero_hit_per_layer": {
+   "2": 9,
+   "3": 9,
+   "5": 9,
+   "6": 9,
+   "11": 9,
+   "12": 9,
+   "14": 9,
+   "15": 9
+  },
+  "monomial_layers_are_vacuous": {
+   "0": [
+    9,
+    9
+   ],
+   "8": [
+    9,
+    9
+   ],
+   "9": [
+    9,
+    9
+   ],
+   "17": [
+    9,
+    9
+   ]
+  }
+ },
+ "DC-19": {
+  "pass": true,
+  "readingA_dir1_zero_hits": 96,
+  "readingA_dir2_zero_hits": 96
+ },
+ "DC-16prime": {
+  "pass": true,
+  "changed_b_count_per_layer": {
+   "0": 0,
+   "2": 8,
+   "3": 6,
+   "5": 8,
+   "6": 6,
+   "8": 8,
+   "9": 0,
+   "11": 8,
+   "12": 6,
+   "14": 8,
+   "15": 6,
+   "17": 8
+  }
+ },
+ "CONT-2": {
+  "pass": true
+ },
+ "DC-11prime2": {
+  "pass": true,
+  "table": {
+   "1": {
+    "u_inv": 1,
+    "u_inv_mod3": 1,
+    "both": "NN-12",
+    "one_side": "NN-12"
+   },
+   "2": {
+    "u_inv": 5,
+    "u_inv_mod3": 2,
+    "both": "NN-12",
+    "one_side": "NN-09"
+   },
+   "4": {
+    "u_inv": 7,
+    "u_inv_mod3": 1,
+    "both": "NN-12",
+    "one_side": "NN-12"
+   },
+   "5": {
+    "u_inv": 2,
+    "u_inv_mod3": 2,
+    "both": "NN-12",
+    "one_side": "NN-09"
+   },
+   "7": {
+    "u_inv": 4,
+    "u_inv_mod3": 1,
+    "both": "NN-12",
+    "one_side": "NN-12"
+   },
+   "8": {
+    "u_inv": 8,
+    "u_inv_mod3": 2,
+    "both": "NN-12",
+    "one_side": "NN-09"
+   }
+  }
+ },
+ "CONT-1": {
+  "pass": true
+ },
+ "G-C8": {
+  "pass": true,
+  "layer": 17,
+  "pi": "identity",
+  "limitation": "BR-3 forces e0(c.c.)=0; the gate never exercises the sign"
+ }
+}

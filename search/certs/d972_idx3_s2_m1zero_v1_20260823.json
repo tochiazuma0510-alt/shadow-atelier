@@ -1,0 +1,106 @@
+{
+  "schema": "d972-idx3-s2-m1zero/v1",
+  "generated_by": {
+    "tool": "GAP 4.16.0",
+    "script": "scratchpad/d972_idx3_s2_m1zero_v1.g",
+    "task": "S-2/S-3 execution, m1=0 branch (3 of 9 fibre candidates), per commander revised plan mid-task"
+  },
+  "target": {
+    "g_star": "row 36 (canonical key artifact d972_b4_word_key_artifact_v1_20260816.json)",
+    "g_star_key": { "m": 0, "delta": [[4,0],[5,0],[0,0]], "pi": "id", "k": 2 },
+    "K1_definition": "K1 = K^(27) intersect N_{S4} (unrefined N'_1 = N_{S4}, per task-brief pin)"
+  },
+  "fibre_parameterization_completeness": "F2/K1_F2 = G27 x S exactly (direct product; |G27|=78732, |S|=|PSL(2,8)|=504, |Gcomb|=39680928=78732*504 confirmed by fresh recomputation). Goursat: common quotient of G27 and S must be a quotient of both; S is simple (quotients {1} or S itself, order 504=2^3*3^2*7); 7 does not divide |G27|=2^2*3^9, so S cannot be a common quotient; hence common quotient = {1} = direct product (group level, NOT shadow/Ih level -- see scope note 2). g* has pi=id, forcing the S-component of any lift to id. Remaining freedom: (i) m1 congruent to 0 mod 18 (N_ord(K1)=lcm(N_ord(K^27)=54, N_ord(N_S4)=9)=54 [N_ord(N_S4)=9 freshly reconfirmed against search/certs/s4_settled54_v2_20260812.json, NOT assumed =2; lcm(54,9)=54 unchanged from the naive lcm(27,2)=54 estimate] => m1 in {0,18,36}, 3 candidates), (ii) k' congruent to 2 mod 9 within Z/27 (k' in {2,11,20}, 3 candidates). Total fibre = 3x3 = 9 candidates; each candidate's w1 is UNIQUE (not a search) because K^(27)_F2/K1_F2 is exactly {1}xS inside the direct-product realization of Gcomb, so for any S-target there is exactly one Gcomb-element with trivial G27-component and that S-value.",
+  "m1_zero_branch_result": {
+    "candidates_attempted": 3,
+    "candidates_passed": 3,
+    "candidates_failed": 0,
+    "verdict": "SUCCESS: I_{K1} = X established (explicit lift found; death-certificate path does not apply)",
+    "detail": [
+      {
+        "kprime": 2, "nu": 50,
+        "delta_f1_final": [[4,0],[23,0],[0,0]],
+        "pi_f1_final_is_identity": true,
+        "ab_f1_final_exponent_sum_xy": [-54, 54],
+        "charming_both_even": true,
+        "hexagon_well_defined": true,
+        "hexagon_kernel_trivial_automorphism": true,
+        "reduction_mod9_matches_gstar": true,
+        "w1_word_free_group_XY": "X^-1*Y*X^-2*Y^-1*X^-1*Y^2*X*Y^2*X^-1",
+        "overall_pass": true
+      },
+      {
+        "kprime": 11, "nu": 32,
+        "delta_f1_final": [[22,0],[5,0],[0,0]],
+        "pi_f1_final_is_identity": true,
+        "ab_f1_final_exponent_sum_xy": [-36, 36],
+        "charming_both_even": true,
+        "hexagon_well_defined": true,
+        "hexagon_kernel_trivial_automorphism": true,
+        "reduction_mod9_matches_gstar": true,
+        "w1_word_free_group_XY": "X^-1*Y*X^-2*Y^-1*X^-1*Y^2*X*Y^2*X^-1",
+        "overall_pass": true
+      },
+      {
+        "kprime": 20, "nu": 14,
+        "delta_f1_final": [[13,0],[14,0],[0,0]],
+        "pi_f1_final_is_identity": true,
+        "ab_f1_final_exponent_sum_xy": [-18, 18],
+        "charming_both_even": true,
+        "hexagon_well_defined": true,
+        "hexagon_kernel_trivial_automorphism": true,
+        "reduction_mod9_matches_gstar": true,
+        "w1_word_free_group_XY": "X^-1*Y*X^-2*Y^-1*X^-1*Y^2*X*Y^2*X^-1",
+        "overall_pass": true
+      }
+    ],
+    "note_all_three_share_w1_word": "Expected: pi(f1) before correction depends only on nu mod 9, and nu mod 9 = -4 mod 9 = 5 for all three candidates (since k' is fixed mod 9 = 2 across the branch), so the S-correction target and hence w1 is identical for all three."
+  },
+  "m1_18_and_m1_36_branches": {
+    "attempted": false,
+    "status": "BLOCKED_NOT_GUESSED",
+    "reason": "kappa(m1) [generalized formula kappa(m)=m+1 (m odd) / -m (m even), mod q, from md line 30's mod-9 base case] gives kappa(18)=9, kappa(36)=18 (mod 27) -- both NONZERO. The f1 = y^nu * x^-nu closed-form family used for the m1=0 branch always yields delta3 = r^0 (verified: 3rd D9-block is forced trivial by this word's structure), so it cannot reach a target with kappa != 0. Reaching kappa=9 or kappa=18 requires the general Lemma 4.2 (h1,h2,h3) closed-form construction referenced in the math source (S-1, md section 11.3), which was NOT available to this implementer in usable form and was not attempted/guessed here per project rule (design judgment escalated, not guessed)."
+  },
+  "canaries": {
+    "positive_control_row0": {
+      "description": "identity element of Gcomb (m1=0, k'=0, f1=identity, unit shadow)",
+      "delta": [[0,0],[0,0],[0,0]],
+      "pi_is_identity": true,
+      "pass": true
+    },
+    "destructive_control": {
+      "description": "k'=3 (NOT congruent to 2 mod 9) via same f1=y^nu x^-nu closed form",
+      "nu": 48,
+      "delta_mod9": [6, 3],
+      "gstar_wants_mod9": [4, 5],
+      "expected": "key mismatch (must FAIL to match g*)",
+      "observed_mismatch": true,
+      "pass": true
+    }
+  },
+  "n_ord_n_s4_measurement": {
+    "value": 9,
+    "method": "fresh independent recomputation: charming set gcd(2m+1,9)=1 for m in [0..8], size 6",
+    "cross_reference": "matches search/certs/s4_settled54_v2_20260812.json field n_ord=9, charming_set_size=6 (reused as pinned input, not re-derived as an independent crosscheck)",
+    "effect_on_m1_count": "none: lcm(N_ord(K^27)=54, N_ord(N_S4)=9) = 54 = same as the naive lcm(54,2) estimate, since 9 divides 54; m1 candidate count remains 54/18 = 3"
+  },
+  "scope_and_pitfalls": [
+    "Tower non-cofinality: a closed-form lift existing at n=1 (K1) is NOT genuineness at every deeper tower level; DICHOT-972/T-DEAD precedent shows such closed forms can die at a later cofinal stage. This result only says I_{K1}=X, not that the 648-side classification is settled beyond n=1.",
+    "Level tagging (shadow vs group): the direct-product claim (common quotient = {1}) is a GROUP-LEVEL (F2/K1_F2) statement about Gcomb, distinct from any SHADOW-level (Ih-image) common-quotient computation; per commander's new convention (ruling 1646) this must be tagged explicitly and not conflated with the earlier |C|=6 shadow-level Goursat accounting in scratchpad/d972_idx3_arith_datum_independent_v1.md section 1.2 (that is a different, shadow-level computation on the 972-element canonical-key set X, not on Gcomb).",
+    "NAME-COLLIDE: |G27|=78732 in this cert is the SAME NUMBER as the census cert's G27_order/cm_blind_rowcount fields (78,732) from search/certs/d972_idx3_arithmetic_receipt_v2_20260823.json context -- these are the same group (PB3/K^(27)) referenced from two different documents, not a coincidental collision, but field names should stay namespaced (G27_order here) to avoid conflation with any unrelated 78,732 appearing elsewhere."
+  ],
+  "convention_note_ruling_1646": "Goursat index must not be written without a level tag (shadow/group). This cert's index-3/Goursat-style reasoning is entirely at the GROUP level (F2/K1_F2 = Gcomb), tagged explicitly above.",
+  "census_query_result": {
+    "task": "Query whether key (m=0, k=8, pi=7-cycle) is in NN-09 union NN-12",
+    "method": "direct lookup in search/certs/d972_b4_word_key_artifact_v1_20260816.json rows (972-row canonical key array; position in array = census row_index), filtered by m=0 and delta=[[7,0],[2,0],[0,0]], matched against the two candidate pi one-line forms",
+    "matched_pi_form": [8,5,6,4,1,2,3,7,9],
+    "unmatched_pi_form_not_present_for_this_m_delta": [5,6,7,4,2,3,8,1,9],
+    "row_index_found": 71,
+    "row_index_71_word": [-1,-1,2,2,-1,-2,-1,-1,2,1,-2,1,1,2],
+    "pi_cycle_type_check": "one-line [8,5,6,4,1,2,3,7,9]: cycle (1 8 7 3 6 2 5) length 7, fixed points {4,9} -- confirmed a genuine 7-cycle",
+    "in_NN_09": false,
+    "in_NN_12": true,
+    "in_union_NN09_union_NN12": true,
+    "verdict": "IN UNION (specifically NN-12 only, not NN-09) -- per task instruction, this is the '中 = c′待ち' outcome, NOT the 'unionの外→第三標的昇格' outcome"
+  }
+}

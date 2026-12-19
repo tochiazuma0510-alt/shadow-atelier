@@ -1,0 +1,178 @@
+{
+ "tag": "k2N418",
+ "digits": 14,
+ "quartic": {
+  "(0, 0, 4)": {
+   "recognised": "(18-21nu)/11",
+   "printed_exact": "(18/11 + -21/11*nu)",
+   "match": true,
+   "lll_rel_err": 1.3066748802245858e-18
+  },
+  "(0, 2, 2)": {
+   "recognised": "(-12-8nu)/11",
+   "printed_exact": "(-12/11 + -8/11*nu)",
+   "match": true,
+   "lll_rel_err": 8.730359847059716e-19
+  },
+  "(0, 4, 0)": {
+   "recognised": "(2+5nu)/11",
+   "printed_exact": "(2/11 + 5/11*nu)",
+   "match": true,
+   "lll_rel_err": 2.6267338716304865e-19
+  },
+  "(1, 0, 3)": {
+   "recognised": "(-10-25nu)/11",
+   "printed_exact": "(-10/11 + -25/11*nu)",
+   "match": true,
+   "lll_rel_err": 8.711097409279607e-19
+  },
+  "(1, 2, 1)": {
+   "recognised": "(29-10nu)/11",
+   "printed_exact": "(29/11 + -10/11*nu)",
+   "match": true,
+   "lll_rel_err": 4.354068525592599e-19
+  },
+  "(2, 0, 2)": {
+   "recognised": "(2+5nu)/11",
+   "printed_exact": "(2/11 + 5/11*nu)",
+   "match": true,
+   "lll_rel_err": 2.627766227391242e-19
+  },
+  "(2, 2, 0)": {
+   "recognised": "(-1+0nu)/1",
+   "printed_exact": "-1",
+   "match": true,
+   "lll_rel_err": 1.7465535112657377e-22
+  },
+  "(3, 0, 1)": {
+   "recognised": "(1+0nu)/1",
+   "printed_exact": "1",
+   "match": true,
+   "lll_rel_err": 0.0
+  }
+ },
+ "phi": {
+  "(0, 0, 7)": {
+   "recognised": "(-8+0nu)/1",
+   "printed_exact": "-8",
+   "match": true,
+   "lll_rel_err": 1.1709133832583977e-19
+  },
+  "(0, 1, 6)": {
+   "recognised": "(-234-299nu)/11",
+   "printed_exact": "(-234/11 + -299/11*nu)",
+   "match": true,
+   "lll_rel_err": 5.453783997311787e-20
+  },
+  "(0, 2, 5)": {
+   "recognised": "(30-10nu)/1",
+   "printed_exact": "(30 + -10*nu)",
+   "match": true,
+   "lll_rel_err": 5.2065524474439635e-19
+  },
+  "(0, 3, 4)": {
+   "recognised": "(446+59nu)/11",
+   "printed_exact": "(446/11 + 59/11*nu)",
+   "match": true,
+   "lll_rel_err": 5.328437860995223e-19
+  },
+  "(0, 4, 3)": {
+   "recognised": "(27+65nu)/2",
+   "printed_exact": "(27/2 + 65/2*nu)",
+   "match": true,
+   "lll_rel_err": 2.7046693404214574e-19
+  },
+  "(0, 5, 2)": {
+   "recognised": "(-152+5nu)/11",
+   "printed_exact": "(-152/11 + 5/11*nu)",
+   "match": true,
+   "lll_rel_err": 6.129656411512974e-19
+  },
+  "(0, 6, 1)": {
+   "recognised": "(-29-7nu)/8",
+   "printed_exact": "(-29/8 + -7/8*nu)",
+   "match": true,
+   "lll_rel_err": 6.001389175789216e-19
+  },
+  "(0, 7, 0)": {
+   "recognised": "(1+0nu)/1",
+   "printed_exact": "1",
+   "match": true,
+   "lll_rel_err": 0.0
+  },
+  "(1, 0, 6)": {
+   "printed": "EMPTY",
+   "our_abs_ratio": 7.545888898489077e-19
+  },
+  "(1, 1, 5)": {
+   "recognised": "(-78-8nu)/11",
+   "printed_exact": "(-78/11 + -8/11*nu)",
+   "match": true,
+   "lll_rel_err": 5.807886817045682e-19
+  },
+  "(1, 2, 4)": {
+   "recognised": "(-5-10nu)/1",
+   "printed_exact": "(-5 + -10*nu)",
+   "match": true,
+   "lll_rel_err": 2.915494684887852e-19
+  },
+  "(1, 3, 3)": {
+   "recognised": "(31-5nu)/11",
+   "printed_exact": "(31/11 + -5/11*nu)",
+   "match": true,
+   "lll_rel_err": 2.1855705668559716e-18
+  },
+  "(1, 4, 2)": {
+   "recognised": "(1-5nu)/2",
+   "printed_exact": "(1/2 + -5/2*nu)",
+   "match": true,
+   "lll_rel_err": 7.823523086611763e-19
+  },
+  "(1, 5, 1)": {
+   "printed": "EMPTY",
+   "our_abs_ratio": 2.4948762934336724e-18
+  },
+  "(1, 6, 0)": {
+   "recognised": "(7-3nu)/8",
+   "printed_exact": "(7/8 + -3/8*nu)",
+   "match": true,
+   "lll_rel_err": 2.4750625929218063e-19
+  },
+  "(2, 0, 5)": {
+   "printed": "EMPTY",
+   "our_abs_ratio": 1.6600898074079402e-19
+  },
+  "(2, 1, 4)": {
+   "recognised": "(5+0nu)/1",
+   "printed_exact": "5",
+   "match": true,
+   "lll_rel_err": 1.2140134038104878e-18
+  },
+  "(2, 2, 3)": {
+   "recognised": "(1+9nu)/2",
+   "printed_exact": "(1/2 + 9/2*nu)",
+   "match": true,
+   "lll_rel_err": 5.868301832560085e-19
+  },
+  "(2, 3, 2)": {
+   "recognised": "(-1+0nu)/1",
+   "printed_exact": "-1",
+   "match": true,
+   "lll_rel_err": 2.4903159407334857e-18
+  },
+  "(2, 4, 1)": {
+   "recognised": "(-7+3nu)/8",
+   "printed_exact": "(-7/8 + 3/8*nu)",
+   "match": true,
+   "lll_rel_err": 2.4135423304707694e-19
+  },
+  "(2, 5, 0)": {
+   "printed": "EMPTY",
+   "our_abs_ratio": 4.276241580464392e-22
+  }
+ },
+ "quartic_absent_max_ratio": 2.5298774507254724e-21,
+ "quartic_all_match": true,
+ "phi_all_match": true,
+ "CAL_c_strong": "PASS"
+}

@@ -1,0 +1,62 @@
+# Sol Task 857 — narrow hostile audit of grade-two scalar live owner v4
+
+You are Sol(max), an independent mathematical/code auditor.  Read completely:
+
+- `sol/luna_reply_856_r07_grade2_scalar_bounded_entrypoint_v4.md`;
+- v533 and v534;
+- Task846, Task847 and Task852 replies;
+- Task854--856 instructions and replies;
+- the v12 producer/checker files.
+
+Write only `sol/sol_reply_857_audit_r07_grade2_scalar_live_owner_v4.md`.
+Do not edit code, use git/GHA/credentials, or request cosmetic hardening.
+
+Decide whether v12 closes the **actual scoped scalar-mode implementation**
+boundary.  Inspect public dispatch and call graphs, not just function names or
+selftest output.  Run only bounded compile/selftests/smokes needed to confirm
+the reached trace.
+
+Audit these decisive points:
+
+1. `--scalar-run` and `--scalar-check` are genuinely distinct from inherited
+   `run_core`; checker imports no producer helper.
+2. Both sides independently authenticate the full pinned Task712 acquisition,
+   workflow, checker, manifest and table envelope; forward/adjoint transpose,
+   dimensions, directions and actor slots are entrywise bound.
+3. RawDual is derived from lambda via B-adjoint, uses the nonreversed actor
+   word and four right children, and is never replaced by a normalized pivot.
+4. Each side performs exactly one chronological authenticated P1 pass and
+   accumulates five value arrays at that live row-read site.  There is no
+   hidden second cache scan/open, dense 32,280-by-36,288 matrix, per-scalar
+   file open, avoidable full-table copy, or other processing that makes the
+   production route materially slower without adding evidence.
+5. Global relations are independently derived from the five Task554 bodies
+   with all four old/all four new contributions and all three row cases; seed
+   direct values are independent; the sign is direct-minus-reduction.
+6. Production EOF is rigidly 44+4*8059=32,280.  The bounded row-count
+   injection is confined to fixture readers and cannot alter production.
+7. The bounded producer result actually enters the checker route and is
+   independently accepted.  Counters arise from live operations.  Required
+   semantic mutations are resealed and rejected/typed UNKNOWN at the intended
+   production boundary, not by an unrelated schema gate.
+8. Physical providers remain honest NOT_READY gates; no grade2/A0/downstream
+   claim is emitted.
+
+Classify defects only as load-bearing correctness, independence, or material
+performance blockers.  Ignore formatting and nonessential defense.  End with
+exactly one of:
+
+```text
+VERDICT=PASS
+IMPLEMENTATION_ACCEPTED=yes
+```
+
+```text
+VERDICT=PASS_WITH_EXPLICIT_NARROW_REPAIR
+IMPLEMENTATION_ACCEPTED=no
+```
+
+```text
+VERDICT=FAIL
+IMPLEMENTATION_ACCEPTED=no
+```

@@ -2,6 +2,28 @@
 
 Status: `READY_FOR_GAP_RUN`; no local GAP run, workflow edit, commit, push, or dispatch was performed.
 
+The first Linux run (`31915040203`) stopped before the mathematical prefix at
+GAP parser line 169 because `Sort(keyRows,(a,b)->...)` is not accepted by GAP
+4.16. The producer now uses `function(a,b) ... end`; the affected scripts
+were audited for the same multi-argument arrow form. It additionally emits
+the SAT input artifacts before subgroup enumeration.
+
+Run `31915423828` reached the producer and stopped at the old target-key gate
+(`target-key digest drift`, line 181). This was not a license to repin. The
+independent audit separates the two frozen values:
+
+- `32e78ca5...465a91`: SHA-256 of compact JSON for the 972 frozen tuple rows
+  `[m, [[a,e],[a,e],[a,e]], can4]`.
+- `9c77e676...3b1d62`: SHA-256 of the sorted GAP key-string set, where each
+  key is `(m; a,e,a,e,a,e; can4)` plus newline separators and a final newline.
+
+The producer now emits both `frozen_tuple_sha256` and
+`source_target_key_digest`, and checks both frozen values without changing
+either pin. The word-key and finite-image checkers require the same metadata;
+the artifact row digest remains a third value (`canonical_bytes_sha256`) over
+the exact `[m,key,word]` rows. A Python independent tamper test passed:
+`DIGEST_CONTRACT_PASS tuple=32e78 string=9c77 tamper=rejected`.
+
 ## Versioned producer
 
 Added [search/d972_b4_lowindex_v1.g](C:\Users\81905\Desktop\shadow-atelier\search\d972_b4_lowindex_v1.g). It is self-contained for Linux GAP-run execution: all reads are repository-relative and no `%TEMP%`/Windows path or worker-definition import is used.
@@ -24,6 +46,13 @@ D972_B4_LOWINDEX_OUTPUT := "ci/out/d972_b4_lowindex_v1.json";;
 
 The producer defaults to that path if the override is absent.
 
+Before subgroup enumeration it also writes the SAT input artifacts
+`ci/out/d972_b4_u_relators_v1.json` and
+`ci/out/d972_b4_word_key_artifact_v1.json` (respective overrides are
+`D972_B4_RELATOR_OUTPUT` and `D972_B4_WORD_KEY_OUTPUT`). A short input-only
+run can set `D972_B4_RELATOR_ONLY := true;;` in the GAP preamble; this exits
+after both artifacts and does not launch `LowIndexSubgroupsFpGroup`.
+
 ## Exact gap-run dispatch inputs (not dispatched)
 
 ```text
@@ -32,6 +61,14 @@ script: search/d972_b4_lowindex_v1.g
 preamble: D972_B4_LOWINDEX_OUTPUT := "ci/out/d972_b4_lowindex_v1.json";;
 out_dir: ci/out
 timeout_min: 120
+```
+
+For the short SAT-input preparation pass, use this preamble instead:
+
+```gap
+D972_B4_RELATOR_ONLY := true;;
+D972_B4_RELATOR_OUTPUT := "ci/out/d972_b4_u_relators_v1.json";;
+D972_B4_WORD_KEY_OUTPUT := "ci/out/d972_b4_word_key_artifact_v1.json";;
 ```
 
 The unchanged generic workflow creates `ci/out`, prepends the preamble, reads the producer, and uploads `ci/out/run.log` plus the configured output directory.

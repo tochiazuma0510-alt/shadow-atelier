@@ -1,0 +1,173 @@
+{
+ "schema": "pilot2-s1-parse/v1",
+ "source_file": "scratchpad/BelyiDB_repo/belyi_db/9/9T27-[7,2,3]-711-22221-333-g0.m",
+ "source_sha256": "69a2118d5b792b65e5e5b2bebe301d38b670f430cdd65e4f616cac926f582b7b",
+ "source_sha16": "69a2118d5b792b65",
+ "scalars": {
+  "BelyiDBDegree": 9,
+  "BelyiDBGenus": 0,
+  "BelyiDBSize": 1,
+  "BelyiDBPointedSize": 1,
+  "BelyiDBOrders": [
+   7,
+   2,
+   3
+  ],
+  "BelyiDBName": "9T27-[7,2,3]-711-22221-333-g0"
+ },
+ "stored_triple_image_lists": [
+  [
+   2,
+   6,
+   5,
+   4,
+   1,
+   9,
+   7,
+   3,
+   8
+  ],
+  [
+   6,
+   4,
+   7,
+   2,
+   8,
+   1,
+   3,
+   5,
+   9
+  ],
+  [
+   8,
+   6,
+   5,
+   2,
+   7,
+   4,
+   3,
+   9,
+   1
+  ]
+ ],
+ "stored_triple_cycle_types": [
+  [
+   7,
+   1,
+   1
+  ],
+  [
+   2,
+   2,
+   2,
+   2,
+   1
+  ],
+  [
+   3,
+   3,
+   3
+  ]
+ ],
+ "passport_triples": [
+  [
+   [
+    5,
+    1,
+    8,
+    4,
+    3,
+    2,
+    7,
+    9,
+    6
+   ],
+   [
+    3,
+    9,
+    1,
+    6,
+    7,
+    4,
+    5,
+    8,
+    2
+   ],
+   [
+    9,
+    4,
+    7,
+    6,
+    3,
+    2,
+    5,
+    1,
+    8
+   ]
+  ]
+ ],
+ "pointed_passport_triples": [
+  [
+   [
+    2,
+    6,
+    5,
+    4,
+    1,
+    9,
+    7,
+    3,
+    8
+   ],
+   [
+    6,
+    4,
+    7,
+    2,
+    8,
+    1,
+    3,
+    5,
+    9
+   ],
+   [
+    8,
+    6,
+    5,
+    2,
+    7,
+    4,
+    3,
+    9,
+    1
+   ]
+  ]
+ ],
+ "relator_test_python": {
+  "convention": "(a*b)(i) = b(a(i))  [left-to-right, GAP and Magma]",
+  "lam1*lam2*lam3 == id": false,
+  "lam3*lam2*lam1 == id": true,
+  "lam1*lam2*lam3 image list": [
+   2,
+   8,
+   9,
+   6,
+   4,
+   1,
+   5,
+   3,
+   7
+  ],
+  "lam3*lam2*lam1 image list": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ }
+}

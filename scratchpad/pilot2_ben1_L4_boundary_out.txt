@@ -1,0 +1,33 @@
+=== PILOT-2 ben1 / L4' FD boundary scan ===
+RHO (predicted, = FD circumradius in w) = 0.9377554273752921170603763306836099648351503943957203827542286212412530428524939
+boundary scan: 180 directions, 22.0 s
+r*(theta) max = 0.937755427375265696809947257861   (predicted rho = 0.937755427375292117060376330684)
+r*(theta) min = 0.829493373989169128890353022143   (= inradius of the FD in the w-disk)
+MEASURED_RHO_EQUALS_PREDICTED (1e-12) = true
+MEASURED_RHO_LE_PREDICTED = true
+PERIOD_2pi/18_SYMMETRY: max |r*(t) - r*(t+2pi/18)| = 0.000e+00
+PERIOD_2pi/9_SYMMETRY : max |r*(t) - r*(t+2pi/9)|  = 0.000e+00
+
+[G3'-d](i) just-outside test at 180 directions:
+        every point moved by a NONTRIVIAL element : true
+        every such element is exact-Gamma' (perm fixes coset 1) : true
+        max |w| after pairing = 0.937755426436  (<= rho ? true)
+        (distinct WORDS the greedy happened to apply = 36 -- this is NOT the side-pairing count: the greedy may compose several pool elements)
+[G3'-d](ii) side-pairing set (minimal-displacement elements of Gamma'):
+        identification pool = 1104 elements (words of length <= 6)
+        min displacement  cosh d(p,gamma p) - 1 = 56.56810447190908331675
+        predicted 2*inradius: cosh(2 d_r) - 1   = 56.56810447189346325166   (d_r = 2.37302020449013843997)
+        AGREE (1e-9, limited by the bisection accuracy of r_min) = true
+        number of minimisers = 26   (predicted 18)
+        closed under inverse = true
+        all exact-Gamma' (perm fixes coset 1) = true
+        next displacement above the minimum = 199.80357312077769623594  (gap ratio 3.5321)
+        |trace| values = [8.29085937, 10.17024461, 10.82294826]
+[G3'-d](iii) minimal-displacement elements whose bisector actually meets the boundary:
+        supporting elements = 26   (predicted 18 = number of sides)
+        non-supporting (vertex-only neighbours) = 0
+        sides through a boundary point: min/max over 180 directions = 0 / 4  (1 generic, 2 at a vertex)
+        closed under inverse = true
+
+EXPORTED= scratchpad/pilot2_ben1_L4_boundary_out.json
+DONE

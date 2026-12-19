@@ -1,0 +1,22 @@
+{
+  "schema":"drophunt-venue-stage0b-export-direct/v1",
+  "method":"sigma1/sigma2 read directly from the LINS marked-strictness export artifact, no new LowIndexNormalSubgroupsSearch call",
+  "target_node_id":"064fd39d5e9070c3...",
+  "target_b3_index":192,
+  "braid_relation_holds":true,
+  "size_G":141087744,
+  "K_ord":18,
+  "F1":1,
+  "F2":96,
+  "F3_fib":96,
+  "c_in_K":false,
+  "theta_welldefined":true,
+  "tau_welldefined":true,
+  "stage0b_4_numbers":{
+    "i_window_build_ms":21,
+    "ii_warmup_ms":98,
+    "iii_per_candidate_ms_approx":43/10,
+    "iv_gasman_stats_raw":"rec( full := rec( cumulative := 156, deadbags := 2173794, deadkb := 135730, freekb := 26673, livebags := 839045, livekb := 73274, time := 156, totalkb := 131072 ), nfull := 1, npartial := 29 )"
+  },
+  "total_elapsed_ms":413
+}

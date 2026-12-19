@@ -1,0 +1,164 @@
+{
+ "schema": "pilot2-ben5-gates/v1",
+ "E1_divisor_proof": {
+  "hyperplane_X4_section": "3 P_0 + 3 R with R = (3:0:-4:0)",
+  "R": [
+   "3",
+   "0",
+   "-4",
+   "0"
+  ],
+  "ord_R_X4": 3,
+  "ord_R_B": 9,
+  "local_expansion_verified_to_order": 30,
+  "conclusion": "div(phi) = 9 P_0 - 9 P_inf, deg phi = 9",
+  "riemann_hurwitz": "2g-2 = 6 = 9*(-2) + deg(Ramification) => deg R = 24 = 3 * (9-1), which is exactly saturated by the three total ramification points P_0, P_1, P_inf; hence phi is unramified outside {0,1,infinity}  [G6'-b]",
+  "G6a_multiplicity_multisets": {
+   "phi_zeros": [
+    9
+   ],
+   "phi_minus_1_zeros": [
+    9
+   ],
+   "phi_poles": [
+    9
+   ]
+  }
+ },
+ "numeric": [
+  {
+   "tag": "k2N717",
+   "basis_sha16": "61d9c07e37c24606",
+   "attained_D": 16.608921654690498,
+   "delta_system": {
+    "n_rows": 264,
+    "kernel_dim_absolute_floor": 7,
+    "kernel_dim_largest_gap": 7,
+    "gap": 1.1233205698224801e+20,
+    "runner_up": 62.47731054929038,
+    "predicted_20mon": 7,
+    "predicted_mod_relations": 2,
+    "pivnorms_over_s1": [
+     1.0,
+     0.9999979536183575,
+     0.9999176411795112,
+     0.9971850651073987,
+     0.9958662810596546,
+     0.9766352185648919,
+     0.9633542153814579,
+     0.925644650349199,
+     0.8624572730034848,
+     0.8539452261627667,
+     0.33833073659251806,
+     0.26586418961169134,
+     0.15083239624936987,
+     1.3427368847452525e-21,
+     9.209121975538547e-22,
+     3.219639030550995e-23,
+     5.15329325517448e-25,
+     5.854033363807593e-26,
+     1.0881198889850838e-26
+    ]
+   },
+   "branch_0": {
+    "Lambda_branch": 0,
+    "exact_B_residual_in_fit_rows": 3.1263290924930965e-21,
+    "exact_B_residual_in_HELDOUT_rows": 6.307832871064162e-21,
+    "heldout_fibre_constancy_max_relative_spread": 2.5923260145525213e-18,
+    "measured_vanishing_order_at_P_0": 9.000000007278743,
+    "phi_over_v9_stability": [
+     "(-10.1102269834 - 3.52068144778e-21j)",
+     "(-10.1102270344 - 3.75572831762e-21j)",
+     "(-10.1102531508 - 4.72940498882e-21j)"
+    ],
+    "phi_at_ben4_A_P0": "(1.0 - 6.50570859852604e-16j)",
+    "phi_at_ben4_A2_P0": "(-682010134891095.0 + 576372630731575.0j)"
+   },
+   "branch_1": {
+    "Lambda_branch": 1,
+    "exact_B_residual_in_fit_rows": 3.1263290924930965e-21,
+    "exact_B_residual_in_HELDOUT_rows": 6.307832871064162e-21,
+    "heldout_fibre_constancy_max_relative_spread": 2.5128742863258897e-18,
+    "measured_vanishing_order_at_P_0": 8.999999992721257,
+    "phi_over_v9_stability": [
+     "(10.1102269832 + 3.52068144764e-21j)",
+     "(10.1102269322 + 3.75572824167e-21j)",
+     "(10.1102008159 + 4.72935602614e-21j)"
+    ],
+    "phi_at_ben4_A_P0": "(-698549238127074.0 + 1.08903505675719e+15j)",
+    "phi_at_ben4_A2_P0": "(0.999999999999999 - 7.22866397404491e-16j)"
+   },
+   "ben4_A_layout": "col_major",
+   "ben4_A_QoA_sin_angle": 4.0321294850628247e-16,
+   "ben4_A_cubed_minus_I": 6.445571480014079e-16,
+   "ben4_A_sha16": "cd33d9b2a8f90f07"
+  },
+  {
+   "tag": "k2N538",
+   "basis_sha16": "bf89cd427825f579",
+   "attained_D": 12.528914628344939,
+   "delta_system": {
+    "n_rows": 264,
+    "kernel_dim_absolute_floor": 7,
+    "kernel_dim_largest_gap": 7,
+    "gap": 6.3047256793996696e+16,
+    "runner_up": 38.554275942023104,
+    "predicted_20mon": 7,
+    "predicted_mod_relations": 2,
+    "pivnorms_over_s1": [
+     1.0,
+     0.9999979536183575,
+     0.9999176411795112,
+     0.9971850651073987,
+     0.9958662810596546,
+     0.9766352185648919,
+     0.9633542153814579,
+     0.925644650349199,
+     0.8624572730034848,
+     0.8539452261627666,
+     0.33833073659251806,
+     0.26586418961169134,
+     0.15083239624936987,
+     2.392370483972143e-18,
+     8.873897760665371e-19,
+     4.590305431111449e-19,
+     1.00971305044469e-19,
+     2.88949221586715e-20,
+     7.494608951319153e-22
+    ]
+   },
+   "branch_0": {
+    "Lambda_branch": 0,
+    "exact_B_residual_in_fit_rows": 9.938072671858017e-18,
+    "exact_B_residual_in_HELDOUT_rows": 1.3037936507164951e-17,
+    "heldout_fibre_constancy_max_relative_spread": 5.443786826723523e-15,
+    "measured_vanishing_order_at_P_0": 9.000000007278743,
+    "phi_over_v9_stability": [
+     "(-10.1102269834 + 3.88783214199e-18j)",
+     "(-10.1102270344 - 1.59889685645e-18j)",
+     "(-10.1102531508 - 7.72362238452e-18j)"
+    ],
+    "phi_at_ben4_A_P0": "(596724434516278.0 + 2.23902518252e+15j)",
+    "phi_at_ben4_A2_P0": "(1.0 - 5.1620511000745e-16j)"
+   },
+   "branch_1": {
+    "Lambda_branch": 1,
+    "exact_B_residual_in_fit_rows": 9.938072671858017e-18,
+    "exact_B_residual_in_HELDOUT_rows": 1.3037936507164951e-17,
+    "heldout_fibre_constancy_max_relative_spread": 5.795608425630137e-15,
+    "measured_vanishing_order_at_P_0": 8.999999992721257,
+    "phi_over_v9_stability": [
+     "(10.1102269832 - 3.88783214183e-18j)",
+     "(10.1102269322 + 1.59889682412e-18j)",
+     "(10.1102008159 + 7.72354242326e-18j)"
+    ],
+    "phi_at_ben4_A_P0": "(1.0 - 4.1700397073438e-16j)",
+    "phi_at_ben4_A2_P0": "(797729827316482.0 + 1.51799514261232e+15j)"
+   },
+   "ben4_A_layout": "col_major",
+   "ben4_A_QoA_sin_angle": 3.187176511171409e-16,
+   "ben4_A_cubed_minus_I": 3.9038790868558127e-16,
+   "ben4_A_sha16": "92661927797f4654"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+﻿
+week3-battery-common.g loaded.
+  LastRunCInN := rec(sBarSquaredIsIdentity:=(cfg.Sperm^2 = ()));;
+  LastRunEnum := rec(gSize:=gSize, dwordsCount:=result.dwords_count,
+  LastRunSettled := rec(settledCount:=settledCount, settledDetail:=settledDetail, shadowTotal:=Length(result.shadows));;
+  kernelEqDetail := [];;
+    psi := GroupHomomorphismByImages(Gg, Gg, [Xperm, Yperm], [Xperm^u, AbstractProd([f^-1, Yperm^u, f])]);;
+    if psi = fail then
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=false, kernel_trivial:=false, kernel_size:=fail));
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=true, kernel_trivial:=(Size(Kernel(psi))=1), kernel_size:=Size(K
+ernel(psi))));
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=true, kernel_trivial:=(Size(Kernel(psi))=1), kernel_size:=Size(K
+ernel(psi))));
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=true, kernel_trivial:=(Size(Kernel(psi))=1), kernel_size:=Size(K
+ernel(psi))));
+  LastRunKernelEq := rec(detail:=kernelEqDetail);;
+  LastRunKernelEq := rec(detail:=kernelEqDetail);;
+week3-psl-common.g loaded.
+GAP  Xbar = [ 8, 5, 2, 1, 9, 7, 4, 3, 6 ]  Ybar = [ 2, 6, 7, 5, 8, 4, 1, 9, 3 ]  |P4| = 504
+GAP  Xbar_dih = [ 2, 3, 4, 5, 6, 7, 8, 9, 1 ]  Ybar_dih = [ 2, 1, 9, 8, 7, 6, 5, 4, 3 ]  z_dih = [ 3, 2, 1, 9, 8, 7, 6, 5, 4 ]
+GAP  RMIR = [ 6, 2, 5, 7, 3, 1, 4, 9, 8 ]  L = [ 2, 5, 9, 6, 7, 4, 1, 8, 3 ]
+GAP  RMIR_dih = [ 2, 1, 9, 8, 7, 6, 5, 4, 3 ]  L_dih = [ 6, 7, 8, 9, 1, 2, 3, 4, 5 ]  L_dih = SH^5 : true
+GAP  Y_geom = L Ybar L^-1 = [ 4, 8, 9, 6, 7, 2, 1, 3, 5 ]
+GAP  Y_geom_dih = L_dih Ybar_dih L_dih^-1 = [ 1, 9, 8, 7, 6, 5, 4, 3, 2 ]  = INV : true
+  fSOL := Filtered(Elements(fP4), pi -> pi*fYB^(fPP mod 9)*pi^-1 = fRB);;
+  fSOL := Filtered(Elements(fP4), pi -> pi*fYB^(fPP mod 9)*pi^-1 = fRB);;
+  fSD := Filtered(List([0..8], a -> fR^a), pi -> pi*fYD*pi^-1 = fRD);;
+GAP  p=19 e0=2 edih=2  |starSols|=9 |famB hits|=1  a=2 (=e0:true)   d_00=2 (=edih:true)   pi=[ 8, 5, 6, 4, 1, 2, 3, 7, 9 ]
+GAP  p=19 e0=7 edih=7  |starSols|=9 |famB hits|=1  a=7 (=e0:true)   d_00=7 (=edih:true)   pi=[ 2, 3, 6, 5, 1, 9, 7, 8, 4 ]
+GAP  p=19 e0=4 edih=4  |starSols|=9 |famB hits|=1  a=4 (=e0:true)   d_00=4 (=edih:true)   pi=[ 1, 5, 3, 9, 7, 2, 4, 6, 8 ]
+GAP  p=37 e0=4 edih=7  |starSols|=9 |famB hits|=1  a=4 (=e0:true)   d_00=7 (=edih:true)   pi=[ 1, 5, 3, 9, 7, 2, 4, 6, 8 ]
+GAP  p=37 e0=8 edih=5  |starSols|=9 |famB hits|=1  a=8 (=e0:true)   d_00=5 (=edih:true)   pi=[ 5, 7, 9, 1, 6, 3, 4, 2, 8 ]
+GAP  p=37 e0=1 edih=4  |starSols|=9 |famB hits|=1  a=1 (=e0:true)   d_00=4 (=edih:true)   pi=[ 5, 4, 1, 7, 8, 3, 6, 9, 2 ]
+GAP  p=73 e0=1 edih=7  |starSols|=9 |famB hits|=1  a=1 (=e0:true)   d_00=7 (=edih:true)   pi=[ 5, 4, 1, 7, 8, 3, 6, 9, 2 ]
+GAP  p=73 e0=5 edih=8  |starSols|=9 |famB hits|=1  a=5 (=e0:true)   d_00=8 (=edih:true)   pi=[ 2, 3, 4, 7, 5, 6, 8, 9, 1 ]
+GAP  p=73 e0=2 edih=5  |starSols|=9 |famB hits|=1  a=2 (=e0:true)   d_00=5 (=edih:true)   pi=[ 8, 5, 6, 4, 1, 2, 3, 7, 9 ]
+GAP  DIR gate on the D9 window (rho^-1 Xd rho = Xd^chi):
+  fO1 := ForAll([0..8], e -> fXD^(fRho(fLD,fCHI,e)) = fXD^(fCHI mod 9));;
+  fO1 := ForAll([0..8], e -> fXD^(fRho(fLD,fCHI,e)) = fXD^(fCHI mod 9));;
+  fO2 := ForAll([0..8], e -> fXD^(fRho(fLD,fCHI,e)^-1) = fXD^(fCHI mod 9));;
+  fO2 := ForAll([0..8], e -> fXD^(fRho(fLD,fCHI,e)^-1) = fXD^(fCHI mod 9));;
+      m=0 chi=1  dir1:true  dir2:true
+      m=2 chi=5  dir1:true  dir2:false
+      m=3 chi=7  dir1:true  dir2:false
+      m=5 chi=2  dir1:true  dir2:false
+      m=6 chi=4  dir1:true  dir2:false
+      m=8 chi=8  dir1:true  dir2:true
+      m=9 chi=1  dir1:true  dir2:true
+      m=11 chi=5  dir1:true  dir2:false
+      m=12 chi=7  dir1:true  dir2:false
+      m=14 chi=2  dir1:true  dir2:false
+      m=15 chi=4  dir1:true  dir2:false
+      m=17 chi=8  dir1:true  dir2:true
+GAP  chi=19, d_00(e) for the four reading x direction combinations:
+      fSD := Filtered(List([0..8], a -> fR^a), pi -> pi*fYD*pi^-1 = fRH);;
+      fSD := Filtered(List([0..8], a -> fR^a), pi -> pi^-1*fYD*pi = fRH);;
+      B x dir1 : [ 0, 1, 2, 3, 4, 5, 6, 7, 8 ]
+      B x dir2 : [ 0, 8, 7, 6, 5, 4, 3, 2, 1 ]
+      A x dir1 : [ 0, 8, 7, 6, 5, 4, 3, 2, 1 ]
+      A x dir2 : [ 0, 1, 2, 3, 4, 5, 6, 7, 8 ]
+GAP  reflection solutions of (star)_dih at chi=19 (must exist, must be non-census):
+      e=0 solutions [ [ 0, 0 ], [ 8, 1 ] ]
+      e=1 solutions [ [ 0, 1 ], [ 1, 0 ] ]
+      e=2 solutions [ [ 2, 0 ], [ 1, 1 ] ]
+      e=3 solutions [ [ 3, 0 ], [ 2, 1 ] ]
+      e=4 solutions [ [ 4, 0 ], [ 3, 1 ] ]
+      e=5 solutions [ [ 4, 1 ], [ 5, 0 ] ]
+      e=6 solutions [ [ 5, 1 ], [ 6, 0 ] ]
+      e=7 solutions [ [ 6, 1 ], [ 7, 0 ] ]
+      e=8 solutions [ [ 7, 1 ], [ 8, 0 ] ]

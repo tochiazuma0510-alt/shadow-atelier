@@ -1,0 +1,41 @@
+F1  T_9 (recurrence)  = [0, 9, 0, -120, 0, 432, 0, -576, 0, 256]
+F1  T_9 ((x+y)^9)     = [0, 9, 0, -120, 0, 432, 0, -576, 0, 256]    identical: True
+F1  max |T_9(cos t) - cos 9t| over 29 samples = 1.014e-13
+F2  fibre over phi=1 (T_9 = 1)   cycle type = [2, 2, 2, 2, 1]
+F2  fibre over phi=inf (T_9 = -1) cycle type = [2, 2, 2, 2, 1]
+F2  Riemann-Hurwitz  sum(e-1) = 16  => 2*9-2 = 16  genus 0: True
+F2  T_9-1 == (x-1)(2x+1)^2(8x^3-6x+1)^2 : True
+F2  T_9+1 == (x+1)(2x-1)^2(8x^3-6x-1)^2 : True
+F3  #(sigma_1 of type 2^4,1 with sigma_inf also 2^4,1 and transitive) = 9
+F3  orbits under <sigma_0>-conjugation (= dessins with this passport) = 1  sizes [9]
+F3  workshop Ybar_dih = s*r is in a passport class : True  -> the D_9 window realises the (unique) passport
+F4  c_dih route(a) 2/lc(T_9)                 = 1/128
+F4  c_dih route(b) Newton series of 2/(s^9+P) = 1/128   (minus branch: -1/128 )
+F4  P(s) verified by exact substitution at 4 rational points : True
+F4  c_dih route(c) exact limit x=10^3,10^6,10^9 -> ['0.007812517578', '0.007812500000', '0.007812500000']
+F4  c_dih route(d) double precision            = 0.007812500000018  (1/128 = 0.007812500000000)
+F4  all routes agree on 1/128 : True
+F4  series of phi/s^9 (mu1), first 12 terms: ['1/128', '0', '9/512', '0', '27/1024', '0', '273/8192', '0', '315/8192', '-1/32768', '1377/32768', '-9/65536']
+F4  [c_dih]_3 = [2]^(-7 mod 3) = [2]^2 ;  [c_dih]_9 = [2]^(-7 mod 9) = [2]^2
+F4  mu2 = mu1(-x) (T_9 odd) => s -> -s => c -> -c : True
+F5  ord_{s=0}(phi_dih) = 9 exactly (leading coeff 1/128 , next 0 )
+F5  => c_dih is (phi_dih/s^9)(P_0), the SAME functional as Lemma-BR's c_0.
+F5  reciprocal-frame value would be 128  = 2^7 -> [2]^1 mod cubes (the OTHER class)
+F5  c0/c_dih =  -1728   is it a perfect cube? True
+F5  c0/c_dih = -1728 = (-12)^3 : True  => [c0]_3 == [c_dih]_3 as an IDENTITY in Q
+F5  1729 accident: 1728 mod 19 = 18  => c0 == c_dih mod 19 : True
+     p=  7 : c0 =  4 , c_dih =  4  mod p ; equal: True ; ratio -1728 mod p = 1
+     p= 19 : c0 = 15 , c_dih = 15  mod p ; equal: True ; ratio -1728 mod p = 1
+     p= 37 : c0 =  5 , c_dih = 24  mod p ; equal: False ; ratio -1728 mod p = 11
+     p= 73 : c0 = 23 , c_dih =  4  mod p ; equal: False ; ratio -1728 mod p = 24
+
+F6  ds4 receipt  /input_u0_inverse           = -1423828125/256
+F6  ds4 receipt  d2 copy (sign differs)      = 1423828125/256
+F6  u_meas cert  u_0                          = -256/1423828125
+F6  u_meas cert  u_0_inverse                  = -1423828125/256
+F6  1/(ds4 input_u0_inverse) = -256/1423828125    u_meas u_0 = -256/1423828125    IDENTICAL: True
+F6  c0 / u0 = 38443359375/512  == (15/2)^9 : True
+F6  spec sec.2.2 wrote u0 = -3^6*5^9/2^8 = -1423828125/256  which is 1/u0 : v_2 = -8 -> class [2]^1 mod cubes ; the TRUE u0 has v_2 = +8 -> [2]^2 = [c0]_3
+F6  u_meas extraction line: t = c_lead*s^-9*(1+O(s)) at Pbar ; u_0 := -c_lead^{-1} ; [u_0^{-1}]_9 = [c_lead]_9
+
+wrote fal_c3_dih_out.json

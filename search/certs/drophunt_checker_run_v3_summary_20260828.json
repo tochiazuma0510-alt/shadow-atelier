@@ -1,0 +1,17 @@
+{
+  "schema":"drophunt-checker-run-v3/v1",
+  "total_elapsed_ms":7227,
+  "windows":[
+{"label":"cheap1_fib2","c_in_K":false,"seed":"row36","evaluated":2,"expected":2,"valid":1,"elapsed_ms":5},
+{"label":"cheap1_fib2","c_in_K":false,"seed":"row71","evaluated":2,"expected":2,"valid":0,"elapsed_ms":1},
+{"label":"cheap2_fib3","c_in_K":false,"seed":"row36","evaluated":3,"expected":3,"valid":1,"elapsed_ms":1},
+{"label":"cheap2_fib3","c_in_K":false,"seed":"row71","evaluated":3,"expected":3,"valid":0,"elapsed_ms":0},
+{"label":"cheap3_fib3","c_in_K":true,"seed":"row36","evaluated":3,"expected":3,"valid":1,"elapsed_ms":1},
+{"label":"cheap3_fib3","c_in_K":true,"seed":"row71","evaluated":3,"expected":3,"valid":0,"elapsed_ms":0},
+{"label":"L3_fib3_K2ingredient","c_in_K":true,"seed":"row36","evaluated":3,"expected":3,"valid":1,"elapsed_ms":2},
+{"label":"L3_fib3_K2ingredient","c_in_K":true,"seed":"row71","evaluated":3,"expected":3,"valid":0,"elapsed_ms":0},
+{"label":"fib4_kordvalidated","c_in_K":false,"seed":"row36","evaluated":4,"expected":4,"valid":2,"elapsed_ms":1},
+{"label":"fib4_kordvalidated","c_in_K":false,"seed":"row71","evaluated":4,"expected":4,"valid":0,"elapsed_ms":1}
+  ],
+  "item2_positive_control_b3index96":{"status":"DEMONSTRATED","relator_len":18,"relator_exponent_sum_mod_ordC":2,"naive_orig_holds":false,"naive_mut_holds":true,"naive_reversed_under_relator":true,"F2_holds":false,"F2_stable_by_construction":true}
+}

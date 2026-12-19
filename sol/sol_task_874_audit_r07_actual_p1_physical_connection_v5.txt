@@ -1,0 +1,47 @@
+You are Sol(max), an adversarial release auditor. Read every numbered section
+of this task and all commissioned inputs completely. Do not implement, use
+git/GHA/credentials, open production artifacts, or change any file except the
+specified reply.
+
+Read in order:
+
+1. sol/luna_reply_872_r07_actual_p1_physical_connection_v5.md
+2. sol/sol_reply_866_audit_r07_actual_p1_physical_connection_v4.md
+3. sol/luna_task_872_r07_actual_p1_physical_connection_v5.md
+4. the complete v5 producer/checker/workflow
+5. sol/proof_r07_actual_p1_physical_connection_adapter_v530.md
+6. the exact Task712 producer/checker/workflow and genuine 40-table roster
+
+Audit only the v5 release boundary; do not request general hardening.
+
+1. Recompute byte/LF/SHA-256 receipts and confirm the workflow's immutable
+   preflight pins the final exact v5 producer/checker bytes.
+2. Exercise the public Task712 parser on the genuine roster. Require exact
+   forward/adjoint names and dimensions, especially
+   `B_adj : 48384 -> 36288`, and reject swapped/mutated descriptors.
+3. Confirm producer and independent checker compare the complete structural
+   map `Agg_le2(0,0,d2,0)|gr2 = sum_a B_a(d2[a])`, not one zero/vector spot.
+   The positive and rows-preserving mutation must reach the same public
+   parser/comparison used in production.
+4. Confirm the permanent identical-lower-row fixture has true rank one but a
+   coherent forged claimed rank two, and rejection is due to the duplicate/
+   unreduced lead rather than store-size or unrelated corruption.
+5. Confirm forged P1 and forged Task712 identities both reach the ordinary
+   candidate validator and are rejected.
+6. Recheck the Task866 retained gates: unbuffered positioned reads, no hot
+   dense row scans/unnecessary copies, O(B) state, exact lower-first replay,
+   correct scales/ancestry, path-free authenticated resume with actual prior
+   checkpoint head and nonzero Linux RSS, exact roster and publication order.
+7. Independently run only bounded compile/selftests/YAML/shell syntax and
+   actual callable benchmarks. Recompute the 32,469,711 upper envelope and
+   confirm producer command and 1.25 combined job projections fit the pinned
+   330/360-minute caps with setup/upload margin.
+
+Write only:
+
+sol/sol_reply_874_audit_r07_actual_p1_physical_connection_v5.md
+
+Conclude PASS with SAFE_TO_DISPATCH_GHA=yes, or FAIL with the smallest exact
+blocker. A PASS authorizes only one physical-connection GHA run against the
+already completed P1 artifact; it declares no connection result, grade2,
+A0, COMMON, cofinal lift, fake, Ihara, cross_checked or verified result.

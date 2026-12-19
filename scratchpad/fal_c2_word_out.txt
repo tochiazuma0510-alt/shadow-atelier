@@ -1,0 +1,10 @@
+cert rows = 972  word lengths: min=0 max=94 mean=52.0 empty=2
+pi == evaluate(word) in GAP order  g1*g2*...*gn : 972 / 972
+pi == evaluate(word) reversed      gn*...*g1    : 108 / 972
+
+=> settles the provenance question: the third key component IS the degree-9 block
+   of the SAME compact element whose F2-word the cert stores (no inversion, no drift).
+
+pi-column closed under inversion (would hold if the producer convention were mirrored): False
+  layer m=0 : pi_m == {X^a Y^-a} : True ;  pi_m == {Y^a X^-a} (mirror) : False
+  layer m=9 : pi_m == {X^a Y^-a} : True ;  pi_m == {Y^a X^-a} (mirror) : False

@@ -1,0 +1,142 @@
+{
+  "condition_ii_discharged": true,
+  "delta_bound_note": "Levi-van der Waerden (1933): free Burnside group B(2,3) has order 27; Pi4[3] has exponent 3 (nilpotency_class=2 <= p-1=2, generators of order 3 -- classical consequence, cited as already established in this repo's receipts, not re-derived here), so any 2-generated subgroup of Pi4[3]^3 has exponent 3 too, hence |Delta| <= 27",
+  "fc37_measured": 4,
+  "generated_at_utc": "2026-08-21T18:46:05.178193+00:00",
+  "grade": "candidate, single-system producer measurement (own IndependentPc/E4, own Jennings/radical-filtration code); no independent second-system cross-check has been run for this L3 rung yet",
+  "input_provenance": {
+    "q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    }
+  },
+  "j_progression": [
+    {
+      "dim_Ij_monomials": 7,
+      "dim_Lambda_over_Ij": 42,
+      "j": 2,
+      "n_Delta": 27,
+      "n_schreier_generators": 28,
+      "non_member": false,
+      "per_relator_closure_new_pivots": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rank_V": 0,
+      "rank_V_plus_D2bar_combined": 11,
+      "separator": null,
+      "wall_seconds": 0.033337000000756234
+    },
+    {
+      "dim_Ij_monomials": 32,
+      "dim_Lambda_over_Ij": 192,
+      "j": 3,
+      "n_Delta": 27,
+      "n_schreier_generators": 28,
+      "non_member": false,
+      "per_relator_closure_new_pivots": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        4,
+        4
+      ],
+      "rank_V": 2,
+      "rank_V_plus_D2bar_combined": 73,
+      "separator": null,
+      "wall_seconds": 0.5018188999965787
+    },
+    {
+      "dim_Ij_monomials": 106,
+      "dim_Lambda_over_Ij": 636,
+      "j": 4,
+      "n_Delta": 27,
+      "n_schreier_generators": 28,
+      "non_member": true,
+      "per_relator_closure_new_pivots": [
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        32,
+        11,
+        11
+      ],
+      "rank_V": 4,
+      "rank_V_plus_D2bar_combined": 314,
+      "separator": {
+        "phi_nabla_b": 2,
+        "support": 19,
+        "terms": {
+          "4,(0, 0, 0, 0, 0, 0, 0, 0, 0, 1)": 2,
+          "4,(0, 0, 0, 0, 0, 2, 0, 0, 0, 0)": 2,
+          "4,(0, 0, 0, 0, 1, 0, 0, 0, 0, 0)": 1,
+          "4,(0, 0, 0, 0, 1, 0, 0, 0, 0, 1)": 1,
+          "4,(0, 0, 0, 0, 1, 1, 0, 0, 0, 0)": 2,
+          "4,(0, 0, 0, 0, 1, 2, 0, 0, 0, 0)": 2,
+          "4,(0, 0, 0, 1, 0, 0, 0, 0, 0, 1)": 1,
+          "4,(0, 0, 0, 1, 0, 1, 0, 0, 0, 0)": 2,
+          "4,(0, 0, 0, 1, 0, 2, 0, 0, 0, 0)": 2,
+          "4,(0, 0, 0, 1, 1, 0, 0, 0, 0, 0)": 1,
+          "4,(0, 0, 0, 1, 2, 0, 0, 0, 0, 0)": 2,
+          "5,(0, 0, 0, 0, 0, 0, 0, 0, 0, 1)": 2,
+          "5,(0, 0, 0, 0, 1, 0, 0, 0, 0, 1)": 1,
+          "5,(0, 0, 0, 0, 1, 2, 0, 0, 0, 0)": 1,
+          "5,(0, 0, 0, 1, 0, 0, 0, 0, 0, 1)": 1,
+          "5,(0, 0, 0, 1, 0, 2, 0, 0, 0, 0)": 1,
+          "5,(0, 0, 0, 1, 2, 0, 0, 0, 0, 0)": 2,
+          "6,(0, 0, 0, 0, 1, 2, 0, 0, 0, 0)": 2,
+          "6,(0, 0, 0, 1, 0, 2, 0, 0, 0, 0)": 1
+        }
+      },
+      "wall_seconds": 4.605054999992717
+    }
+  ],
+  "j_star": 4,
+  "k3_overapproximation_caveat": "V is built from the FULL kernel K=ker(F2->Delta), not further restricted by the exponent-sum-mod-3 pre-filter the true legal-correction definition also requires -- see module docstring for the asymmetric soundness consequence",
+  "n_Delta": 27,
+  "n_schreier_generators": 28,
+  "obs_star_claimed": false,
+  "obs_star_note": "(i)/(iii)/(iv) of T-56 remain unaddressed by this measurement -- explicitly NOT claiming OBS* even if condition (ii) discharges here",
+  "overall_reading": "S5=NO first achieved at j*=4: condition (ii) is DISCHARGED at L3 (sound; V is an over-approximation of the true legal-correction span, so NO here is even stronger than needed). Per Theorem D', this NO-at-a-quotient propagates to E4 itself: nabla_b is NOT in Sigma(any legal correction family) + im(D2bar)_full at E4. This DISCHARGES T-56 condition (ii) -- the first time in this campaign. Conditions (i)/(iii)/(iv) remain open; this is NOT reported as OBS* (per explicit instruction).",
+  "schema": "koubou158-L3-radical/v1",
+  "settled_no": true,
+  "spec_source": "commander instruction 2026-08-22, mathematician verbatim spec (koubou158-L3-radical-v1): L3 rung (Ebar=Pi4[3], |Ebar|=59049) legal-correction-span membership via radical filtration (Jennings/Zassenhaus weight structure, avoids literal Gaussian elimination on the 649,539-row / 354,294-dim full system)",
+  "wall_clock_seconds": 5.191311999980826,
+  "weight_structure": {
+    "note": "gens 1-6 weight 1 (marked a12..a34), gens 7-10 weight 2 (central, nilpotency_class=2); power_relations all-zero confirms x_i^3=1 exactly for all 10 generators",
+    "verified_from_conjugate_relations": true,
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2
+    ]
+  }
+}

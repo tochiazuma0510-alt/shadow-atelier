@@ -1,0 +1,64 @@
+Sol(max) Task723 - Task717 endpoint-minimal Task640 v4 release audit
+
+Role: adversarial mathematical/code auditor only. Do not edit implementation,
+run real parents, construct the real 59,049 table, run GHA, or perform git.
+
+Read in full:
+- sol/proof_r07_task640_endpoint_minimal_runtime_v484.md
+- sol/luna_task_717_r07_task640_endpoint_minimal_runtime_v4.md
+- sol/luna_reply_717_r07_task640_endpoint_minimal_runtime_v4.md
+- search/d972_r07_a0_fresh_precision2_endpoint_signature_v3.py
+- search/check_d972_r07_a0_fresh_precision2_endpoint_signature_v3.py
+- search/d972_r07_a0_fresh_precision2_endpoint_signature_v4.py
+- search/check_d972_r07_a0_fresh_precision2_endpoint_signature_v4.py
+
+Parent-remeasured receipts:
+- producer: 43,758 bytes / 670 LF / final LF yes /
+  SHA-256 faa63bfd57629855101038c694130277b9c9d47120105341f9e89d12c8c3df08
+- checker: 93,236 bytes / 1,592 LF / final LF yes /
+  SHA-256 581f9a5a9aa65ae298bf6d6f785ed1063ddfb0caf8a0c06e15f30ec2e713fd6f
+
+Audit only release-critical correctness and the promised deletion of the
+observed v9 bottleneck. Do not request generic hardening, style work, a new
+framework, or unrelated optimization.
+
+1. Trace the actual producer runtime builder and all production entry points.
+   Prove by AST/call graph that actual mode never invokes `build_light`,
+   `build_roster`, `producer_exact_target`, JointGroup closure, H1/H2/P row
+   owners, PB3/PB4 boundary owners, a generic model/target, Q0 closure states,
+   or any equivalent hidden reconstruction. Selftest-only tiny generic code is
+   allowed only if unreachable from actual mode.
+2. Check exact retained inputs and order: authenticated live/task176/old/q3,
+   e3/e4, all 31 contexts, pinned 760-letter g760, full 59,049-entry fine
+   deletion, exactly two Q0 marks, resource meter, and unchanged
+   ProducerAllSeven coordinate/direct-column and precision-two arithmetic.
+3. Verify the lightweight joint evaluator is exactly the v484 product
+   endpoint: PB3 evaluation of embedded F2 plus all 31 E4 context evaluations,
+   with the same multiplication/conjugation convention and identity test as
+   v3. It must not collapse contexts, use only six consumer slots, reverse a
+   word, or substitute a sampled signature equality.
+4. Diff actual v3/v4 arithmetic after runtime construction. Confirm every
+   output coordinate, all eleven occurrence/signature receipts, first-six
+   restriction gate, direct-column convention, lower/auxiliary zero check,
+   rho2 bytes, schema/marker and claim boundary remain byte/math equivalent.
+   Check v4 pins v484 and every imported arithmetic source exactly.
+5. Establish checker independence and v4 integration: no producer/v12f import,
+   exact local endpoint/signature/direct-column/precision-two replay, exact
+   v4 schema/profile/pins, full output comparison and atomic terminal. A
+   coordinated producer profile mutation must not pass through trusted peer
+   metadata.
+6. Execute only py_compile and both bounded selftests. Confirm fixtures enter
+   actual shared evaluator/profile/consumer/checker validators, the generic
+   builder trap is meaningful, and advertised mutations really reject.
+7. Inspect for only obvious performance regressions: accidental repeated
+   59,049 construction, per-column context recreation, unnecessary dense
+   owner retention/copies, or an unchanged generic prelude. Do not broaden
+   into a general optimization review.
+
+Reply only to sol/sol_reply_723_audit_r07_task717_endpoint_minimal_v4.md with:
+- exact verdict PASS_TASK640_ENDPOINT_MINIMAL_V4_SAFE_FOR_GHA or
+  FAIL_TASK640_ENDPOINT_MINIMAL_V4;
+- SAFE_TO_DISPATCH_GHA=yes/no;
+- finding-by-finding finite evidence and bounded command results;
+- exact reply bytes/LF/final-LF/SHA-256;
+- FRESH_RHO2=NOT_PRODUCED, verified=false.

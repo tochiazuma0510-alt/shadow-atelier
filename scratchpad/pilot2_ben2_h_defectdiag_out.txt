@@ -1,0 +1,30 @@
+﻿=== PILOT-2 ben2 / step H : held-out defect diagnostic, N = 300 ===
+
+--- k = 2 : dim = 4 (pred 4), echelon pivots [0, 1, 2, 3] ---
+  f_1  pivot n=0   lac(mod9)=1.09e+00 | rel: max 2.189e-07 med 3.042e-08 | SCALED: max 1.259e-07 med 6.039e-09 | at the rel-max point: max(|lhs|,|rhs|) = 2.405e-01 vs the set max 4.554e+00 (ratio 5.28e-02)
+  f_2  pivot n=1   lac(mod9)=1.33e+00 | rel: max 2.291e-07 med 1.857e-08 | SCALED: max 2.843e-08 med 2.001e-09 | at the rel-max point: max(|lhs|,|rhs|) = 1.858e-01 vs the set max 7.326e+00 (ratio 2.54e-02)
+  f_3  pivot n=2   lac(mod9)=1.79e+00 | rel: max 3.820e-07 med 1.388e-08 | SCALED: max 1.541e-08 med 1.056e-09 | at the rel-max point: max(|lhs|,|rhs|) = 2.692e-01 vs the set max 1.391e+01 (ratio 1.94e-02)
+  f_4  pivot n=3   lac(mod9)=1.41e+00 | rel: max 4.960e-07 med 2.910e-08 | SCALED: max 6.065e-08 med 1.735e-09 | at the rel-max point: max(|lhs|,|rhs|) = 2.413e-02 vs the set max 8.939e+00 (ratio 2.70e-03)
+
+--- k = 6 : dim = 15 (pred 15), echelon pivots [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] ---
+  f_1  pivot n=0   lac(mod9)=1.64e+00 | rel: max 1.121e-04 med 1.381e-05 | SCALED: max 3.164e-05 med 4.234e-08 | at the rel-max point: max(|lhs|,|rhs|) = 2.128e-01 vs the set max 5.189e+02 (ratio 4.10e-04)
+  f_2  pivot n=1   lac(mod9)=9.79e+00 | rel: max 4.088e-03 med 6.860e-06 | SCALED: max 1.926e-04 med 1.200e-07 | at the rel-max point: max(|lhs|,|rhs|) = 2.786e+00 vs the set max 8.314e+01 (ratio 3.35e-02)
+  f_3  pivot n=2   lac(mod9)=4.63e+00 | rel: max 3.901e-05 med 5.454e-06 | SCALED: max 1.317e-05 med 2.103e-08 | at the rel-max point: max(|lhs|,|rhs|) = 2.424e-03 vs the set max 4.320e+02 (ratio 5.61e-06)
+  f_4  pivot n=3   lac(mod9)=1.49e+00 | rel: max 4.261e-05 med 3.917e-06 | SCALED: max 2.240e-05 med 1.239e-08 | at the rel-max point: max(|lhs|,|rhs|) = 4.604e-06 vs the set max 3.983e+02 (ratio 1.16e-08)
+  f_5  pivot n=4   lac(mod9)=1.68e+00 | rel: max 6.503e-05 med 3.417e-06 | SCALED: max 2.207e-06 med 5.900e-09 | at the rel-max point: max(|lhs|,|rhs|) = 9.939e+00 vs the set max 7.117e+02 (ratio 1.40e-02)
+  f_6  pivot n=5   lac(mod9)=1.08e+00 | rel: max 6.052e-05 med 2.695e-06 | SCALED: max 2.463e-06 med 4.449e-09 | at the rel-max point: max(|lhs|,|rhs|) = 3.972e-01 vs the set max 4.735e+02 (ratio 8.39e-04)
+  f_7  pivot n=6   lac(mod9)=1.15e-08 | rel: max 1.927e+00 med 3.008e-06 | SCALED: max 5.620e-05 med 6.373e-08 | at the rel-max point: max(|lhs|,|rhs|) = 2.855e-04 vs the set max 1.588e+01 (ratio 1.80e-05)
+  f_8  pivot n=7   lac(mod9)=1.01e+00 | rel: max 2.002e-05 med 2.143e-06 | SCALED: max 1.576e-06 med 2.749e-09 | at the rel-max point: max(|lhs|,|rhs|) = 3.451e-04 vs the set max 4.429e+02 (ratio 7.79e-07)
+  f_9  pivot n=8   lac(mod9)=1.77e+00 | rel: max 4.017e-05 med 2.644e-06 | SCALED: max 3.777e-06 med 1.126e-08 | at the rel-max point: max(|lhs|,|rhs|) = 1.481e-04 vs the set max 1.362e+02 (ratio 1.09e-06)
+  f_10 pivot n=9   lac(mod9)=2.16e+00 | rel: max 2.462e-05 med 2.244e-06 | SCALED: max 2.058e-06 med 2.335e-09 | at the rel-max point: max(|lhs|,|rhs|) = 8.496e-05 vs the set max 3.717e+02 (ratio 2.29e-07)
+  f_11 pivot n=10  lac(mod9)=4.31e+00 | rel: max 6.568e-05 med 1.559e-06 | SCALED: max 1.448e-06 med 1.620e-09 | at the rel-max point: max(|lhs|,|rhs|) = 4.993e-05 vs the set max 5.343e+02 (ratio 9.35e-08)
+  f_12 pivot n=11  lac(mod9)=1.11e+00 | rel: max 6.042e-05 med 2.380e-06 | SCALED: max 7.461e-07 med 3.793e-09 | at the rel-max point: max(|lhs|,|rhs|) = 3.483e-05 vs the set max 2.475e+02 (ratio 1.41e-07)
+  f_13 pivot n=12  lac(mod9)=1.88e+00 | rel: max 3.065e-04 med 2.216e-06 | SCALED: max 5.660e-07 med 1.925e-09 | at the rel-max point: max(|lhs|,|rhs|) = 1.843e-02 vs the set max 7.413e+02 (ratio 2.49e-05)
+  f_14 pivot n=13  lac(mod9)=1.16e+00 | rel: max 1.443e-04 med 3.650e-06 | SCALED: max 1.646e-06 med 2.675e-09 | at the rel-max point: max(|lhs|,|rhs|) = 1.949e-02 vs the set max 3.110e+02 (ratio 6.27e-05)
+  f_15 pivot n=14  lac(mod9)=1.26e+00 | rel: max 2.726e-04 med 2.182e-06 | SCALED: max 2.135e-06 med 2.529e-09 | at the rel-max point: max(|lhs|,|rhs|) = 7.444e-06 vs the set max 2.285e+02 (ratio 3.26e-08)
+
+=> If the inflated RELATIVE maxima sit exactly where max(|lhs|,|rhs|) collapses,
+   the SCALED defect stays uniform and the inflation is a zero of the form, not a
+   failure of automorphy.
+EXPORTED= scratchpad/pilot2_ben2_h_defectdiag_out.json
+DONE

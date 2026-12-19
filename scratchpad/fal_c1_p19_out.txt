@@ -1,0 +1,29 @@
+== degree pattern mod 19: Berlekamp rank + brute-force root counts (no gcd, no DDF, no sympy) ==
+  t0=3     r=1  roots F19=0 F19^2=0 F19^3=0  =>  #deg1=0 #deg2=0 #deg3=0  remaining=9  => [9]
+  t0=4     r=3  roots F19=2 F19^2=2 F19^3=2  =>  #deg1=2 #deg2=0 #deg3=0  remaining=7  => [7,1,1]
+  t0=5     r=3  roots F19=2 F19^2=2 F19^3=2  =>  #deg1=2 #deg2=0 #deg3=0  remaining=7  => [7,1,1]
+  t0=7     r=1  roots F19=0 F19^2=0 F19^3=0  =>  #deg1=0 #deg2=0 #deg3=0  remaining=9  => [9]
+  t0=1/5   r=3  roots F19=2 F19^2=2 F19^3=2  =>  #deg1=2 #deg2=0 #deg3=0  remaining=7  => [7,1,1]
+
+== ben6 ledger audit (UC-6): why is 19 missing from t0=5's psl_only list? ==
+
+ t0=5 : good_primes type=int
+   good_primes = 2256
+   prime_bound = 20000
+   n_psl_only=486 n_outside_only=1008 n_ambiguous=762 n_alien=0 alien=[]
+   observed_patterns = {"[1, 1, 1, 1, 1, 1, 1, 1, 1]": 1, "[2, 2, 2, 2, 1]": 81, "[3, 3, 1, 1, 1]": 228, "[3, 3, 3]": 85, "[6, 2, 1]": 780, "[7, 1, 1]": 319, "[9]": 762}
+   CONN2_unambiguous_primes = 1494
+   CONN2_consistent = 1494  violations = 0
+   psl_only[:6] = [37, 73, 89, 107, 109, 181]
+
+ t0=1/5 : good_primes type=int
+   good_primes = 2257
+   prime_bound = 20000
+   n_psl_only=487 n_outside_only=1008 n_ambiguous=762 n_alien=0 alien=[]
+   observed_patterns = {"[1, 1, 1, 1, 1, 1, 1, 1, 1]": 1, "[2, 2, 2, 2, 1]": 81, "[3, 3, 1, 1, 1]": 228, "[3, 3, 3]": 85, "[6, 2, 1]": 780, "[7, 1, 1]": 320, "[9]": 762}
+   CONN2_unambiguous_primes = 1495
+   CONN2_consistent = 1495  violations = 0
+   psl_only[:6] = [19, 37, 73, 89, 107, 109]
+
+ t0=5 vs t0=1/5 psl_only lists identical after dropping 19 : True
+ t0=5 vs t0=1/5 outside_only lists identical : True

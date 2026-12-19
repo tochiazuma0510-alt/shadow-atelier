@@ -1,0 +1,179 @@
+{
+  "schema": "shadow-atelier/koubou158-L3-radical-crosscheck/v1",
+  "generated_by": "crosscheck/check_koubou158_L3_radical_v1.py",
+  "generated_at_unix": 1787340805.4118752,
+  "independence_note": "implemented from the mathematician's S0-S3 spec content (as summarized in A's own module docstring, read for WHAT to build, not HOW -- A's code body was not opened); im(D2bar) built by DIRECT ENUMERATION over all 59049 elements of Pi4[3], not A's 10-operator BFS closure shortcut.",
+  "universal_canary_D1": {
+    "n_checked": 84,
+    "n_violations": 0
+  },
+  "regression_fixture_c2_mathematician_closed_form": {
+    "c2_word": [
+      1,
+      2,
+      2,
+      2,
+      -1
+    ],
+    "match_xy": true,
+    "match_xz": true,
+    "match_yz": true,
+    "expected_xy": {
+      "6,00000001000200000000": 1,
+      "6,00000001000100000000": 1,
+      "6,00000001000000000000": 1
+    },
+    "computed_bare_xy": {
+      "6,00000001000000000000": 1,
+      "6,00000001000100000000": 1,
+      "6,00000001000200000000": 1
+    },
+    "expected_xz": {
+      "4,00000001000100000000": 2,
+      "6,00000001000000000000": 2,
+      "4,00000002000200000001": 2,
+      "6,00000002000100000001": 2,
+      "4,00000000000000000000": 2,
+      "6,00000000000200000000": 2
+    },
+    "computed_bare_xz": {
+      "6,00000000000200000000": 2,
+      "4,00000002000200000001": 2,
+      "6,00000002000100000001": 2,
+      "4,00000001000100000000": 2,
+      "6,00000001000000000000": 2,
+      "4,00000000000000000000": 2
+    },
+    "expected_yz": {
+      "4,00000000000200000000": 2,
+      "6,00000000000100000000": 2,
+      "4,00000001000000000002": 2,
+      "6,00000001000200000002": 2,
+      "4,00000002000100000002": 2,
+      "6,00000002000000000002": 2
+    },
+    "computed_bare_yz": {
+      "4,00000002000100000002": 2,
+      "6,00000002000000000002": 2,
+      "4,00000001000000000002": 2,
+      "6,00000001000200000002": 2,
+      "4,00000000000200000000": 2,
+      "6,00000000000100000000": 2
+    }
+  },
+  "bug_history_CV9_2026_08_22": {
+    "found": "first run produced j=2: dim=42 rank_V=6 rank_combined=17, MISMATCHING A's j=2: dim=42 rank_V=0 rank_combined=11 (dim matched exactly, rank_V/combined did not).",
+    "mathematician_theory_check": "gr^1(Sigma(K))=0 is a theorem (Delta=B(2,3) => K=F2^3, language subgroup => Magnus degree-1/2 coeffs vanish mod 3 => Sigma(K) subset I^2*Lambda) -- so the correct rank_V at j=2 must be 0, matching A.",
+    "diagnostics_run": [
+      "diag_schreier_v1.py: 0/28 exponent-sum violations, 0/28 identity-in-Delta violations -- ruled out transversal/Schreier construction as the cause.",
+      "diag_sigma_x3_v1.py: c=ell^3 (pure power) gave zero gr^1 leak -- PASSED but this was a weak/degenerate test (algebraically forced to vanish regardless of bugs).",
+      "diag_sigma_schreier_v1.py: applying the SAME leak test to the real 28 Schreier generators found 25/28 leaking into gr^1 -- pinpointed the bug to the E4->Ebar fiber-collapse step, not the Delta/Schreier construction."
+    ],
+    "root_cause_CV9_falsifier_ruling": "line 230 (sigma_pc) and line 249 (nabla_b_pc, now both replaced by collapse_e4_vec_to_pc()) used a dict-comprehension {(comp, elt[1]): coeff for (comp, elt), coeff in vec.items()} which OVERWRITES same-(comp,pcvec)-key entries from different E4 elements instead of SUMMING them mod 3 -- silently dropping genuine mod-3 cancellations across the E4->Pi4[3] fiber and producing spurious nonzero gr^1 leakage.",
+    "methodological_dispute_resolved": "a separate hand-derivation raised during triage ([c]-Cbar[b]+Cbar[a] vs the target formula Cbar[c]-Cbar[b]+[a]) was checked directly at the E4 level (pre-fiber-collapse) and found to be a FULL 28/28 match -- mathematician's independent ruling: the canonical formula is s=Cbar([c]-[b])+hbar1*[a] with hbar1=1, and the hand-derivation dispute was two manual-tracing errors that PARTIALLY CANCELLED (not a real defect); target6_expr / si.build_target6_expr is cleared (\"target-side is clean\"); C-11 unaffected.",
+    "superseded_by_this_run": "any prior single-target or bulk162 crosscheck cert/run using the pre-fix collapse code is SUPERSEDED and was discarded (not published) per CV-9 falsifier ruling 2026-08-22 -- this cert is the first post-fix run.",
+    "post_fix_additional_checks": "coordinator addendum 2026-08-22: (1) universal canary D1([c]_t)=cbar-1=0 required for all 28 Schreier generators x 3 contexts (see universal_canary_D1 field); (2) regression fixture against the mathematician's hand-derived closed form for c[2]=x*y^3*x^-1 (see regression_fixture_c2_mathematician_closed_form field) -- BOTH required() and PASSING before this cert's j-ladder was computed.",
+    "grading_note": "per mathematician's discipline: this crosscheck's status is NOT \"A was right\" -- it is \"B (this second system), after fixing its own defect, re-agrees with A\"; the theorem gr^1(Sigma(K))=0 is filed as a THIRD, independent (paper-based) system corroborating both."
+  },
+  "weight_function_independent_verification": {
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "n_conjugate_relations_checked": 45,
+    "n_power_relations_checked": 10,
+    "violations": 0
+  },
+  "n_Delta": 27,
+  "n_schreier_generators": 28,
+  "delta_bound_note": "|Delta|=27 (<=27 expected: Delta is 2-generated and exponent 3 (Pi4[3] has exponent 3), hence a quotient of the free Burnside group B(2,3), |B(2,3)|=27, Levi-van der Waerden 1933)",
+  "j_progression": [
+    {
+      "j": 2,
+      "dim_Ij_monomials": 7,
+      "dim_Lambda_over_Ij": 42,
+      "n_D2bar_translate_columns": 649539,
+      "rank_V": 0,
+      "rank_V_plus_D2bar": 11,
+      "non_member": false,
+      "wall_seconds": 1069.2605481147766
+    },
+    {
+      "j": 3,
+      "dim_Ij_monomials": 32,
+      "dim_Lambda_over_Ij": 192,
+      "n_D2bar_translate_columns": 649539,
+      "rank_V": 2,
+      "rank_V_plus_D2bar": 73,
+      "non_member": false,
+      "wall_seconds": 1238.5429947376251
+    },
+    {
+      "j": 4,
+      "dim_Ij_monomials": 106,
+      "dim_Lambda_over_Ij": 636,
+      "n_D2bar_translate_columns": 649539,
+      "rank_V": 4,
+      "rank_V_plus_D2bar": 314,
+      "non_member": true,
+      "wall_seconds": 1503.3351066112518,
+      "separator_support": 21,
+      "separator_terms_sample": {
+        "5,6": 1,
+        "4,25": 2,
+        "5,21": 2,
+        "6,32": 2,
+        "4,17": 2,
+        "5,29": 2,
+        "5,17": 1,
+        "6,17": 2,
+        "4,26": 2,
+        "6,27": 2
+      }
+    }
+  ],
+  "j_star": 4,
+  "settled_NO": true,
+  "wall_seconds": 3833.0573761463165,
+  "comparison_vs_implementation_A": {
+    "a_cert_path": "search/certs/koubou158_L3_radical_v1_20260822.json",
+    "a_n_Delta": 27,
+    "a_n_schreier_generators": 28,
+    "a_j_star": 4,
+    "match_n_Delta": true,
+    "match_n_schreier_generators": true,
+    "match_j_star": true,
+    "per_j_compare": [
+      {
+        "j": 2,
+        "match_dim_Lambda_over_Ij": true,
+        "match_rank_V": true,
+        "match_rank_V_plus_D2bar": true,
+        "match_non_member": true
+      },
+      {
+        "j": 3,
+        "match_dim_Lambda_over_Ij": true,
+        "match_rank_V": true,
+        "match_rank_V_plus_D2bar": true,
+        "match_non_member": true
+      },
+      {
+        "j": 4,
+        "match_dim_Lambda_over_Ij": true,
+        "match_rank_V": true,
+        "match_rank_V_plus_D2bar": true,
+        "match_non_member": true
+      }
+    ],
+    "ALL_MATCH": true
+  }
+}

@@ -1,3 +1,5 @@
+> **【司令塔 supersede 注記 2026-08-23・裁定 1620】** 本文 §6.5 の「cross-checked ではない」等の格文言は便 160(sol/sol_reply_160_m3.md・E1)で stale: **Im(Ih_N)=GT(N)=48 両窓 = cross-checked・18→0**。§6.2(M5)は独立第二証明とは格付けされない(主経路 §4–6.1 のみで閉)。証明文正規化 3 点(整数係数 localization・次数上界一文・E[4]≅𝒪/4 Nakayama 行)は Sol 起案を正とする。
+
 # M3(E[4] レーン)— 残問 2 ビットの判定
 
 `DIR: 判定(全 YES = 窓水準全射(算術飽和)/ NO = 非算術元の明示 = B3-証人型候補)/ FRAME: B₃-gentle 窓 × 楕円被覆(E=27a3)`

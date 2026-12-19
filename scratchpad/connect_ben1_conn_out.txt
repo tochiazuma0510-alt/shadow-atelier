@@ -1,0 +1,121 @@
+== [G-C2] numerical analytic continuation ==
+precision mp.dps = 60
+exact model: phi = -3456 * X4^3 / B  on  X = {Q=0} cap {C=0}  (ben5 cert a54d2f07fd4c8da3)
+c0 = -27/2 (exact, connect_ben1_c0) ; c0^{1/9} := REAL 9th root = -1.3353424059548399855   [corollary BR-3]
+orientation (FROZEN): counter-clockwise (positive), zeta_9 = exp(2*pi*i/9)
+t_start = 1.0e-18   t* = 1/5   r0 = 0.05   r1 = 0.1
+chart-escape locus t = phi(R) = 2 : avoided by every path
+
+-- step 1 : label the fibre at the tangential base point (t_start) --
+   j   s_j*c0^(1/9)/t^(1/9)  (must be zeta_9^j)     |dev|        |next zeta|/|dev|
+   0   (0.999999996462 + 0.0j)   3.53849e-9   1.9331395e+8
+   1   (0.766044446444 + 0.642787610897j)   3.53825e-9   1.9332739e+8
+   2   (0.173648174957 + 0.984807750738j)   3.53792e-9   1.9334549e+8
+   3   (-0.499999998231 + 0.866025406848j)   3.53805e-9   1.9333834e+8
+   4   (-0.939692621401 + 0.342020139841j)   3.53842e-9   1.9331775e+8
+   5   (-0.939692621401 - 0.342020139841j)   3.53842e-9   1.9331775e+8
+   6   (-0.499999998231 - 0.866025406848j)   3.53805e-9   1.9333834e+8
+   7   (0.173648174957 - 0.984807750738j)   3.53792e-9   1.9334549e+8
+   8   (0.766044446444 - 0.642787610897j)   3.53825e-9   1.9332739e+8
+   labelling unambiguous (margin ratio > 1e6 for all j) : True
+
+-- step 2 : transport labels from t_start to t* along the positive real axis --
+    {'path': 't_start -> t* (geometric, in (0,1))', 'steps': 1905, 'h_min': '2.441e-04', 'worst_swap_ratio': '0.9993', 'min_sep_end': '3.713962e+00'}
+   fibre over t* = 1/5  (v = X2/X4) :
+     j=0  v = (1.324152718901653534897 + 0.0j)
+     j=1  v = (-0.4059007694495184431856 - 2.104572640464003423437j)
+     j=2  v = (-5.454817372580810175149 + 1.160020324032690734372j)
+     j=3  v = (-2.267693841117148066395 + 0.9445375633379116846882j)
+     j=4  v = (0.8413356236966499172809 + 1.56476351036291278067j)
+     j=5  v = (0.8413356236966499172809 - 1.56476351036291278067j)
+     j=6  v = (-2.267693841117148066395 - 0.9445375633379116846882j)
+     j=7  v = (-5.454817372580810175149 - 1.160020324032690734372j)
+     j=8  v = (-0.4059007694495184431856 + 2.104572640464003423437j)
+   [cross-check] ben6 certified fibre polynomial f_{1/5}(v), deg 9, irreducible True
+   the 9 tracked points are exactly its 9 roots (mpmath refinement, dps 60):
+   max_j |f_{1/5}(v_j)| / ||f||_1 = 1.90625e-58   -> True
+   all 9 v_j distinct (min gap 1.359041)
+
+-- step 3/4 : traverse gamma_0 and gamma_1 (counter-clockwise) --
+    {'path': 'gamma_0 (r0=0.050,r1=0.100)', 'steps': 39, 'h_min': '3.906e-03', 'worst_swap_ratio': '0.7127', 'min_sep_end': '3.713962e+00'}
+    {'path': 'gamma_1 (r0=0.050,r1=0.100)', 'steps': 92, 'h_min': '3.906e-03', 'worst_swap_ratio': '0.7906', 'min_sep_end': '3.713962e+00'}
+   m(gamma_0) 1-based = [2, 3, 4, 5, 6, 7, 8, 9, 1]    endpoint separation ratio = 4.329e+14
+   m(gamma_1) 1-based = [4, 8, 9, 6, 7, 2, 1, 3, 5]    endpoint separation ratio = 3.266e+14
+
+-- step 5 : HOMOTOPY control -- the same two loops with different radii --
+   r0=0.12 r1=0.30 :  m(gamma_0) = [2, 3, 4, 5, 6, 7, 8, 9, 1]   m(gamma_1) = [4, 8, 9, 6, 7, 2, 1, 3, 5]
+   independent of the radii : True
+
+-- step 5b : DIRECT test of the out-of-code assumption (i) of UC-3'' --
+   claim (corollary BR-3): with c0^{1/9} real, complex conjugation acts on the
+   branch labels as INV : j -> -j.  t* is RATIONAL, so complex conjugation acts
+   on the fibre over t* and we can simply CONJUGATE the 9 tracked points.
+   measured action of complex conjugation on labels = [1, 9, 8, 7, 6, 5, 4, 3, 2]
+   predicted INV : j -> -j                          = [1, 9, 8, 7, 6, 5, 4, 3, 2]
+   ---> corollary BR-3 confirmed numerically : True
+   pulled back to the census labels: L^-1 (c.c.) L = [6, 2, 5, 7, 3, 1, 4, 9, 8]  == rho_mir : True
+
+-- step 5c : DIRECT measurement of the loop around infinity, BOTH lasso tails --
+   A loop around infinity is a big circle enclosing 0 and 1, joined to t* by a
+   tail.  The tail's homotopy class is a FREE CONVENTION, and it decides which of
+   the two mirror relator conventions (CC-8) the geometric triple realises.
+   tail upper (t* -> 0.5+0.7i)   m(big ccw) = [8, 9, 6, 7, 2, 1, 3, 5, 4]
+        = m(g0)*m(g1) : True    = m(g1)*m(g0) : False
+        ==> m(gamma_inf) = m(big)^-1 = [6, 5, 7, 9, 8, 3, 4, 1, 2]
+            == Z_geom (census z=(Ybar*Xbar)^-1 pulled back) : False
+            == ben1 Zbar=(Xbar*Ybar)^-1 pulled back         : True
+   tail lower (t* -> 0.5-0.7i)   m(big ccw) = [5, 9, 1, 7, 8, 3, 2, 4, 6]
+        = m(g0)*m(g1) : False   = m(g1)*m(g0) : True
+        ==> m(gamma_inf) = m(big)^-1 = [3, 7, 6, 8, 1, 9, 4, 5, 2]
+            == Z_geom (census z=(Ybar*Xbar)^-1 pulled back) : True
+            == ben1 Zbar=(Xbar*Ybar)^-1 pulled back         : False
+   ---> CC-8 MADE CONCRETE: the two mirror relator conventions are exactly the two
+        lasso tails.  Upper tail realises Zbar_ben1 = (Xbar*Ybar)^-1 ; lower tail
+        realises z_census = (Ybar*Xbar)^-1.  Both are 'the loop around infinity'.
+        upper gives ben1 relator : True ;  lower gives census relator : True
+   NOTE (honest): this means a geometric measurement CANNOT by itself select
+   between the two relator conventions -- the tail is free.  In particular the
+   'independent structural backup' of reading B in spec sec.3.8.1 (DB relator +
+   census z) carries a tail convention of its own.  Reading B still rests on the
+   four VERBATIM producer citations A-0/A-1/A-2/A-4, which geometry does not touch.
+   The (star) pipeline uses only Xbar, Ybar and pi_m -- never z -- so the sign of a
+   is unaffected either way.
+
+-- step 5d : K-13 REDONE FROM GEOMETRY -- which branch point is Xbar? --
+   For each of the 6 orderings of the MEASURED monodromy triple (m0,m1,minf),
+   count the L in S_9 with  L^-1 A L = Xbar , L^-1 B L = Ybar  (analytic pin)
+   and additionally  L^-1 INV L = rho_mir  (mirror pin).
+     (A,B) assignment        #L with analytic pin   #L with analytic+mirror pin
+     (Xbar,Ybar) = (g0  ,g1  )        1                     1   L = [2, 5, 9, 6, 7, 4, 1, 8, 3]
+     (Xbar,Ybar) = (g0  ,ginf)        1                     0   
+     (Xbar,Ybar) = (g1  ,g0  )        1                     1   L = [2, 6, 4, 5, 8, 9, 3, 7, 1]
+     (Xbar,Ybar) = (g1  ,ginf)        1                     0   
+     (Xbar,Ybar) = (ginf,g0  )        1                     0   
+     (Xbar,Ybar) = (ginf,g1  )        1                     0   
+   assignments surviving BOTH pins : [('g0', 'g1'), ('g1', 'g0')]
+   the frozen assignment (Xbar,Ybar) = (m(g0), m(g1)) survives : True   with L = [2, 5, 9, 6, 7, 4, 1, 8, 3]
+   and the L it returns is the frozen L : True
+
+-- step 6 : composite gamma_0 then gamma_1 (tracker / composition order) --
+   m(gamma_0 then gamma_1) = [8, 9, 6, 7, 2, 1, 3, 5, 4]
+   equals  m(g0)*m(g1) (GAP left-to-right) : True
+   equals  m(g1)*m(g0)                     : False
+
+=========================  [G-C2]  VERDICT  =========================
+   PREDICTED  m(gamma_0) = SH     = [2, 3, 4, 5, 6, 7, 8, 9, 1]
+   MEASURED   m(gamma_0)          = [2, 3, 4, 5, 6, 7, 8, 9, 1]
+   ---> gamma_0 reproduces SH (Xbar pulled back)  : True
+
+   PREDICTED  m(gamma_1) = Y_geom = [4, 8, 9, 6, 7, 2, 1, 3, 5]   [P-CONN-D, pre-registered]
+   MEASURED   m(gamma_1)          = [4, 8, 9, 6, 7, 2, 1, 3, 5]
+   ---> gamma_1 reproduces Y_geom                 : True
+
+   Xbar recovered  L^-1 m(gamma_0) L = Xbar : True
+   Ybar recovered  L^-1 m(gamma_1) L = Ybar : True
+
+   relator (census reading z=(Ybar*Xbar)^-1, anti-hom W-1):
+     (m(g1)*m(g0))^-1 = [3, 7, 6, 8, 1, 9, 4, 5, 2]   == Z_geom : True
+     (m(g0)*m(g1))^-1 = [6, 5, 7, 9, 8, 3, 4, 1, 2]   == Z_geom : False
+     Zbar_ben1 pulled back  L*Zbar_ben1*L^-1 = [6, 5, 7, 9, 8, 3, 4, 1, 2]
+
+   [G-C2] VERDICT = PASS

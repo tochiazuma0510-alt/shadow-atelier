@@ -1,0 +1,44 @@
+Sol Task887 — hostile audit of physical-connection v8 conclusion typing
+
+Role: Sol(max) release auditor only.  Obey AGENTS.md.  Do not implement, use
+Git/GHA/credentials, alter files, or inspect a production candidate.  Write
+only `sol/sol_reply_887_audit_r07_physical_connection_authority_conclusion_v8.md`.
+
+Read completely:
+
+1. `sol/luna_task_886_r07_physical_connection_authority_conclusion_v8.md`
+2. `sol/luna_reply_886_r07_physical_connection_authority_conclusion_v8.md`
+3. `.github/workflows/d972-r07-canonical-p1-physical-connection-v8.yml`
+4. `.github/workflows/d972-r07-canonical-p1-physical-connection-v7.yml`
+5. `sol/sol_reply_882_audit_r07_physical_connection_branch_launch_v7.md`
+6. `sol/sol_reply_885_root_r07_physical_connection_v7_launch.md`
+7. `.github/workflows/d972-r07-canonical-p1-dag-degree2-lift-v9.yml`
+
+Audit only the observed preflight repair and exact non-regression:
+
+A. Independently query or use a bounded exact metadata fixture to establish
+that Task554 run 33677346616/1 is completed/failure, while semantic
+33819301663/1, Task712 33814194630/1 and P1 33851744070/1 are
+completed/success, with their exact registered heads/repository.  V8 must
+check precisely those distinct conclusions; a mutation of any one must fail.
+
+B. Every Task554 artifact id/name/size/digest/expiry/run/head remains exact
+and downstream validators remain unchanged.  Confirm that accepting those
+artifacts does not equate the failed enclosing run with a successful terminal:
+P1 v9's established parent-authentication pattern and exact artifact pins are
+the intended authority.
+
+C. Optional resume may come from a completed unsuccessful resource run, but
+must retain exact run identity, exact artifact identity/digest and downstream
+checkpoint validation.  Non-completed or mismatched resume must fail.
+
+D. Removing only conclusion typing and v8 labels/marker must recover v7
+bytes.  Regress exact YAML, trigger/marker resolution, all shell/heredoc
+checks, producer/checker/source hashes, input resolution, timeouts and
+publication gates.  No Python v8 fork may exist.
+
+PASS only if exactly one v8 marker push is safe on
+`sol/r07-explicit-lift-20260825` against fixed P1 artifact 9931437113.  State
+`SAFE_TO_PUSH_TRIGGER_GHA=yes/no`.  No connection/grade2/A0/COMMON/cofinal/
+fake/Ihara/cross_checked/verified claim is authorized.
+

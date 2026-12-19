@@ -1,0 +1,66 @@
+SRC_SHA256= 26bc39a21b1936b583bcf30e449c8a9d898e54b0ad5fbbe95784050d1b242473
+SRC_SHA16= 26bc39a21b1936b5
+PY_PASSPORT_SIZE= 6
+PY_TARGET_STORED_LAM1= [8, 3, 7, 1, 6, 2, 4, 9, 5]
+PY_TARGET_STORED_LAM2= [3, 4, 8, 9, 2, 1, 5, 7, 6]
+PY_TARGET_STORED_LAM3= [2, 9, 5, 8, 4, 7, 1, 6, 3]
+PY_G1b_STORED_RELATOR_lam3lam2lam1= True
+PY_G1b_OTHER_RELATOR_lam1lam2lam3= False
+PY_G1b_WORKSHOP_RELATOR_xyz= True
+PY_G1a_ORDERS= [9, 9, 9]
+PY_G1a_CYCLE_LENGTHS= [[9], [9], [9]]
+PY_G1c_ORDER= 504
+PY_G1c_TRANSITIVE= True
+PY_G1c_TC_IN_G= True
+PY_G1c_SIMPLE= True
+PY_G1e_2g_minus_2= 6  GENUS= 4
+PY_S9_SIZE= 362880
+PY_G1g_CENTRALIZER_S9_ORDER= 1
+PY_G1f_MEMBER_1_ORDER= 504  ALL3_G_CONJUGATE= False
+PY_G1f_MEMBER_2_ORDER= 504  ALL3_G_CONJUGATE= True
+PY_G1f_MEMBER_3_ORDER= 504  ALL3_G_CONJUGATE= False
+PY_G1f_MEMBER_4_ORDER= 504  ALL3_G_CONJUGATE= False
+PY_G1f_MEMBER_5_ORDER= 504  ALL3_G_CONJUGATE= False
+PY_G1f_MEMBER_6_ORDER= 504  ALL3_G_CONJUGATE= False
+PY_G1f_MEMBERS_WITH_ALL3_G_CONJ= [2]
+PY_G1f_UNIQUE_IS_MEMBER2= True
+PY_HEADLINE= [[8, 3, 7, 1, 6, 2, 4, 9, 5], [9, 3, 4, 6, 8, 1, 2, 7, 5], [3, 4, 7, 8, 1, 9, 2, 6, 5]]
+PY_HEADLINE_EQUALS_MEMBER= [3]
+PY_GF8_SELFCHECK= True
+PY_CENSUS_X4= [8, 5, 2, 1, 9, 7, 4, 3, 6]
+PY_CENSUS_Y4= [2, 6, 7, 5, 8, 4, 1, 9, 3]
+PY_CENSUS_Z4= [6, 4, 5, 9, 7, 3, 8, 2, 1]
+PY_CENSUS_ORDER= 504
+PY_CENSUS_RELATOR_XYZ= True
+PY_CENSUS_ORDERS= [9, 9, 9]
+PY_CONJ_COUNT= 1
+PY_CONJ_c= [1, 8, 2, 9, 5, 7, 4, 6, 3]
+PY_CONJ_stored_COUNT= 0
+PY_G1h_ORDER3_COUNT= 1
+PY_G1h_g= [7, 5, 4, 6, 9, 3, 8, 1, 2]  ORDER= 3  CYCLETYPE= [3, 3, 3]  IN_G= True
+PY_G1h_PI_ORDERS= [3, 3, 9]
+PY_G1h_PI_RELATOR= True
+PY_G1h_FIXU= 0  FIXV= 0  F3= 0
+PY_G1h_PI_GROUP_ORDER= 504
+PY_G1h_ORDER2_COUNT= 1
+PY_G1h_S= [9, 6, 3, 7, 8, 2, 4, 5, 1]  ORDER= 2  CYCLETYPE= [2, 2, 2, 2, 1]  FIX= 1  Ftau= 2  ZS_EQ_ZX= True
+PY_TRANSVERSAL_EXPONENTS_k_j= [0, 5, 6, 8, 3, 4, 7, 1, 2]
+PY_TRANSVERSAL_OK= True
+CMP_sigma_a= True
+CMP_sigma_b= True
+CMP_sigma_c= True
+CMP_workshop_x= True
+CMP_workshop_y= True
+CMP_workshop_z= True
+CMP_census_X4= True
+CMP_census_Y4= True
+CMP_census_Z4= True
+CMP_conjugator_c= True
+CMP_g_order3= True
+CMP_S_order2= True
+CMP_transversal_exponents= True
+CMP_group_order= True
+CMP_centralizer_S9= True
+CMP_members_all3_G_conjugate= True
+CROSSCHECK_ALL_AGREE= True
+DONE

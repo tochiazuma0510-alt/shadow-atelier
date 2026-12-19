@@ -1,0 +1,22 @@
+# Sol(max) Task919 -- same-object audit of actual root violation run 2
+
+Audit GHA run `33903333330/1`, job `101122336189`, head
+`386ee1753f45450857c68e1166932798add82d66`.  Download the final candidate
+artifact `9948564628` and diagnostics artifact `9948564217` by exact id and
+check their live metadata, repository/run/head linkage, sizes and digests.
+Write only `sol/sol_reply_919_audit_actual_root_violation_run2.md`.
+
+Independently inspect/replay the same final object and confirm producer and
+checker both succeeded; exact four root/child hashes; characters 1--3 are
+zero; character 0 is the accepted root RawDual; relation-source and all
+parent/launch joins; first scalar violation is exactly character 0,
+`origin_id=2`, `origin_kind=seed`, `seed=2`, `scalar=1`, with its exact prefix
+and object seals.  Confirm terminal is `RootViolationBatch`, not a Grade2 or
+A0 terminal, and all upper claims remain conservative.
+
+Use a helper-independent bounded JSON/hash/prefix replay where practical.
+Do not implement the materializer, run GHA/git, change source files, or
+broaden into later orbit rows.  Report exact commands, artifact/file
+receipts, and the precise promotion boundary.  End with PASS or FAIL and
+whether the root violation is cross-checked and safe as input to an actual
+seed-2 materializer.  `verified=false`.

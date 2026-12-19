@@ -1,0 +1,25 @@
+Sol Task884 — narrow audit of rho2-v9 stager v3
+
+Act as Sol(max), audit only.  Obey AGENTS.md.  Read completely:
+
+1. `sol/luna_task_870_r07_rho2_v9_stager_narrow_repair_v3.md`
+2. `sol/luna_reply_870_r07_rho2_v9_stager_narrow_repair_v3.md`
+3. `sol/sol_reply_837_audit_r07_targeted_grade2_rho2_v9_fixture_repair_v8.md`
+4. `search/stage_d972_r07_targeted_grade2_rho2_v9_flat_v2.py`
+5. `search/stage_d972_r07_targeted_grade2_rho2_v9_flat_v3.py`
+
+Write only `sol/sol_reply_884_audit_r07_rho2_v9_stager_v3.md`.  Do not
+implement, use Git/GHA/credentials, or open the production artifact.
+
+Confirm that v3 changes only the sole Task837 blocker: the ordinary
+`contract=None` path sums receipt-record byte values rather than dictionary
+keys.  Exercise the public default `stage_flat(input,output,acquisition)` path
+through successful atomic promotion and verify the exact roster and byte sum.
+Regress the existing-destination rejection, external-pycache compile and
+bounded selftest.  Reject fixture-only routing or any unrelated semantic
+change.  Recompute byte/LF/SHA-256 receipts and give PASS/FAIL.
+
+A PASS accepts only the flat stager needed to bind the fixed rho2 parent.  It
+does not promote rho2 to full A0 and declares no grade2/COMMON/cofinal/fake/
+Ihara/cross_checked/verified result.
+

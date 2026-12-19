@@ -1,0 +1,104 @@
+TOTAL_ENTRIES 2042
+WITH_BASE_FIELD 1057
+WITH_BELYI_MAP 1057
+WITH_BASE_FIELD_AND_SIZE>=2 773
+  of those, degree<=9: 773
+  of those, genus>=3 : 0
+  size distribution {2: 159, 3: 97, 4: 121, 5: 44, 6: 81, 7: 28, 8: 50, 9: 36, 10: 25, 11: 26, 12: 30, 13: 8, 14: 16, 15: 19, 16: 10, 17: 4, 18: 9, 20: 1, 21: 1, 22: 3, 23: 1, 24: 1, 25: 1, 28: 1, 32: 1}
+
+=== first 40 candidates (Size>=2 with computed base field) ===
+  5T1-[5,5,5]-5-5-5-g2                         d=5 g=2 size=3 nK=6 rational_fields=3 nonrat=0
+  5T3-[4,4,2]-41-41-221-g0                     d=5 g=0 size=2 nK=4 rational_fields=0 nonrat=2
+  5T3-[5,4,4]-5-41-41-g1                       d=5 g=1 size=2 nK=4 rational_fields=0 nonrat=2
+  5T4-[5,5,3]-5-5-311-g1                       d=5 g=1 size=2 nK=4 rational_fields=2 nonrat=0
+  5T5-[4,6,3]-41-32-311-g0                     d=5 g=0 size=2 nK=4 rational_fields=0 nonrat=2
+  5T5-[5,6,4]-5-32-41-g1                       d=5 g=1 size=2 nK=4 rational_fields=0 nonrat=2
+  6T10-[4,4,2]-42-42-2211-g0                   d=6 g=0 size=2 nK=4 rational_fields=0 nonrat=2
+  6T12-[5,5,3]-51-51-33-g1                     d=6 g=1 size=2 nK=4 rational_fields=2 nonrat=0
+  6T13-[6,4,6]-6-42-321-g1                     d=6 g=1 size=2 nK=4 rational_fields=0 nonrat=2
+  6T14-[6,3,4]-6-33-411-g1                     d=6 g=1 size=2 nK=4 rational_fields=0 nonrat=2
+  6T14-[6,4,5]-6-411-51-g1                     d=6 g=1 size=2 nK=4 rational_fields=0 nonrat=2
+  6T15-[4,4,4]-42-42-42-g1                     d=6 g=1 size=2 nK=4 rational_fields=0 nonrat=2
+  6T15-[5,4,2]-51-42-2211-g0                   d=6 g=0 size=2 nK=4 rational_fields=0 nonrat=2
+  6T15-[5,4,3]-51-42-3111-g0                   d=6 g=0 size=2 nK=4 rational_fields=0 nonrat=2
+  6T15-[5,4,3]-51-42-33-g1                     d=6 g=1 size=2 nK=4 rational_fields=0 nonrat=2
+  6T15-[5,4,4]-51-42-42-g1                     d=6 g=1 size=4 nK=8 rational_fields=0 nonrat=4
+  6T15-[5,5,2]-51-51-2211-g0                   d=6 g=0 size=2 nK=4 rational_fields=0 nonrat=2
+  6T15-[5,5,4]-51-51-42-g1                     d=6 g=1 size=8 nK=16 rational_fields=0 nonrat=8
+  6T15-[5,5,5]-51-51-51-g1                     d=6 g=1 size=8 nK=16 rational_fields=0 nonrat=8
+  6T16-[4,4,4]-42-411-411-g0                   d=6 g=0 size=2 nK=4 rational_fields=0 nonrat=2
+  6T16-[4,6,4]-42-321-411-g0                   d=6 g=0 size=4 nK=8 rational_fields=0 nonrat=4
+  6T16-[4,6,6]-42-321-321-g0                   d=6 g=0 size=4 nK=8 rational_fields=0 nonrat=4
+  6T16-[5,6,4]-51-321-411-g0                   d=6 g=0 size=4 nK=8 rational_fields=0 nonrat=4
+  6T16-[5,6,6]-51-321-321-g0                   d=6 g=0 size=7 nK=14 rational_fields=1 nonrat=6
+  6T16-[6,2,6]-6-2211-321-g0                   d=6 g=0 size=3 nK=6 rational_fields=0 nonrat=3
+  6T16-[6,4,4]-6-411-42-g1                     d=6 g=1 size=4 nK=8 rational_fields=0 nonrat=4
+  6T16-[6,4,5]-6-411-51-g1                     d=6 g=1 size=4 nK=8 rational_fields=0 nonrat=4
+  6T16-[6,4,6]-6-42-321-g1                     d=6 g=1 size=3 nK=6 rational_fields=0 nonrat=3
+  6T16-[6,5,6]-6-51-321-g1                     d=6 g=1 size=8 nK=16 rational_fields=0 nonrat=8
+  6T16-[6,6,3]-321-321-33-g0                   d=6 g=0 size=3 nK=6 rational_fields=0 nonrat=3
+  6T16-[6,6,3]-6-321-3111-g0                   d=6 g=0 size=2 nK=4 rational_fields=0 nonrat=2
+  6T16-[6,6,3]-6-321-33-g1                     d=6 g=1 size=2 nK=4 rational_fields=0 nonrat=2
+  6T16-[6,6,3]-6-6-3111-g1                     d=6 g=1 size=3 nK=6 rational_fields=0 nonrat=3
+  6T16-[6,6,4]-6-6-42-g2                       d=6 g=2 size=4 nK=8 rational_fields=0 nonrat=4
+  6T16-[6,6,5]-6-6-51-g2                       d=6 g=2 size=7 nK=14 rational_fields=1 nonrat=6
+  7T3-[3,3,3]-331-331-331-g0                   d=7 g=0 size=2 nK=4 rational_fields=0 nonrat=2
+  7T3-[7,3,3]-7-331-331-g1                     d=7 g=1 size=2 nK=4 rational_fields=0 nonrat=2
+  7T4-[6,3,2]-61-331-2221-g0                   d=7 g=0 size=2 nK=4 rational_fields=0 nonrat=2
+  7T4-[6,6,3]-61-61-331-g1                     d=7 g=1 size=2 nK=4 rational_fields=0 nonrat=2
+  7T4-[7,6,6]-7-61-61-g2                       d=7 g=2 size=2 nK=4 rational_fields=0 nonrat=2
+
+=== candidates with a NON-rational base field (real 2-sided calibration) ===
+count 768
+  5T1-[5,5,5]-5-5-5-g2                         d=5 g=2 size=3 nK=6 rat=3  nf: 
+  5T3-[4,4,2]-41-41-221-g0                     d=5 g=0 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 1, 0, 1])
+  5T3-[5,4,4]-5-41-41-g1                       d=5 g=1 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 1, 0, 1])
+  5T4-[5,5,3]-5-5-311-g1                       d=5 g=1 size=2 nK=4 rat=2  nf: 
+  5T5-[4,6,3]-41-32-311-g0                     d=5 g=0 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | -6, 0, 1])
+  5T5-[5,6,4]-5-32-41-g1                       d=5 g=1 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | -6, 0, 1])
+  6T10-[4,4,2]-42-42-2211-g0                   d=6 g=0 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | -3, 0, 1])
+  6T12-[5,5,3]-51-51-33-g1                     d=6 g=1 size=2 nK=4 rat=2  nf: 
+  6T13-[6,4,6]-6-42-321-g1                     d=6 g=1 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | -2, 0, 1])
+  6T14-[6,3,4]-6-33-411-g1                     d=6 g=1 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | -6, 0, 1])
+  6T14-[6,4,5]-6-411-51-g1                     d=6 g=1 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | -6, 0, 1])
+  6T15-[4,4,4]-42-42-42-g1                     d=6 g=1 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 1, -1, 1])
+  6T15-[5,4,2]-51-42-2211-g0                   d=6 g=0 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 4, -1, 1])
+  6T15-[5,4,3]-51-42-3111-g0                   d=6 g=0 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | -10, 0, 1])
+  6T15-[5,4,3]-51-42-33-g1                     d=6 g=1 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | -10, 0, 1])
+  6T15-[5,4,4]-51-42-42-g1                     d=6 g=1 size=4 nK=8 rat=0  nf: Polynomial([RationalField() | 4, -1, 1])
+  6T15-[5,5,2]-51-51-2211-g0                   d=6 g=0 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 4, -1, 1])
+  6T15-[5,5,4]-51-51-42-g1                     d=6 g=1 size=8 nK=16 rat=0  nf: Polynomial([RationalField() | 16, 0, -2, 0, 1])
+  6T15-[5,5,5]-51-51-51-g1                     d=6 g=1 size=8 nK=16 rat=0  nf: Polynomial([RationalField() | 4, -1, 1])
+  6T16-[4,4,4]-42-411-411-g0                   d=6 g=0 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | -1, -1, 1])
+  6T16-[4,6,4]-42-321-411-g0                   d=6 g=0 size=4 nK=8 rat=0  nf: Polynomial([RationalField() | -6, 0, 6, -2, 1])
+  6T16-[4,6,6]-42-321-321-g0                   d=6 g=0 size=4 nK=8 rat=0  nf: Polynomial([RationalField() | -2, 4, -3, -2, 1])
+  6T16-[5,6,4]-51-321-411-g0                   d=6 g=0 size=4 nK=8 rat=0  nf: Polynomial([RationalField() | 18, 0, 3, -2, 1])
+  6T16-[5,6,6]-51-321-321-g0                   d=6 g=0 size=7 nK=14 rat=1  nf: Polynomial([RationalField() | 1, 0, 3, -10, 3, 0, 1])
+  6T16-[6,2,6]-6-2211-321-g0                   d=6 g=0 size=3 nK=6 rat=0  nf: Polynomial([RationalField() | -2, 0, 0, 1])
+  6T16-[6,4,4]-6-411-42-g1                     d=6 g=1 size=4 nK=8 rat=0  nf: Polynomial([RationalField() | -6, 0, 6, -2, 1])
+  6T16-[6,4,5]-6-411-51-g1                     d=6 g=1 size=4 nK=8 rat=0  nf: Polynomial([RationalField() | 18, 0, 3, -2, 1])
+  6T16-[6,4,6]-6-42-321-g1                     d=6 g=1 size=3 nK=6 rat=0  nf: Polynomial([RationalField() | -6, 3, 0, 1])
+  6T16-[6,5,6]-6-51-321-g1                     d=6 g=1 size=8 nK=16 rat=0  nf: Polynomial([RationalField() | 20, -32, 44, -28, 25, -16, 10,
+  6T16-[6,6,3]-321-321-33-g0                   d=6 g=0 size=3 nK=6 rat=0  nf: Polynomial([RationalField() | -2, 0, 0, 1])
+  6T16-[6,6,3]-6-321-3111-g0                   d=6 g=0 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 1, 0, 1])
+  6T16-[6,6,3]-6-321-33-g1                     d=6 g=1 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 1, 0, 1])
+  6T16-[6,6,3]-6-6-3111-g1                     d=6 g=1 size=3 nK=6 rat=0  nf: Polynomial([RationalField() | -2, 0, 0, 1])
+  6T16-[6,6,4]-6-6-42-g2                       d=6 g=2 size=4 nK=8 rat=0  nf: Polynomial([RationalField() | -2, 4, -3, -2, 1])
+  6T16-[6,6,5]-6-6-51-g2                       d=6 g=2 size=7 nK=14 rat=1  nf: Polynomial([RationalField() | 1, 0, 3, -10, 3, 0, 1])
+  7T3-[3,3,3]-331-331-331-g0                   d=7 g=0 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 1, -1, 1])
+  7T3-[7,3,3]-7-331-331-g1                     d=7 g=1 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 1, -1, 1])
+  7T4-[6,3,2]-61-331-2221-g0                   d=7 g=0 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 1, -1, 1])
+  7T4-[6,6,3]-61-61-331-g1                     d=7 g=1 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 1, -1, 1])
+  7T4-[7,6,6]-7-61-61-g2                       d=7 g=2 size=2 nK=4 rat=0  nf: Polynomial([RationalField() | 1, -1, 1])
+
+=== genus >= 3 entries with a computed Belyi map (L6' calibration stock) ===
+count 0
+
+=== genus == 4 entries in the DB at all ===
+count 6  with map: 0
+  9T1-[9,9,9]-9-9-9-g4                         d=9 g=4 size=3 map=False
+  9T25-[9,9,9]-9-9-9-g4                        d=9 g=4 size=4 map=False
+  9T27-[9,9,9]-9-9-9-g4                        d=9 g=4 size=6 map=False
+  9T32-[9,9,9]-9-9-9-g4                        d=9 g=4 size=48 map=False
+  9T33-[9,9,9]-9-9-9-g4                        d=9 g=4 size=837 map=False
+  9T6-[9,9,9]-9-9-9-g4                         d=9 g=4 size=2 map=False

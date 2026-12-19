@@ -1,0 +1,530 @@
+{
+  "schema": "shadow-atelier/koubou158-sat-selftest/v1",
+  "namespace": "koubou158_sat_*",
+  "lane": "koubou159-sat-v1",
+  "stock_inventory_ledger": {
+    "note": "commander correction (2026-08-21, mid-task): the in-house SAT line search/sat/ (SATL1, judged ready at \u88c1\u5b9a238) is the flow-diversion source, NOT atelier_lean/ES7/abstract_sat (never visited for this task).",
+    "inventoried": [
+      {
+        "path": "search/sat/README.md",
+        "role": "pipeline spec: kissat invocation convention (--no-binary for DRAT), exit code 10=SAT/20=UNSAT/other=UNKNOWN, drat-trim -c/-L for core+LRAT, three-tier checker discipline (drat-trim self-check -> lrat_check.py independent re-check -> cake_lpr retrospective), mutant matrix convention (C1 known-instance accept, Cn verdict-flip mutations), smoke fixtures (trivial_sat/unsat.cnf)."
+      },
+      {
+        "path": ".github/workflows/sat-run.yml",
+        "role": "actual kissat/drat-trim dispatch mechanism (workflow_dispatch, builds kissat+drat-trim from source on ubuntu-latest every run; run_label=theorem forces cnf_sha256; this repo has never run kissat locally -- confirmed independently by this task's own 2026-08-21 tool survey, see local_execution_status). This harness's write_dispatch_manifest() targets this workflow's input shape (cnf_path/cnf_sha256/run_label) without firing it."
+      },
+      {
+        "path": "search/sat/lrat_check.py",
+        "role": "stock independent LRAT checker (from-scratch RUP/RAT re-check, no drat-trim source shared); reused as-is via koubou158_sat_harness_v1.check_lrat_independent(), not reimplemented."
+      },
+      {
+        "path": "search/sat/tools/verify_generic_cnf_model.mjs",
+        "role": "stock encoding-agnostic clause/model re-evaluator (node); reused as-is via koubou158_sat_harness_v1.check_model_with_generic_checker(), not reimplemented. This IS the SAT-direction self-test's checker in this cert."
+      },
+      {
+        "path": "search/sat/calibrate_small_n.py",
+        "role": "pattern reused (not code): encoding-fidelity spot check via direct clause evaluation against a witness, no solver -- this cert's f3_encoding_fidelity / overdetermined_unsat_no_solver groups follow the same shape."
+      },
+      {
+        "path": "search/sat/gen_mutants_reverse_drop.py",
+        "role": "pattern reused (not code): generate a mutated encoder variant locally, predict/verify the verdict flip without invoking kissat -- this cert's mutant_matrix_c1_c2 group follows the same shape at base-infra scale (full pool/nabla-r_k mutant matrix is future work once that wiring lands)."
+      },
+      {
+        "path": "search/sat/manifest_tail8_n21.json / manifest_a25.json",
+        "role": "manifest schema precedent (shadow-atelier/sat-encoder-manifest/v1); koubou158_sat_harness_v1.write_dispatch_manifest() follows this schema family (trimmed to the dispatch-relevant fields since the F3-lib is not yet wired to a specific target)."
+      }
+    ],
+    "confirmed_gap_this_task_fills": "grep for 'F3'/'mod 3'/'one-hot' across search/sat/ (2026-08-21) turns up one-hot ENCODING as a general SAT technique already in stock (search/sat/encode_d972_b4_perm_v1.py uses one-hot rows for permutation STATE, i.e. which point a generator maps to) but no F3 FIELD ARITHMETIC gates (mod-3 add / free scalar-multiply / mod-3 running accumulator over one-hot triples) anywhere. That specific differential -- F3-valued CNF terms with add/scalar gates -- is what koubou158_sat_f3lib_v1.py adds; koubou158_sat_peeling_v1.py (the pre-SAT linear-time preprocessor) is also new, not present in stock in any form. koubou158_sat_harness_v1.py is a thin wrapper that reuses stock tools rather than re-deriving a kissat/DRAT/LRAT pipeline that already exists."
+  },
+  "generated_by": "search/koubou158_sat_selftest_v1.py",
+  "generated_at_unix": 1787319067.4175262,
+  "python_version": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "node_version_for_stock_checker": "v24.16.0",
+  "stock_reuse": {
+    "search_sat_generic_checker": "search/sat/tools/verify_generic_cnf_model.mjs",
+    "search_sat_generic_checker_sha256": "7d5acd185f93d0db9a2880cc40bc469d143e7aea701af396cba0bd747181edb7",
+    "search_sat_lrat_checker": "search/sat/lrat_check.py",
+    "search_sat_lrat_checker_sha256": "e9b94c6ed8e3022793d87ce85a5c7763a88e7922ed5e2da5c8ae15a831ea8f78",
+    "note": "both read-only, unmodified; see search/sat/README.md sec '\u4e09\u6bb5 checker \u4f53\u5236' for their provenance. This self-test invokes the generic checker as a subprocess (cross-language reuse, same convention as search/sat/calibrate_small_n.py); the LRAT checker is wired but not exercised here (no real proof.lrat exists locally -- see local_execution_status)."
+  },
+  "local_execution_status": {
+    "kissat_available_locally": false,
+    "drat_trim_available_locally": false,
+    "wsl_distro_registered": false,
+    "c_compiler_available": false,
+    "surveyed": "2026-08-21",
+    "conclusion": "consistent with existing search/sat/ practice (README: 'kissat/drat-trim\u306e\u30ed\u30fc\u30ab\u30eb\u5b9f\u884c\u306f\u884c\u3063\u3066\u3044\u306a\u3044 -- RAM 8GB\u5236\u7d04\u3001CI \u3067\u5b9f\u65bd'). This self-test exercises only encoding fidelity (independent witness -> generic clause checker) and solver-free peeling; a live kissat/drat-trim run is dispatched separately via .github/workflows/sat-run.yml by the commander, not by this script."
+  },
+  "results": {
+    "groups": [
+      {
+        "name": "f3_encoding_fidelity",
+        "cases": [
+          {
+            "id": "fidelity_small",
+            "n_vars": 4,
+            "n_eqs": 2,
+            "A": [
+              [
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                2,
+                1,
+                1,
+                2
+              ]
+            ],
+            "b": [
+              0,
+              2
+            ],
+            "brute_force_n_solutions": 9,
+            "witness": [
+              0,
+              0,
+              1,
+              2
+            ],
+            "cnf_nvars": 27,
+            "cnf_nclauses": 83,
+            "cnf_sha256": "ce84a31d298dc54b982ace1d95d3c05ff47c996d35a2c96c1f3d260d977024a2",
+            "generic_checker_result": {
+              "tool": "search/sat/tools/verify_generic_cnf_model.mjs",
+              "cnf_path": "C:\\Users\\81905\\Desktop\\shadow-atelier\\search\\sat\\out\\koubou158_selftest_v1\\fidelity_small\\problem.cnf",
+              "model_path": "C:\\Users\\81905\\Desktop\\shadow-atelier\\search\\sat\\out\\koubou158_selftest_v1\\fidelity_small\\model_vlines.txt",
+              "nvars": 27,
+              "declared_clauses": 83,
+              "parsed_clauses": 83,
+              "assigned": 27,
+              "missing_vars": 0,
+              "model_had_terminating_zero": true,
+              "unsatisfied_count": 0,
+              "unsatisfied_sample": [],
+              "_subprocess_exit_code": 0
+            },
+            "pass": true
+          },
+          {
+            "id": "fidelity_medium",
+            "n_vars": 6,
+            "n_eqs": 3,
+            "A": [
+              [
+                1,
+                1,
+                2,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                0,
+                1,
+                2
+              ],
+              [
+                1,
+                2,
+                0,
+                1,
+                2,
+                2
+              ]
+            ],
+            "b": [
+              0,
+              1,
+              0
+            ],
+            "brute_force_n_solutions": 27,
+            "witness": [
+              0,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            "cnf_nvars": 51,
+            "cnf_nclauses": 170,
+            "cnf_sha256": "408f9161824b5dd3b4cdc5be747b561a3e19147990b8e3525048d7a183ca33f4",
+            "generic_checker_result": {
+              "tool": "search/sat/tools/verify_generic_cnf_model.mjs",
+              "cnf_path": "C:\\Users\\81905\\Desktop\\shadow-atelier\\search\\sat\\out\\koubou158_selftest_v1\\fidelity_medium\\problem.cnf",
+              "model_path": "C:\\Users\\81905\\Desktop\\shadow-atelier\\search\\sat\\out\\koubou158_selftest_v1\\fidelity_medium\\model_vlines.txt",
+              "nvars": 51,
+              "declared_clauses": 170,
+              "parsed_clauses": 170,
+              "assigned": 51,
+              "missing_vars": 0,
+              "model_had_terminating_zero": true,
+              "unsatisfied_count": 0,
+              "unsatisfied_sample": [],
+              "_subprocess_exit_code": 0
+            },
+            "pass": true
+          }
+        ]
+      },
+      {
+        "name": "overdetermined_unsat_no_solver",
+        "cases": [
+          {
+            "id": "overdetermined_two_conflicting_eqs",
+            "A": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "b": [
+              1,
+              2
+            ],
+            "brute_force_n_solutions": 0,
+            "cnf_nvars": 12,
+            "cnf_nclauses": 36,
+            "cnf_sha256": "41aadd1e310e2bd2b750accef89eba85b1921d5e6545026a68dbc28fa58ee512",
+            "note": "no kissat run (unavailable locally, see harness docstring); the brute-force n_solutions==0 is the independent (solver-free) oracle that this CNF SHOULD be UNSAT under any correct one-hot encoding. A live kissat/drat-trim confirmation is a separate step, dispatched via .github/workflows/sat-run.yml by the commander.",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "name": "at_most_k_cardinality",
+        "cases": [
+          {
+            "id": "at_most_2_of_5",
+            "n": 5,
+            "k": 2,
+            "cnf_nvars": 13,
+            "cnf_nclauses": 18,
+            "cnf_sha256": "bff5e75bd7acb01044ded081c5190f957ecb0d836dc184d251abf959da01c6a0",
+            "n_accepted_patterns_expected": 16,
+            "n_rejected_patterns_expected": 16,
+            "sample_accept_pattern": [
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "sample_accept_is_sat": true,
+            "sample_reject_pattern": [
+              false,
+              false,
+              true,
+              true,
+              true
+            ],
+            "sample_reject_is_unsat": true,
+            "pass": true
+          },
+          {
+            "id": "at_most_0_of_6",
+            "n": 6,
+            "k": 0,
+            "cnf_nvars": 6,
+            "cnf_nclauses": 6,
+            "cnf_sha256": "b5f30c8fc11e8dfc9b1eee704f5d1f951057896c8134a526890efec59eff32a0",
+            "n_accepted_patterns_expected": 1,
+            "n_rejected_patterns_expected": 63,
+            "sample_accept_pattern": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "sample_accept_is_sat": true,
+            "sample_reject_pattern": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              true
+            ],
+            "sample_reject_is_unsat": true,
+            "pass": true
+          },
+          {
+            "id": "at_most_4_of_4",
+            "n": 4,
+            "k": 4,
+            "cnf_nvars": 4,
+            "cnf_nclauses": 0,
+            "cnf_sha256": "65ea86be48a31b4d84f089c52f4a980f5bb9108c598b3d1288c4c6704f2f9a1c",
+            "n_accepted_patterns_expected": 16,
+            "n_rejected_patterns_expected": 0,
+            "sample_accept_pattern": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "sample_accept_is_sat": true,
+            "sample_reject_pattern": null,
+            "sample_reject_is_unsat": null,
+            "pass": true
+          }
+        ]
+      },
+      {
+        "name": "mutant_matrix_c1_c2",
+        "cases": [
+          {
+            "id": "C1_canonical_accept",
+            "A": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "b": [
+              1,
+              1
+            ],
+            "witness": [
+              0,
+              2
+            ],
+            "cnf_sha256": "72af8b2fce29f1539b2dadc568c7ced31fec2829a4be3b2fdba588aec1e4c797",
+            "generic_checker_result": {
+              "tool": "search/sat/tools/verify_generic_cnf_model.mjs",
+              "cnf_path": "C:\\Users\\81905\\Desktop\\shadow-atelier\\search\\sat\\out\\koubou158_selftest_v1\\mutant_c1_canonical\\problem.cnf",
+              "model_path": "C:\\Users\\81905\\Desktop\\shadow-atelier\\search\\sat\\out\\koubou158_selftest_v1\\mutant_c1_canonical\\model_vlines.txt",
+              "nvars": 12,
+              "declared_clauses": 36,
+              "parsed_clauses": 36,
+              "assigned": 12,
+              "missing_vars": 0,
+              "model_had_terminating_zero": true,
+              "unsatisfied_count": 0,
+              "unsatisfied_sample": [],
+              "_subprocess_exit_code": 0
+            },
+            "expected": "ACCEPT (0 unsatisfied)",
+            "pass": true
+          },
+          {
+            "id": "C2a_drop_exactly_one_pairwise_clause",
+            "mutation": "removed the (-v0 OR -v1) at-most-one clause from a fresh F3 var's domain",
+            "forbidden_pattern_v0_v1_v2": [
+              true,
+              true,
+              false
+            ],
+            "now_admitted_by_mutant": true,
+            "expected": "True (mutant admits a non-one-hot pattern that the canonical encoding forbids -- verdict-changing, so the dropped clause matters)",
+            "pass": true
+          },
+          {
+            "id": "C2b_coefficient_flip",
+            "canonical_A": [
+              [
+                1,
+                2
+              ]
+            ],
+            "canonical_b": [
+              1
+            ],
+            "canonical_witness": [
+              0,
+              2
+            ],
+            "mutant_A": [
+              [
+                1,
+                1
+              ]
+            ],
+            "cnf_sha256": "44b775096edb8a9dbc96483c1a4b11e8e5d047f366c2962401156ae51d34b08d",
+            "generic_checker_result": {
+              "tool": "search/sat/tools/verify_generic_cnf_model.mjs",
+              "cnf_path": "C:\\Users\\81905\\Desktop\\shadow-atelier\\search\\sat\\out\\koubou158_selftest_v1\\mutant_c2b_coeff_flip\\problem.cnf",
+              "model_path": "C:\\Users\\81905\\Desktop\\shadow-atelier\\search\\sat\\out\\koubou158_selftest_v1\\mutant_c2b_coeff_flip\\model_vlines.txt",
+              "nvars": 9,
+              "declared_clauses": 22,
+              "parsed_clauses": 22,
+              "assigned": 9,
+              "missing_vars": 0,
+              "model_had_terminating_zero": true,
+              "unsatisfied_count": 1,
+              "unsatisfied_sample": [
+                [
+                  8
+                ]
+              ],
+              "_subprocess_exit_code": 1
+            },
+            "expected": "canonical witness violates >=1 clause under the coefficient-flipped encoding (verdict-changing mutation -- confirms the coefficient is actually load-bearing in the accumulator gate, not a no-op)",
+            "pass": true
+          }
+        ]
+      },
+      {
+        "name": "peeling_alpha_beta_gamma",
+        "cases": [
+          {
+            "id": "alpha_bounded_unsat",
+            "columns": {
+              "c1": {
+                "z": 1,
+                "w": 1
+              }
+            },
+            "target": {
+              "z": 2,
+              "w": 0
+            },
+            "outcome": "alpha",
+            "alpha_witness_coord": "w",
+            "independent_replay_ok": true,
+            "independent_replay_msg": "alpha replay consistent: bounded UNSAT confirmed independently",
+            "brute_force_n_solutions": 0,
+            "pass": true
+          },
+          {
+            "id": "beta_trivial_sat",
+            "columns": {
+              "c1": {
+                "p": 1
+              },
+              "c2": {
+                "q": 2
+              }
+            },
+            "target": {
+              "p": 1,
+              "q": 2
+            },
+            "outcome": "beta",
+            "forced": {
+              "c1": 1,
+              "c2": 1
+            },
+            "independent_replay_ok": true,
+            "independent_replay_msg": "beta replay consistent: trivial SAT confirmed independently",
+            "pass": true
+          },
+          {
+            "id": "gamma_core_survives",
+            "columns": {
+              "c1": {
+                "r": 1
+              },
+              "c2": {
+                "r": 1
+              }
+            },
+            "target": {
+              "r": 1
+            },
+            "outcome": "gamma",
+            "remaining_columns": {
+              "c1": {
+                "r": 1
+              },
+              "c2": {
+                "r": 1
+              }
+            },
+            "remaining_target": {
+              "r": 1
+            },
+            "independent_replay_ok": true,
+            "independent_replay_msg": "gamma replay consistent: core of 2 columns confirmed",
+            "pass": true
+          }
+        ]
+      }
+    ]
+  },
+  "overall": {
+    "n_cases": 12,
+    "n_pass": 12,
+    "all_pass": true,
+    "case_index": [
+      {
+        "group": "f3_encoding_fidelity",
+        "id": "fidelity_small",
+        "pass": true
+      },
+      {
+        "group": "f3_encoding_fidelity",
+        "id": "fidelity_medium",
+        "pass": true
+      },
+      {
+        "group": "overdetermined_unsat_no_solver",
+        "id": "overdetermined_two_conflicting_eqs",
+        "pass": true
+      },
+      {
+        "group": "at_most_k_cardinality",
+        "id": "at_most_2_of_5",
+        "pass": true
+      },
+      {
+        "group": "at_most_k_cardinality",
+        "id": "at_most_0_of_6",
+        "pass": true
+      },
+      {
+        "group": "at_most_k_cardinality",
+        "id": "at_most_4_of_4",
+        "pass": true
+      },
+      {
+        "group": "mutant_matrix_c1_c2",
+        "id": "C1_canonical_accept",
+        "pass": true
+      },
+      {
+        "group": "mutant_matrix_c1_c2",
+        "id": "C2a_drop_exactly_one_pairwise_clause",
+        "pass": true
+      },
+      {
+        "group": "mutant_matrix_c1_c2",
+        "id": "C2b_coefficient_flip",
+        "pass": true
+      },
+      {
+        "group": "peeling_alpha_beta_gamma",
+        "id": "alpha_bounded_unsat",
+        "pass": true
+      },
+      {
+        "group": "peeling_alpha_beta_gamma",
+        "id": "beta_trivial_sat",
+        "pass": true
+      },
+      {
+        "group": "peeling_alpha_beta_gamma",
+        "id": "gamma_core_survives",
+        "pass": true
+      }
+    ]
+  },
+  "claim_boundary": "cross-checked, not verified (Lean reserved for that word). SAT-direction results here are 'candidate, encoding cross-checked' -- no live solver was run. Peeling alpha-outcome results are the one exception that needs no solver at all, per design doc sec 4.",
+  "wall_seconds": 0.3273487091064453
+}

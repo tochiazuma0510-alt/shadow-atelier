@@ -1,0 +1,7 @@
+{"shard_start":0,"shard_end":2000,"total_reps":1914721,"elapsed_ms":3344,"dist":rec(
+  1524096 := 1,
+  419904 := 3,
+  508032 := 1,
+  6402373705728000 := 1919,
+  65840947200 := 75,
+  972 := 1 ),"target_order":fail,"target_idx":fail}

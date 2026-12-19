@@ -1,0 +1,48 @@
+Role: Sol(max), independent hostile audit of the canonical P1-DAG degree-two
+lift producer.  This is a code-and-mathematics audit, not permission to edit
+the producer or widen the theorem.
+
+Read completely:
+
+- sol/luna_task_734_r07_canonical_p1_degree2_lift_producer_v1.md
+- sol/proof_r07_grade2_p1_componentwise_semantic_replay_v482.md
+- sol/proof_r07_canonical_p1_dag_degree2_lift_v483.md
+- sol/sol_reply_716_audit_r07_v483_canonical_dag_lift.md
+- sol/proof_r07_canonical_p1_dag_degree2_lift_text_repair_v486.md
+- search/d972_r07_canonical_p1_dag_degree2_lift_v1.py
+- sol/luna_reply_734_r07_canonical_p1_degree2_lift_producer_v1.md
+- search/d972_r07_grade2_p1_componentwise_semantic_replay_v4.py
+- crosscheck/check_d972_r07_grade2_p1_componentwise_semantics_v2.py
+- search/d972_r07_a0_first_rung_grade1_v4.py
+
+Audit every numbered requirement of Task734, first to last.  In particular:
+
+1. Check exact authentication of all five raw P1 parents and six semantic
+   receipts occurs before the 292,444,992-byte allocation, with no filename
+   trust, bool-as-int, incomplete EOF, or mutable launch-parent loophole.
+2. Trace every production origin.  The packet branch must reconstruct the
+   complete old defect, preserve generally nonzero P1, apply the complete
+   filtered projector, and compare exact authenticated packet bytes.  Actor
+   origins must retain the parent's P1 triangular term.  Reject any reachable
+   Task565 `origin_full_lift`, `full_lower_zero`, or physical/module builder.
+3. Check the prior-only 8,059-node DAG recursion, ordered reductions/common
+   scale, all four characters and six monomials, exact P0/P1/aux comparison,
+   and canonical packed width/offset/EOF arithmetic.
+4. Check the file-backed architecture really bounds resident decoded state
+   to one raw row plus one accumulator and cannot materialize an 8059x96776
+   or equivalent dense object.  Look specifically for copies, mmap slicing,
+   JSON accumulation, hidden quadratic scans, retries, local concurrency, and
+   avoidable slow paths.  Do not demand unrelated refactors.
+5. Run py_compile and bounded SELFTEST, inspect that mutations exercise the
+   production validators/call path, and add only read-only small independent
+   calculations if needed.  Do not run the real build locally or use GHA/git.
+6. Classify any failure as finite local repair versus theorem-blocking.  Give
+   one verdict: PASS_CANONICAL_P1_DEGREE2_LIFT_V1_SAFE_FOR_GHA,
+   PASS_WITH_FINITE_REPAIR, or FAIL.  A PASS must justify that the real GHA
+   run is candidate-producing only and still needs an independent checker.
+7. Report exact bytes/LF/final-LF/SHA256 for the producer and reply, commands,
+   limitations, and `verified=false` unless Lean was actually used.
+
+Reply only to:
+
+sol/sol_reply_738_audit_r07_canonical_p1_degree2_lift_v1.md

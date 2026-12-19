@@ -1,0 +1,100 @@
+{
+  "schema": "shadow-atelier/koubou83-u1-tension/v1",
+  "generated_by": "implementer (koubou83 u1-tension task, commander instruction 2026-08-22)",
+  "task": "u≡1 (mod 3) 法則の緊張判定: 数学者の指摘(複素共役 ι∈G_ℚ の候補 shadow は χ_cyc(ι)=−1 ⇒ u=−11≡2 (mod 3) のはずだが、census は例外 0 を報告しているという矛盾) を、既存 cert(裁定999/1001 の u≡1(mod3) 法則と、裁定988 の15深窓census)の生値から確定する。",
+  "input_certs": {
+    "u1_law_note": "docs/notes/census83_readout_v1.md (数学者 candidate格、裁定999発注・裁定1001で完結commit)",
+    "deep15_census_cert": {
+      "path": "search/certs/iso_census83_deep15_v1_20260812.json",
+      "note": "sha は LEDGER 裁定988 の抜粛表記(dfae5e52…)で参照される cert。このタスクでは本文を直接読み機械抽出した(sha は自己再計算していない -- 在庫確認のみ)。"
+    },
+    "method_field_verbatim": "(F2) commutation rule: theta~=Ad(Delta), tau~=Ad(delta) constructed as conjugation inside PB3/N (no word-level evaluation). Predicate: f*theta~(f)=1 AND tau~^2(y^m f)*tau~(y^m f)*(y^m f) = c^m. Reference implementation: search/wall-miner-v4.g CorrectedShadows/TH/TT/RtOf, verbatim-reused in this script. EnumerateWordLevelHexagon is NOT called (superseded per 裁定166)."
+  },
+  "step1_scanning_universe_definition": {
+    "what_is_enumerated": "各窓(GAP small-group ID)ごとに、hexagon 条件(3.3)(3.4)を満たす全 (m,f) ペアを列挙(candidate_total)し、その中で charming 条件を満たすものを shadow_total として数えている。各 shadow に対して well_defined(T_{m,f} が PB3/N の自己準同型に降下するか)と kernel_trivial(ker=N ちょうどか)を判定し、両方 True なら settled(=isolated 候補)と分類する。",
+    "critical_fact_from_readout_S1": "well_defined は hexagon(3.3)(3.4) の帰結ではない(読解 doc が明記) -- 降下は別条件。つまりこの census の判定式(well_defined ∧ kernel_trivial)は、あくまで T_{m,f} が PB3/N 上の自己準同型として一貫するか(=settled/isolated)という、**純粋の群論的整合性検査**であり、**当該 (m,f) ペアが実際の G_ℚ の元(算術 shadow)であるかどうかは一切判定していない**。パイプライン全体(iso_census83_deep15_v1.g の (F2) 商交規律実装)に「算術的実現可能性」や「Galois 自己同形由来」を判別するタグ・フィルタは一切存在しない(コード上確認済み: search/iso_census83_deep15_v1.g の CorrectedShadows/TH/TT/RtOf は群論理のみを扱う)。"
+  },
+  "step2_per_window_extraction": [
+    {
+      "id_group": [1008, 521], "u_modulus_M": 24, "3_divides_M": true,
+      "derived_subgroup_order": 14, "der_odd_prime_factors": [7], "der_has_odd_factor": true,
+      "shadow_total": 48, "u_universe": [1, 5, 7, 11, 13, 17, 19, 23],
+      "settled_u": [1, 7, 13, 19], "nonsettled_u": [5, 11, 17, 23],
+      "u_neg1_mod_M": 23, "u_neg1_in_universe": true, "u_neg1_settled": false
+    },
+    {
+      "id_group": [1008, 683], "u_modulus_M": 12, "3_divides_M": true,
+      "derived_subgroup_order": 56, "der_odd_prime_factors": [7], "der_has_odd_factor": true,
+      "shadow_total": 72, "u_universe": [1, 5, 7, 11],
+      "settled_u": [1, 7], "nonsettled_u": [5, 11],
+      "u_neg1_mod_M": 11, "u_neg1_in_universe": true, "u_neg1_settled": false
+    },
+    {
+      "id_group": [1134, 55], "u_modulus_M": 6, "3_divides_M": true,
+      "derived_subgroup_order": 7, "der_odd_prime_factors": [7], "der_has_odd_factor": true,
+      "shadow_total": 12, "u_universe": [1, 5],
+      "settled_u": [1], "nonsettled_u": [5],
+      "u_neg1_mod_M": 5, "u_neg1_in_universe": true, "u_neg1_settled": false
+    },
+    {
+      "id_group": [1134, 53], "u_modulus_M": 18, "3_divides_M": true,
+      "derived_subgroup_order": 7, "der_odd_prime_factors": [7], "der_has_odd_factor": true,
+      "shadow_total": 36, "u_universe": [1, 5, 7, 11, 13, 17],
+      "settled_u": [1, 7, 13], "nonsettled_u": [5, 11, 17],
+      "u_neg1_mod_M": 17, "u_neg1_in_universe": true, "u_neg1_settled": false
+    },
+    {
+      "id_group": [1152, 154161], "u_modulus_M": 24, "3_divides_M": true,
+      "derived_subgroup_order": 64, "der_odd_prime_factors": [], "der_has_odd_factor": false,
+      "shadow_total": 48, "u_universe": [1, 5, 7, 11, 13, 17, 19, 23],
+      "settled_u": [1, 5, 7, 11, 13, 17, 19, 23], "nonsettled_u": [],
+      "u_neg1_mod_M": 23, "u_neg1_in_universe": true, "u_neg1_settled": true,
+      "note": "der が純粋な2群(奇領因子なし) -- u mod3 が settled 性を左右しない退化ケース(読解§4(c)の予想と一致)"
+    },
+    {
+      "id_group": [1152, 154163], "u_modulus_M": 24, "3_divides_M": true,
+      "derived_subgroup_order": 64, "der_odd_prime_factors": [], "der_has_odd_factor": false,
+      "shadow_total": 48, "u_universe": [1, 5, 7, 11, 13, 17, 19, 23],
+      "settled_u": [1, 5, 7, 11, 13, 17, 19, 23], "nonsettled_u": [],
+      "u_neg1_mod_M": 23, "u_neg1_in_universe": true, "u_neg1_settled": true,
+      "note": "同上"
+    },
+    {
+      "id_group": [1872, 568], "u_modulus_M": 24, "3_divides_M": true,
+      "derived_subgroup_order": 26, "der_odd_prime_factors": [13], "der_has_odd_factor": true,
+      "shadow_total": 96, "u_universe": [1, 5, 7, 11, 13, 17, 19, 23],
+      "settled_u": [1, 7, 13, 19], "nonsettled_u": [5, 11, 17, 23],
+      "u_neg1_mod_M": 23, "u_neg1_in_universe": true, "u_neg1_settled": false
+    },
+    {
+      "id_group": [1872, 780], "u_modulus_M": 12, "3_divides_M": true,
+      "derived_subgroup_order": 104, "der_odd_prime_factors": [13], "der_has_odd_factor": true,
+      "shadow_total": 144, "u_universe": [1, 5, 7, 11],
+      "settled_u": [1, 7], "nonsettled_u": [5, 11],
+      "u_neg1_mod_M": 11, "u_neg1_in_universe": true, "u_neg1_settled": false
+    }
+  ],
+  "step2_summary": {
+    "n_distinct_window_groups": 8,
+    "u_neg1_present_in_universe": "8/8 windows -- ALWAYS present (u=-1 mod M is coprime to M for every M, by definition, so it's always among the tested candidates)",
+    "u_neg1_settled_count": "1/8 (only the two [1152,*] windows, where der has no odd prime factor at all and the u-mod-3 condition is mechanically vacuous -- see der_has_odd_factor=false)",
+    "u_neg1_nonsettled_count": "6/8 (all windows where der has an odd prime factor, i.e. where the u-mod-3 mechanism is actually operative)",
+    "law_exception_count_among_u_neg1_tests": 0,
+    "important_correction_to_task_framing": "タスク文の「census の観測「7系統・全shadowでu≡1(mod3)・例外0」」は不正確。実際の census 法則(readout §3)は「settled ⇔ u≡1(mod3)」という**条件付き相関**であり、u≡1(mod3) でない shadow(u=5,11,17,23等)は census に**普通に存在している**(機械確認済み -- 上記 u_universe 列)。例外 0 件なのは「settled ならば u≡1(mod3)」という方向の相関であって、「全 shadow の u が 1(mod3)」ではない。"
+  },
+  "step3_determination": {
+    "verdict": "(1) census の走査宇宙は算術 shadow を含んでいない(より正確には: 含むか否かを判定する手段がこのパイプラインに一切存在しない) -- これが緊張の根本原因",
+    "reasoning": [
+      "1. Censusの判定式(well_defined ∧ kernel_trivial)は、T_{m,f} が PB3/N 上の自己準同型に降下して一貫するか(=settled)を問う、**純粋な群論的検査**である(readout §1 の明記: 降下は hexagon の帰結ではない、別条件)。この判定式には「当該 (m,f) が実際の G_ℚ の元に由来するか」を判定する項目が存在しない。",
+      "2. 実装パイプライン(search/wall-miner-v4.g の CorrectedShadows/TH/TT/RtOf, search/iso_census83_deep15_v1.g)を直接確認しても、'arithmetic'/'Galois' タグやフィルタは一切登場しない(method フィールドの逆読みで確認済み)。",
+      "3. したがって、'複素共役の算術shadowはu=-1でsettledであるはず' という数学者の期待は、**このcensusが答えられる問いの外**にある。censusは u=-1(mod M) を含む全 u 値について settled/non-settled を判定しているが、そのうちどれが(もしあれば)実際のガロア自己同型に由来するかは判別不能。",
+      "4. 依って、'6/8窓でu=-1がnon-settledと判定された'という事実は、法則(settled⇔u≡1mod3)の**例外ではなく**(法則と完全一致)、同時に'算術shadowの存在を否定する証拠'でもない(そもそも比較対象が定義されていない)。",
+      "5. 副次的観察: [1152,*] の2窓は der(=64) が奇素因子を一切持たないため、u mod3 の区別が settled 性を左右しない(全uがsettled)。これは選択肢(2)の精神(条件が空虚になるケース)に近いが、'3∣N_ord'ではなく'derに奇素因子がない'が正確な条件(uの法M=24は常に3で割り切れる -- 3_divides_M=trueが8/8で成立)。これは[1152,*]限定の現象であり、他の6窓の緊張を解消しない。"
+    ],
+    "conclusion": "判定=(1)。censusの走査宇宙は 'hexagonを満たす全(m,f)ペア' という純粋な組合せ論的集合であり、算術実現可能性は一切タグ付けも判定もされていない。したがって、u≡1(mod3)法則の正しい主張は「(censusのcombinatorial集合内での)settled shadowは u≡1(mod3)」に**限定される**べきであり、これはG_ℚの実際の元の分類とは無関係な主張である。 (2)N_ord自体は全窓で3で割り切れるので字面通りの選択肢(2)は不成立だが、[1152,*]の2窓のみ derの奇素因子欠如という類似の空虚機構を持つ(副次的)。 (3)真の例外(上記の相関自体を破るケース)は一切見つからなかった。",
+    "investment_implication": "④ の機構証明(Hom(GT(N),C2)=0路線)への投資は、このu≡1(mod3)法則自体が破れたわけではないので**ブロッキングされない**。ただし、法則の主張範囲を「算術shadowへの適用」ではなく「censusの抽象combinatorial集合内の相関」に限定して引用すること(裁定1089で既に'前向きsettled⇒u≡1(3)はUNKNOWN維持'とされている点と整合)。算術shadowとの対応を付けたいなら、まず censusパイプラインに arithmeticity 判定タグを新規実装する必要がある(現在は不存在)。"
+  },
+  "stock_cert_availability": "在庫確認済み -- 両方存在(u1法則の正本=docs/notes/census83_readout_v1.md、deep15 census cert=search/certs/iso_census83_deep15_v1_20260812.json)。停止報告不要。",
+  "grade": "candidate -- この判定は cert の生値直読+機械抽出に基づくものであり、Sol未監査・数学者の二次確認は未実施。",
+  "wall_seconds_approx": 240
+}

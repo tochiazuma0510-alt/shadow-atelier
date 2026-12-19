@@ -1,0 +1,66 @@
+== C0. inputs ==
+Xbar = (8, 5, 2, 1, 9, 7, 4, 3, 6)  Ybar = (2, 6, 7, 5, 8, 4, 1, 9, 3)  Zbar = (6, 4, 5, 9, 7, 3, 8, 2, 1)
+ord(X,Y,Z) = 9 9 9   X*Y*Z == id : True
+rows = 972  |NN-09| = 324  |NN-12| = 324  |cap| = 108  |symdiff| = 432
+
+== C1. the pi column ==
+distinct pi values : 27
+cycle types        : {(1, 1, 1, 1, 1, 1, 1, 1, 1): 1, (7, 1, 1): 12, (3, 3, 3): 4, (9,): 8, (2, 2, 2, 2, 1): 2}
+closed under inverse : False
+pi values of the form X^alpha Y^beta : 9 / 27
+famB := { X^a Y^-a } subset of pi-set : True
+famA := { Y^-a X^a } cap pi-set, a = [0, 2, 7]
+
+== C2. per-m stratification (m = (chi-1)/2 mod 18) ==
+ m  chi mod9  |pi_m|  pi_m == famB
+  0   1        9       True
+  2   5        9       False
+  3   7        9       False
+  5   2        9       False
+  6   4        9       False
+  8   8        9       True
+  9   1        9       True
+ 11   5        9       False
+ 12   7        9       False
+ 14   2        9       False
+ 15   4        9       False
+ 17   8        9       True
+
+== C3. mirror element and labelling L ==
+elements inverting both Xbar and Ybar : 1 [(6, 2, 5, 7, 3, 1, 4, 9, 8)]
+  cycle type (2, 2, 2, 2, 1)  order 2
+L with SH^L = Xbar          : 9
+L with SH^L = Xbar AND INV^L = RMIR : 1 [(2, 5, 9, 6, 7, 4, 1, 8, 3)]
+Y_geom := Ybar in branch labels (PREDICTION for the analytic monodromy round 1) : (4, 8, 9, 6, 7, 2, 1, 3, 5)
+
+== C4. reading A (pi = F) vs reading B (pi = F^-1),  chi = 1 mod 9 ==
+ e0 | rho = X^-e0 | A: census hit (c, a) | B: census hit (c, a)
+ 0  |    X^0      | [(0, 0)]             | [(0, 0)]
+ 1  |    X^8      | []                   | [(8, 1)]
+ 2  |    X^7      | []                   | [(7, 2)]
+ 3  |    X^6      | []                   | [(6, 3)]
+ 4  |    X^5      | []                   | [(5, 4)]
+ 5  |    X^4      | []                   | [(4, 5)]
+ 6  |    X^3      | []                   | [(3, 6)]
+ 7  |    X^2      | []                   | [(2, 7)]
+ 8  |    X^1      | []                   | [(1, 8)]
+
+== C5. SELECT decision table ==
+m= 0 : {(0, 0): ['BOTH'], (0, 1): ['none'], (0, 2): ['none'], (1, 0): ['none'], (1, 1): ['NN-12'], (1, 2): ['NN-09'], (2, 0): ['none'], (2, 1): ['NN-09'], (2, 2): ['NN-12']}
+m= 8 : {(0, 0): ['BOTH'], (0, 1): ['none'], (0, 2): ['none'], (1, 0): ['none'], (1, 1): ['NN-12'], (1, 2): ['NN-09'], (2, 0): ['none'], (2, 1): ['NN-09'], (2, 2): ['NN-12']}
+m= 9 : {(0, 0): ['BOTH'], (0, 1): ['none'], (0, 2): ['none'], (1, 0): ['none'], (1, 1): ['NN-12'], (1, 2): ['NN-09'], (2, 0): ['none'], (2, 1): ['NN-09'], (2, 2): ['NN-12']}
+m=17 : {(0, 0): ['BOTH'], (0, 1): ['none'], (0, 2): ['none'], (1, 0): ['none'], (1, 1): ['NN-12'], (1, 2): ['NN-09'], (2, 0): ['none'], (2, 1): ['NN-09'], (2, 2): ['NN-12']}
+Psi'(pi) well defined on the NN-12-only rows : 18 of 27 (the other 9 have Psi'=0)
+Psi' fibre sizes : {0: 9, 1: 9, 2: 9}
+Psi' on famB (a -> Psi') : {0: 0, 1: 1, 2: 2, 3: 0, 4: 1, 5: 2, 6: 0, 7: 1, 8: 2}
+rule  NN-12 <=> Psi'==K3!=0 ,  NN-09 <=> Psi'==-K3!=0  :  violations = 0 / 1944
+
+== C6. p = 19 adequacy ==
+order-9 elements of F_19^* (= the 6 admissible zeta9 images / the 6 primes above 19) : [4, 5, 6, 9, 16, 17]
+(p-1)/9 = 2    m(Frob_19) = (p-1)/2 mod 18 = 9   charming : True
+t0=3    good_prime=True  Frob_19 pattern=[9]  (ambiguous)
+t0=4    good_prime=True  Frob_19 pattern=[7, 1, 1]  (PSL-only)
+t0=5    good_prime=True  Frob_19 pattern=[7, 1, 1]  (PSL-only)
+t0=7    good_prime=True  Frob_19 pattern=[9]  (ambiguous)
+t0=1/5  good_prime=True  Frob_19 pattern=[7, 1, 1]  (PSL-only)
+u0 = uS4 = -1423828125/256 = -3^6 * 5^9 / 2^8   ==>   u0 = 2 * 3^6 mod (Q^*)^9,  u0 = 2 mod (Q^*)^3

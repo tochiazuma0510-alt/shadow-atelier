@@ -1,0 +1,26 @@
+You are Sol(max), mathematical auditor. Read and adversarially audit the FULL contents of every listed input, first to last:
+
+1. sol/proof_r07_relative_kernel_image_lifts_one_stage_to_cofinal_family_v526.md
+2. sol/proof_r07_unaggregated_actor_transfer_schema_v524.md
+3. sol/sol_reply_821_audit_r07_unaggregated_actor_transfer_schema_v524.md
+4. sol/proof_r07_physical_jet_instruction_newton_lift_v504.md
+5. sol/sol_reply_770_audit_r07_physical_jet_newton_v504.md
+
+Goal: decide whether v526 correctly isolates the missing relative one-stage lift theorem needed to turn one coarse A0 solution into a compatible cofinal family, without confusing a finite member with an inverse-limit member.
+
+Audit every numbered section and, in particular, check all of the following:
+
+1. The equivalence q'(ker r_U)=ker r_E iff every compatible solution fibre maps surjectively. Check both directions, including all non-emptiness and compatibility hypotheses.
+2. Typing of U', U, E', E, q', q, r_U, r_E, the affine fibres, and the selector. Determine exactly which maps must be linear/surjective and which commutative square is required.
+3. Whether the proposed section sigma and correction h really produce an element of the required word-bearing source, and distinguish additive linearized source vectors from literal nonabelian word materialization.
+4. Whether v524's T/H constructor trees genuinely preserve ker r_U and can prove q'(ker r_U)=ker r_E once they hit a basis of ker r_E, or whether any step is tautological/circular.
+5. The cyclic-seed corollary: identify every extra cyclic-module hypothesis needed for b_a=f_a(A)rho and C_a=f_a(T)s, and reject any overclaim that a single seed covers a non-cyclic kernel.
+6. Cofinal recursion: verify existence at every edge, compatibility, continuity/inverse-limit existence, and whether path independence is needed. Distinguish a chosen ladder from a branching refinement poset.
+7. Exact relation to v504 Theorem 6.1 and its premise Phi(w0) in B(P). Does v526 validly supply compatible lifts while v504 handles filtration/Newton remainders, or is an additional bridge missing?
+8. State precisely what remains R07-specific and computational (A4/P1/kernel-basis coverage) versus what is now a paper theorem.
+9. Search for any hidden dependence on finite-dimensionality, choice, characteristic not 2, equivariance, semilinearity, occurrence aggregation, or reduction naturality.
+
+Use the atelier proof-status vocabulary. Do not call anything verified without Lean. Give one verdict from PASS / PASS_WITH_EXPLICIT_NARROW_REPAIRS / FAIL, then list exact replacement text or additional hypotheses for every repair. Do not implement code or run heavy computation.
+
+Reply only to:
+sol/sol_reply_823_audit_r07_relative_kernel_image_cofinal_v526.md

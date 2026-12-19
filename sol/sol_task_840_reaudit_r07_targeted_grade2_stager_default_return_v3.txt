@@ -1,0 +1,21 @@
+# Sol Task 840 — one-defect re-audit of rho2-v9 stager v3
+
+Read the complete Task837 audit and Luna Reply839, then compare stager v2 to
+v3.  Audit only Task837's sole blocker:
+
+1. production `contract=None` must iterate receipt records, return normally
+   after promotion, and report the selected production roster/byte total;
+2. the bounded default-branch fixture must really reach `stage_flat`, all
+   seven `copy_stream` calls, `os.rename`, and the normal return with globals
+   restored; and
+3. the prior Task834 reached positive and mutation fixtures must still pass.
+
+Run only bounded selftest/py_compile and a tiny default-branch probe if useful.
+Do not request unrelated hardening and do not audit the intentionally open
+physical aggregation/column gates.  Change no source and perform no GHA/git.
+
+Write only
+`sol/sol_reply_840_reaudit_r07_targeted_grade2_stager_default_return_v3.md`.
+End with `PASS / SAFE_TO_USE_AS_ADAPTER_ONLY=yes` or the smallest remaining
+blocker.  State that PASS still proves no grade-two terminal, lift, fake,
+Ihara, or Lean verification.

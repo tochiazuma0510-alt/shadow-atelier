@@ -1,0 +1,98 @@
+e3_order=119042784 e4_order=34434579550012856658927157248
+z3_order=3 z3_central=true z4_order=3 z4_central=true
+Delta_order=357128352
+Delta_order_factors=[ [ 2, 5 ], [ 3, 13 ], [ 7, 1 ] ]
+gamma_orders=[ 3, 3, 9, 9, 9 ]
+Gamma_order=243 normal_in_Delta=true
+gamma1_in_Centre_Gamma=true Centre_Gamma_order=27
+gamma1_class_size_in_Delta=1
+Delta_mod_gamma1_cosets=119042784
+relators_trivial_in_Delta=true
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-ateli\
+er\scratchpad\a0_paper_delta_v1.g:99
+  Print("coord ", nm, " kernel_order=", Size(K), " gamma_in_kernel=", List(gam\
+, g -> g in K), "\n");
+                                                                              \
+            ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-ateli\
+er\scratchpad\a0_paper_delta_v1.g:101
+  Print("   gamma_image_orders=", List(gam, g -> Order(Image(pj, g))), "\n");
+                                                             ^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-ateli\
+er\scratchpad\a0_paper_delta_v1.g:105
+    Print("   coarse_gamma_image_orders=", List(gam, g -> Order(Image(cj, Imag\
+e(pj, g)))), "\n");
+                                                                      ^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-ateli\
+er\scratchpad\a0_paper_delta_v1.g:105
+    Print("   coarse_gamma_image_orders=", List(gam, g -> Order(Image(cj, Imag\
+e(pj, g)))), "\n");
+                                                                              \
+  ^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-ateli\
+er\scratchpad\a0_paper_delta_v1.g:112
+    Print("   coarse(Q4)_gamma_image_orders=", List(gam, g -> Order(Image(cj, \
+Image(pj, g)))), "\n");
+                                                                          ^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-ateli\
+er\scratchpad\a0_paper_delta_v1.g:112
+    Print("   coarse(Q4)_gamma_image_orders=", List(gam, g -> Order(Image(cj, \
+Image(pj, g)))), "\n");
+                                                                              \
+      ^^
+coord c0_fxy kernel_order=9 gamma_in_kernel=
+[ false, true, false, false, false ]
+   gamma_image_orders=[ 3, 1, 3, 3, 3 ]
+   coarse_gamma_image_orders=[ 1, 1, 1, 1, 1 ]
+   coarse_kernel_order=243 equals_Gamma=true
+   normal_closure_of_pi(gamma1)_in_e3_order=3
+coord c1_fxz kernel_order=9 gamma_in_kernel=
+[ false, true, false, false, false ]
+   gamma_image_orders=[ 3, 1, 3, 3, 3 ]
+   coarse_gamma_image_orders=[ 1, 1, 1, 1, 1 ]
+   coarse_kernel_order=243 equals_Gamma=true
+   normal_closure_of_pi(gamma1)_in_e3_order=3
+coord c2_fyz kernel_order=9 gamma_in_kernel=
+[ false, true, false, false, false ]
+   gamma_image_orders=[ 3, 1, 3, 3, 3 ]
+   coarse_gamma_image_orders=[ 1, 1, 1, 1, 1 ]
+   coarse_kernel_order=243 equals_Gamma=true
+   normal_closure_of_pi(gamma1)_in_e3_order=3
+coord c3_fux kernel_order=9 gamma_in_kernel=
+[ false, true, false, false, false ]
+   gamma_image_orders=[ 3, 1, 3, 3, 3 ]
+   coarse_gamma_image_orders=[ 1, 1, 1, 1, 1 ]
+   coarse_kernel_order=243 equals_Gamma=true
+   normal_closure_of_pi(gamma1)_in_e3_order=3
+coord c4_fuy kernel_order=9 gamma_in_kernel=
+[ false, true, false, false, false ]
+   gamma_image_orders=[ 3, 1, 3, 3, 3 ]
+   coarse_gamma_image_orders=[ 1, 1, 1, 1, 1 ]
+   coarse_kernel_order=243 equals_Gamma=true
+   normal_closure_of_pi(gamma1)_in_e3_order=3
+coord c5_P_b1 kernel_order=1 gamma_in_kernel=
+[ false, false, false, false, false ]
+   gamma_image_orders=[ 3, 3, 9, 9, 9 ]
+   coarse(Q4)_gamma_image_orders=[ 3, 3, 9, 9, 9 ]
+   coarse(Q4)_kernel_order=3 subset_Gamma=true
+coord c6_P_b2 kernel_order=1 gamma_in_kernel=
+[ false, false, false, false, false ]
+   gamma_image_orders=[ 3, 3, 9, 9, 9 ]
+   coarse(Q4)_gamma_image_orders=[ 3, 3, 9, 9, 9 ]
+   coarse(Q4)_kernel_order=3 subset_Gamma=true
+coord c7_P_b3 kernel_order=1 gamma_in_kernel=
+[ false, false, false, false, false ]
+   gamma_image_orders=[ 3, 3, 9, 9, 9 ]
+   coarse(Q4)_gamma_image_orders=[ 3, 3, 9, 9, 9 ]
+   coarse(Q4)_kernel_order=3 subset_Gamma=true
+coord c8_P_b5inv kernel_order=3 gamma_in_kernel=
+[ false, false, false, false, false ]
+   gamma_image_orders=[ 3, 3, 9, 9, 3 ]
+   coarse(Q4)_gamma_image_orders=[ 3, 3, 9, 9, 3 ]
+   coarse(Q4)_kernel_order=27 subset_Gamma=true
+coord c9_P_b4inv kernel_order=3 gamma_in_kernel=
+[ false, false, false, false, false ]
+   gamma_image_orders=[ 3, 3, 9, 9, 9 ]
+   coarse(Q4)_gamma_image_orders=[ 1, 3, 9, 9, 9 ]
+   coarse(Q4)_kernel_order=27 subset_Gamma=true
+A0P_DELTA_DONE

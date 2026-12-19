@@ -1,0 +1,7 @@
+raw_q0_relators_sha256 = dcb8ce42c8324b0ce2a5018007f3d664da5568ee73182758a9f358deba84bc2a pin_match = True
+raw lengths = [156, 152, 190, 230, 256, 98, 110, 236, 344, 326, 690, 724, 768, 40, 70, 70, 30, 42, 0]
+raw_relators_trivial_in_Q0_under_all_five_substitutions PASS
+raw exponent pairs = [[0, -40], [0, -48], [0, 36], [0, 52], [0, 8], [0, -12], [-4, -32], [0, -54], [18, 144], [4, 74], [4, 8], [-10, -50], [18, 144], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]]
+raw exponent pairs mod 18 = [[0, 14], [0, 6], [0, 0], [0, 16], [0, 8], [0, 6], [14, 4], [0, 0], [0, 0], [4, 2], [4, 8], [8, 4], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0], [0, 0]]
+relators_sha256(44) = 7612682d024b61f873928ad122c9a5d7462c812a6633112f08706cda4412b6c8 ; wrote a0_v2_words.json, a0_v2_qraw.g
+A0V2_WORDS_DONE

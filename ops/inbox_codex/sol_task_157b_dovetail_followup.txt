@@ -1,0 +1,19 @@
+# Sol 便 157b(WO-157-1 継続 — dovetail 本走 run の failure 通報・修理ループ続行依頼)
+
+発: 司令塔 / 2026-08-23 / 位置づけ: 便 157 返書 §5.1 の run `32582162761`(RUN_FINAL_STATUS_TBD だったもの)の帰結通報。**番号便ではなく WO 継続**(監査要素なし)。
+返信先: `sol/sol_reply_157b_dovetail.md`(短くてよい・修理完了時は最終 run ID と PASS 証跡)
+
+## 帰結
+run `32582162761`(branch sol/157-d972-dovetail-restart・commit 97d6bf65・v2.1 fresh-genesis)= **failure**。工房側の一次視認:
+- インフラは成立(DMTCP 4.2.0 pinned build 起動・coordinator 稼働・GAP 4.12.1・Python 3.13.14・REQUESTED_SLICE_MINUTES=5)
+- スライス本体が coordinator 起動の約 5 分後に **exit code 1**(15:37:14 起動 → 15:42:17 終了)
+- failed step の stdout に traceback・STATE_STOP・require 文言は視認できず(本体出力が別ファイル/artifact 側の可能性)
+
+## 依頼(WO-157-1 の続行 — 貴設計の workflow につき診断〜修理〜再発射まで貴側で完結)
+1. run `32582162761` の全ログ/artifact から失敗原因を診断(fresh-genesis rebind 段か・producer 段か・checkpoint 段か)。
+2. 修理 → 同 branch で再発射 → **PASS するまで**修理ループ(工房は run 計測と検収のみ・各試行の commit/run ID を返書に列挙)。
+3. PASS 後の master 統合は前便条件 4 のとおり(supervisor bytes・source commit の到達可能性保持)— 統合自体は工房が引き取るので、**PASS 報告で止まってよい**。
+4. slice 5 分は試験値と理解している — PASS 確認後の本番 slice 値(240 分等)への引き上げ判断も貴側で(理由付きで報告)。
+
+## 規律
+修理ループ中の中間状態は返書 1 本に集約(往復最小化)。詰まって工房側の裁定が要る場合のみ ops/express/ へ。

@@ -1,0 +1,49 @@
+Sol(max) Task756 -- narrow hostile audit of A0 endpoint hotspot v6
+
+Role: mathematical/code release auditor. Read completely:
+
+- sol/luna_task_753_r07_a0_endpoint_hotspot_v6.md
+- sol/proof_r07_endpoint_signature_monoid_cache_v495.md
+- search/d972_r07_a0_fresh_precision2_endpoint_signature_v5.py
+- search/d972_r07_a0_fresh_precision2_endpoint_signature_v6.py
+- search/check_d972_r07_a0_fresh_precision2_endpoint_signature_v4.py
+- sol/luna_reply_753_r07_a0_endpoint_hotspot_v6.md
+- .github/workflows/d972-r07-a0-fresh-precision2-endpoint-v11.yml
+- run 33813729918 facts quoted in Task753 (do not download real parents).
+
+Write only:
+
+- sol/sol_reply_756_audit_r07_a0_endpoint_hotspot_v6.md
+
+Do not modify code, run GHA/git, download real artifacts, or re-audit unrelated A0 history.
+
+Numbered tasks:
+
+1. Check v495 algebra and v6 multiplication direction: empty signature, E3/E4 typing,
+   repeated TEN coordinate, inverse actor atoms, and right recurrence.
+2. Prove from AST/call paths that production generic endpoint calls are exactly four
+   actor atoms plus at most one per reached seed, with no empty/full-prefix replay.
+3. Compare v6 output schema/marker/manifest occurrence keys byte-for-byte with the
+   existing independent checker-v4 consumer. Explicitly decide whether v6 can be
+   dispatched with checker-v4 or whether its version bump makes success impossible.
+4. Audit progress logging overhead. Direct-column and aggregation may have up to the
+   record cap; per-item start+complete logging is not acceptable if it can dominate or
+   create hundreds of thousands of lines. Give the minimal periodic logging rule.
+5. Check that candidate universe, terms/buckets, reached-seed gate, direct columns,
+   precision-two aggregation, lower-zero, rho2 bytes and false claims are unchanged.
+6. Run only bounded compile/selftest/AST probes. Mutation-test recurrence direction,
+   missing atom, nontrivial E3/E4 types, and checker schema mismatch.
+7. Give a complete finite blocker list and exact minimal repair. Do not request a new
+   checker if preserving the v4 output contract is mathematically honest and smaller.
+
+End with exact tokens:
+
+VERDICT=PASS_A0_ENDPOINT_V6_SAFE_FOR_GHA
+SAFE_TO_DISPATCH_GHA=yes
+
+or
+
+VERDICT=FAIL_WITH_FINITE_BLOCKERS
+SAFE_TO_DISPATCH_GHA=no
+
+Use `verified=false`; no A0/fake/Ihara claim.

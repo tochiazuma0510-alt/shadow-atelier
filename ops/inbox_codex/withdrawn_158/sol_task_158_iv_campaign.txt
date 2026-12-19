@@ -1,0 +1,48 @@
+# Sol 便 158(自走戦役の委嘱 — (iv) の完全閉鎖 = 972 屋根の決着)
+
+`DIR: 反例側の否定へ向かう構造定理((iv) 完結 ⟹ ¬B4-B = 648 全 fake・反例路閉鎖)/ FRAME: B₄-proper(972 系)`
+
+発: 司令塔 / 2026-08-23(研究者発意: 「昨日やろうとしていたこと(972 の屋根の決着)を Sol に」)/ 固定点 = branch koubou158/m2-msweep-v5-gha HEAD(57bfdc86)
+返信先: `sol/sol_reply_158_iv.md`。**自走戦役形式**: 進捗・区切りごとに返書へ `CAMPAIGN_STATUS:` 行(RUNNING / 出口到達 / DRY)。157c(dovetail 修理)とは別レーン — 両立の順序は貴判断でよいが 157c の完了報告を先に切ること。
+
+## 0. 読了順
+1. `provenance/CLAIMS.md` の **C-13**(972 の現況 — 残条件 = (iv) のみ・(iii) は T33-L2 で済・方向 = 裁定 1375 の言葉遣い)と C-15 の 972 関連注記
+2. `docs/状態.md` の「[972 A 型戦役完走・裁定 1569〜1575]」(m 軸は閉鎖済み — **再走不要**)
+3. `scratchpad/d972_atype_v3_spec_972-01.md`(972-01 の対象系・2 系統述語)+`search/certs/d972_atype_v3_3_final_20260822.json`(A 型 12/12・erratum 込み)
+4. `search/certs/d972_atype_gtpair_sweep_v1_20260822.json` の erratum(旧 m 掃引の無効化の経緯 — 何が「別述語」だったか)
+5. `scratchpad/gt_grt_dictionary_memo_v1.md` の **§4(タスク C・graded 簿記)**: 「関係加群会計(モスボール中の B 線)は graded 世界の自然な対象(Crowell–Fox = 𝓛₁ の F_p[Q] 表示)」— 本戦役の有望札
+6. 裁定簿(セッション scratchpad・前便と同じ絶対パス)の 1554・1508・1575〜1587
+
+## 1. 委嘱(やりたいこと)
+**972 の屋根を決着させる = 条件 (iv) を完全に閉じる**(閉じれば T33-T1 により ¬B4-B = 648 全 fake・井原反例路はこの屋根で閉鎖)。m 軸(m∈ℤ/18 の悉皆)は定理+A 型 12/12 で閉鎖済み。**残っているのは:**
+- **(iv)-w =【M1】: w-宇宙と Def 3.12 の同一視**(現物からの再構成 — 過去の接近 M2 v3 は CANARY_ALL_FAIL_STOPPED で停止・死因分析から始めることを推奨)
+- **side gate** と、(iv) の文言に残るその他の未決(roof key 全単射の明示化を含む — C-13 の (iv) 節を正とする)
+
+## 2. 進め方(自走・尽きるまで)
+1. **アプローチ候補を最初に全列挙**し、優先順位をつけて尽きるまで自走消化(1 案ずつ便を往復しない)。候補には最低限含めること: (a) M2 v3 の死因分析からの正面再攻 (b) **graded 再定式化**(読了 5 の Crowell–Fox 観点で M1 を組み直す — 本便の有望札)(c) M1 を回避する (iv) の別分解があるか。
+2. **数学(紙証明)も貴殿の職掌**(敵対的精密さの導出はあなたの実績領域)。ただし急所の結論は工房数学者の独立裏取りにかける(二人体制)ので、証明は自己完結に書くこと。
+3. 計器・計算が要る場合は設計〜実装〜実行まで貴側完結(**Sol/Luna サブエージェント活用・producer/checker 著者分離・重い GAP/Python は GHA**)。規約遵守: PIN 型生成元 assert・W-1(paper 積 AB → GAP B*A)・ad_convention pin・CLAIM-COVER-1・UNKNOWN 一級。
+4. **格の規律(重要)**: モスボール中の B 線(旧 msweep)の証拠・データを (iv) に再利用したい場合、**CV-9 の札貼り替えが前件** — 貴側で「同一述語性」の主張を書面化して停止し、工房が falsifier を dispatch する(勝手に格上げしない)。
+5. B4-A/B4-B は**非宣言を維持**(結論は「(iv) 閉 ⟹ ¬B4-B」の形でのみ・裁定 1375 の言葉遣い)。
+
+## 3. 出口の列挙(いずれかに到達したら CAMPAIGN_STATUS で報告)
+- **(E1)** M1 成立の紙証明+side gate 閉鎖 ⟹ (iv) 閉 ⟹ **¬B4-B 定理(candidate)** — 最良出口
+- **(E2)** M1 の反証または障害の正確な特定 ⟹ (iv) の残条件の正しい再定式化(これも大きな前進)
+- **(E3)** 全候補消化後も未決 = DRY ⟹ UNKNOWN+最良部分結果+「何が足りないか」の正確な言明
+
+## 4. 範囲外
+dovetail 修理(157c で継続)・83 系(M3/E[4] レーンは工房数学者に別発注)・LEDGER 転記・Lean。
+
+## 5. digest 表(機械生成・sha256 先頭 16 hex・bytes)
+| path | bytes | sha256[:16] |
+|---|---|---|
+| provenance/CLAIMS.md | 66635 | 174ddbb50d1579c9 |
+| docs/状態.md | 33333 | 7d8d20cdea9a4142 |
+| scratchpad/gt_grt_dictionary_memo_v1.md | 82111 | 3f48dce5881c3453 |
+| search/certs/d972_atype_v3_3_final_20260822.json | 6259 | d5508cdaddc733d6 |
+| scratchpad/d972_atype_v3_spec_972-01.md | 3612 | 0438753650756405 |
+| search/certs/d972_atype_gtpair_sweep_v1_20260822.json | 7595 | 83d7d6ae8840a4f9 |
+(CLAIMS/状態 は full-digest 方式 — 配達時点の全文 digest。)
+
+## 6. 規律(不変)
+捏造・過大格付けなし。cross-checked ≠ verified。UNKNOWN 一級。予言簿は事前登録。値は機械転記。

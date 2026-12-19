@@ -1,0 +1,90 @@
+{
+  "schema": "d972-dovetail-sharded-orchestration/v3",
+  "campaign_id": "d972-roof-A-semidecision-sharded-v3",
+  "universe_id": "B3-stable-marked-extensions-over-K9-intersection-NS4-k-ge-3/v2",
+  "search_input_set_sha256": "48d2d91ef56f2cc73a75b559aed378f48d5d28d1e04a964ccfd6fb5502713969",
+  "source_workflow": ".github/workflows/d972-dovetail-v2.yml",
+  "source_artifact_name": "d972-dovetail-v2-state",
+  "source_state_schema": "d972-dovetail-state/v1",
+  "underlying_v2_manifest_sha256": "c6ee557fab7a63f05759aa24451fe4726ae822cb67ffdf783ab77473b6533ace",
+  "underlying_v2_worker_sha256": "1760a78c82aeb63c4a67df608a91d3deff3c99aaeb3ed66aba38ac32a5f26972",
+  "partition": {
+    "basis": "fixed-k-fixed-H-table-identity",
+    "order": "aut_pair_then_defect_then_lift_v1",
+    "flat_formula": "((aut_pair_index * defect_count) + defect_index) * lift_pair_count + lift_pair_index",
+    "interval_semantics": "half_open",
+    "index_origin": 0,
+    "lift_pair_count_formula": "k^2",
+    "defect_count_formula": "k^relator_count",
+    "automorphism_pair_count_formula": "aut_count^2",
+    "source_overlap_rule": "target H must equal the source cursor H; exact half-open shards cover only [agreed_flat, cell_end), and later H is rejected until a new v2 prefix advances the cursor"
+  },
+  "terminal_policy": {
+    "A": "one complete shard contains a worker-confirmed zero fiber and an independent checker seals isolated exact-972 classification",
+    "partial_checkpoint": "UNKNOWN/RESUME only",
+    "finite_cap": "never terminal A or B",
+    "all_shards_no_zero": "UNKNOWN_NOT_GLOBAL_B",
+    "global_B_emitted": false
+  },
+  "dmtcp_contract": {
+    "contract_version": "d972-sharded-dmtcp/v3",
+    "transport": "DMTCP coordinated checkpoint of the entire Python producer and every GAP worker child",
+    "coordinator_checkpointed": false,
+    "manual_checkpoint_only": true,
+    "checkpoint_open_files": true,
+    "atomic_checkpoint_and_kill_group": "dmtcp_command --kcheckpoint",
+    "external_supervisor_only_clock": true,
+    "python_subprocess_timeout_forbidden": true,
+    "worker_v2_contract_sha256": "1044311458e44b0e7e0639e0bde2e39ad546946b74f09aa85d4dca471085fac1",
+    "resume_authority": "sealed v3 state plus hashed DMTCP image and exact handoff/plan; heartbeat is diagnostic only",
+    "terminal_authority": "only independent v3 checker seal may issue A",
+    "finite_cap_or_nontermination_is_terminal_B": false,
+    "secret_policy": "checkpointed environment contains no GitHub credentials",
+    "contract_sha256": "ad7a579a133fb1947657da02890dc770b790f98ccd5b409839844c81e1f57445"
+  },
+  "launch_spec": {
+    "argv": [
+      "python3",
+      "search/d972_dovetail_sharded_v3.py",
+      "--run",
+      "--handoff",
+      ".d972-sharded/handoff.json",
+      "--plan",
+      ".d972-sharded/plan.json",
+      "--state",
+      ".d972-sharded/state.json",
+      "--out-dir",
+      ".d972-sharded/out"
+    ],
+    "dmtcp_options": [
+      "--join",
+      "--ckpt-open-files",
+      "--ckptdir",
+      ".d972-sharded/ckpt/g<generation:06d>"
+    ],
+    "environment_allowlist": [
+      "CURRENT_COMMIT",
+      "CURRENT_EVENT",
+      "CURRENT_RUN_ATTEMPT",
+      "CURRENT_RUN_ID",
+      "D972_DMTCP_CONTRACT_SHA256",
+      "D972_DMTCP_ENABLED",
+      "D972_DMTCP_GENERATION",
+      "D972_DMTCP_VERSION",
+      "D972_SOURCE_COMMIT",
+      "D972_V3_CONTRACT_SHA256",
+      "DMTCP_CHECKPOINT_DIR",
+      "DMTCP_CHECKPOINT_INTERVAL",
+      "DMTCP_COORD_HOST",
+      "DMTCP_COORD_PORT",
+      "DMTCP_GZIP",
+      "HOME",
+      "LANG",
+      "LC_ALL",
+      "PATH",
+      "PYTHONHASHSEED",
+      "SOURCE_RUN_ID",
+      "TMPDIR"
+    ]
+  }
+}

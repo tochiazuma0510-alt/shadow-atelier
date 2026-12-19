@@ -1,0 +1,15 @@
+{
+  "smoke": "local_schema_smoke/v1",
+  "shard_used": "Lane S (8 candidates)",
+  "fixture_source_cert": {
+    "path": "search/certs/hsp7_cond4_laneS_20260804.json",
+    "sha256": "f5c53c9fa6e84c5528c5da6448cac3937d70c5e5a261ca9beae01ebbf0e62f86"
+  },
+  "receipt_out_path": "C:\\Users\\81905\\Desktop\\shadow-atelier\\scratchpad\\hsp7_ci_calib_local_smoke_receipt.json",
+  "receipt_out_sha256": "84a4fbf242736056277ca666a5ac3790e91e7011a59376792936b4da52fc7a00",
+  "candidate_count": 8,
+  "roundtrip_byte_identical": true,
+  "schema_valid_on_readback": true,
+  "schema_error": null,
+  "overall_pass": true
+}

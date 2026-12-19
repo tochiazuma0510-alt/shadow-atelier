@@ -1,0 +1,58 @@
+Sol(max) Task726 - Task724 independent P1 checker v2 release re-audit
+
+Role: adversarial mathematical/code auditor only. Do not edit implementation,
+run real Task554 artifacts, run GHA, or perform git operations.
+
+Read in full:
+- sol/sol_reply_718_audit_r07_task713_p1_independent_checker.md
+- sol/sol_reply_721_audit_r07_task720_p1_semantic_v4.md
+- sol/luna_task_724_r07_p1_independent_checker_finite_repair_v2.md
+- sol/luna_reply_724_r07_p1_independent_checker_finite_repair_v2.md
+- search/d972_r07_grade2_p1_componentwise_semantic_replay_v4.py
+- crosscheck/check_d972_r07_grade2_p1_componentwise_semantics_v1.py
+- crosscheck/check_d972_r07_grade2_p1_componentwise_semantics_v2.py
+
+Parent-remeasured checker-v2 receipt:
+- 130,683 bytes / 2,689 LF / final LF yes
+- SHA-256 8636440c5e51d71a1f06d20d89a3d60c588453e741b17fbbd61735c76a9d3e88
+
+Audit exactly Task718 F718-1 through F718-6 and the six-receipt v4 integration.
+Do not request generic hardening, style work, arithmetic redesign, or unrelated
+optimization.
+
+1. Confirm `origin_reductions` is in the exact production block schema and a
+   perfect block can pass to semantics; confirm origin i is compared to stored
+   origin i without `[-1]`, repeated slicing, skipped entries or bad EOF.
+2. Confirm the producer path is v4 and its actual bytes are required to equal
+   immutable SHA `ff50d0ad50e080a15075bb52365987d9e389bf59e5e39666002b710947287a17`
+   before artifact work. No dynamic unpinned source digest is allowed.
+3. Trace the actual compact and named routes. Exactly six canonical receipts
+   (prepare, blocks 0--3, join) must be required and independently parsed. Check
+   the exact v4 join schema/terminal/counts/types/false claims, agreement with
+   all five phases and replayed values, and binding of all six raw receipt
+   digests in output. No old wrapper/list alternative or omitted join may pass.
+4. Recheck projector nested types: every Walsh entry is `plain_int`, exact
+   `[1,0,0,0]`, and its digest is recomputed from the received typed list.
+5. Recheck production-called CLI exclusion: exactly one of selftest, 12-field
+   compact, or complete named form; no extra/partial/mixed arguments ignored.
+6. Execute only py_compile and bounded selftest/CLI fixtures. Establish that
+   the repaired fixtures genuinely reach shared production validators for the
+   block key, two ordered distinct origins, nonzero negative old-lift reduction,
+   mutated parent and claims, boolean table, all six receipts/join, producer
+   bytes/SHA and CLI. Reject fixtures must mutate the object under validation,
+   not merely assert a known-good false value is true.
+7. Ensure the sound v1 core remains: independent arithmetic/import boundary,
+   complete 65,340 obligations and 8,059 DAGs, packet ranges/EOF, Q1 endpoints,
+   actor FIFO, safe roots, no resident global matrix, resource UNKNOWN and
+   atomic success-only output. Inspect only obvious regression introduced by
+   the repair.
+8. Preserve the exact claim boundary: independent_checker=true is metadata;
+   precision2/A0/COMMON/compatible lift/fake/Ihara/verified remain false.
+
+Reply only to sol/sol_reply_726_audit_r07_task724_p1_checker_v2.md with:
+- exact verdict PASS_P1_INDEPENDENT_CHECKER_V2_SAFE_FOR_GHA or
+  FAIL_P1_INDEPENDENT_CHECKER_V2;
+- SAFE_TO_DISPATCH_GHA=yes/no;
+- finding-by-finding finite evidence and bounded commands/results;
+- exact reply bytes/LF/final-LF/SHA-256;
+- ACTUAL_FIVE_ARTIFACT_CHECK=DEFERRED_TO_GHA, verified=false.

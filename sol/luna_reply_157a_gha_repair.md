@@ -175,3 +175,90 @@ fa72f255a33a5837421489d01498e84604b21c4ed63ee0bcb8c1617c058c528f
 | `search/check_d972_dovetail_v2.py`（未変更） | 89493 | `ddfe0a0725f4281df3ce488e8c541dce5d890dda6a7634ce438c31db88dcd7c4` |
 
 v2 workflow digest は修理前と同一である。次の commit では旧 workflow の削除、上記 manifest、上記 producer、および報告ファイルだけを exact-path stage すればよい。passing run が作る suspended image は引き続き UNKNOWN/RESUME であり、A/B authority はない。
+
+## Addendum 157a-2 — 親 broker の最終 run-backed closure
+
+本節は上の暫定 handoff、v2.1 digest 表、および「v2 workflow 未変更」という記述を置き換える。親 broker は branch `sol/157-d972-dovetail-restart` を `bce25e75c60b752337208d7e9fda42dfe5127d78` から fast-forward のみで進め、最終 head を **`66c7398c182fc3348d4714261a615f909e00b666`** とした。GitHub compare は `ahead=8`, `behind=0`, code-tree 差分 4 paths である。
+
+| status | path |
+|---|---|
+| removed | `.github/workflows/d972-dovetail.yml` |
+| modified | `.github/workflows/d972-dovetail-v2.yml` |
+| modified | `search/d972_dovetail_manifest_v2.json` |
+| modified | `search/d972_dovetail_producer_v2.py` |
+
+### 実 run で閉じた defect chain
+
+| head / run | 観測 |
+|---|---|
+| `2617bfd701009582e7075dd971a3e1980274f6e1` / `32581574880` | 旧 workflow 削除後、fresh seed の legacy binding が fail-closed。artifact なし。 |
+| `97d6bf657fff1ea20b00afd5d555346321c79e0f` / `32582162761` | v2.1 rebind により 5 分 campaign まで到達。checkpoint 終了契約で停止。artifact なし。 |
+| `de05adcbec00bd7aab2056ed6e206dcc009c494f` / `32582938424` | DMTCP 4.2.0 の `--kcheckpoint` を rc `0/2` の二分岐へ固定。実測 rc 2 と killed token は一致したが、launcher reap 前の image 検査 race で停止。 |
+| `4a4e86e0c95c5bba0af0e15a418f4106432a88ae` / `32583373439` | bounded process-death wait、reap、image settle の順に直し campaign/envelope/secret scan は success。hidden root のため upload が空判定。 |
+| `45432f0e4b75652dab8c2f7a3ed0f14e36e4bcdd` / `32583769319` | hidden file を含めると、upload action が DMTCP の外部 log path にある `:` を拒否。 |
+| `7c59e60644136378270769630376ce031b49bee9` / `32584204903` | symlink sanitizer が正規の内部 restart-script link を想定外として fail-closed。 |
+| `213cef57b99d1fb132e09d2bb57c5b309b6bef9b` / `32584601248` | 内部 restart link の厳密許可は成立したが、directory glob がなお外部 log path を辿り upload を拒否。 |
+| `66c7398c182fc3348d4714261a615f909e00b666` / `32585104115` | sealed runtime を単一 tar に包装。fresh genesis 5 分 run の全 17 step と artifact upload が success。 |
+| 同 head / `32585468349` | run `32585104115` の artifact を自動選択し、安全展開、envelope 検査、DMTCP restart、generation 1 の再 checkpoint/seal/upload まで全 step success。 |
+
+最終 workflow は DMTCP 4.2.0 source archive/commit/SHA を固定し、checkpoint probe を次に固定する。
+
+```text
+allowed_exit_codes = [0,2]
+rc=0: required token なし
+rc=2: "Computation was checkpointed and killed." 必須
+両枝: restart script、image set、process death を同じ postcondition とする
+contract_version = d972-dmtcp-whole-process/v2.2
+contract_sha256 = 5025d1cdcd3006c6a51b939aac062313aa4f419f175e53bdac386ac38331ba63
+```
+
+artifact は `.d972-runtime` directory を action の glob に直接渡さず、symlink policy と secret-like environment 検査後に `d972-dovetail-v2-state.tar` へ包装する。resume 側は archive member の root、重複、path traversal、特殊型、symlink/hardlink target を検査してから展開する。
+
+### passing run の固定値
+
+Fresh run `32585104115`:
+
+```text
+head                         66c7398c182fc3348d4714261a615f909e00b666
+checkpoint                   rc=2, killed token present
+launcher                     rc=0, images=2
+envelope_sha256              e0920b3f9612960a861c9295bc61eff1678928c8371961d435f2227a0b557fb4
+tar_sha256                   7e097710ad8bbc0debe96206df30501063ad5f34821af94a375c5c6dacee3c71
+tar_bytes                    59811840
+artifact_id                  9478908111
+artifact_service_digest      sha256:bcdbc5b39ed375c01fce3b14f4528af071279b97cf67bc0f043a10270f5339e7
+artifact_service_bytes       59812006
+```
+
+Resume run `32585468349`:
+
+```text
+predecessor                  32585104115
+archive_restore_members      30
+checkpoint                   rc=2, killed token present
+launcher                     rc=0, images=2
+generation                   1
+parent_envelope_sha256       e0920b3f9612960a861c9295bc61eff1678928c8371961d435f2227a0b557fb4
+envelope_sha256              a89b05fa79ed2c8692a5f8bd26222d5873358aa058305131ca4dbef862ffd881
+envelope_image_files         6
+tar_sha256                   8509cefb3bd3d449374cca9e61958c2f864cd26dbbae5ea35ba787bfe5f8f9a0
+tar_bytes                    69324800
+artifact_id                  9478998154
+artifact_service_digest      sha256:cea10fbaa0f788e66ee49a6c1efc40bbeeb57d4c3ec0881870c126ce3147d565
+artifact_service_bytes       69324966
+```
+
+generation 1 の値は download 済み tar 内 `pending-envelope.json` から親 broker が直接再読した。両 artifact の expiry は `2026-08-29`、`expired=false` だった。
+
+### 最終 local digests
+
+| path | bytes | SHA-256 |
+|---|---:|---|
+| `.github/workflows/d972-dovetail-v2.yml` | 39088 | `6eb791a13b0cc4131d1e0b5a5141fa9ff0082c5274d08adef90cb82a55d29740` |
+| `search/d972_dovetail_manifest_v2.json` | 15327 | `dc0a67c3bdc5d4a15d5507d27f7eaad8a8364427e5f4480da9643e5a0d599fe7` |
+| `search/d972_dovetail_producer_v2.py` | 41238 | `5f5fc4a729e13f49734fdf77a16c9d042426de092a2a801fc79e1d76785eae2b` |
+| `search/check_d972_dovetail_v2.py`（未変更） | 89493 | `ddfe0a0725f4281df3ce488e8c541dce5d890dda6a7634ce438c31db88dcd7c4` |
+
+最終 local gate は JSON parse、YAML parse（16 workflow steps）、埋込み Python 14 blocks の AST parse、producer/checker `py_compile`、producer self-test、diff check が PASS。最終 `binding_set_sha256` は `403c91d115806a9cd83a8eee3e69149a7f92b0ca5b83a282594a854d8b577de6`。Windows に `bash` がないため local `bash -n` は未実行だが、上記 2 本の final GHA run が同じ shell blocks を完走した。
+
+この closure が確立したのは plumbing と UNKNOWN/RESUME artifact であり、探索 cargo の A/B authority や数学的格は上げない。branch は未 merge で、`master` cron の修復は commander による統合後に初めて有効になる。force-push、master push、workflow_dispatch 以外の外部変更は行っていない。

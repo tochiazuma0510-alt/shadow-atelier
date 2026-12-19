@@ -1,0 +1,19 @@
+{
+  "schema": "d972-b4-universal-abelianization/v1",
+  "status": "FINITE_IMAGE_CONSTRUCTED_NOT_EVALUATED",
+  "source": "search/d972_b4_universal_v2.g",
+  "source_sha256": "63dcfb58bca527ebd43d46d354ab8871b87f18e7bc962f2d1048a282dedc5dcf",
+  "raw_probe": "search/certs/d972_b4_universal_ab_probe_20260816.json",
+  "raw_probe_sha256": "773bb5fb99072d21976a64701e057e9b006e568960f4f0de8a614d00f09c40bc",
+  "relation_rows": 148,
+  "relation_mod2_rank": 1,
+  "relation_mod2_span": [[1, 1, 1, 1, 1, 1]],
+  "abelian_finite_image": {
+    "model": "F2^6/<(1,1,1,1,1,1)>",
+    "order": 32,
+    "smith_diagonal": [1, 2, 2, 2, 2, 2]
+  },
+  "roof_evaluation": "NOT_RUN: the exact 972 shadow scan was killed by resource exhaustion before finite-image evaluation",
+  "arithmetic_labels": "NOT_SUPPLIED",
+  "interpretation": "This is a finite-image construction diagnostic only; it is neither a pentagon verdict nor an A/B claim."
+}

@@ -1,0 +1,109 @@
+{
+    "all_equivalent": true,
+    "probes": [
+        {
+            "dim_fast": 4,
+            "dim_ref": 4,
+            "echelon_pivots_ref": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "echelon_pivots_fast": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "N": 100,
+            "rank_ref": 97,
+            "max_abs_echelon_diff": 7.328032018532771e-77,
+            "speedup": 2.457164460195214,
+            "piv_identical": true,
+            "k": 2,
+            "rank_fast": 97,
+            "t_ref_s": 3.240999937057495,
+            "rows": 123,
+            "t_fast_s": 1.319000005722046,
+            "max_rel_pivnorm_diff": 0
+        },
+        {
+            "dim_fast": 4,
+            "dim_ref": 4,
+            "echelon_pivots_ref": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "echelon_pivots_fast": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "N": 160,
+            "rank_ref": 157,
+            "max_abs_echelon_diff": 1.0108376131577358e-76,
+            "speedup": 2.1874671538034356,
+            "piv_identical": true,
+            "k": 2,
+            "rank_fast": 157,
+            "t_ref_s": 12.496999979019165,
+            "rows": 194,
+            "t_fast_s": 5.713000059127808,
+            "max_rel_pivnorm_diff": 0
+        },
+        {
+            "dim_fast": 15,
+            "dim_ref": 15,
+            "echelon_pivots_ref": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+            ],
+            "echelon_pivots_fast": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14
+            ],
+            "N": 120,
+            "rank_ref": 106,
+            "max_abs_echelon_diff": 5.181701133056667e-75,
+            "speedup": 2.156660164111622,
+            "piv_identical": true,
+            "k": 6,
+            "rank_fast": 106,
+            "t_ref_s": 5.424000024795532,
+            "rows": 147,
+            "t_fast_s": 2.5149998664855957,
+            "max_rel_pivnorm_diff": 0
+        }
+    ],
+    "schema": "pilot2-ben2-rrqr-equiv/v1"
+}

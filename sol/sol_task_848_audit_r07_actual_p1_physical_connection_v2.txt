@@ -1,0 +1,82 @@
+# Sol Task 848 — hostile release audit of actual P1 physical connection v2
+
+Role: Sol(max), independent code/mathematics auditor.  Read the full Task841
+commission, Luna reply, v532, v530, v485/v487/v492, and all three v2 files.
+Do not edit sources, dispatch GHA, run 8,059 offers, or demand unrelated
+hardening.  Bounded temporary checks only.
+
+Audit every numbered gate below, first to last.
+
+## 1. Actual dynamic and immutable authority
+
+- The manual P1 run/attempt/head/artifact id/name/archive bytes/digest must be
+  queried and cross-bound to the downloaded final candidate, not merely copied
+  from workflow inputs into a launch JSON.
+- All five Task554 and semantic-checker artifact metadata must check their
+  exact run/head/id/name/archive bytes/digest/expiry.  Task712 must either be
+  downloaded and used for the commissioned pure-grade restriction or that
+  claimed gate must fail honestly.
+- Every runtime source named by the workflow must exist in the committed
+  branch and match a literal SHA/bytes/LF authority.  In particular inspect the
+  workflow's use of P1-v9 versus the audited/committed P1-v10 release.
+- The normalized checkpoint pin must bind the actual P1 manifest/cache/
+  instruction identities and source ancestry, not just unverified service
+  input strings.
+
+## 2. Forward adapter and per-offer ancestry
+
+Trace production node 0 and a bounded nontrivial node through the real
+`PhysicalSource.pair`, not the dependency-injected seam.  Check the exact
+Task554 global row mapping, distinct 145,152-trit P1 cache row, all instruction
+receipts, the complete `aggregate_precision2`, and the `(32,260,48,384)` split.
+Confirm that the recorded per-offer lift identity names the authenticated
+degree-two cache/instruction row required by v492, rather than a digest of the
+96,776-trit precision-one row with a misleading label.
+
+## 3. Exact v492 recurrence
+
+Check signs, pivot-id/lead distinction, coefficient row `e_i`, synchronized
+lower/top subtraction, scale two on all three rows, dependent zero/nonzero
+connections, triangular kernel argument, padding, store offsets and exact EOF.
+Mutate at least one synchronized component in a bounded fixture and ensure the
+checker rejects it.
+
+## 4. Real performance and memory route
+
+The advertised standalone AXPY microbenchmark is insufficient.  Inspect and
+benchmark a bounded actual reduction loop.  Detect any per-pivot unpack/
+allocation, repeated file open/seek/read, dense cast, full prefix rehash, all-
+pivot byte dictionary, or other operation which nullifies the packed kernel.
+State the smallest correction and whether the 8,059-offer run is realistically
+dispatchable under 135 minutes/8 GiB.  Do not optimize merely for style.
+
+## 5. Genuine checkpoint continuation and output boundary
+
+Check that a resource stop leaves a sealed prefix; resume authenticates exact
+committed prefixes, truncates orphans, reconstructs offsets once and continues
+without a truncating open.  Check actual input pins on cross-runner resume,
+terminal EOF/store hashes and lengths, removal/separation of checkpoint versus
+candidate, atomic promotion, and workflow upload conditions.  Reject a
+checkpoint or partial output being labelled a candidate.
+
+## 6. Independent checker
+
+The Task841 contract requires a helper-nonshared reconstruction of
+Task554/P1 rows, the P1 degree-two cache/instruction semantics,
+affine/Walsh/truncated-polynomial aggregation, packed recurrence, and Task712
+restriction.  Determine whether the checker really does that or imports the
+same `grade1`, `prebuild`, `semantic`, or P1 executable helpers.  Its positive
+fixture must reach its real source adapter and production candidate checker,
+not only print `READY`.
+
+## 7. Bounded release checks and ruling
+
+Run external-output `py_compile`, both selftests, YAML BaseLoader, every
+extracted `run:` scalar through Git Bash `bash -n`, exhaustive 2x81x81 AXPY
+comparison, and narrowly useful mutation/benchmark checks.  Report exact
+source SHA/bytes/LF and reached counters.
+
+Write only `sol/sol_reply_848_audit_r07_actual_p1_physical_connection_v2.md`.
+End with `PASS / SAFE_TO_DISPATCH_GHA=yes`, or `FAIL /
+SAFE_TO_DISPATCH_GHA=no` plus the smallest complete in-scope repair list.
+Keep all connection/grade2/A0/COMMON/cofinal/fake/Ihara/verified claims false.

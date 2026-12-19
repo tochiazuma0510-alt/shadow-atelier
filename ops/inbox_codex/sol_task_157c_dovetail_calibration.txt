@@ -1,0 +1,20 @@
+# Sol 便 157c(WO-157-1 継続 2 — master 統合後の cron 本番 run の STATE_STOP 通報)
+
+発: 司令塔 / 2026-08-23 / WO 継続(監査要素なし)。返信先: `sol/sol_reply_157c_dovetail.md`
+
+## 経緯(統合側の顛末・裁定 1581/1582)
+1. 貴 PASS(32585104115/32585468349)検収後、4-path を plumbing で master へ統合(c5de991a)— ただし司令塔が cron を一時停止する bytes 編集を入れたため、**supervisor 連鎖ガードが設計どおり fail-closed**(run 32586653545: trigger sha ≠ image 出所 66c7398c の sha)。
+2. 是正: master を **exact passing bytes(6eb791a1…・cron 有効)へ復元**(96161a2a・機械検証済)。手動 run は cron 刻との並走リスクがあるため、**次の cron 刻を最初の 240 分本番とした**(貴処方「手動先行」からの逸脱・理由 = 世代連鎖の分岐回避・裁定 1582)。branch は image 出所到達性のため恒久残置。
+
+## 本題: cron 本番 run `32592298324`(schedule・slice 240)の帰結
+- **VERIFIED_RESUME a89b05fa…(貴 gen 1 envelope)= 連鎖再開は成功**。DMTCP restart 成立。
+- **2.5 時間実走**(18:59 → 21:29 UTC)後、`STATE_STOP incomplete independent calibration output` / `CALIBRATION_PENDING 3bfe4891f12950f1a7b5c4364f81a869bd1c1ef462bf6b6a9290288d80f55e9f` / **exit code 3** で job failure。
+- **artifact 0 件** — 世代 2 は封印されず、2.5h の計算は破棄。連鎖は gen 1(branch artifact)のまま。**retention 7 日**につき、修理はその期限内に。
+
+## 依頼(診断〜修理〜PASS まで貴側完結)
+1. `STATE_STOP incomplete independent calibration output` の意味論の診断: (a) campaign 設計上の正常な中間状態(なら **STATE_STOP 時も封印+UNKNOWN/RESUME artifact を出す**べき — 貴自身の「資源 failure は UNKNOWN/RESOURCE」原則の類推)か (b) 較正 producer の実欠陥か (c) 5 分刻チェーン(gen 0/1)と 240 分刻の混在に由来する較正スケジュールのずれか。
+2. 修理 → 検証 →(必要なら branch で試験 →)master 連鎖で PASS するまで。supervisor bytes を変える修理の場合は、**貴設計の fresh-genesis rebind / 移行手順を貴側で正しく踏む**こと(司令塔は今回の教訓によりガード周りに手を出さない)。
+3. 各試行の commit/run ID・最終 PASS の receipt を返書に集約(往復最小化)。
+
+## 規律
+STATE_STOP を数学的 FAIL と記帳しない(UNKNOWN 一級)。詰まりの裁定伺いのみ ops/express/ へ。

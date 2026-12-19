@@ -1,0 +1,85 @@
+{
+ "relator sigma_inf sigma_1 sigma_0 = id (left-to-right)": true,
+ "cycle types": "((7,), (7,), (7,))",
+ "|G| = |<sigma_0, sigma_1>|": 168,
+ "G is PSL(2,7) (order 168)": true,
+ "number of G-conjugacy classes": 6,
+ "classes of 7-cycles in G": 2,
+ "their sizes": [
+  24,
+  24
+ ],
+ "generating (7,7,7) triples (x,y with z=(xy)^{-1})": 336,
+ "refined passports realised (ordered class triples)": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   1,
+   1
+  ]
+ ],
+ "size of each refined passport (G-orbit count = size/168)": {
+  "(0, 0, 0)": [
+   168,
+   1
+  ],
+  "(1, 1, 1)": [
+   168,
+   1
+  ]
+ },
+ "all refined passports RIGID (exactly one G-orbit)": true,
+ "|N_{S_7}(G)|": 168,
+ "|N_{S_7}(G) / G|  (available outer fusion inside S_7)": 1,
+ "|C_{S_7}(G)| = |Aut(dessin)|": 1,
+ "power map action on the two order-7 classes": {
+  "1": [
+   0,
+   1
+  ],
+  "2": [
+   0,
+   1
+  ],
+  "3": [
+   1,
+   0
+  ],
+  "4": [
+   0,
+   1
+  ],
+  "5": [
+   1,
+   0
+  ],
+  "6": [
+   1,
+   0
+  ]
+ },
+ "n with sigma -> sigma^n SWAPPING the classes": [
+  3,
+  5,
+  6
+ ],
+ "(Z/7)^* orbit on the two classes has length 2": true,
+ "P-FIELD judge: power-map orbit length": 2,
+ "P-FIELD judge: divided by |N/G| (no fusion available: |N/G| = 1)": 1,
+ "P-FIELD judge: PREDICTED degree of the field of moduli": 2,
+ "number of dessins (S_7-classes) = 2": 2,
+ "geometric side: branch chosen": "nu",
+ "geometric side: conjugate branch residual (control)": "1.80392134845313",
+ "geometric side: Q(sqrt(-7)) recognition all match": true,
+ "recognised invariants with a NONZERO nu part": [
+  "(1, 2, 1)/(2, 0, 2)",
+  "(0, 2, 2)/(1, 0, 3)"
+ ],
+ "=> the field generated is exactly Q(sqrt(-7)), degree 2 (not 1)": true,
+ "[CAL-c] group prediction (2) == geometric measurement (2)": true,
+ "CAL_c_agree": true
+}

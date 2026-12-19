@@ -1,0 +1,15 @@
+﻿=== PILOT-2 ben2 / step C : dimension scan, N = 460, weights [10] ===
+rho = 0.9377554273752922   truncation floor rho^(N+1) = 1.3592499112690996e-13
+Riemann-Roch (Gamma' torsion-free, genus 4): dim S_k = [27]
+(k=2 -> g = 4 ; even k>=4 -> 3(k-1))
+k=10 rows=551 cols=461 (triv  28 bad 0) maxw'=0.93580 | build   4.0s mgs  167.0s
+      (D1) threshold   rank=242 dim=219  MISMATCH   (gap at cut 1.122e+00)
+      (D2) largest-gap rank=434 dim= 27  MATCH   (ratio 1.0409e+07 ; runner-up 1.6454e+00 ; sep 6.33e+06)
+      pred=27 | sigma_(rG+1)/sigma_1 = 4.9598e-12   sigma_1/sigma_rG = 5.1624e-05
+      indices with a >=1e4 drop = [434] (unique & = rank_D2 : true)
+      pivot-norm tail (/s1) : 3.37e-13  2.95e-13  2.12e-13  1.90e-13  1.85e-13  1.53e-13  1.41e-13  1.16e-13
+      Float64 svdvals tail (capped at ~1e-16, reference only) : 1.14e-13  1.10e-13  8.43e-14  7.47e-14  6.59e-14  5.85e-14  3.83e-14
+
+weights done so far: [2, 4, 6, 8, 10]   all match: true
+EXPORTED= scratchpad/pilot2_ben2_c_dimscan_out.json
+DONE

@@ -1,0 +1,122 @@
+[
+  {
+    "pair_fiber": "lt384:idx24:pair0",
+    "index": 24,
+    "m0_uid": "lt384:idx24:pair0:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx24:pair0:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  },
+  {
+    "pair_fiber": "lt384:idx72:pair2",
+    "index": 72,
+    "m0_uid": "lt384:idx72:pair2:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx72:pair2:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  },
+  {
+    "pair_fiber": "lt384:idx120:pair6",
+    "index": 120,
+    "m0_uid": "lt384:idx120:pair6:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx120:pair6:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  },
+  {
+    "pair_fiber": "lt384:idx120:pair7",
+    "index": 120,
+    "m0_uid": "lt384:idx120:pair7:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx120:pair7:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  },
+  {
+    "pair_fiber": "lt384:idx168:pair11",
+    "index": 168,
+    "m0_uid": "lt384:idx168:pair11:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx168:pair11:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  },
+  {
+    "pair_fiber": "lt384:idx216:pair16",
+    "index": 216,
+    "m0_uid": "lt384:idx216:pair16:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx216:pair16:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  },
+  {
+    "pair_fiber": "lt384:idx264:pair24",
+    "index": 264,
+    "m0_uid": "lt384:idx264:pair24:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx264:pair24:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  },
+  {
+    "pair_fiber": "lt384:idx312:pair27",
+    "index": 312,
+    "m0_uid": "lt384:idx312:pair27:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx312:pair27:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  },
+  {
+    "pair_fiber": "lt384:idx336:pair30",
+    "index": 336,
+    "m0_uid": "lt384:idx336:pair30:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": true,
+    "m1_uid": "lt384:idx336:pair30:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": true
+  },
+  {
+    "pair_fiber": "lt384:idx336:pair35",
+    "index": 336,
+    "m0_uid": "lt384:idx336:pair35:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx336:pair35:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  },
+  {
+    "pair_fiber": "lt384:idx360:pair38",
+    "index": 360,
+    "m0_uid": "lt384:idx360:pair38:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx360:pair38:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  },
+  {
+    "pair_fiber": "lt384:idx360:pair39",
+    "index": 360,
+    "m0_uid": "lt384:idx360:pair39:m0",
+    "m0_in_PB3": false,
+    "m0_c_in_N": false,
+    "m1_uid": "lt384:idx360:pair39:m1",
+    "m1_in_PB3": false,
+    "m1_c_in_N": false
+  }
+]

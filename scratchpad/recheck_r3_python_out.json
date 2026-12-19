@@ -1,0 +1,13 @@
+{
+  "p": 13,
+  "n": 169,
+  "total_elts_generated": 4798248,
+  "SL_order_formula": 4798248,
+  "total_elts_match_formula": true,
+  "count_A2_eq_I": 2,
+  "count_A2_eq_negI": 30758,
+  "count_A3_eq_I": 30759,
+  "count_A3_eq_negI": 30759,
+  "i2_Qp_full_enum": 15380,
+  "i3_Qp_full_enum": 30759
+}

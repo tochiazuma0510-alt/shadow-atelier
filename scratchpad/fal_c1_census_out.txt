@@ -1,0 +1,69 @@
+== A0. inputs (independent parse) ==
+X,Y,Z (0-based) = (7, 4, 1, 0, 8, 6, 3, 2, 5) (1, 5, 6, 4, 7, 3, 0, 8, 2) (5, 3, 4, 8, 6, 2, 7, 1, 0)
+orders = [9, 9, 9]
+X*Y*Z == id (GAP l->r) : True
+|<X,Y>| = 504
+|C_S9(<X,Y>)| = 1
+rows=972 |NN09|=324 |NN12|=324 |cap|=108 |symdiff|=432
+
+== A2a. structure of the 27-block (Thm 4.3 delta = (r^2k, r^-2k, r^kappa)) ==
+27-block is always 3 pairs : True   distinct 27-blocks : 54
+all s-exponents are 0 : True
+d[1][0] == -d[0][0] mod 9 (the r^2k / r^-2k pattern) : True
+kappa(m) determined by m : True {0: [0], 2: [7], 3: [4], 5: [6], 6: [3], 8: [1], 9: [1], 11: [3], 12: [6], 14: [4], 15: [7], 17: [0]}
+k = 5*d00 mod 9 ; set of d00 values = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+  -> d00 always even?  False   (if not, 'd00 = 2k' needs mod-9 halving, which is what 5* does)
+
+== A2b. layer / parametrisation (K-5) ==
+charming m = [0, 2, 3, 5, 6, 8, 9, 11, 12, 14, 15, 17]  sizes = [81]
+X^a Y^b : 81 products distinct : True  (collisions=0)
+distinct pi = 27 ; of the form X^a Y^b : 9 ; of the form Y^b X^a : 3
+famB subset piset : True
+famA cap piset : a in [0, 2, 7]
+  m= 0 chi=1 |rows|= 81 |pi_m|=9  pi_m==famB:True   (k,pi) distinct:True   bijection onto 9x9:True
+  m= 2 chi=5 |rows|= 81 |pi_m|=9  pi_m==famB:False  (k,pi) distinct:True   bijection onto 9x9:True
+  m= 3 chi=7 |rows|= 81 |pi_m|=9  pi_m==famB:False  (k,pi) distinct:True   bijection onto 9x9:True
+  m= 5 chi=2 |rows|= 81 |pi_m|=9  pi_m==famB:False  (k,pi) distinct:True   bijection onto 9x9:True
+  m= 6 chi=4 |rows|= 81 |pi_m|=9  pi_m==famB:False  (k,pi) distinct:True   bijection onto 9x9:True
+  m= 8 chi=8 |rows|= 81 |pi_m|=9  pi_m==famB:True   (k,pi) distinct:True   bijection onto 9x9:True
+  m= 9 chi=1 |rows|= 81 |pi_m|=9  pi_m==famB:True   (k,pi) distinct:True   bijection onto 9x9:True
+  m=11 chi=5 |rows|= 81 |pi_m|=9  pi_m==famB:False  (k,pi) distinct:True   bijection onto 9x9:True
+  m=12 chi=7 |rows|= 81 |pi_m|=9  pi_m==famB:False  (k,pi) distinct:True   bijection onto 9x9:True
+  m=14 chi=2 |rows|= 81 |pi_m|=9  pi_m==famB:False  (k,pi) distinct:True   bijection onto 9x9:True
+  m=15 chi=4 |rows|= 81 |pi_m|=9  pi_m==famB:False  (k,pi) distinct:True   bijection onto 9x9:True
+  m=17 chi=8 |rows|= 81 |pi_m|=9  pi_m==famB:True   (k,pi) distinct:True   bijection onto 9x9:True
+
+== A2c. the decision rule -- and where it comes from ==
+Psi' defined on 18 of 27 pi values from NN-12-only rows (roster INPUT)
+Psi' on famB (a -> Psi') : {0: 0, 1: 1, 2: 2, 3: 0, 4: 1, 5: 2, 6: 0, 7: 1, 8: 2}
+violations of  NN12<=>Psi'=K3!=0 , NN09<=>Psi'=-K3!=0  : 0 / 1944
+
+(k mod3, a mod3) -> membership, monomial layers:
+  m= 0 : {(0, 0): ['BOTH'], (0, 1): ['none'], (0, 2): ['none'], (1, 0): ['none'], (1, 1): ['NN-12'], (1, 2): ['NN-09'], (2, 0): ['none'], (2, 1): ['NN-09'], (2, 2): ['NN-12']}
+  m= 8 : {(0, 0): ['BOTH'], (0, 1): ['none'], (0, 2): ['none'], (1, 0): ['none'], (1, 1): ['NN-12'], (1, 2): ['NN-09'], (2, 0): ['none'], (2, 1): ['NN-09'], (2, 2): ['NN-12']}
+  m= 9 : {(0, 0): ['BOTH'], (0, 1): ['none'], (0, 2): ['none'], (1, 0): ['none'], (1, 1): ['NN-12'], (1, 2): ['NN-09'], (2, 0): ['none'], (2, 1): ['NN-09'], (2, 2): ['NN-12']}
+  m=17 : {(0, 0): ['BOTH'], (0, 1): ['none'], (0, 2): ['none'], (1, 0): ['none'], (1, 1): ['NN-12'], (1, 2): ['NN-09'], (2, 0): ['none'], (2, 1): ['NN-09'], (2, 2): ['NN-12']}
+pi-value range of NN-09 rows == that of NN-12 rows : True
+  |pi(NN09)|=27 |pi(NN12)|=27 |pi(all)|=27
+
+== A4/A5 KILLER. is the pi-column closed under the mirror conjugation? ==
+elements inverting both X and Y : 1 [(6, 2, 5, 7, 3, 1, 4, 9, 8)]
+RMIR cycle type (2, 2, 2, 2, 1)
+pi-set closed under conj by RMIR : True
+   m= 0 chi=1 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m= 2 chi=5 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m= 3 chi=7 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m= 5 chi=2 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m= 6 chi=4 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m= 8 chi=8 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m= 9 chi=1 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m=11 chi=5 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m=12 chi=7 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m=14 chi=2 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m=15 chi=4 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+   m=17 chi=8 : pi_m closed under RMIR-conj : True  ; closed under inverse : False
+whole pi-set closed under inverse : False
+
+== A2d. does the FULL row set factor as (m) x (k) x (pi_m)?  [G-C5] vacuity ==
+every layer is the FULL cartesian product k x pi_m : True
+  => any (m in charming, k in Z/9, a in Z/9) IS a census row  => C11/[G-C5] cannot fail

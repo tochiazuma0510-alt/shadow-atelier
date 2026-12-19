@@ -1,0 +1,29 @@
+You are Sol(max), mathematical auditor. Read the FULL contents of every listed input, all sections first to last:
+
+1. sol/proof_r07_actual_defect_lane_relative_homotopy_v527.md
+2. sol/proof_r07_relative_kernel_image_lifts_one_stage_to_cofinal_family_v526.md
+3. sol/proof_r07_unaggregated_actor_transfer_schema_v524.md
+4. sol/proof_r07_recursive_affine_return_source_lift_v519.md
+5. sol/sol_reply_807_audit_r07_recursive_affine_source_v519.md
+6. sol/proof_r07_physical_jet_instruction_newton_lift_v504.md
+7. sol/sol_reply_770_audit_r07_physical_jet_newton_v504.md
+
+Goal: decide whether v527 soundly weakens the full relative-kernel equality to the actual R07 defect lane and really gives a noncircular closed cofinal selector.
+
+Audit every numbered section. In particular:
+
+1. Prove or refute the pointed criterion and its claimed independence from the section.
+2. Check whether the partial right inverse and lane hypotheses are correctly typed and whether any “strictly decreasing” claim needs qualification.
+3. Audit Lemma 3.1, including whether all four surjectivity assumptions are needed and whether the proof confuses source and target kernels.
+4. Check that mixed T/H trees preserve the source reduction kernel; require the precise naturality equations and reject treating K as a target endomorphism.
+5. Decide whether Theorem 4.1 is useful conditional structural induction or merely hides the desired preimage in an assumption. Give the smallest noncircular finite ABI wording.
+6. Check Theorem 5.1 across a cofinal ladder, including target compatibility, section existence, word-bearing materialization, branching-poset independence, and continuity/inverse-limit claims.
+7. Audit the separation of owner refinement n from Newton depth r. Determine whether v504/v519 can be combined in the stated order or whether a commuting double-index square is missing.
+8. Check the statement that full ker(rE) coverage is not required for one pointed witness, and state exactly what actual-class closure must be proved instead.
+9. Identify the smallest actual R07 finite receipt needed from A4/P1. Do not silently turn an actual-defect leaf chosen after beta into a registered source generator.
+10. Scan for control bytes, malformed TeX, encoding faults, and status overclaims.
+
+Use one verdict from PASS / PASS_WITH_EXPLICIT_NARROW_REPAIRS / FAIL. Give exact replacement hypotheses/text for every repair. Do not implement or run heavy computation. Do not call anything verified without Lean.
+
+Reply only to:
+sol/sol_reply_825_audit_r07_actual_defect_lane_homotopy_v527.md

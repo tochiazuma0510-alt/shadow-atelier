@@ -1330,6 +1330,122 @@ Current source hashes after these fixes:
 10da50ccdc4291aaa81ed44a33c24d28926fba8ba45e9b2eb2d6d2cb7cf14388  crosscheck/check_d972_b4_norm_tietze_dense_v1.py
 ```
 
+## Goursat and the alleged extra C3 (2026-08-16; paper audit only)
+
+### What the two finite counts actually imply
+
+Put G_9=GT(K^(9)), S=GT(N_S4), and P_M=GT(M). Assuming the two
+projections of P_M are onto, the ordinary two-factor Goursat lemma gives
+
+P_M ~= G_9 x_E S, and
+|E| = |G_9| |S| / |P_M| = 108*54/972 = 6.
+
+The canonical roof note identifies this E, including its maps from both
+factors, with U=(Z/18)^x (docs/notes/triad972_canonical_addendum_v2.md:74-99).
+Thus the order-6 common quotient is the virtual cyclotomic one; this is not
+an assertion that either factor has no other quotient.
+
+A separate logical gate is being hidden by the phrase "the two candidates".
+Goursat gives the order-6 quotient of P_M, but it does not imply that every
+intermediate subgroup containing A has order 324 or 972. The repository's
+DICHOTOMY/SINGLE-BIT statement is conditional on the isolated-window and
+arithmetic-index hypotheses and on the image-size theorem (see
+docs/notes/triad972_grade_and_battle_plan_v1_1.md:88-109,179-214, and
+sol/sol_reply_151_finish.md:24-44). Thus P_M=A_arith or P_M=GT(M) is a
+registered conditional dichotomy, not a consequence of the three Goursat
+cardinalities alone.
+
+For A=A_arith, the same argument is conditional on both factor projections
+of A being onto. If |A|=324, its Goursat quotient E_A has order
+
+|E_A| = 108*54/324 = 18.
+
+The inclusion A <= P_M gives E_A ->> E only after the two Goursat projection
+maps have been fixed and checked to factor through one another. Its kernel
+then has order 3. Order 18 alone does not say that E_A is cyclic or even
+abelian, so calling this kernel an extra C3-character already requires an
+additional abelian/centrality proof. Under the stated saturation premise
+this is the precise meaning of the extra C3 entanglement; without that
+premise, neither 324 nor 18 follows from the cardinalities alone.
+
+If the order-3 kernel is proved central/abelian, the missing object can be
+written explicitly: characters lambda_9: ker(chi_9) -> C3 and
+lambda_S: ker(chi_S) -> C3, with the arithmetic graph imposing
+lambda_9(g)=lambda_S(s) inside the cyclotomic fiber. Proving that one
+factor has no such marked character would rule out the 324 graph; producing
+both maps and their Ihara restrictions would establish the extra relation.
+No such pair of factor maps, or equality on the arithmetic image, is present
+in the primary sources or the D972 ledger. If E_A is nonabelian, even this
+character reduction is invalid and the missing datum is a nonabelian order-3
+chief-factor extension instead.
+
+### Character-theoretic audit
+
+The primary source gives the continuous virtual cyclotomic map
+
+chi_vir : widehat(GT)_gen -> widehat(Z)^x,
+(m,f) |-> 2m+1.
+
+and its finite reduction chi_vir,M: GT(M) -> (Z/18)^x; see
+papers/txt/2405.11725-nonabelian-quotients-gt-elementary.txt:208-231,235-257.
+The source explicitly says that this cyclotomic/Ihara argument is the only
+known proof of surjectivity there. The C3 quotient of (Z/9)^x=C_6 is
+therefore already part of the order-6 cyclotomic datum; it does not supply
+the kernel of E_A -> E.
+
+I found no primary theorem, in the pinned papers or repository, asserting
+
+Hom_cont(widehat(GT)_1,C3) = 0
+
+or asserting that every C3-valued character of widehat(GT) factors through
+chi_vir. The finite-shadow atlas in fact warns against importing such a
+statement: for the separate window L01, it records
+ker(chi_tilde)/[G_L,G_L] ~= C3 and |G_L^ab|=12 != |Im(chi_tilde)|=4
+(docs/notes/kerchi_equality_v2.md:140-168). This is not a D972 proof and
+not a character of the profinite widehat(GT)_1, but it is a concrete finite
+counterexample to the blanket claim 'finite non-cyclotomic abelianization
+is impossible.' The same note labels the global promotion as requiring
+extra data, not as a theorem.
+
+There is one useful factor-local restriction. Guillot's primary theorem
+states GT_1(PSL(2,2^s))=1, hence in particular GT_1(PSL(2,8))=1
+(Guillot, arXiv:1604.04415, Theorem 1.1,
+https://arxiv.org/abs/1604.04415). This rules out a factor-local
+non-cyclotomic GT_1 contribution for the simple PSL(2,8) dessin quotient.
+It does not identify the marked GT(N_S4) kernel with that finite-group
+GT_1, and therefore does not rule out an order-3 quotient of the full
+S=GT(N_S4) compatible with its marked/cyclotomic extension. That
+identification would itself be a missing lemma.
+
+Soule kappa-elements do not close the gap. The pinned Ihara/Soule extract
+gives continuous twisted cocycles
+
+kappa_m^(ell)(sigma*tau) = kappa_m^(ell)(sigma)
+                         + chi_ell(sigma)^m kappa_m^(ell)(tau),
+
+nonzero for ell>2, and says that they factor through an abelian cyclotomic
+extension (docs/scout/ihara_icm_unram_pin_v1.md:68-91). On ker(chi_3) this
+becomes an ordinary homomorphism to Z_3, so mod 3 gives arithmetic C3 data.
+No source proves that it extends to a continuous homomorphism
+widehat(GT)_1 -> C3; nor would an arithmetic-only character produce an
+element outside A_arith=Ih_M(G_Q).
+
+### Verdict and the missing terminal object
+
+GOURSAT_COUNTS: PASS (conditional on factor saturation)
+EXTRA_C3_IMPOSSIBLE: NOT PROVED
+EXTRA_C3_CONSTRUCTED: NO
+OUTSIDE_GENUINE_ELEMENT: NONE IN REPO/PRIMARY SOURCES
+B4_GLOBAL_A_OR_B: UNKNOWN
+
+To obtain an A terminal one must exhibit a profinite/finite quotient map
+whose restriction to the arithmetic image kills the order-3 kernel while an
+explicit element of Im(PR_M) has nonzero kernel value, together with a
+genuineness (all-refinements) certificate. A Soule cocycle, a finite
+GT_1(PSL(2,8)) computation, or the 972/324 count alone supplies none of
+these. To obtain B one still needs a cofinal compatible lift argument; the
+finite roof Goursat calculation and fixed-158 all-pass do not provide it.
+
 The GHA same-job order is: (1) run the producer with the pinned canonical
 input and word-artifact paths, writing
 `ci/out/d972_b4_norm_tietze_trace_v2.json`; (2) run
@@ -1363,6 +1479,12 @@ marker only after the consumer receipt passes its candidate schema gate.  It
 never promotes all-empty KBMAG output to B: the driver receipt is explicitly
 `KBMAG_CANDIDATE_PENDING_REPLAY`.
 
+After GHA run `31945191753` exposed a cwd leak, the bootstrap build command is
+now exactly a parenthesized subshell
+`( mkdir -p ... && cd ... && ./configure ... && make -j2 )`; the outer
+`ci/out` redirection therefore remains rooted at the repository.  No other
+driver behavior changed.
+
 Exact generic `gap-run` dispatch:
 
 ```text
@@ -1390,7 +1512,7 @@ keeps the two empty norm rows as JSON `[]` rather than `""`; the driver also
 allows only the three explicit candidate statuses from the consumer.
 
 ```text
-28ae660955b48487a39ba59105bd5a7294cf5c73df9e340dc42a913b7779cd8a  search/d972_b4_norm_tietze_gap_driver_v1.g
+e2ac9216c21f06737d6d6bf5300889b8ae9b958c3829c0932539ea9a962c4398  search/d972_b4_norm_tietze_gap_driver_v1.g
 5ec4602524ff470e4b62b7625177481c22f087ab058c85a5bd53276967fad67f  search/d972_b4_norm_tietze_trace_v2.py
 46bbe8e55c0c785c6826ba8edde7e7c4a73a51cf284112274a264f638fd3fd9b  search/d972_b4_norm_tietze_kbmag_consumer_v2.g
 10da50ccdc4291aaa81ed44a33c24d28926fba8ba45e9b2eb2d6d2cb7cf14388  crosscheck/check_d972_b4_norm_tietze_dense_v1.py

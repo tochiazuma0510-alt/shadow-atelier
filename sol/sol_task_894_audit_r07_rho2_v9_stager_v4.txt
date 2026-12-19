@@ -1,0 +1,28 @@
+Sol Task 894 -- final narrow audit of rho2-v9 flat stager v4
+
+Role: independent Sol(max) auditor. Read completely AGENTS.md,
+`sol/sol_reply_884_audit_r07_rho2_v9_stager_v3.md`,
+`sol/luna_reply_893_r07_rho2_v9_stager_v4.md`, and stager v2/v3/v4.
+Write only `sol/sol_reply_894_audit_r07_rho2_v9_stager_v4.md`.
+Do not implement, use git/GHA/credentials, or open the production artifact.
+
+Audit only the prior FAIL and its retained gates. Confirm v4 restores exactly
+v2's injected-contract `output_roster` and conditional payload expressions,
+retains only the authorized default-byte fix using `records.values()`, and
+changes no other production semantics. Run external-pycache compile, bounded
+selftest, an ordinary three-argument `contract=None` promotion/return, and a
+pre-existing-destination rejection. Recompute the bounded totals 2099/2092
+and static production total 75,319,124; verify the new labels report them
+honestly. Confirm exact roster, atomic promotion, fixture isolation, source
+receipt, and AST diff. Request no generic hardening.
+
+End exactly:
+
+```text
+VERDICT=PASS or FAIL
+IMPLEMENTATION_ACCEPTED=adapter only or no
+SAFE_TO_USE_AS_ADAPTER_ONLY=yes or no
+GRADE2_TERMINAL=false
+A0/COMMON/COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false
+```

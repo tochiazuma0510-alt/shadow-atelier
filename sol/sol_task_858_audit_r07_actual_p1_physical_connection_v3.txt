@@ -1,0 +1,44 @@
+# Sol(max) Task 858 — hostile release audit of actual P1 physical connection v3
+
+Role: independent mathematical/code auditor.  Do not edit implementation,
+run production/GHA, use git, or request cosmetic hardening.  Read completely:
+
+- `sol/luna_task_853_r07_actual_p1_physical_connection_v3.md`;
+- `sol/luna_reply_853_r07_actual_p1_physical_connection_v3.md`;
+- `search/d972_r07_canonical_p1_physical_connection_v3.py`;
+- `search/check_d972_r07_canonical_p1_physical_connection_v3.py`;
+- `.github/workflows/d972-r07-canonical-p1-physical-connection-v3.yml`;
+- the v530/v492/v532 paper contracts and Task848 rejection named by Task853.
+
+Write only `sol/sol_reply_858_audit_r07_actual_p1_physical_connection_v3.md`.
+
+Audit the actual public producer/checker/workflow paths, not helper existence or
+printed counters.  Decide every Task853 load-bearing gate: fresh node zero;
+immutable GitHub authority for P1, all Task554 inputs, semantic checker and
+Task712; exact 8,059-offer P1 instruction/cache ancestry; actual Task712
+restriction; exact lower-first v492 recurrence; file-backed reusable packed
+reads with no repeated full-row unpack/hash in the triangular hot path; measured
+actual-loop performance and honest projection; one-pass authenticated resume;
+exact candidate EOF/store/head roster; and a genuinely nonimporting checker
+whose positive and mutation fixtures enter production validators.  Check for
+unnecessary dense copies or repeated whole-store passes only where materially
+relevant to GHA completion; do not demand unrelated refactors or a larger test
+matrix.
+
+Run only bounded compile/selftests/YAML/bash checks needed to reproduce claims.
+Do not open the 841 MB archive or download production artifacts.  Distinguish a
+correct but resource-uncertain implementation from a semantic failure.
+
+Return an explicit gate table and exactly one final decision:
+
+```text
+VERDICT=PASS|FAIL|BLOCKED_RESOURCE
+SAFE_TO_DISPATCH_GHA=yes|no
+connection_cross_checked=false
+GRADE2/A0/COMMON/COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false
+```
+
+If FAIL, give the smallest load-bearing repair list, with file/line evidence;
+do not propose a redesign.
+

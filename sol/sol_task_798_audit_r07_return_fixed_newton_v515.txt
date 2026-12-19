@@ -1,0 +1,47 @@
+Sol Task798 - hostile mathematical audit of return-fixed Newton v515
+
+Role: Sol(max), mathematics audit only. Process every numbered section in
+order. Do not edit the proof, implement code, run GHA/git/es7ops or perform a
+large computation. Write only
+`sol/sol_reply_798_audit_r07_return_fixed_newton_v515.md`.
+
+1. Read in full: v77, v400, v504, v514, v515, the Task770 audit of v504 and
+the Task778 rejection of v505. Treat v504 as conditional on its actual
+`PHYSICAL-JET-SATURATION` ABI; do not silently discharge that premise.
+
+2. Audit v515 Lemma 1.1. Check whether return-stability of the actual zero
+locus really gives `B theta(d)=-beta_plus` without a target involution and
+whether (1.7) is correctly restricted to the one return-stable affine fibre.
+
+3. Audit literal materialization (2.1) over F3: coefficient `1/2=2`, factor
+order, inverse convention, normal-kernel membership, normalized exponent and
+reduction compatibility. Distinguish equality in the active elementary layer
+from equality of nonabelian free words.
+
+4. Audit Proposition 3.1. Identify the exact hypothesis needed for
+`q(u)=c => q(theta u)=c`; reject any attempt to infer this for arbitrary
+target vectors from zero-locus stability. Decide whether ordinary filtered
+coverage of the actual return-fixed defect roster really implies fixed-source
+coverage and whether strictness/closedness is preserved.
+
+5. Audit Theorem 4.1 depth by depth. Check that a symmetric correction fixes
+the partial solution through the active quotient, its deeper nonabelian
+asymmetry is legitimately deferred, v504 still puts the next exact remainder
+one depth deeper, and compatible averaging gives a return-fixed inverse-limit
+word. Flag any missing affine midpoint/base-change or side-gate hypothesis.
+
+6. State precisely whether v515 removes an independent symmetric membership
+search after an unsymmetrized actual member/saturation, or merely restates an
+open equality. It must not promote A0, physical-jet saturation, a compatible
+lift, fake or Ihara.
+
+7. Give the smallest finite paper repair if needed. End with exactly one of:
+
+`VERDICT=PASS_RETURN_FIXED_NEWTON_V515`
+
+or
+
+`VERDICT=FAIL_RETURN_FIXED_NEWTON_V515`
+
+Also state `SEPARATE_SYMMETRIC_MEMBERSHIP_SEARCH_REQUIRED=yes|no|conditional`
+and `verified=false`.

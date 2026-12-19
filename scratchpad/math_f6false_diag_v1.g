@@ -1,0 +1,22 @@
+Read("search/drophunt_checker_producer_v2.g");;
+if LoadPackage("lins") <> true then Error("MF6: LINS load failed"); fi;
+MF6Search := LowIndexNormalSubgroupsSearch(DCP2B3, 100);;
+MF6Nodes := ComputedNormalSubgroups(MF6Search);;
+Print("nodes=", Length(MF6Nodes), "\n");
+MF6Idx := List(MF6Nodes, n -> Index(n));;
+Print("index_multiset_head=", MF6Idx{[1..Minimum(20,Length(MF6Idx))]}, "\n");
+Print("has_index_1 = ", 1 in MF6Idx, "   num_index_96 = ", Number(MF6Idx, i->i=96), "\n");
+## probe the very first node in detail
+MF6N := MF6Nodes[1];;
+Print("node1 index=", Index(MF6N), "\n");
+MF6L := Grp(MF6N);;
+MF6hom := NaturalHomomorphismByNormalSubgroup(DCP2B3, MF6L);;
+MF6Q := Image(MF6hom);;
+Print("Q size=", Size(MF6Q), " IsFpGroup=", IsFpGroup(MF6Q), "\n");
+MF6iso := IsomorphismPermGroup(MF6Q);;
+Print("iso ok, image size=", Size(Image(MF6iso)), "\n");
+MF6S1 := Image(MF6iso, Image(MF6hom, DCP2s1));;
+Print("S1 = ", MF6S1, "  IsPerm=", IsPerm(MF6S1), "\n");
+Print("S1^-1 attempt: ");
+Print(MF6S1^-1, "\n");
+QUIT;

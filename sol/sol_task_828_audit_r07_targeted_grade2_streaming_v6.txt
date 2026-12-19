@@ -1,0 +1,46 @@
+Sol(max) Task 828 -- hostile code audit of targeted grade-two streaming join v6
+
+Read all numbered sections first to last.  Reply only to
+sol/sol_reply_828_audit_r07_targeted_grade2_streaming_v6.md.  Mathematics and
+code audit only: do not edit implementation, run production/GHA, use git,
+delegate, or use es7ops.
+
+1. Scope
+Audit the narrow v5 -> v6 implementation change, not the whole historical
+campaign:
+- sol/luna_task_822_r07_targeted_grade2_streaming_join_v6.md
+- sol/luna_reply_822_r07_targeted_grade2_streaming_join_v6.md
+- search/d972_r07_targeted_grade2_owner_generated_join_v5.py
+- search/check_d972_r07_targeted_grade2_owner_generated_join_v5.py
+- search/d972_r07_targeted_grade2_owner_generated_join_v6.py
+- search/check_d972_r07_targeted_grade2_owner_generated_join_v6.py
+- sol/sol_reply_818_audit_r07_targeted_grade2_streaming_join_v5.md
+- sol/sol_reply_824_audit_a0_v17_rho2_result_scope.md
+
+2. Load-bearing question
+Decide whether v6 really enforces, on every production path and independently
+in the checker,
+  lift2.basis.node == lift2.node == connection.offer
+and
+  ref.basis.node == ref.node,
+before a foreign but internally valid basis can be accepted.  Check node-0 /
+node-1 mutation fixtures are genuinely independent and reach the intended
+paths rather than a fixture-only shortcut.
+
+3. Safety and performance question
+Confirm all prior NOT_READY gates remain unreachable and no MEMBER,
+NONMEMBER, COMMON, lift, fake, or Ihara claim is opened.  Inspect the diff for
+unnecessary repeated full-file traversal, prefix rescan, dense resident copy,
+or other accidental slowdown.  Distinguish inherited bounded authentication
+cost from newly introduced cost.  Do not demand unrelated hardening or new
+selftests.
+
+4. Task824 boundary
+Confirm the reply honestly says the accepted v9 endpoint adapter is still
+absent.  State the smallest exact v7 adapter needed; do not treat the endpoint
+as A0 or grade-two membership.
+
+5. Verdict
+Give PASS, PASS_WITH_EXPLICIT_NARROW_REPAIRS, or FAIL, with only concrete
+load-bearing repairs.  Include byte/SHA/control checks for the two v6 files and
+end with verified=false.

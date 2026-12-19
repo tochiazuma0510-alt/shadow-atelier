@@ -1,0 +1,700 @@
+{
+  "corroborating_receipt_summary_flags": {
+    "note": "these are the receipt's OWN summary claims, included for cross-reference only; this cert's seeds.all_108_seeds_all_31_contexts_identity result was computed independently above, not derived from these flags",
+    "source_preflight.all_correction_occurrences_identity": true,
+    "source_preflight.all_source_tuples_equal": true,
+    "source_preflight.supported": true
+  },
+  "generated_at_utc": "2026-08-21T13:03:30.545109+00:00",
+  "grade": "candidate; the 108-seed identity check is a genuine independent recomputation from raw receipt arrays using the producer's own established evaluation mechanism (e4.eval with context substitution); the target's identity claim is receipt-sourced (see target.verification_method); not falsifier-reviewed",
+  "input_provenance": {
+    "157en_q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "157en_target6_dual_colgen_v2_receipt": {
+      "bytes": 14603356,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json",
+      "sha256": "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "lane": "koubou158-ladder-v0",
+  "preregistered": {
+    "both_outcomes_first_class": true,
+    "predicate": "G4 PASSES iff all 108 seed words evaluate to the E4 identity across all 31 registered contexts AND the target's recorded E4 value is the identity blob",
+    "result": "PASS"
+  },
+  "schema": "koubou158-ladder-s0/v1",
+  "seeds": {
+    "all_108_seeds_all_31_contexts_identity": true,
+    "context_count": 31,
+    "per_seed": [
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 1,
+        "word_length": 406
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 2,
+        "word_length": 406
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 3,
+        "word_length": 410
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 4,
+        "word_length": 410
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 5,
+        "word_length": 202
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 6,
+        "word_length": 202
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 7,
+        "word_length": 206
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 8,
+        "word_length": 206
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 9,
+        "word_length": 878
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 10,
+        "word_length": 878
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 11,
+        "word_length": 876
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 12,
+        "word_length": 876
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 13,
+        "word_length": 674
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 14,
+        "word_length": 674
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 15,
+        "word_length": 672
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 16,
+        "word_length": 672
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 17,
+        "word_length": 480
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 18,
+        "word_length": 480
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 19,
+        "word_length": 480
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 20,
+        "word_length": 480
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 21,
+        "word_length": 1358
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 22,
+        "word_length": 1358
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 23,
+        "word_length": 1356
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 24,
+        "word_length": 1356
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 25,
+        "word_length": 1154
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 26,
+        "word_length": 1154
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 27,
+        "word_length": 1152
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 28,
+        "word_length": 1152
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 29,
+        "word_length": 960
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 30,
+        "word_length": 960
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 31,
+        "word_length": 960
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 32,
+        "word_length": 960
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 33,
+        "word_length": 410
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 34,
+        "word_length": 410
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 35,
+        "word_length": 408
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 36,
+        "word_length": 408
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 37,
+        "word_length": 818
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 38,
+        "word_length": 818
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 39,
+        "word_length": 816
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 40,
+        "word_length": 816
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 41,
+        "word_length": 614
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 42,
+        "word_length": 614
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 43,
+        "word_length": 612
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 44,
+        "word_length": 612
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 45,
+        "word_length": 674
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 46,
+        "word_length": 674
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 47,
+        "word_length": 672
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 48,
+        "word_length": 672
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 49,
+        "word_length": 470
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 50,
+        "word_length": 470
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 51,
+        "word_length": 468
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 52,
+        "word_length": 468
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 53,
+        "word_length": 276
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 54,
+        "word_length": 276
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 55,
+        "word_length": 276
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 56,
+        "word_length": 276
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 57,
+        "word_length": 1154
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 58,
+        "word_length": 1154
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 59,
+        "word_length": 1152
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 60,
+        "word_length": 1152
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 61,
+        "word_length": 950
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 62,
+        "word_length": 950
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 63,
+        "word_length": 948
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 64,
+        "word_length": 948
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 65,
+        "word_length": 756
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 66,
+        "word_length": 756
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 67,
+        "word_length": 756
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 68,
+        "word_length": 756
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 69,
+        "word_length": 206
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 70,
+        "word_length": 206
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 71,
+        "word_length": 204
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 72,
+        "word_length": 204
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 73,
+        "word_length": 614
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 74,
+        "word_length": 614
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 75,
+        "word_length": 612
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 76,
+        "word_length": 612
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 77,
+        "word_length": 410
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 78,
+        "word_length": 410
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 79,
+        "word_length": 408
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 80,
+        "word_length": 408
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 81,
+        "word_length": 1082
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 82,
+        "word_length": 1082
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 83,
+        "word_length": 1080
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 84,
+        "word_length": 1080
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 85,
+        "word_length": 878
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 86,
+        "word_length": 878
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 87,
+        "word_length": 876
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 88,
+        "word_length": 876
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 89,
+        "word_length": 684
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 90,
+        "word_length": 684
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 91,
+        "word_length": 684
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 92,
+        "word_length": 684
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 93,
+        "word_length": 950
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 94,
+        "word_length": 950
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 95,
+        "word_length": 948
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 96,
+        "word_length": 948
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 97,
+        "word_length": 746
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 98,
+        "word_length": 746
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 99,
+        "word_length": 744
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 100,
+        "word_length": 744
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 101,
+        "word_length": 552
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 102,
+        "word_length": 552
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 103,
+        "word_length": 552
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 104,
+        "word_length": 552
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 105,
+        "word_length": 408
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 106,
+        "word_length": 816
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 107,
+        "word_length": 816
+      },
+      {
+        "all_31_contexts_identity": true,
+        "failing_contexts": [],
+        "seed_index": 108,
+        "word_length": 408
+      }
+    ],
+    "seed_count": 108,
+    "total_evaluations": 3348,
+    "verification_method": "INDEPENDENT: e4.eval(seed_word, [left, right]) for every (seed, context) pair, computed by this script from the raw seed_manifest.seed_words and source_preflight.context_registry.contexts arrays -- NOT read off the receipt's own all_source_tuples_equal / all_correction_occurrences_identity summary booleans (those are corroborating evidence, cited separately below, not the basis of this result)"
+  },
+  "spec_source": "docs/notes/direct_membership_design_v1.md section 7.2 (S0), section 8 (G4)",
+  "target": {
+    "identity_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000000000000000000",
+    "is_identity": true,
+    "kind": "hexagon",
+    "name": "hexagon_1_coface_0",
+    "quotient_value_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000000000000000000",
+    "verification_method": "RECEIPT-SOURCED, NOT independently re-derived: the target's free word is defined via a \"hexagon\" formula (base_gradient.kind==hexagon), not stored as a flat signed-letter list the way the 108 seeds are; reconstructing that formula from the q3_chief formula manifest to get an explicit free word for b was judged out of scope for this pass. The value used here (target6.base_gradient.quotient_value_hex) was computed by 157en's own producer and passed that run's own independent Stage-C checker per the 157en task's two-stage design -- it is cross-checked evidence, not a fresh independent computation by this script."
+  }
+}

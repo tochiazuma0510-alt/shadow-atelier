@@ -1,0 +1,86 @@
+{
+  "schema": "split-affine-1661-preregistration/v2",
+  "date": "2026-08-23",
+  "campaign": "sol-task-159i-second-window-after-final-deterministic-pgl28-crosscheck",
+  "status": "FROZEN_BEFORE_EXECUTION",
+  "FRAME": "B3_GENTLE",
+  "DIR": "SURVIVAL_TEST_IN_STRICT_PSL_LIFT_REFINEMENT",
+  "supersession": {
+    "supersedes": {
+      "path": "search/certs/split_affine_1661_preregistration_v1_20260823.json",
+      "bytes": 10883,
+      "sha256": "a9f3fc9e0c71de58d1c5f0434fa4f3a3c3908c4a77ddfddf79b5034e0897563f"
+    },
+    "v1_disposition": "SUPERSEDED_BEFORE_EXECUTION",
+    "v1_execution_started": false,
+    "v1_receipt_or_manifest_emitted": false,
+    "reason": "The initially pinned PGL28 independent-checker verdict contained a nondeterministic wall-runtime field and was replaced by the final deterministic verdict before this split census began."
+  },
+  "inherited_frozen_specification": {
+    "source": "Every mathematical and computational field of v1 other than its PGL28 checker input pin is inherited verbatim and remains load-bearing.",
+    "inherited_sections": [
+      "FRAME and DIR",
+      "object and type warnings",
+      "frozen_library_construction",
+      "frozen_marking_selection",
+      "marked_stability_core_and_strictness_gate",
+      "frozen_universes",
+      "frozen_predicate",
+      "CLAIM-COVER-1",
+      "controls_and_mutants",
+      "terminal_tokens",
+      "scope"
+    ],
+    "semantic_changes_from_v1": "NONE",
+    "allowed_change": "Input provenance repair only: pin the final deterministic PGL28 verdict, its checker source, and final checker report.",
+    "object": "PerfectGroup(32256,1), GAP [16,6,1], L2(8) 2^6; never [16,6,2]",
+    "joint_quotient": "G9 x E with reduction (g,e)->(g,q(e)); never target x E",
+    "arithmetic_scope": "ruling 970 P1-P5, isolation, and typed naturality remain conditional; no unconditional or full-972 prediction"
+  },
+  "ordering_gate": {
+    "required_first_window": "PGammaL(2,8) independent-intersection",
+    "final_verdict_path": "crosscheck/verdicts/pgl28_independent_window_v1_20260823.json",
+    "final_verdict_bytes": 4822,
+    "final_verdict_sha256": "401bdbc7a7b34c49e7217e997e72af4ec7dd6db3eccb09bd1ad8f265bc61e91a",
+    "required_terminal": "PGL28_INDEPENDENT_WINDOW_SURVIVES",
+    "required_cross_checked": true,
+    "observed_before_this_freeze": true
+  },
+  "frozen_universes_reaffirmed": {
+    "raw_lift_pairs": 4096,
+    "component_candidate_count": 193536,
+    "joined_candidate_count": 3483648,
+    "target_GT_rows": 972,
+    "source_F2_quotient_order": 94058496,
+    "target_F2_quotient_order": 1469664,
+    "strictness_ratio_M_over_K_in_F2": 64,
+    "exact_order_parameter": 18,
+    "raw_cartesian_cardinality": 1693052928,
+    "raw_charming_candidate_cardinality": 282175488,
+    "fail_closed_on_any_disagreement": true
+  },
+  "authoritative_input_pins": [
+    {"path": "search/certs/split_affine_1661_preregistration_v1_20260823.json", "bytes": 10883, "sha256": "a9f3fc9e0c71de58d1c5f0434fa4f3a3c3908c4a77ddfddf79b5034e0897563f"},
+    {"path": "ops/inbox_codex/sol_task_159i_idx3_unblock_psl_select.txt", "bytes": 3592, "sha256": "4ca94abaa37a4c4d73236445b1974f0f9ecb78b2a9a5f94e485d77628d89d49b"},
+    {"path": "search/certs/pgl28_independent_window_preregistration_v1_20260823.json", "bytes": 6913, "sha256": "b9e6d0b7d1ad69618c7874ed24b09f1a2477c89d006dd1cc7aa45a16030b04ef"},
+    {"path": "search/certs/pgl28_independent_window_receipt_v1_20260823.json", "bytes": 64765, "sha256": "04c1232ebc89bb027fa72c0bc1db036e6c13dfbd6712fa761c9520a7849ccdb4"},
+    {"path": "search/certs/pgl28_independent_window_execution_manifest_v1_20260823.json", "bytes": 2107, "sha256": "f998c0e78e05fac5cbc69c5a29725369164cc25a108d0c98bc409e651ebbca77"},
+    {"path": "crosscheck/check_pgl28_independent_window_v1.py", "bytes": 38519, "sha256": "55a88b4cadbd4121745b1495e693f1d544221a5373388985dc5a42f10c5e1f82"},
+    {"path": "crosscheck/verdicts/pgl28_independent_window_v1_20260823.json", "bytes": 4822, "sha256": "401bdbc7a7b34c49e7217e997e72af4ec7dd6db3eccb09bd1ad8f265bc61e91a"},
+    {"path": "sol/luna_reply_159i_pgl_checker.md", "bytes": 6698, "sha256": "06e83b8422c4b3b161c7621490fdce56a7731d3a59471d63477e4bc43ea175a8"},
+    {"path": "search/certs/campaign138_perfect_metadata_v1_20260815.json", "bytes": 8193, "sha256": "c984c65acbc211b3340aef9c019d22180831bbe5e95a51bccbf83d004424cb84"},
+    {"path": "crosscheck/verdicts/campaign138_perfect_metadata_v1_20260815.json", "bytes": 401, "sha256": "d53258f49e72c53eba48d37ddf8c573d548c6fa8fabb5b8a5965ea38f05b0372"},
+    {"path": "GAP-4.16.0/grp/perf5.grp", "bytes": 31099, "sha256": "bf415262a82b5e9a84faa71bb0f58974e8e8f172f2ffbf5c105b53cd2f7a9d15"},
+    {"path": "papers/2405.11725-nonabelian-quotients-gt-elementary.pdf", "bytes": 710490, "sha256": "dafa86c0f9e475800067a27dfeaaf7ef38abfdc66a5686579af6c5b9e3a1bcf3"},
+    {"path": "certificates/K9.v1.json", "bytes": 173224, "sha256": "ceac37e0039454d41254e549569aecef415ef4e3e53e484b0fc33ef6bffb8e5e"},
+    {"path": "crosscheck/verdicts/K9.v1.verdict.json", "bytes": 20991, "sha256": "9c299baba6cd3c49296621ecfe5efbc260d7971fa874f44465fa5e968cc065f9"},
+    {"path": "search/certs/s4_settled54_v2_20260812.json", "bytes": 9674, "sha256": "6975c6863fda385f7f95e873094d85613c1a36047a069485078eee5011c7df38"},
+    {"path": "crosscheck/verdicts/S4.psl.verdict.json", "bytes": 470, "sha256": "8d9d98965e270c2130b56fd6240c3b7460fe906ef5523f5e90396280dd043b28"},
+    {"path": "search/certs/b3_gentle_source_census_preflight_v1_20260823.json", "bytes": 887124, "sha256": "c30077133305c07ca0e58c9eaa700d42a512a6bbbce96c9c27d161e921e1aaf2"},
+    {"path": "crosscheck/verdicts/b3_gentle_source_census_v1_20260823.json", "bytes": 4931, "sha256": "e308a71323dc429d771d7fb86f507b3c17936716505dd6ca3ee3fbfdeecf7f4e"}
+  ],
+  "execution_authorization": "Only v2 may authorize an execution. Any receipt citing v1 alone is invalid and must be rejected.",
+  "scope": "One finite split affine family [16,6,1] only, executed second after the final deterministic cross-checked PGL28 window. Producer-only candidate census. No unconditional arithmetic prediction, no full-972 prediction, no Ihara-image proof, no B4/genuine claim, no other PSL shortlist family, and no Lean verification.",
+  "cross_checked": false,
+  "verified": false
+}

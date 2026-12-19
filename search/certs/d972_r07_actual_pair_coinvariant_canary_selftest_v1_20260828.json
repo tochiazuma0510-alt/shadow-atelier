@@ -1,0 +1,11 @@
+{
+  "schema": "d972-r07-actual-pair-coinvariant-canary/v1/selftest-fixture",
+  "expected": {
+    "cases": {
+      "pass": {"m1_dimension": 3, "jk_dimension": 1, "coinvariant_dimension": 2, "m0_dimension": 1, "pair_terminal": "PAIR_SATURATION_PASS", "multiplier_member": true, "multiplier_terminal": "MEMBER", "m1_rows": [], "jk_rows": [], "i0d_rows": [], "dual": null},
+      "saturation_fail": {"m1_dimension": 3, "jk_dimension": 1, "coinvariant_dimension": 2, "m0_dimension": 1, "pair_terminal": "PAIR_SATURATION_FAIL", "multiplier_member": true, "multiplier_terminal": "MEMBER", "m1_rows": [], "jk_rows": [], "i0d_rows": [], "dual": null},
+      "multiplier_fail": {"m1_dimension": 3, "jk_dimension": 0, "coinvariant_dimension": 3, "m0_dimension": 2, "pair_terminal": "PAIR_SATURATION_FAIL", "multiplier_member": false, "multiplier_terminal": "NONMEMBER", "m1_rows": [], "jk_rows": [], "i0d_rows": [], "dual": []}
+    },
+    "mutation_controls": {"attempted": 15, "rejected": 15, "names": ["input_word", "context_order", "left_translation", "global_zero_merge", "orbit_closure", "kernel_generation", "kernel_sign", "coinvariant_dimension", "reduction_map", "multiplier_coefficient", "boundary_ancestry", "dual_annihilation", "stale_round", "checkpoint", "resource_terminal"]}
+  }
+}

@@ -1,0 +1,357 @@
+{
+ "schema": "pilot2-ben6-b-geom/v1",
+ "inputs": {
+  "cert": "search/certs/pilot2_ben5_L7_v1_20260829.json",
+  "Q_printed": "+8*X1X3 -8*X2X2 +6*X2X4 +6*X3X3 -9*X4X4",
+  "C_printed": "+32*X1X1X4 -32*X2X2X2 -48*X2X2X4 -54*X2X4X4 +54*X3X3X4 -45*X4X4X4"
+ },
+ "arithmetic": "exact sympy Rational; no floats in any verdict",
+ "convention_check": {
+  "A_cubed_is_identity": true,
+  "A_order": 3,
+  "iota_squared_is_identity": true,
+  "A_P0_is_P1": true,
+  "A_P1_is_Pinf": true,
+  "A_Pinf_is_P0": true,
+  "iota_fixes_P0": true,
+  "iota_swaps_P1_Pinf": true,
+  "point_action_convention": "p |-> M p (column); confirmed by A*P_0 ~ P_1 exactly"
+ },
+ "invariance": {
+  "Q_o_A_over_Q": "1",
+  "Q_o_A_equals_Q": true,
+  "Q_o_iota_equals_Q": true,
+  "C_o_A_minus_C_in_Q_times_linear": true,
+  "C_o_iota_minus_C_in_Q_times_linear": true,
+  "C_o_A_equals_C_exactly": false,
+  "C_o_iota_equals_C_exactly": true
+ },
+ "S3_in_PGL4": {
+  "iota_A_iota_equals_A_inverse": true,
+  "iota_A_iota_equals_A_inverse_projectively": true,
+  "order_of_group_generated_in_PGL4": 6,
+  "is_S3": true,
+  "element_orders_in_PGL4": [
+   1,
+   2,
+   2,
+   2,
+   3,
+   3
+  ],
+  "order_multiset_is_S3": true
+ },
+ "three_involutions": [
+  {
+   "matrix": [
+    [
+     "-1",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "1"
+    ]
+   ],
+   "fixes_P0": true,
+   "fixes_P1": false,
+   "fixes_Pinf": false
+  },
+  {
+   "matrix": [
+    [
+     "1/8",
+     "9/16",
+     "-27/32",
+     "81/64"
+    ],
+    [
+     "1/4",
+     "5/8",
+     "-3/16",
+     "-27/32"
+    ],
+    [
+     "-1/2",
+     "-1/4",
+     "-5/8",
+     "-9/16"
+    ],
+    [
+     "1/3",
+     "-1/2",
+     "-1/4",
+     "-1/8"
+    ]
+   ],
+   "fixes_P0": false,
+   "fixes_P1": false,
+   "fixes_Pinf": true
+  },
+  {
+   "matrix": [
+    [
+     "1/8",
+     "-9/16",
+     "-27/32",
+     "-81/64"
+    ],
+    [
+     "-1/4",
+     "5/8",
+     "3/16",
+     "-27/32"
+    ],
+    [
+     "-1/2",
+     "1/4",
+     "-5/8",
+     "9/16"
+    ],
+    [
+     "-1/3",
+     "-1/2",
+     "1/4",
+     "-1/8"
+    ]
+   ],
+   "fixes_P0": false,
+   "fixes_P1": true,
+   "fixes_Pinf": false
+  }
+ ],
+ "each_involution_fixes_exactly_one_of_P0_P1_Pinf": true,
+ "eigen_and_character": {
+  "char_poly_of_A_factored": "(t - 1)**2*(t**2 + t + 1)",
+  "char_poly_expanded": "t**4 - t**3 - t + 1",
+  "char_poly_is_(t-1)^2(t^2+t+1)": true,
+  "dim_ker_A_minus_I": 2,
+  "dim_ker_A2_plus_A_plus_I": 2,
+  "multiplicities_(triv,chi,chi2)": [
+   2,
+   1,
+   1
+  ],
+  "matches_Chevalley_Weil_2_1_1": true,
+  "trace_A": "1",
+  "trace_iota": "0",
+  "S3_character_(1,3cyc,transp)": [
+   4,
+   1,
+   0
+  ],
+  "S3_decomposition_(triv,sign,std)": [
+   1,
+   1,
+   1
+  ],
+  "H0K_is_triv+sign+std": true
+ },
+ "fix_A": {
+  "dim_E1": 2,
+  "E1_basis": [
+   [
+    "3/4",
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "-9/4",
+    "0",
+    "1"
+   ]
+  ],
+  "X_meets_line_P(E1)": {
+   "kind": "line",
+   "Q_on_line": "3*(4*s**2 - 21*u**2)",
+   "C_on_line": "18*u*(4*s**2 + 11*u**2)",
+   "gcd": "3",
+   "n_common_points": 0
+  },
+  "A_restricted_to_Ew_charpoly": "t**2 + t + 1",
+  "Q_at_omega_eigenpoint": "0",
+  "C_at_omega_eigenpoint": "-288",
+  "omega_eigenpoint_on_X": false
+ },
+ "fix_involutions": [
+  {
+   "involution": [
+    [
+     "-1",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "1"
+    ]
+   ],
+   "dim_plus": 2,
+   "dim_minus": 2,
+   "plus_line": {
+    "tag": "+1 eigenline",
+    "Q_on_line": "-8*s**2 + 6*s*u - 9*u**2",
+    "C_on_line": "-32*s**3 - 48*s**2*u - 54*s*u**2 - 45*u**3",
+    "gcd_of_the_two_restrictions": "1",
+    "n_intersection_points_with_multiplicity": 0,
+    "gcd_squarefree": true
+   },
+   "minus_line": {
+    "tag": "-1 eigenline",
+    "Q_on_line": "2*u*(4*s + 3*u)",
+    "C_on_line": "0",
+    "gcd_of_the_two_restrictions": "2*u*(4*s + 3*u)",
+    "n_intersection_points_with_multiplicity": 2,
+    "gcd_squarefree": true
+   },
+   "F_tau": 2
+  },
+  {
+   "involution": [
+    [
+     "1/8",
+     "9/16",
+     "-27/32",
+     "81/64"
+    ],
+    [
+     "1/4",
+     "5/8",
+     "-3/16",
+     "-27/32"
+    ],
+    [
+     "-1/2",
+     "-1/4",
+     "-5/8",
+     "-9/16"
+    ],
+    [
+     "1/3",
+     "-1/2",
+     "-1/4",
+     "-1/8"
+    ]
+   ],
+   "dim_plus": 2,
+   "dim_minus": 2,
+   "plus_line": {
+    "tag": "+1 eigenline",
+    "Q_on_line": "-44*s**2 - 84*s*u - 63*u**2",
+    "C_on_line": "2*(128*s**3 + 444*s**2*u + 324*s*u**2 + 99*u**3)",
+    "gcd_of_the_two_restrictions": "1",
+    "n_intersection_points_with_multiplicity": 0,
+    "gcd_squarefree": true
+   },
+   "minus_line": {
+    "tag": "-1 eigenline",
+    "Q_on_line": "3*(2*s - 3*u)*(2*s + u)",
+    "C_on_line": "18*u*(2*s - 3*u)*(2*s + u)",
+    "gcd_of_the_two_restrictions": "3*(2*s - 3*u)*(2*s + u)",
+    "n_intersection_points_with_multiplicity": 2,
+    "gcd_squarefree": true
+   },
+   "F_tau": 2
+  },
+  {
+   "involution": [
+    [
+     "1/8",
+     "-9/16",
+     "-27/32",
+     "-81/64"
+    ],
+    [
+     "-1/4",
+     "5/8",
+     "3/16",
+     "-27/32"
+    ],
+    [
+     "-1/2",
+     "1/4",
+     "-5/8",
+     "9/16"
+    ],
+    [
+     "-1/3",
+     "-1/2",
+     "1/4",
+     "-1/8"
+    ]
+   ],
+   "dim_plus": 2,
+   "dim_minus": 2,
+   "plus_line": {
+    "tag": "+1 eigenline",
+    "Q_on_line": "-44*s**2 + 84*s*u - 63*u**2",
+    "C_on_line": "-2*(128*s**3 - 444*s**2*u + 324*s*u**2 - 99*u**3)",
+    "gcd_of_the_two_restrictions": "1",
+    "n_intersection_points_with_multiplicity": 0,
+    "gcd_squarefree": true
+   },
+   "minus_line": {
+    "tag": "-1 eigenline",
+    "Q_on_line": "3*(2*s - u)*(2*s + 3*u)",
+    "C_on_line": "18*u*(2*s - u)*(2*s + 3*u)",
+    "gcd_of_the_two_restrictions": "3*(2*s - u)*(2*s + 3*u)",
+    "n_intersection_points_with_multiplicity": 2,
+    "gcd_squarefree": true
+   },
+   "F_tau": 2
+  }
+ ],
+ "F_tau_list": [
+  2,
+  2,
+  2
+ ],
+ "genera": {
+  "g_X": 4,
+  "dim_H0K_fixed_by_C3": 2,
+  "dim_H0K_fixed_by_C2": 2,
+  "dim_H0K_fixed_by_S3": 1,
+  "genus_X_mod_C3_by_invariant_differentials": 2,
+  "genus_X_mod_C2_by_invariant_differentials": 2,
+  "genus_X_mod_S3_by_invariant_differentials": 1,
+  "F3_geometric": 0,
+  "genus_X_mod_C3_by_RH": "2",
+  "F_tau_geometric": 2,
+  "genus_X_mod_C2_by_RH": "2",
+  "total_involution_fixed_points": 6,
+  "genus_X_mod_S3_by_RH": "1"
+ }
+}

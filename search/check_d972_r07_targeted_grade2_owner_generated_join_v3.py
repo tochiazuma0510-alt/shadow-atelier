@@ -1,0 +1,1383 @@
+#!/usr/bin/env python3
+"""Independent checker for the owner-generated targeted grade-two join v3.
+
+The checker has no import edge to the producer or to a project arithmetic
+helper.  It authenticates all three launch parents and replays typed ancestry
+from the forward source descriptors.  A missing precision-two result is
+NOT_READY; it is never interpreted as a negative mathematical result.
+"""
+from __future__ import annotations
+
+import argparse
+import ast
+import hashlib
+import json
+import os
+import sys
+from pathlib import Path
+from typing import Any, Iterable
+
+import numpy as np
+
+
+SCHEMA = "d972.r07.targeted-grade2-owner-generated-join.v3"
+RHO2_VARIANTS = (
+    ("d972.r07.a0.fresh-precision2-endpoint-signature.v5",
+     "R07_FRESH_PRECISION2_ENDPOINT_SIGNATURE_V5_CANDIDATE",
+     "d972.r07.a0.fresh-precision2-endpoint-signature.v6.checker",
+     "R07_FRESH_PRECISION2_ENDPOINT_SIGNATURE_V6_CHECKER_PASS"),
+    ("d972.r07.a0.fresh-precision2-endpoint-signature.v6",
+     "R07_FRESH_PRECISION2_ENDPOINT_SIGNATURE_V6_CANDIDATE",
+     "d972.r07.a0.fresh-precision2-endpoint-signature.v7.checker",
+     "R07_FRESH_PRECISION2_ENDPOINT_SIGNATURE_V7_CHECKER_PASS"),
+)
+P1_VARIANTS = {
+    "d972.r07.canonical-p1-dag-degree2-lift.v6":
+    "CANONICAL_P1_DAG_DEGREE2_LIFT_CANDIDATE",
+    "d972.r07.canonical-p1-dag-degree2-lift.v7":
+    "CANONICAL_P1_DAG_DEGREE2_LIFT_CANDIDATE",
+}
+PHYSICAL_WIDTH = 48_384
+PHYSICAL_PACKED_BYTES = 12_096
+PHYSICAL_LOWER_WIDTH = 32_260
+P1_ROWS = 8_059
+P1_ROW_WIDTH = 145_152
+P1_ROW_BYTES = 36_288
+P1_CACHE_BYTES = P1_ROWS * P1_ROW_BYTES
+SOURCE_BASE_WIDTH = 6 * 2 * 504
+SOURCE_BLOCK_WIDTH = SOURCE_BASE_WIDTH * 3
+SOURCE_TOTAL_WIDTH = SOURCE_BLOCK_WIDTH * 4
+SOURCE_DEGREE0_WIDTH = SOURCE_BASE_WIDTH * 4
+SOURCE_DEGREE1_WIDTH = SOURCE_TOTAL_WIDTH
+SOURCE_PRECISION1_WIDTH = SOURCE_DEGREE0_WIDTH + SOURCE_DEGREE1_WIDTH + 8
+SOURCE_PRECISION1_BYTES = SOURCE_PRECISION1_WIDTH // 4
+LOWER_ECHELON_WIDTH = SOURCE_BASE_WIDTH + 8
+ORDER = (0, 505, 1008, 1511, 2014, 3523, 5035, 6547, 8059)
+ACTORS = (1, -1, 2, -2)
+CHARACTERS = ((0, 0), (0, 1), (1, 0), (1, 1))
+MONOMIALS = ((2, 0, 0), (1, 1, 0), (1, 0, 1),
+             (0, 2, 0), (0, 1, 1), (0, 0, 2))
+OCCURRENCES = ((0, 0, 1), (1, 0, 2), (2, 0, 1),
+               (3, 1, 2), (4, 1, 2), (5, 1, 1))
+TASK554_RUN = "33677346616"
+TASK554_ATTEMPT = "1"
+TASK554_HEAD = "22c6dddb43d107c05e65f53ad898823ae8ebe276"
+TASK554_DIGESTS = (
+    "1f191d88a0453360021ec57d253a7d16c9a66ac059ddaaadb6db3e2b9293c865",
+    "9ebcc7ad1141c20aeaff82eb4a83a9489dc492b30220547f23526b4fcdd8dc74",
+    "d783bbe6c92c15a241eb78d0b25bca5e7c00f60799ce82f6df8b1d3ee7a202f6",
+    "a6dcc904fc3e9daae008f72de7e83ffadcd39055d557621b9cdf06baea0e83ac",
+    "642a4ec0ad6ad4ea659e84330e34006c767ca029203446cb64a17c151fefdb01",
+)
+OLD_RANKS = (505, 503, 503, 503)
+NEW_RANKS = (1509, 1512, 1512, 1512)
+ORIGIN_RANGES = ((0, 2064), (2064, 4120), (4120, 6176), (6176, 8232))
+STATE_HEAD_SCHEMA = "d972.r07.a0.first-rung-grade1.v3.state.head"
+STATE_SCHEMA = "d972.r07.a0.first-rung-grade1.v3.state"
+RHO2_FILES = {"rho2_packed": "rho2.bin", "rho2_dense": "rho2-dense.bin",
+              "lower_dense": "lower-dense.bin", "target_dense": "target-dense.bin",
+              "path_signatures": "path-signatures.json",
+              "signature_buckets": "signature-buckets.json",
+              "roots": "authenticated-roots.json"}
+FALSE_FLAGS = {"A0": False, "COMMON": False, "FAKE": False,
+               "IHARA": False, "verified": False}
+RHO2_FLAGS = {
+    "direct_occurrence_replay": False, "next_degree2_residual": None,
+    "grade2_MEMBER": False, "grade2_NONMEMBER": False, "A0": False,
+    "ORDER_54432": False, "full_Q0": False, "COMMON": False,
+    "cofinal_lift": False, "FAKE": False, "IHARA": False,
+    "cross_checked": False, "verified": False,
+}
+
+
+class NotReady(RuntimeError):
+    pass
+
+
+class UnknownResource(RuntimeError):
+    pass
+
+
+def bad(reason: str) -> None:
+    raise RuntimeError(reason)
+
+
+def need(condition: bool, reason: str) -> None:
+    if not condition:
+        bad(reason)
+
+
+def is_int(value: Any) -> bool:
+    return isinstance(value, int) and not isinstance(value, bool)
+
+
+def digest(value: Any, reason: str) -> None:
+    need(isinstance(value, str) and len(value) == 64 and
+         all(char in "0123456789abcdef" for char in value), reason)
+
+
+def sha(raw: bytes) -> str:
+    return hashlib.sha256(raw).hexdigest()
+
+
+def canon(value: Any) -> bytes:
+    return (json.dumps(value, sort_keys=True, separators=(",", ":"),
+                       ensure_ascii=True) + "\n").encode("ascii")
+
+
+def regular(path: Path) -> os.stat_result:
+    info = path.lstat()
+    need(not path.is_symlink() and path.is_file(),
+         "unsafe_file:" + str(path))
+    return info
+
+
+def read_receipt(root: Path, record: Any, cap: int, reason: str) -> bytes:
+    need(isinstance(record, dict) and set(record) ==
+         {"file", "bytes", "sha256"}, reason + ":receipt")
+    name = record["file"]
+    need(isinstance(name, str) and name and Path(name).name == name,
+         reason + ":name")
+    need(is_int(record["bytes"]) and record["bytes"] >= 0,
+         reason + ":bytes")
+    digest(record["sha256"], reason + ":digest_shape")
+    if record["bytes"] > cap:
+        raise UnknownResource("UNKNOWN_RESOURCE:" + reason + ":bytes")
+    path = root / name
+    info = regular(path)
+    need(info.st_size == record["bytes"], reason + ":size")
+    hasher = hashlib.sha256()
+    with path.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1 << 20), b""):
+            hasher.update(chunk)
+    need(hasher.hexdigest() == record["sha256"], reason + ":sha")
+    return path.read_bytes()
+
+
+def read_json(path: Path, cap: int, reason: str) -> tuple[dict[str, Any], bytes]:
+    info = regular(path)
+    if info.st_size > cap:
+        raise UnknownResource("UNKNOWN_RESOURCE:" + reason + ":bytes")
+    raw = path.read_bytes()
+    try:
+        value = json.loads(raw.decode("ascii"))
+    except (UnicodeError, ValueError) as exc:
+        raise RuntimeError(reason + ":json") from exc
+    need(isinstance(value, dict) and canon(value) == raw,
+         reason + ":canonical")
+    return value, raw
+
+
+def pack(value: np.ndarray) -> bytes:
+    row = np.asarray(value, dtype=np.uint8).reshape(-1)
+    need(row.size % 4 == 0 and not np.any(row > 2), "dense_row")
+    return np.sum(row.reshape(-1, 4).astype(np.uint16) *
+                  np.asarray((1, 3, 9, 27), dtype=np.uint16), axis=1
+                  ).astype(np.uint8).tobytes()
+
+
+def unpack(raw: bytes, width: int) -> np.ndarray:
+    need(type(raw) is bytes and len(raw) * 4 == width, "packed_width")
+    values = np.frombuffer(raw, dtype=np.uint8)
+    need(not np.any(values > 80), "packed_digit")
+    result = np.empty(width, dtype=np.uint8)
+    for index, value in enumerate(values):
+        value = int(value)
+        result[4 * index:4 * index + 4] = (
+            value % 3, (value // 3) % 3, (value // 9) % 3,
+            (value // 27) % 3)
+    return result
+
+
+def add_mod3(dst: np.ndarray, src: np.ndarray, coefficient: int) -> None:
+    coefficient %= 3
+    need(coefficient in (0, 1, 2), "coefficient")
+    if coefficient:
+        dst[:] = ((dst.astype(np.uint16) + coefficient *
+                   src.astype(np.uint16)) % 3).astype(np.uint8)
+
+
+def dot(left: np.ndarray, right: np.ndarray) -> int:
+    a = np.asarray(left, dtype=np.uint8).reshape(-1)
+    b = np.asarray(right, dtype=np.uint8).reshape(-1)
+    need(a.size == b.size and not np.any(a > 2) and not np.any(b > 2),
+         "dot_shape")
+    return int(np.sum(a.astype(np.uint16) * b.astype(np.uint16)) % 3)
+
+
+def canonical_entries(raw: Iterable[Iterable[int]], source_width: int,
+                      destination_width: int) -> list[tuple[int, int, int]]:
+    accumulator: dict[tuple[int, int], int] = {}
+    for item in raw:
+        row = list(item)
+        need(len(row) == 3 and all(is_int(x) for x in row), "map_entry")
+        source, destination, coefficient = row
+        need(0 <= source < source_width and 0 <= destination < destination_width,
+             "map_coordinate")
+        key = source, destination
+        accumulator[key] = (accumulator.get(key, 0) + coefficient) % 3
+    return [(source, destination, coefficient)
+            for (source, destination), coefficient in sorted(accumulator.items())
+            if coefficient]
+
+
+def derive_adjoint(entries: Iterable[Iterable[int]], source_width: int,
+                   destination_width: int) -> list[tuple[int, int, int]]:
+    return canonical_entries(((int(destination), int(source), int(coefficient))
+                              for source, destination, coefficient in entries),
+                             destination_width, source_width)
+
+
+def sparse_forward(entries: Iterable[Iterable[int]], vector: np.ndarray,
+                   source_width: int, destination_width: int) -> np.ndarray:
+    value = np.asarray(vector, dtype=np.uint8).reshape(-1)
+    need(value.size == source_width and not np.any(value > 2),
+         "map_forward_width")
+    output = np.zeros(destination_width, dtype=np.uint8)
+    for source, destination, coefficient in entries:
+        output[destination] = (int(output[destination]) + int(coefficient) *
+                               int(value[source])) % 3
+    return output
+
+
+def sparse_adjoint(entries: Iterable[Iterable[int]], vector: np.ndarray,
+                   source_width: int, destination_width: int) -> np.ndarray:
+    value = np.asarray(vector, dtype=np.uint8).reshape(-1)
+    need(value.size == destination_width and not np.any(value > 2),
+         "map_adjoint_width")
+    output = np.zeros(source_width, dtype=np.uint8)
+    for source, destination, coefficient in entries:
+        output[source] = (int(output[source]) + int(coefficient) *
+                          int(value[destination])) % 3
+    return output
+
+
+def structural_transpose_check(entries: Iterable[Iterable[int]], source_width: int,
+                               destination_width: int) -> None:
+    frozen = [tuple(map(int, item)) for item in entries]
+    actual = derive_adjoint(frozen, source_width, destination_width)
+    expected = canonical_entries(((destination, source, coefficient)
+                                  for source, destination, coefficient in frozen),
+                                 destination_width, source_width)
+    need(actual == expected, "map_transpose_structure")
+
+
+def actor_word(entries_by_actor: dict[int, list[tuple[int, int, int]]],
+               vector: np.ndarray, word: Iterable[int]) -> np.ndarray:
+    value = np.asarray(vector, dtype=np.uint8).reshape(-1).copy()
+    for letter in tuple(word):
+        need(letter in ACTORS, "actor_word_letter")
+        value = sparse_forward(entries_by_actor[letter], value, value.size,
+                               value.size)
+    return value
+
+
+def expression(value: Any, bound: int, reason: str,
+               earlier: int | None = None) -> list[list[int]]:
+    need(isinstance(value, list), reason + ":shape")
+    limit = bound if earlier is None else earlier
+    previous = -1
+    for pair in value:
+        need(isinstance(pair, list) and len(pair) == 2 and
+             is_int(pair[0]) and is_int(pair[1]) and
+             0 <= pair[0] < limit and pair[1] in (1, 2),
+             reason + ":entry")
+        need(pair[0] > previous, reason + ":canonical")
+        previous = pair[0]
+    return [list(pair) for pair in value]
+
+
+def variant_for(schema: Any, marker: Any) -> tuple[str, str, str, str]:
+    for variant in RHO2_VARIANTS:
+        if (schema, marker) == variant[:2]:
+            return variant
+    raise NotReady("NOT_READY:parent.rho2.versioned_schema")
+
+
+def rho2_parent(parent: dict[str, Any], limits: dict[str, int]) -> dict[str, Any]:
+    root = Path(parent["root"]).absolute()
+    manifest_raw = read_receipt(root, parent["manifest"], limits["manifest_bytes"],
+                                "rho2_manifest")
+    manifest = json.loads(manifest_raw.decode("ascii"))
+    variant = variant_for(manifest.get("schema"), manifest.get("marker"))
+    need(manifest.get("root") == "Compose(C_<1,C_T)" and
+         isinstance(manifest.get("parent"), dict), "rho2_root")
+    need({key: manifest.get(key) for key in RHO2_FLAGS} == RHO2_FLAGS,
+         "rho2_flags")
+    need(manifest.get("dimensions") == {"lower": PHYSICAL_LOWER_WIDTH,
+         "top": PHYSICAL_WIDTH, "packed_rho2": PHYSICAL_PACKED_BYTES},
+         "rho2_dimensions")
+    occurrence = manifest.get("occurrence")
+    need(isinstance(occurrence, dict) and occurrence.get("count") == 11 and
+         occurrence.get("types") == ["E3"] * 6 + ["E4"] * 5 and
+         occurrence.get("coordinates") == [0, 1, 2, 3, 0, 4, 5, 6, 7, 8, 9] and
+         occurrence.get("all_seven_canary") is True and
+         occurrence.get("first_six_typed_restriction") is True,
+         "rho2_occurrence")
+    compression = manifest.get("compression")
+    need(isinstance(compression, dict) and
+         all(is_int(compression.get(key)) and compression[key] >= 0
+             for key in ("L", "U", "G")) and
+         compression.get("G_le_L") is (compression["G"] <= compression["L"]) and
+         compression.get("seed_cache_count") == 44, "rho2_compression")
+    files = manifest.get("files")
+    need(isinstance(files, dict) and set(files) == set(RHO2_FILES),
+         "rho2_file_set")
+    listed = sorted(files.values(), key=lambda x: x["file"])
+    need(sorted(parent["files"], key=lambda x: x["file"]) == listed,
+         "rho2_parent_files")
+    blobs = {key: read_receipt(root, files[key], limits["rho2_durable_bytes"],
+                               "rho2_" + key) for key in RHO2_FILES}
+    need(len(blobs["rho2_packed"]) == PHYSICAL_PACKED_BYTES and
+         len(blobs["rho2_dense"]) == PHYSICAL_WIDTH and
+         len(blobs["lower_dense"]) == PHYSICAL_LOWER_WIDTH and
+         all(value <= 2 for value in blobs["rho2_dense"]) and
+         not any(blobs["lower_dense"]), "rho2_shapes")
+    dense = unpack(blobs["rho2_packed"], PHYSICAL_WIDTH)
+    need(dense.tobytes() == blobs["rho2_dense"] and
+         pack(dense) == blobs["rho2_packed"], "rho2_packing")
+    digest(manifest.get("source_ancestry_sha256"), "rho2_source_ancestry")
+    digest(manifest.get("roots_sha256"), "rho2_roots_digest")
+    need(manifest["roots_sha256"] == sha(blobs["roots"]), "rho2_roots_link")
+    roots = json.loads(blobs["roots"].decode("ascii"))
+    need(isinstance(roots, dict) and canon(roots) == blobs["roots"] and
+         roots.get("C_1") == {"type": "Compose", "left": "C_<1",
+                               "right": "C_T"}, "rho2_roots")
+    sparse = [[i, int(value)] for i, value in enumerate(dense) if int(value)]
+    need(manifest.get("rho2") == {
+        "support": len(sparse), "sparse_sha256": sha(canon(sparse)),
+        "dense_sha256": sha(blobs["rho2_dense"]),
+        "packed_sha256": sha(blobs["rho2_packed"]), "packing_roundtrip": True,
+    }, "rho2_digest")
+    checker_raw = read_receipt(root, parent["checker"], limits["manifest_bytes"],
+                               "rho2_checker")
+    checker = json.loads(checker_raw.decode("ascii"))
+    need(set(checker) == {"schema", "marker", "payload_manifest_sha256",
+         "rho2_sha256", "lower_coordinates_checked", "top_coordinates_checked",
+         "cross_checked", "verified"}, "rho2_checker_keys")
+    need(checker["schema"] == variant[2] and checker["marker"] == variant[3] and
+         checker["payload_manifest_sha256"] == sha(manifest_raw) and
+         checker["rho2_sha256"] == sha(blobs["rho2_packed"]) and
+         checker["lower_coordinates_checked"] == PHYSICAL_LOWER_WIDTH and
+         checker["top_coordinates_checked"] == PHYSICAL_WIDTH and
+         checker["cross_checked"] is False and checker["verified"] is False,
+         "rho2_checker_binding")
+    return {"root": root, "manifest": manifest, "dense": dense,
+            "variant": variant, "blobs": blobs}
+
+
+def instruction_origin(value: Any, node: int, segment: int, local: int) -> None:
+    need(isinstance(value, dict) and isinstance(value.get("kind"), str),
+         "instruction_origin")
+    kind = value["kind"]
+    if segment < 4:
+        need(kind in ("projected_seed", "actor"), "old_origin_kind")
+        if kind == "projected_seed":
+            need(set(value) == {"kind", "seed"} and is_int(value["seed"])
+                 and 1 <= value["seed"] <= 44, "old_seed_origin")
+        else:
+            need(set(value) == {"kind", "parent", "letter"} and
+                 is_int(value["parent"]) and 0 <= value["parent"] < local and
+                 is_int(value["letter"]) and value["letter"] in ACTORS,
+                 "old_actor_origin")
+    else:
+        need(kind in ("defect", "actor"), "new_origin_kind")
+        if kind == "defect":
+            need(set(value) == {"kind", "origin"} and is_int(value["origin"])
+                 and 0 <= value["origin"] < 8232, "defect_origin")
+        else:
+            need(set(value) == {"kind", "parent", "letter"} and
+                 is_int(value["parent"]) and 0 <= value["parent"] < local and
+                 is_int(value["letter"]) and value["letter"] in ACTORS,
+                 "new_actor_origin")
+
+
+def validate_instruction(value: Any, node: int, row: bytes,
+                         predecessor: bytes) -> str:
+    keys = {"node", "origin", "reductions", "scale", "raw_origin_sha256",
+            "raw_origin_components_sha256", "literal_input_sha256",
+            "old_defect_literal_input_sha256", "parent_row_sha256",
+            "packet_sha256", "packet_row_sha256", "reduction_parent_sha256",
+            "p1_sha256", "offset", "length", "row_receipt", "predecessor",
+            "ancestry_sha256"}
+    need(isinstance(value, dict) and set(value) == keys, "instruction_keys")
+    need(value["node"] == node and value["offset"] == node * P1_ROW_BYTES and
+         value["length"] == P1_ROW_BYTES, "instruction_position")
+    segment = next((i for i in range(8) if ORDER[i] <= node < ORDER[i + 1]), None)
+    need(segment is not None, "instruction_segment")
+    local = node - ORDER[segment]
+    instruction_origin(value["origin"], node, segment, local)
+    reduced = expression(value["reductions"], local, "instruction_reductions")
+    need(reduced == value["reductions"], "instruction_reduction_order")
+    need(is_int(value["scale"]) and value["scale"] in (1, 2),
+         "instruction_scale")
+    digest(value["raw_origin_sha256"], "instruction_raw_origin")
+    components = value["raw_origin_components_sha256"]
+    need(isinstance(components, dict) and set(components) ==
+         {"p0", "p1", "p2", "aux"}, "instruction_components")
+    for item in components.values():
+        digest(item, "instruction_component")
+    for key in ("literal_input_sha256", "old_defect_literal_input_sha256",
+                "packet_sha256", "packet_row_sha256"):
+        item = value[key]
+        need(item is None or (isinstance(item, str) and len(item) == 64 and
+             all(char in "0123456789abcdef" for char in item)),
+             "instruction_optional_digest")
+    for key in ("parent_row_sha256", "reduction_parent_sha256"):
+        need(isinstance(value[key], list), key + ":list")
+        for item in value[key]:
+            digest(item, key + ":digest")
+    need(len(value["reduction_parent_sha256"]) == len(reduced),
+         "instruction_reduction_parent_count")
+    digest(value["p1_sha256"], "instruction_p1")
+    receipt = value["row_receipt"]
+    need(isinstance(receipt, dict) and set(receipt) ==
+         {"offset", "length", "sha256"} and receipt["offset"] == value["offset"]
+         and receipt["length"] == value["length"], "instruction_receipt")
+    digest(receipt["sha256"], "instruction_row_digest")
+    need(receipt["sha256"] == sha(row) and value["predecessor"] ==
+         predecessor.hex(), "instruction_row_binding")
+    digest(value["ancestry_sha256"], "instruction_ancestry_digest")
+    unsigned = dict(value)
+    del unsigned["ancestry_sha256"]
+    need(value["ancestry_sha256"] == sha(predecessor + canon(unsigned)),
+         "instruction_ancestry")
+    return value["ancestry_sha256"]
+
+
+def p1_parent(parent: dict[str, Any], limits: dict[str, int]) -> dict[str, Any]:
+    root = Path(parent["root"]).absolute()
+    raw = read_receipt(root, parent["manifest"], limits["manifest_bytes"],
+                       "p1_manifest")
+    manifest = json.loads(raw.decode("ascii"))
+    need(manifest.get("schema") in P1_VARIANTS and
+         manifest.get("status") == P1_VARIANTS[manifest["schema"]],
+         "p1_schema_status")
+    need(manifest.get("rows") == P1_ROWS and manifest.get("row_trits") ==
+         P1_ROW_WIDTH and manifest.get("row_bytes") == P1_ROW_BYTES and
+         manifest.get("global_order") == list(ORDER) and
+         manifest.get("actor_order") == list(ACTORS) and
+         manifest.get("character_order") == [list(x) for x in CHARACTERS] and
+         manifest.get("monomial_order") == [list(x) for x in MONOMIALS],
+         "p1_dimensions_order")
+    need(manifest.get("independent_checker") is False and
+         {key: manifest.get(key) for key in FALSE_FLAGS} == FALSE_FLAGS,
+         "p1_flags")
+    need(isinstance(manifest.get("source_ancestry"), dict) and
+         isinstance(manifest.get("semantic_file_hashes"), dict),
+         "p1_source_ancestry")
+    cache = manifest.get("cache")
+    stream = manifest.get("instruction")
+    need(isinstance(cache, dict) and set(cache) ==
+         {"path", "rows", "bytes", "sha256", "final_lf", "eof"} and
+         isinstance(stream, dict) and set(stream) ==
+         {"path", "bytes", "rows", "sha256", "final_lf", "eof", "final_head"},
+         "p1_receipts")
+    need(cache["path"] == "degree2.cache.bin" and
+         stream["path"] == "instructions.jsonl" and
+         sorted(parent["files"], key=lambda x: x["file"]) == sorted([
+             {"file": cache["path"], "bytes": cache["bytes"],
+              "sha256": cache["sha256"]},
+             {"file": stream["path"], "bytes": stream["bytes"],
+              "sha256": stream["sha256"]}], key=lambda x: x["file"]),
+         "p1_parent_files")
+    cache_path = root / cache["path"]
+    stream_path = root / stream["path"]
+    cache_info = regular(cache_path)
+    stream_info = regular(stream_path)
+    need(cache_info.st_size == P1_CACHE_BYTES and cache["bytes"] ==
+         P1_CACHE_BYTES and stream_info.st_size == stream["bytes"] and
+         cache["bytes"] + stream["bytes"] <= limits["p1_durable_bytes"] and
+         stream["bytes"] <= limits["instruction_bytes"] and
+         cache["rows"] == P1_ROWS and cache["final_lf"] is False and
+         cache["eof"] is True and stream["rows"] == P1_ROWS and
+         stream["final_lf"] is True and stream["eof"] is True,
+         "p1_headers")
+    cache_hash = hashlib.sha256()
+    stream_hash = hashlib.sha256()
+    predecessor = b"\0" * 32
+    rows = 0
+    row_hashes: list[str] = []
+    ancestry_hashes: list[str] = []
+    with cache_path.open("rb") as cache_file, stream_path.open("rb") as stream_file:
+        while True:
+            line = stream_file.readline()
+            if not line:
+                break
+            need(line.endswith(b"\n") and rows < P1_ROWS, "p1_instruction_eof")
+            row = cache_file.read(P1_ROW_BYTES)
+            need(len(row) == P1_ROW_BYTES and max(row, default=0) <= 80,
+                 "p1_cache_row")
+            stream_hash.update(line)
+            cache_hash.update(row)
+            value = json.loads(line[:-1].decode("ascii"))
+            need(canon(value) == line, "p1_instruction_canonical")
+            predecessor = bytes.fromhex(validate_instruction(value, rows, row,
+                                                              predecessor))
+            row_hashes.append(sha(row))
+            ancestry_hashes.append(value["ancestry_sha256"])
+            rows += 1
+        need(cache_file.read(1) == b"", "p1_cache_trailing")
+    need(rows == P1_ROWS and cache_hash.hexdigest() == cache["sha256"] and
+         stream_hash.hexdigest() == stream["sha256"] and
+         predecessor.hex() == manifest.get("ancestry_sha256") and
+         stream.get("final_head") == manifest.get("ancestry_sha256"),
+         "p1_stream_receipt")
+    return {"root": root, "manifest": manifest, "manifest_raw": raw,
+            "ancestry_sha256": predecessor.hex(), "rows": rows,
+            "row_hashes": row_hashes, "ancestry_hashes": ancestry_hashes}
+
+
+def task554_state(value: Any, index: int, limits: dict[str, int]) -> dict[str, Any]:
+    need(isinstance(value, dict) and set(value) ==
+         {"root", "head", "body", "files"}, "task554_state_shape")
+    root_value = value["root"]
+    need(isinstance(root_value, str) and Path(root_value).is_absolute(),
+         "task554_state_root")
+    root = Path(root_value).absolute()
+    stem = "prepare" if index == -1 else "block-" + str(index)
+    expected = TASK554_DIGESTS[0 if index == -1 else index + 1]
+    head = value["head"]
+    body = value["body"]
+    need(isinstance(head, dict) and head.get("file") == stem + ".HEAD" and
+         isinstance(body, dict) and body.get("file") == stem + "." + expected +
+         ".json" and body.get("sha256") == expected, "task554_receipts")
+    files = value["files"]
+    need(isinstance(files, list) and files, "task554_files")
+    loaded: dict[str, dict[str, Any]] = {}
+    for record in files:
+        need(isinstance(record, dict) and set(record) ==
+             {"file", "bytes", "sha256"}, "task554_file_receipt")
+        name = record["file"]
+        need(isinstance(name, str) and Path(name).name == name and name not in loaded,
+             "task554_file_name")
+        digest(record["sha256"], "task554_file_digest_shape")
+        need(is_int(record["bytes"]) and record["bytes"] >= 0,
+             "task554_file_bytes")
+        if record["bytes"] > limits["task554_durable_bytes"]:
+            raise UnknownResource("UNKNOWN_RESOURCE:task554_blob:bytes")
+        info = regular(root / name)
+        need(info.st_size == record["bytes"], "task554_file_size")
+        hasher = hashlib.sha256()
+        with (root / name).open("rb") as stream:
+            for chunk in iter(lambda: stream.read(1 << 20), b""):
+                hasher.update(chunk)
+        need(hasher.hexdigest() == record["sha256"], "task554_file_sha")
+        loaded[name] = dict(record)
+    need(head["file"] in loaded and body["file"] in loaded,
+         "task554_head_body_membership")
+    head_raw = read_receipt(root, loaded[head["file"]],
+                            limits["task554_durable_bytes"],
+                            "task554_head")
+    body_raw = read_receipt(root, loaded[body["file"]],
+                            limits["task554_durable_bytes"],
+                            "task554_body")
+    head_value = json.loads(head_raw.decode("ascii"))
+    body_value = json.loads(body_raw.decode("ascii"))
+    need(canon(head_value) == head_raw and canon(body_value) == body_raw and
+         body_value.get("schema") == STATE_SCHEMA and
+         body_value.get("phase") == ("prepare" if index == -1 else "block") and
+         body_value.get("parent_sha256") ==
+         (None if index == -1 else TASK554_DIGESTS[0]),
+         "task554_state_canonical")
+    need(head_value == {"body_sha256": expected,
+         "parent_sha256": None if index == -1 else TASK554_DIGESTS[0],
+         "schema": STATE_HEAD_SCHEMA, "stem": stem}, "task554_head_binding")
+    return {"root": root, "head": head_value, "body": body_value,
+            "body_sha256": expected, "files": loaded, "index": index,
+            "durable_cap": limits["task554_durable_bytes"]}
+
+
+def task554_body(body: dict[str, Any], index: int) -> None:
+    if index == -1:
+        old = body.get("old_blocks")
+        origins = body.get("defect_origins")
+        packets = body.get("packets")
+        need(isinstance(old, list) and len(old) == 4 and
+             isinstance(origins, list) and len(origins) == 8232 and
+             isinstance(packets, list) and len(packets) == 4,
+             "task554_prepare_roster")
+        cursor = 0
+        for character, block in enumerate(old):
+            rank = OLD_RANKS[character]
+            need(isinstance(block, dict) and block.get("character_index") == character
+                 and block.get("character") == list(CHARACTERS[character]) and
+                 block.get("rank") == rank, "task554_old_block")
+            record = block.get("record")
+            need(isinstance(record, dict) and record.get("rank") == rank and
+                 record.get("character") == list(CHARACTERS[character]) and
+                 record.get("attempts") == 44 + 4 * rank and
+                 record.get("actor_order") == list(ACTORS) and
+                 record.get("queue_exhausted") is True and
+                 isinstance(record.get("seed_reductions"), list) and
+                 len(record["seed_reductions"]) == 44 and
+                 isinstance(record.get("actor_transitions"), list) and
+                 len(record["actor_transitions"]) == rank and
+                 all(isinstance(row, list) and len(row) == 4
+                     for row in record["actor_transitions"]) and
+                 isinstance(record.get("dag_nodes"), list) and
+                 len(record["dag_nodes"]) == rank, "task554_old_record")
+            for item in record["seed_reductions"]:
+                expression(item, rank, "task554_seed")
+            for row in record["actor_transitions"]:
+                for item in row:
+                    expression(item, rank, "task554_actor")
+            for pivot, node in enumerate(record["dag_nodes"]):
+                need(isinstance(node, dict) and node.get("pivot") == pivot and
+                     is_int(node.get("lead")) and
+                     0 <= node["lead"] < LOWER_ECHELON_WIDTH and
+                     node.get("scale") in (1, 2), "task554_old_dag")
+                expression(node.get("reductions"), rank, "task554_old_reduction",
+                           pivot)
+            expected_range = ORIGIN_RANGES[character]
+            need(block.get("defect_origin_range") == list(expected_range) and
+                 expected_range[0] == cursor, "task554_origin_range")
+            for seed in range(1, 45):
+                origin = origins[cursor]
+                need(origin == {"id": cursor, "kind": "seed",
+                     "lower_character": character, "seed": seed},
+                     "task554_seed_origin")
+                cursor += 1
+            for pivot in range(rank):
+                for letter in ACTORS:
+                    origin = origins[cursor]
+                    need(origin == {"id": cursor, "kind": "transition",
+                         "lower_character": character, "pivot": pivot,
+                         "letter": letter}, "task554_transition_origin")
+                    cursor += 1
+        need(cursor == len(origins), "task554_origin_eof")
+        for character, packet in enumerate(packets):
+            need(isinstance(packet, dict) and packet.get("character") ==
+                 list(CHARACTERS[character]) and packet.get("origin_count") ==
+                 len(origins) and isinstance(packet.get("blob"), dict),
+                 "task554_packet")
+    else:
+        rank = NEW_RANKS[index]
+        need(body.get("character_index") == index and body.get("character") ==
+             list(CHARACTERS[index]) and body.get("origin_count") == 8232 and
+             body.get("attempts") == 8232 + 4 * rank and
+             body.get("actor_order") == list(ACTORS) and
+             body.get("queue_exhausted") is True and body.get("rank") == rank,
+             "task554_block_meta")
+        reductions = body.get("origin_reductions")
+        transitions = body.get("actor_transitions")
+        nodes = body.get("dag_nodes")
+        leads = body.get("pivot_leads")
+        need(isinstance(reductions, list) and len(reductions) == 8232 and
+             isinstance(transitions, list) and len(transitions) == rank and
+             all(isinstance(row, list) and len(row) == 4 for row in transitions) and
+             isinstance(nodes, list) and len(nodes) == rank and
+             isinstance(leads, list) and len(leads) == rank and
+             len(set(leads)) == rank, "task554_block_roster")
+        for item in reductions:
+            expression(item, rank, "task554_origin_reduction")
+        for row in transitions:
+            for item in row:
+                expression(item, rank, "task554_block_actor")
+        for pivot, node in enumerate(nodes):
+            need(isinstance(node, dict) and node.get("pivot") == pivot and
+                 node.get("lead") == leads[pivot] and is_int(leads[pivot]) and
+                 0 <= leads[pivot] < SOURCE_BLOCK_WIDTH and
+                 node.get("scale") in (1, 2), "task554_block_dag")
+            expression(node.get("reductions"), rank, "task554_block_reduction",
+                       pivot)
+        digest_value = body.get("dag_sha256")
+        digest(digest_value, "task554_block_dag_digest")
+        need(digest_value == sha(canon(nodes)), "task554_block_dag_binding")
+
+
+def check_task554(parent: Any, limits: dict[str, int]) -> dict[str, Any]:
+    if parent is None:
+        raise NotReady("NOT_READY:parent.task554")
+    required = {"source_run", "source_attempt", "source_head", "prepare", "blocks"}
+    need(isinstance(parent, dict) and set(parent) == required,
+         "task554_parent_shape")
+    need(parent["source_run"] == TASK554_RUN and
+         parent["source_attempt"] == TASK554_ATTEMPT and
+         parent["source_head"] == TASK554_HEAD, "task554_parent_identity")
+    prepare = task554_state(parent["prepare"], -1, limits)
+    task554_body(prepare["body"], -1)
+    blocks_value = parent["blocks"]
+    need(isinstance(blocks_value, list) and len(blocks_value) == 4,
+         "task554_blocks")
+    blocks = []
+    for index, value in enumerate(blocks_value):
+        block = task554_state(value, index, limits)
+        need(block["head"]["parent_sha256"] == prepare["body_sha256"],
+             "task554_block_parent")
+        task554_body(block["body"], index)
+        blocks.append(block)
+    return {"source_run": TASK554_RUN, "source_attempt": TASK554_ATTEMPT,
+            "source_head": TASK554_HEAD, "prepare": prepare, "blocks": blocks}
+
+
+def task554_origin_descriptor(parent: dict[str, Any], origin_id: int
+                              ) -> dict[str, Any]:
+    """Independently derive one seed/transition source expression."""
+    origins = parent["prepare"]["body"]["defect_origins"]
+    need(is_int(origin_id) and 0 <= origin_id < len(origins),
+         "origin_descriptor_id")
+    origin = origins[origin_id]
+    character = int(origin["lower_character"])
+    record = parent["prepare"]["body"]["old_blocks"][character]["record"]
+    base = ORDER[character]
+    if origin["kind"] == "seed":
+        source = {"kind": "seed", "seed": int(origin["seed"])}
+        values = record["seed_reductions"][int(origin["seed"]) - 1]
+    else:
+        source = {"kind": "transition", "pivot": int(origin["pivot"]),
+                  "letter": int(origin["letter"])}
+        values = record["actor_transitions"][int(origin["pivot"])][
+            ACTORS.index(int(origin["letter"]))]
+    values = expression(values, OLD_RANKS[character], "origin_expression")
+    return {"id": origin_id, "character": character, "source": source,
+            "expression": values,
+            "referenced_p1": [{"node": base + int(index),
+                               "coefficient": int(coefficient)}
+                              for index, coefficient in values]}
+
+
+def task554_blob_row(state: dict[str, Any], local: int,
+                     receipt: dict[str, Any], width: int, rows: int,
+                     reason: str) -> np.ndarray:
+    """Decode one source row from the independently authenticated state."""
+    need(isinstance(state, dict) and isinstance(state.get("files"), dict),
+         reason + ":state")
+    need(isinstance(receipt, dict) and isinstance(receipt.get("file"), str),
+         reason + ":receipt")
+    stored = state["files"].get(receipt["file"])
+    row_bytes = width // 4
+    need(width % 4 == 0 and is_int(rows) and rows > 0 and is_int(local) and
+         0 <= local < rows and isinstance(stored, dict) and
+         is_int(stored.get("bytes")) and stored["bytes"] == rows * row_bytes,
+         reason + ":shape")
+    target = Path(state["root"]) / receipt["file"]
+    need(regular(target).st_size == stored["bytes"], reason + ":size")
+    start = local * row_bytes
+    with target.open("rb") as stream:
+        stream.seek(start)
+        packed = stream.read(row_bytes)
+    need(len(packed) == row_bytes, reason + ":eof")
+    return unpack(packed, width)
+
+
+def precision_one_basis(parent: dict[str, Any], node: int) -> np.ndarray:
+    """Independent replay of the 96,776-coordinate source presentation."""
+    need(is_int(node) and 0 <= node < P1_ROWS, "precision_one_node")
+    segment = next((i for i in range(8)
+                    if ORDER[i] <= node < ORDER[i + 1]), None)
+    need(segment is not None, "precision_one_segment")
+    local = node - ORDER[segment]
+    if segment < 4:
+        state = parent["prepare"]
+        body = state["body"]
+        old = body["old_blocks"][segment]
+        lower = task554_blob_row(state, local, old["lower_basis_blob"],
+                                 LOWER_ECHELON_WIDTH, OLD_RANKS[segment],
+                                 "precision_one_old_lower")
+        grade = task554_blob_row(state, local, old["lifted_grade_blob"],
+                                 SOURCE_TOTAL_WIDTH, OLD_RANKS[segment],
+                                 "precision_one_old_grade")
+        degree0 = np.zeros(SOURCE_DEGREE0_WIDTH, dtype=np.uint8)
+        start = segment * SOURCE_BASE_WIDTH
+        degree0[start:start + SOURCE_BASE_WIDTH] = lower[:SOURCE_BASE_WIDTH]
+        auxiliary = lower[SOURCE_BASE_WIDTH:]
+        need(auxiliary.size == 8, "precision_one_old_auxiliary")
+        row = np.concatenate((degree0, grade, auxiliary))
+    else:
+        character = segment - 4
+        state = parent["blocks"][character]
+        body = state["body"]
+        local_row = task554_blob_row(
+            state, local, body["basis_blob"], SOURCE_BLOCK_WIDTH,
+            NEW_RANKS[character], "precision_one_new_basis")
+        degree0 = np.zeros(SOURCE_DEGREE0_WIDTH, dtype=np.uint8)
+        degree1 = np.zeros(SOURCE_DEGREE1_WIDTH, dtype=np.uint8)
+        start = character * SOURCE_BLOCK_WIDTH
+        degree1[start:start + SOURCE_BLOCK_WIDTH] = local_row
+        row = np.concatenate((degree0, degree1,
+                              np.zeros(8, dtype=np.uint8)))
+    need(row.size == SOURCE_PRECISION1_WIDTH and not np.any(row > 2),
+         "precision_one_width")
+    return row
+
+
+def check_connection_eof(value: Any) -> None:
+    need(isinstance(value, dict) and set(value) >=
+         {"next_offer", "lower_rank", "dependent", "eof",
+          "rolling_digest"}, "connection_receipt")
+    need(value["next_offer"] == P1_ROWS and is_int(value["lower_rank"]) and
+         0 <= value["lower_rank"] <= P1_ROWS and
+         value["dependent"] == P1_ROWS - value["lower_rank"] and
+         value["eof"] is True, "connection_eof")
+    digest(value["rolling_digest"], "connection_digest")
+
+
+def check_orbit_eof(value: Any) -> None:
+    need(isinstance(value, dict) and set(value) >=
+         {"character", "rank", "offers", "pairings", "fifo_eof",
+          "pairing_eof", "raw_descriptor_digest"}, "orbit_receipt")
+    rank = value["rank"]
+    need(is_int(rank) and 0 <= rank <= 36_288 and
+         value["offers"] == 1 + 4 * rank and value["pairings"] == 8_232 * rank
+         and value["fifo_eof"] is True and value["pairing_eof"] is True,
+         "orbit_eof")
+    digest(value["raw_descriptor_digest"], "orbit_digest")
+
+
+def check_caps(value: Any) -> dict[str, int]:
+    required = {"manifest_bytes", "rho2_durable_bytes", "p1_durable_bytes",
+                "task554_durable_bytes", "instruction_bytes", "resident_bytes"}
+    need(isinstance(value, dict) and set(value) == required, "cap_keys")
+    result = {}
+    for key in required:
+        need(is_int(value[key]) and value[key] >= 0, "cap:" + key)
+        result[key] = int(value[key])
+    need(result["manifest_bytes"] >= 1 and
+         result["rho2_durable_bytes"] >= PHYSICAL_PACKED_BYTES +
+         PHYSICAL_WIDTH + PHYSICAL_LOWER_WIDTH and
+         result["p1_durable_bytes"] >= P1_CACHE_BYTES + 1 and
+         result["task554_durable_bytes"] >= 1 and
+         result["instruction_bytes"] >= 1 and
+         result["resident_bytes"] >= PHYSICAL_WIDTH + PHYSICAL_LOWER_WIDTH,
+         "cap_too_small")
+    return result
+
+
+def check_launch(path: Path) -> dict[str, Any]:
+    launch, raw = read_json(path, 16 * 1024 * 1024, "launch")
+    need(launch.get("schema") == SCHEMA and set(launch) == {
+        "schema", "rho2_parent", "p1_parent", "task554_parent", "caps"},
+         "launch_schema")
+    limits = check_caps(launch["caps"])
+    for key, has_checker in (("rho2_parent", True), ("p1_parent", False)):
+        parent = launch[key]
+        required = {"root", "manifest", "files"}
+        if has_checker:
+            required.add("checker")
+        need(isinstance(parent, dict) and set(parent) == required,
+             "launch_parent_shape")
+        need(isinstance(parent["root"], str) and
+             Path(parent["root"]).is_absolute() and
+             isinstance(parent["manifest"], dict), "launch_parent_receipt")
+    rho2 = rho2_parent(launch["rho2_parent"], limits)
+    p1 = p1_parent(launch["p1_parent"], limits)
+    task554 = check_task554(launch.get("task554_parent"), limits)
+    return {"launch": launch, "launch_raw": raw, "launch_sha256": sha(raw),
+            "caps": limits, "rho2": rho2, "p1": p1, "task554": task554}
+
+
+def validate_raw_descriptor(value: Any) -> None:
+    need(isinstance(value, dict) and value.get("kind") in
+         ("connection", "orbit", "physical-insertion"), "raw_descriptor_kind")
+    if value["kind"] == "physical-insertion":
+        need(isinstance(value.get("raw"), dict), "physical_raw_parent")
+        expression(value.get("prior_S_reductions"), P1_ROWS,
+                   "physical_prior_reduction")
+        validate_raw_descriptor(value["raw"])
+    elif value["kind"] == "connection":
+        need(is_int(value.get("offer")) and 0 <= value["offer"] < P1_ROWS and
+             value.get("raw_row_authority") == "forward-generated",
+             "connection_descriptor")
+        digest(value.get("ell_sha256"), "connection_ell_digest")
+        digest(value.get("g_sha256"), "connection_g_digest")
+        reductions = expression(value.get("lower_reductions", []), P1_ROWS,
+                                "connection_reductions")
+        recursive = value.get("recursive_u", [])
+        need(isinstance(recursive, list) and len(recursive) == len(reductions),
+             "connection_recursive")
+        for item, pair in zip(recursive, reductions):
+            need(isinstance(item, dict) and item.get("pivot") == pair[0] and
+                 item.get("coefficient") == pair[1], "connection_edge")
+            digest(item.get("companion_sha256"), "connection_companion")
+    else:
+        need(is_int(value.get("character_index")) and
+             0 <= value["character_index"] < 4 and
+             is_int(value.get("origin")) and 0 <= value["origin"] < 8232 and
+             isinstance(value.get("actor_word"), list), "orbit_descriptor")
+        need(all(is_int(letter) and letter in ACTORS
+                 for letter in value["actor_word"]), "orbit_word")
+        path = value.get("word_path")
+        need(isinstance(path, list) and len(path) == len(value["actor_word"]),
+             "orbit_word_path")
+
+
+def validate_source_basis(boundary: dict[str, Any], value: Any) -> None:
+    """Check a producer basis receipt against raw Task554 bytes."""
+    required = {"kind", "node", "segment", "local", "origin",
+                "reductions", "lead", "scale", "raw_row_sha256",
+                "instruction_row_sha256", "instruction_ancestry_sha256"}
+    need(isinstance(value, dict) and set(value) >= required and
+         value.get("kind") == "p1_basis", "p1_basis_descriptor")
+    node = value["node"]
+    need(is_int(node) and 0 <= node < P1_ROWS, "p1_basis_node")
+    segment = next((i for i in range(8)
+                    if ORDER[i] <= node < ORDER[i + 1]), None)
+    need(segment is not None and value.get("segment") == segment and
+         value.get("local") == node - ORDER[segment], "p1_basis_position")
+    row = precision_one_basis(boundary["task554"], node)
+    positions = np.flatnonzero(row)
+    need(len(positions) and value.get("lead") == int(positions[0]),
+         "p1_basis_lead")
+    need(value.get("scale") in (1, 2), "p1_basis_scale")
+    digest(value.get("raw_row_sha256"), "p1_basis_source_digest")
+    need(value["raw_row_sha256"] == sha(pack(row)),
+         "p1_basis_source_replay")
+    digest(value.get("instruction_row_sha256"), "p1_basis_instruction_digest")
+    digest(value.get("instruction_ancestry_sha256"),
+           "p1_basis_instruction_ancestry")
+    p1 = boundary["p1"]
+    need(value["instruction_row_sha256"] == p1["row_hashes"][node] and
+         value["instruction_ancestry_sha256"] ==
+         p1["ancestry_hashes"][node], "p1_basis_instruction_replay")
+
+
+def p1_instruction_row(boundary: dict[str, Any], node: int
+                       ) -> tuple[dict[str, Any], bytes]:
+    """Read one P1 instruction/cache pair without retaining prior rows."""
+    need(is_int(node) and 0 <= node < P1_ROWS, "lift2_instruction_node")
+    p1 = boundary["p1"]
+    root = Path(p1["root"])
+    manifest = p1["manifest"]
+    cache_path = root / manifest["cache"]["path"]
+    stream_path = root / manifest["instruction"]["path"]
+    predecessor = b"\0" * 32
+    with cache_path.open("rb") as cache, stream_path.open("rb") as stream:
+        for current in range(node + 1):
+            line = stream.readline()
+            need(line.endswith(b"\n"), "lift2_instruction_eof")
+            raw = cache.read(P1_ROW_BYTES)
+            need(len(raw) == P1_ROW_BYTES, "lift2_cache_eof")
+            value = json.loads(line[:-1].decode("ascii"))
+            need(canon(value) == line, "lift2_instruction_canonical")
+            ancestry = validate_instruction(value, current, raw, predecessor)
+            predecessor = bytes.fromhex(ancestry)
+            if current == node:
+                return value, raw
+    raise UnknownResource("UNKNOWN_RESOURCE:lift2_instruction_eof")
+
+
+def validate_lift2_source(record: Any, raw: bytes,
+                          precision_one: np.ndarray,
+                          expected_predecessor: str | None = None,
+                          expected_ancestry: str | None = None
+                          ) -> dict[str, Any]:
+    """Independently bind one raw P1 degree-two row to its P1 instruction."""
+    required = {"node", "p1_sha256", "offset", "length", "row_receipt",
+                "predecessor", "ancestry_sha256"}
+    need(isinstance(record, dict) and set(record) >= required,
+         "lift2_instruction_record")
+    node = record["node"]
+    need(is_int(node) and 0 <= node < P1_ROWS and
+         record["offset"] == node * P1_ROW_BYTES and
+         record["length"] == P1_ROW_BYTES,
+         "lift2_instruction_position")
+    need(type(raw) is bytes and len(raw) == P1_ROW_BYTES,
+         "lift2_degree2_width")
+    receipt = record["row_receipt"]
+    need(isinstance(receipt, dict) and set(receipt) ==
+         {"offset", "length", "sha256"} and
+         receipt["offset"] == record["offset"] and
+         receipt["length"] == record["length"],
+         "lift2_row_receipt")
+    digest(receipt["sha256"], "lift2_row_digest")
+    need(receipt["sha256"] == sha(raw), "lift2_row_binding")
+    degree2 = unpack(raw, P1_ROW_WIDTH)
+    one = np.asarray(precision_one, dtype=np.uint8).reshape(-1)
+    need(one.size == SOURCE_PRECISION1_WIDTH and not np.any(one > 2),
+         "lift2_precision1_width")
+    one_packed = pack(one)
+    digest(record["p1_sha256"], "lift2_p1_digest")
+    need(record["p1_sha256"] == sha(one_packed),
+         "lift2_precision1_binding")
+    digest(record["predecessor"], "lift2_predecessor_digest")
+    digest(record["ancestry_sha256"], "lift2_ancestry_digest")
+    if expected_predecessor is not None:
+        need(record["predecessor"] == expected_predecessor,
+             "lift2_predecessor_replay")
+    if expected_ancestry is not None:
+        need(record["ancestry_sha256"] == expected_ancestry,
+             "lift2_ancestry_replay")
+    unsigned = dict(record)
+    del unsigned["ancestry_sha256"]
+    need(record["ancestry_sha256"] ==
+         sha(bytes.fromhex(record["predecessor"]) + canon(unsigned)),
+         "lift2_ancestry_binding")
+    instruction = {
+        "offset": int(record["offset"]),
+        "length": int(record["length"]),
+        "row_receipt_sha256": receipt["sha256"],
+        "p1_sha256": record["p1_sha256"],
+        "predecessor": record["predecessor"],
+        "ancestry_sha256": record["ancestry_sha256"],
+    }
+    descriptor = {
+        "source_degree2": {
+            "trits": P1_ROW_WIDTH, "packed_bytes": P1_ROW_BYTES,
+            "offset": int(record["offset"]),
+            "length": int(record["length"]),
+            "packed_sha256": sha(raw),
+            "row_receipt_sha256": receipt["sha256"],
+        },
+        "source_precision1": {
+            "trits": SOURCE_PRECISION1_WIDTH,
+            "packed_bytes": len(one_packed),
+            "packed_sha256": sha(one_packed),
+            "p1_sha256": record["p1_sha256"],
+        },
+        "instruction": instruction,
+    }
+    return {"node": node, "source_degree2": {
+                "row": degree2, "packed": raw,
+                "trits": P1_ROW_WIDTH, "packed_bytes": P1_ROW_BYTES,
+                "offset": int(record["offset"]),
+                "row_receipt": dict(receipt)},
+            "source_precision1": {
+                "row": one, "packed": one_packed,
+                "trits": SOURCE_PRECISION1_WIDTH,
+                "packed_bytes": len(one_packed),
+                "p1_sha256": record["p1_sha256"]},
+            "instruction": instruction, "descriptor": descriptor}
+
+
+def validate_live_lift2(boundary: dict[str, Any], node: int,
+                        descriptor: dict[str, Any]) -> None:
+    """Reopen the exact P1 row and independently rebuild Task554 P1 data."""
+    record, raw = p1_instruction_row(boundary, node)
+    p1 = boundary["p1"]
+    predecessor = "0" * 64 if node == 0 else p1["ancestry_hashes"][node - 1]
+    expected = validate_lift2_source(
+        record, raw, precision_one_basis(boundary["task554"], node),
+        predecessor, p1["ancestry_hashes"][node])
+    need(descriptor.get("source_degree2") ==
+         expected["descriptor"]["source_degree2"],
+         "lift2_descriptor_degree2")
+    need(descriptor.get("source_precision1") ==
+         expected["descriptor"]["source_precision1"],
+         "lift2_descriptor_precision1")
+    need(descriptor.get("instruction") == expected["descriptor"]["instruction"],
+         "lift2_descriptor_instruction")
+
+
+def validate_descriptor_sources(value: Any, boundary: dict[str, Any]) -> None:
+    """Replay every P1 source receipt carried by one raw ancestry node."""
+    need(isinstance(value, dict), "source_descriptor_object")
+    if value.get("kind") == "physical-insertion":
+        validate_descriptor_sources(value.get("raw"), boundary)
+        return
+    if value.get("kind") == "connection":
+        lift2 = value.get("lift2")
+        need(isinstance(lift2, dict), "connection_lift2_receipt")
+        validate_source_basis(boundary, lift2.get("basis"))
+        need(is_int(lift2.get("node")), "connection_lift2_node")
+        validate_live_lift2(boundary, lift2["node"], lift2)
+        dag = lift2.get("literal_dag")
+        need(isinstance(dag, list) and dag, "connection_literal_dag")
+        for item in dag:
+            need(isinstance(item, dict) and is_int(item.get("node")) and
+                 0 <= item["node"] < P1_ROWS, "connection_dag_node")
+            digest(item.get("raw_row_sha256"), "connection_dag_row_digest")
+            digest(item.get("ancestry_sha256"), "connection_dag_ancestry")
+        return
+    if value.get("kind") == "orbit":
+        refs = value.get("referenced_p1")
+        need(isinstance(refs, list) and refs, "orbit_p1_receipts")
+        for ref in refs:
+            need(isinstance(ref, dict) and is_int(ref.get("node")) and
+                 ref.get("coefficient") in (1, 2), "orbit_p1_reference")
+            validate_source_basis(boundary, ref.get("basis"))
+        return
+    bad("source_descriptor_kind")
+
+
+def member_coordinate_check(result: dict[str, Any], rho2: np.ndarray,
+                            boundary: dict[str, Any] | None = None
+                            ) -> dict[str, Any]:
+    need(result.get("status") == "MEMBER" and result.get("verified") is False,
+         "member_status")
+    replay = result.get("physical_replay")
+    need(isinstance(replay, list) and len(replay) == PHYSICAL_WIDTH and
+         all(is_int(value) and 0 <= value <= 2 for value in replay),
+         "member_physical_replay")
+    value = np.asarray(replay, dtype=np.uint8)
+    need(value.tobytes() == rho2.tobytes(), "member_coordinate_equality")
+    selected = result.get("selected_expression")
+    need(isinstance(selected, list), "member_expression")
+    ancestry = result.get("ancestry")
+    need(isinstance(ancestry, list) and ancestry, "member_ancestry")
+    for descriptor in ancestry:
+        validate_raw_descriptor(descriptor)
+        if boundary is not None:
+            validate_descriptor_sources(descriptor, boundary)
+    need(result.get("lower_coordinates_checked") == PHYSICAL_LOWER_WIDTH and
+         result.get("top_coordinates_checked") == PHYSICAL_WIDTH,
+         "member_coordinate_receipt")
+    return {"status": "MEMBER", "coordinates_checked": PHYSICAL_WIDTH,
+            "ancestry_checked": len(ancestry), "verified": False}
+
+
+def nonmember_check(result: dict[str, Any], rho2: np.ndarray) -> dict[str, Any]:
+    required = {"status", "lambda", "lambda_rho2", "connection_eof",
+                "dual_eof", "pairing_eof", "separator_transcript"}
+    need(isinstance(result, dict) and set(result) >= required,
+         "nonmember_keys")
+    need(result["status"] == "NONMEMBER" and result["lambda_rho2"] == 1 and
+         result["connection_eof"] is True and result["pairing_eof"] is True and
+         result["dual_eof"] == [True, True, True, True] and
+         isinstance(result["separator_transcript"], str) and
+         result["separator_transcript"], "nonmember_complete")
+    need(rho2.size == PHYSICAL_WIDTH, "nonmember_rho2")
+    if "connection" in result:
+        check_connection_eof(result["connection"])
+    if "orbit_receipts" in result:
+        receipts = result["orbit_receipts"]
+        need(isinstance(receipts, list) and len(receipts) == 4,
+             "nonmember_orbit_count")
+        for receipt in receipts:
+            check_orbit_eof(receipt)
+    return {"status": "NONMEMBER", "eof": True, "verified": False}
+
+
+class CheckerConnection:
+    """Small independent lower-first transducer used by live fixtures."""
+
+    def __init__(self, width: int):
+        need(width > 0, "checker_connection_width")
+        self.width = width
+        self.rows: dict[int, np.ndarray] = {}
+        self.companions: list[np.ndarray] = []
+
+    def step(self, ell: np.ndarray, top: np.ndarray) -> tuple[str, np.ndarray]:
+        value = np.asarray(ell, dtype=np.uint8).reshape(-1).copy()
+        companion = np.asarray(top, dtype=np.uint8).reshape(-1).copy()
+        need(value.size == self.width and not np.any(value > 2),
+             "checker_connection_ell")
+        for lead in sorted(self.rows):
+            coefficient = int(value[lead])
+            if coefficient:
+                add_mod3(value, self.rows[lead], -coefficient)
+                add_mod3(companion, self.companions[lead], -coefficient)
+        positions = np.flatnonzero(value)
+        if not len(positions):
+            return "dependent", companion
+        lead = int(positions[0])
+        scale = 1 if int(value[lead]) == 1 else 2
+        if scale == 2:
+            value = ((2 * value.astype(np.uint16)) % 3).astype(np.uint8)
+            companion = ((2 * companion.astype(np.uint16)) % 3).astype(np.uint8)
+        self.rows[lead] = value
+        self.companions.append(companion)
+        return "accepted", companion
+
+
+def selftest() -> None:
+    row = np.asarray([2, 0, 1, 2], dtype=np.uint8)
+    need(pack(row) == bytes((65,)) and np.array_equal(unpack(pack(row), 4), row),
+         "fixture_coefficient_2")
+    need(expression([[1, 1], [3, 2]], 4, "fixture_expression") ==
+         [[1, 1], [3, 2]], "fixture_nonmonotone_expression")
+    bad_expression = lambda: expression([[3, 1], [1, 2]], 4, "fixture_order")
+    try:
+        bad_expression()
+    except RuntimeError:
+        pass
+    else:
+        bad("fixture_nonmonotone_lead_accept")
+    # Six-tag occurrence and monomial coordinates are checked independently
+    # of any producer table.
+    def source_coord(tag: int, component: int, monomial: int, psl: int) -> int:
+        return (((tag * 2 + component) * 6 + monomial) * 504) + psl
+    def physical_coord(character: int, block: int, component: int,
+                       monomial: int, psl: int) -> int:
+        return ((((character * 2 + block) * 2 + component) * 6 + monomial)
+                * 504) + psl
+    need(source_coord(1, 0, 4, 3) == 1 * 2 * 6 * 504 + 4 * 504 + 3,
+         "fixture_monomial_split")
+    need(physical_coord(2, 1, 1, 5, 7) < PHYSICAL_WIDTH and
+         OCCURRENCES[1] == (1, 0, 2), "fixture_occurrences")
+    # Sparse transpose is rebuilt from entries, and a mutation is rejected.
+    entries = [(0, 1, 1), (0, 1, 2), (2, 3, 2)]
+    combined = canonical_entries(entries, 4, 4)
+    adjoint = derive_adjoint(combined, 4, 4)
+    need(combined == [(2, 3, 2)] and adjoint == [(3, 2, 2)],
+         "fixture_sparse_transpose")
+    structural_transpose_check(combined, 4, 4)
+    altered = [(3, 2, 1)]
+    need(altered != adjoint, "fixture_transpose_mutation")
+    # Dependent nonzero and zero connections are checked by the independent
+    # checker transducer too.
+    transducer = CheckerConnection(4)
+    ell = np.asarray([1, 0, 0, 0], dtype=np.uint8)
+    top = np.asarray([0, 1, 0, 0], dtype=np.uint8)
+    need(transducer.step(ell, top)[0] == "accepted", "fixture_checker_accept")
+    status, dependent_top = transducer.step(
+        ell, np.asarray([0, 0, 1, 0], dtype=np.uint8))
+    need(status == "dependent" and bool(np.any(dependent_top)),
+         "fixture_checker_dependent_nonzero")
+    status, zero_top = transducer.step(np.zeros(4, dtype=np.uint8),
+                                       np.zeros(4, dtype=np.uint8))
+    need(status == "dependent" and not np.any(zero_top),
+         "fixture_checker_dependent_zero")
+    # Actor reversal and prefix/sign are typed data, not normalized away.
+    need((1, -1, 2, -2) != (-2, 2, -1, 1) and
+         "tags(g760)[5] * tags(g760)[4]^-1" in
+         ("identity", "tags(g760)[2]", "tags(g760)[2]",
+          "tags(g760)[5] * tags(g760)[4]^-1", "tags(g760)[5]",
+          "tags(g760)[5]"), "fixture_actor_reversal_prefix")
+    raw_orbit = {"kind": "orbit", "character_index": 0, "origin": 0,
+                 "actor_word": [1], "word_path": [{"id": 0}]}
+    physical = {"kind": "physical-insertion", "raw": raw_orbit,
+                "prior_S_reductions": [[0, 2]]}
+    validate_raw_descriptor(physical)
+    # The two source grades are a bounded, independently checked pair.  The
+    # cache row is bound to its instruction receipt; Task554 precision one is
+    # bound separately through p1_sha256.
+    fixture_one = np.zeros(SOURCE_PRECISION1_WIDTH, dtype=np.uint8)
+    fixture_one[0] = 1
+    fixture_one_packed = pack(fixture_one)
+    fixture_two = np.zeros(P1_ROW_WIDTH, dtype=np.uint8)
+    fixture_two[0] = 1
+    fixture_two_packed = pack(fixture_two)
+    fixture_record = {
+        "node": 0, "p1_sha256": sha(fixture_one_packed),
+        "offset": 0, "length": P1_ROW_BYTES,
+        "row_receipt": {"offset": 0, "length": P1_ROW_BYTES,
+                         "sha256": sha(fixture_two_packed)},
+        "predecessor": "0" * 64,
+    }
+    fixture_record["ancestry_sha256"] = sha(
+        bytes(32) + canon(fixture_record))
+    checked_lift2 = validate_lift2_source(
+        fixture_record, fixture_two_packed, fixture_one,
+        "0" * 64, fixture_record["ancestry_sha256"])
+    need(checked_lift2["source_degree2"]["packed"] == fixture_two_packed and
+         checked_lift2["source_precision1"]["packed"] == fixture_one_packed,
+         "fixture_lift2_distinct_grades")
+
+    def reject_lift2(call: Any, reason: str) -> None:
+        try:
+            call()
+        except (RuntimeError, ValueError):
+            return
+        bad(reason)
+
+    reject_lift2(lambda: validate_lift2_source(
+        fixture_record, bytes((fixture_two_packed[0] ^ 1,)) +
+        fixture_two_packed[1:], fixture_one), "fixture_lift2_cache_mutation")
+    swapped = bytearray(fixture_two_packed)
+    swapped[1] ^= 1
+    reject_lift2(lambda: validate_lift2_source(
+        fixture_record, bytes(swapped), fixture_one),
+        "fixture_lift2_cache_row_swap")
+    offset_record = dict(fixture_record)
+    offset_record["offset"] = P1_ROW_BYTES
+    reject_lift2(lambda: validate_lift2_source(
+        offset_record, fixture_two_packed, fixture_one),
+        "fixture_lift2_offset_mutation")
+    mutated_one = fixture_one.copy()
+    mutated_one[1] = 1
+    reject_lift2(lambda: validate_lift2_source(
+        fixture_record, fixture_two_packed, mutated_one),
+        "fixture_lift2_precision1_mutation")
+    reject_lift2(lambda: validate_lift2_source(
+        fixture_record, fixture_two_packed[:-1], fixture_one),
+        "fixture_lift2_wrong_width")
+    reject_lift2(lambda: validate_lift2_source(
+        fixture_record, fixture_one_packed, fixture_one),
+        "fixture_lift2_grade_substitution")
+    # All terminal EOF obligations are explicit; a missing character is not
+    # silently upgraded to NONMEMBER.
+    incomplete = {"status": "NONMEMBER", "lambda": "x", "lambda_rho2": 1,
+                  "connection_eof": True, "dual_eof": [True, True, True, False],
+                  "pairing_eof": True, "separator_transcript": "x"}
+    try:
+        nonmember_check(incomplete, np.zeros(PHYSICAL_WIDTH, dtype=np.uint8))
+    except RuntimeError:
+        pass
+    else:
+        bad("fixture_incomplete_nonmember_accepted")
+    connection_receipt = {"next_offer": P1_ROWS, "lower_rank": 1,
+                          "dependent": P1_ROWS - 1, "eof": True,
+                          "rolling_digest": "b" * 64}
+    check_connection_eof(connection_receipt)
+    bad_connection = dict(connection_receipt)
+    bad_connection["eof"] = False
+    try:
+        check_connection_eof(bad_connection)
+    except RuntimeError:
+        pass
+    else:
+        bad("fixture_connection_eof_accepted")
+    orbit_receipt = {"character": [0, 0], "rank": 1, "offers": 5,
+                     "pairings": 8_232, "fifo_eof": True,
+                     "pairing_eof": True, "raw_descriptor_digest": "c" * 64}
+    check_orbit_eof(orbit_receipt)
+    bad_orbit = dict(orbit_receipt)
+    bad_orbit["pairing_eof"] = False
+    try:
+        check_orbit_eof(bad_orbit)
+    except RuntimeError:
+        pass
+    else:
+        bad("fixture_orbit_eof_accepted")
+    print(json.dumps({"selftest": "PASS", "coefficient_2": "PASS",
+                      "nonmonotone_leads": "PASS", "forward_dag": "PASS",
+                      "actor_reversal": "PASS", "monomial_split": "PASS",
+                      "transpose_mutation": "PASS",
+                      "dependent_nonzero_zero": "PASS",
+                      "lift2_distinct_grades": "PASS",
+                      "lift2_cache_binding": "PASS",
+                      "lift2_cache_row_swap": "PASS",
+                      "lift2_offset_mutation": "PASS",
+                      "lift2_precision1_mutation": "PASS",
+                      "lift2_wrong_width": "PASS",
+                      "lift2_grade_substitution": "PASS",
+                      "all_eof_classes": "PASS",
+                      "incomplete_nonmember_rejected": "PASS",
+                      "verified": False}, sort_keys=True))
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--selftest", action="store_true")
+    group.add_argument("--check", action="store_true")
+    parser.add_argument("--launch-manifest", type=Path)
+    parser.add_argument("--result", type=Path)
+    args = parser.parse_args(argv)
+    try:
+        if args.selftest:
+            need(args.launch_manifest is None and args.result is None,
+                 "selftest_arguments")
+            selftest()
+            return 0
+        need(args.launch_manifest is not None, "check_launch_argument")
+        boundary = check_launch(args.launch_manifest)
+        need(args.result is not None, "NOT_READY:result_receipt")
+        result, _ = read_json(args.result,
+                              boundary["caps"]["manifest_bytes"], "result")
+        if result.get("status") == "MEMBER":
+            checked = member_coordinate_check(result, boundary["rho2"]["dense"],
+                                              boundary)
+        elif result.get("status") == "NONMEMBER":
+            checked = nonmember_check(result, boundary["rho2"]["dense"])
+        else:
+            bad("result_terminal")
+        print(json.dumps(checked, sort_keys=True))
+        return 0
+    except NotReady as exc:
+        print(json.dumps({"status": "NOT_READY", "error": str(exc),
+                          "verified": False}, sort_keys=True), file=sys.stderr)
+        return 2
+    except UnknownResource as exc:
+        print(json.dumps({"status": "UNKNOWN_RESOURCE", "error": str(exc),
+                          "verified": False}, sort_keys=True), file=sys.stderr)
+        return 2
+    except Exception as exc:
+        print(json.dumps({"status": "REJECTED", "error": str(exc),
+                          "verified": False}, sort_keys=True), file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

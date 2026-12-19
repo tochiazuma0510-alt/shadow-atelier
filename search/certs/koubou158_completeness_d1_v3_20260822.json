@@ -1,0 +1,914 @@
+{
+  "generated_at_utc": "2026-08-21T15:52:22.470642+00:00",
+  "grade": "candidate; machine-verified per the mathematician-approved 17-word pipeline (Pfp relators checked inside Phat via the theta'-triangle inversion); quotient_direction_certified authorized by mathematician (third followup) -- flips to true iff this run's core-11 check passes (see theorem_boundary_update). Independent second-system reproduction of theta' (GAP re-run) not yet done -- see provenance_note_pitfall_A.",
+  "lane": "koubou158-completeness-v0",
+  "provenance_note_pitfall_A": "theta'(a_ij) values (F1..F6 words) are TRANSCRIBED VERBATIM from search/koubou158_completeness_d1_v1.g's GAP session output (Image(iso,.) on the a_ij sigma-word formula, i.e. Reidemeister-Schreier coset-table rewriting -- NOT re-verified against B4's word problem here, per mathematician instruction: 'w_i の正しさを B4 側で逆検証しようとするな'. Soundness rests on the Reidemeister-Schreier theorem (coset-table rewriting is deterministic and correct for a finite-index subgroup by construction), not on B4 automaticity/faithfulness. A_i in kernel membership was confirmed via the trivial S4-permutation-image check (all_a_ij_words_in_kernel=true in that GAP session), which needs no word-problem solving. An independent SECOND SYSTEM re-running the same GAP call chain (search/koubou158_completeness_d1_v1.g, SHA-pinned) to reproduce theta' from scratch is NOT YET DONE -- flagged as an open item for the checker side (crosscheck/), per the project's searcher/checker separation discipline.",
+  "schema": "koubou158-completeness-d1/v3",
+  "spec_source": "commander instruction 2026-08-22 (second and third followups): direction correction (check Pfp's relators inside Phat, which has PC-1 normal form) + mathematician-approved refinements to the 17-word pipeline (points 1-6 of the third followup).",
+  "step1_triangle_inversion": {
+    "all_verified": true,
+    "hopf_argument": "since step1 verifies w: F(a) -> F(F) (both free of rank 6) is surjective on generators, the Hopfian property of finitely generated free groups makes w an ISOMORPHISM -- hence the 6 closure words are already forced trivial in F(a) as a consequence of step1 alone. This DOES NOT replace checking them (kept as an implementation canary below), but explains why the real mathematical content is carried by the 11 core words.",
+    "hopf_argument_applies": true,
+    "note": "theta'(v_k(a)) free-reduces to the bare generator F_k for all k=1..6 (w composed with v = id_{F(F)}, checked by free reduction, NOT by Pfp equality -- per point 4) -- this is the constructive proof that a_ij generate U (= im(theta') as a subgroup of Pfp / equivalently that w: F(a) -> F(F) is onto), with NO word-problem solving. LOAD-BEARING, not omittable.",
+    "v_k": {
+      "1": [
+        -1
+      ],
+      "2": [
+        -4
+      ],
+      "3": [
+        -6
+      ],
+      "4": [
+        4,
+        1,
+        -2,
+        -1,
+        -4
+      ],
+      "5": [
+        6,
+        4,
+        -5,
+        -4,
+        -6
+      ],
+      "6": [
+        6,
+        4,
+        5,
+        -4,
+        1,
+        2,
+        -3,
+        -2,
+        -1,
+        4,
+        -5,
+        -4,
+        -6
+      ]
+    },
+    "verification": {
+      "1": {
+        "expected": [
+          1
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          1
+        ],
+        "v_k": [
+          -1
+        ]
+      },
+      "2": {
+        "expected": [
+          2
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          2
+        ],
+        "v_k": [
+          -4
+        ]
+      },
+      "3": {
+        "expected": [
+          3
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          3
+        ],
+        "v_k": [
+          -6
+        ]
+      },
+      "4": {
+        "expected": [
+          4
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          4
+        ],
+        "v_k": [
+          4,
+          1,
+          -2,
+          -1,
+          -4
+        ]
+      },
+      "5": {
+        "expected": [
+          5
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          5
+        ],
+        "v_k": [
+          6,
+          4,
+          -5,
+          -4,
+          -6
+        ]
+      },
+      "6": {
+        "expected": [
+          6
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          6
+        ],
+        "v_k": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6
+        ]
+      }
+    }
+  },
+  "step2_17_words": {
+    "canary_6_closure_words": {
+      "closure_1": [],
+      "closure_2": [],
+      "closure_3": [],
+      "closure_4": [],
+      "closure_5": [],
+      "closure_6": []
+    },
+    "core_11_pfp_relators": {
+      "pfp_relator_1": [
+        -6,
+        -1,
+        6,
+        1
+      ],
+      "pfp_relator_10": [
+        6,
+        4,
+        5,
+        -4,
+        1,
+        2,
+        -3,
+        -2,
+        -1,
+        4,
+        -5,
+        -4,
+        -6,
+        4,
+        1,
+        -2,
+        -1,
+        -4,
+        6,
+        4,
+        5,
+        -4,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        4,
+        -5,
+        1,
+        2,
+        -1,
+        -4,
+        -6
+      ],
+      "pfp_relator_11": [
+        4,
+        6,
+        4,
+        5,
+        -4,
+        -6,
+        1,
+        -2,
+        -1,
+        6,
+        4,
+        -5,
+        -4,
+        -6,
+        1,
+        2,
+        -1,
+        -4
+      ],
+      "pfp_relator_2": [
+        6,
+        4,
+        5,
+        -4,
+        1,
+        2,
+        -3,
+        -2,
+        -1,
+        4,
+        -5,
+        -4,
+        -6,
+        4,
+        6,
+        4,
+        5,
+        -4,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        4,
+        -5,
+        -4,
+        -6,
+        -4
+      ],
+      "pfp_relator_3": [
+        4,
+        1,
+        -2,
+        -1,
+        -4,
+        -1,
+        4,
+        1,
+        2,
+        -4
+      ],
+      "pfp_relator_4": [
+        6,
+        4,
+        -5,
+        -4,
+        -6,
+        5
+      ],
+      "pfp_relator_5": [
+        6,
+        4,
+        5,
+        -4,
+        1,
+        2,
+        -3,
+        -2,
+        -1,
+        4,
+        -5,
+        -4,
+        -6,
+        4,
+        1,
+        -2,
+        -1,
+        5,
+        -4,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        4,
+        -5,
+        1,
+        2,
+        -1,
+        -4
+      ],
+      "pfp_relator_6": [
+        6,
+        1,
+        2,
+        -3,
+        -2,
+        -1,
+        4,
+        -5,
+        -4,
+        -6,
+        -1,
+        6,
+        4,
+        5,
+        -4,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        -6,
+        1
+      ],
+      "pfp_relator_7": [
+        1,
+        -2,
+        4,
+        1,
+        2,
+        -1,
+        -4,
+        -1
+      ],
+      "pfp_relator_8": [
+        4,
+        -5,
+        -4,
+        -6,
+        -4,
+        6,
+        4,
+        5
+      ],
+      "pfp_relator_9": [
+        6,
+        4,
+        5,
+        -4,
+        1,
+        2,
+        -3,
+        -2,
+        -1,
+        4,
+        -5,
+        -4,
+        -6,
+        -1,
+        6,
+        4,
+        5,
+        -4,
+        -6,
+        1,
+        6,
+        4,
+        5,
+        -4,
+        1,
+        2,
+        3,
+        -2,
+        -1,
+        4,
+        -5,
+        -5,
+        -4,
+        -6
+      ]
+    },
+    "note": "no syntax-match shortcut used anywhere (mathematician point 3, explicitly abolished): every one of the 17 words below is v-substituted and reduced from scratch, never compared to Phat's relators by shape/cyclic-permutation/conjugacy pattern-matching."
+  },
+  "step3_free_reduction": {
+    "all_17_vanish_freely": false,
+    "canary_6_all_vanish_freely": true,
+    "core_11_all_vanish_freely": false,
+    "length_budget_note": "source_length_over_F = length of the Pfp relator / theta'(a_i) word being substituted; reduced_length_over_a = length after v-substitution and full free reduction (mathematician point 5: substitution can blow up word length -- logged per word above in step3_free_reduction.results[*].length_budget).",
+    "results": {
+      "closure_1": {
+        "length": 0,
+        "length_budget": {
+          "reduced_length_over_a": 0,
+          "source_length_over_F": 1
+        },
+        "vanishes_freely": true,
+        "word": []
+      },
+      "closure_2": {
+        "length": 0,
+        "length_budget": {
+          "reduced_length_over_a": 0,
+          "source_length_over_F": 5
+        },
+        "vanishes_freely": true,
+        "word": []
+      },
+      "closure_3": {
+        "length": 0,
+        "length_budget": {
+          "reduced_length_over_a": 0,
+          "source_length_over_F": 13
+        },
+        "vanishes_freely": true,
+        "word": []
+      },
+      "closure_4": {
+        "length": 0,
+        "length_budget": {
+          "reduced_length_over_a": 0,
+          "source_length_over_F": 1
+        },
+        "vanishes_freely": true,
+        "word": []
+      },
+      "closure_5": {
+        "length": 0,
+        "length_budget": {
+          "reduced_length_over_a": 0,
+          "source_length_over_F": 5
+        },
+        "vanishes_freely": true,
+        "word": []
+      },
+      "closure_6": {
+        "length": 0,
+        "length_budget": {
+          "reduced_length_over_a": 0,
+          "source_length_over_F": 1
+        },
+        "vanishes_freely": true,
+        "word": []
+      },
+      "pfp_relator_1": {
+        "length": 4,
+        "length_budget": {
+          "reduced_length_over_a": 4,
+          "source_length_over_F": 4
+        },
+        "vanishes_freely": false,
+        "word": [
+          -6,
+          -1,
+          6,
+          1
+        ]
+      },
+      "pfp_relator_10": {
+        "length": 34,
+        "length_budget": {
+          "reduced_length_over_a": 34,
+          "source_length_over_F": 6
+        },
+        "vanishes_freely": false,
+        "word": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          4,
+          1,
+          -2,
+          -1,
+          -4,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          1,
+          2,
+          -1,
+          -4,
+          -6
+        ]
+      },
+      "pfp_relator_11": {
+        "length": 18,
+        "length_budget": {
+          "reduced_length_over_a": 18,
+          "source_length_over_F": 8
+        },
+        "vanishes_freely": false,
+        "word": [
+          4,
+          6,
+          4,
+          5,
+          -4,
+          -6,
+          1,
+          -2,
+          -1,
+          6,
+          4,
+          -5,
+          -4,
+          -6,
+          1,
+          2,
+          -1,
+          -4
+        ]
+      },
+      "pfp_relator_2": {
+        "length": 28,
+        "length_budget": {
+          "reduced_length_over_a": 28,
+          "source_length_over_F": 4
+        },
+        "vanishes_freely": false,
+        "word": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          4,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          -4
+        ]
+      },
+      "pfp_relator_3": {
+        "length": 10,
+        "length_budget": {
+          "reduced_length_over_a": 10,
+          "source_length_over_F": 6
+        },
+        "vanishes_freely": false,
+        "word": [
+          4,
+          1,
+          -2,
+          -1,
+          -4,
+          -1,
+          4,
+          1,
+          2,
+          -4
+        ]
+      },
+      "pfp_relator_4": {
+        "length": 6,
+        "length_budget": {
+          "reduced_length_over_a": 6,
+          "source_length_over_F": 6
+        },
+        "vanishes_freely": false,
+        "word": [
+          6,
+          4,
+          -5,
+          -4,
+          -6,
+          5
+        ]
+      },
+      "pfp_relator_5": {
+        "length": 30,
+        "length_budget": {
+          "reduced_length_over_a": 30,
+          "source_length_over_F": 6
+        },
+        "vanishes_freely": false,
+        "word": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          4,
+          1,
+          -2,
+          -1,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          1,
+          2,
+          -1,
+          -4
+        ]
+      },
+      "pfp_relator_6": {
+        "length": 22,
+        "length_budget": {
+          "reduced_length_over_a": 22,
+          "source_length_over_F": 6
+        },
+        "vanishes_freely": false,
+        "word": [
+          6,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          -1,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -6,
+          1
+        ]
+      },
+      "pfp_relator_7": {
+        "length": 8,
+        "length_budget": {
+          "reduced_length_over_a": 8,
+          "source_length_over_F": 6
+        },
+        "vanishes_freely": false,
+        "word": [
+          1,
+          -2,
+          4,
+          1,
+          2,
+          -1,
+          -4,
+          -1
+        ]
+      },
+      "pfp_relator_8": {
+        "length": 8,
+        "length_budget": {
+          "reduced_length_over_a": 8,
+          "source_length_over_F": 6
+        },
+        "vanishes_freely": false,
+        "word": [
+          4,
+          -5,
+          -4,
+          -6,
+          -4,
+          6,
+          4,
+          5
+        ]
+      },
+      "pfp_relator_9": {
+        "length": 34,
+        "length_budget": {
+          "reduced_length_over_a": 34,
+          "source_length_over_F": 6
+        },
+        "vanishes_freely": false,
+        "word": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          -1,
+          6,
+          4,
+          5,
+          -4,
+          -6,
+          1,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          -5,
+          -4,
+          -6
+        ]
+      }
+    }
+  },
+  "step4_pc1_selftest": {
+    "note": "BIDIRECTIONAL self-test per mathematician point 5/D: (i) Phat's own 11 relators reduce to empty (11/11), AND (ii) a bare non-trivial generator (a12) does NOT reduce to empty -- guards against a one-sided pass that a trivially-collapsing (unsound) rewriter would also produce. Run BEFORE trusting the rewriter on any step3 residue.",
+    "result": {
+      "all_11_reduce_to_empty": true,
+      "bidirectional_selftest_pass": true,
+      "negative_control_a12_survives": true,
+      "negative_control_detail": {
+        "final_word": [
+          1
+        ],
+        "reduced_to_empty": false,
+        "search_exhausted_or_capped": true,
+        "steps": 1
+      },
+      "per_relator": [
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 1,
+          "steps": 0
+        },
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 2,
+          "steps": 0
+        },
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 3,
+          "steps": 0
+        },
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 4,
+          "steps": 0
+        },
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 5,
+          "steps": 0
+        },
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 6,
+          "steps": 0
+        },
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 7,
+          "steps": 0
+        },
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 8,
+          "steps": 0
+        },
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 9,
+          "steps": 0
+        },
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 10,
+          "steps": 0
+        },
+        {
+          "final_word": [],
+          "reduced_to_empty": true,
+          "relator_index": 11,
+          "steps": 0
+        }
+      ]
+    },
+    "rewriter_trusted": true,
+    "rewriter_was_invoked_on_residue": true
+  },
+  "step4_residue_reduction": {
+    "pfp_relator_1": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 0
+    },
+    "pfp_relator_10": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 16
+    },
+    "pfp_relator_11": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 17
+    },
+    "pfp_relator_2": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 13
+    },
+    "pfp_relator_3": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 1
+    },
+    "pfp_relator_4": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 0
+    },
+    "pfp_relator_5": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 20
+    },
+    "pfp_relator_6": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 9
+    },
+    "pfp_relator_7": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 0
+    },
+    "pfp_relator_8": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 1
+    },
+    "pfp_relator_9": {
+      "final_word": [],
+      "reduced_to_empty": true,
+      "steps": 14
+    }
+  },
+  "step5_grading": {
+    "canary_6_established": true,
+    "core_11_established": true,
+    "d1_established_this_run": true,
+    "grading_decision": "mathematician APPROVED lifting the hold (third followup, point 6): if the 11 core words pass, quotient_direction_certified is now AUTHORIZED to flip to true. Claim scope, exactly as instructed: 'Phat is a quotient of P4' (via theta: Phat -> P4, established here one-directionally), NOT 'Phat = P4' (that would be (D2), unestablished, not claimed). Non-membership at Phat propagates upward via H_1(H;F3) -> H_1(Hhat;F3) surjecting (the direction that matters for L1/D18's soundness), closing the false-positive path the falsifier originally flagged (section 7.1)."
+  },
+  "theorem_boundary_update": {
+    "note": "true iff d1_established_this_run is true (see step5_grading). Does NOT set/imply presentation_completeness in the (D2) sense (Phat = P4, kernel of theta trivial) -- that remains unestablished and unclaimed.",
+    "presentation_completeness_assumed": false,
+    "quotient_direction_certified": true
+  },
+  "wall_seconds": 0.010861899994779378
+}

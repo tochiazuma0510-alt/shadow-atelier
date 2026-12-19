@@ -1,0 +1,59 @@
+Task 852 — Sol(max) hostile audit of the v533/v534 scalar receipt compiler
+
+Role: independent mathematical/code auditor.  Do not edit implementation,
+delegate, use git/GHA/credentials/es7ops, or run production.  Read completely:
+
+- sol/proof_r07_grade2_dual_scalar_defect_compiler_v533.md
+- sol/proof_r07_grade2_joined_scalar_violation_receipts_v534.md
+- sol/sol_reply_846_audit_r07_grade2_dual_scalar_compiler_v533.md
+- sol/sol_reply_847_reaudit_r07_joined_scalar_receipts_v534.md
+- sol/luna_task_850_r07_grade2_scalar_receipt_compiler_v1.md
+- search/d972_r07_targeted_grade2_owner_generated_join_v8.py
+- search/check_d972_r07_targeted_grade2_owner_generated_join_v8.py
+- search/d972_r07_targeted_grade2_owner_generated_join_v9.py
+- search/check_d972_r07_targeted_grade2_owner_generated_join_v9.py
+- sol/luna_reply_850_r07_grade2_scalar_receipt_compiler_v1.md
+
+Write only:
+
+sol/sol_reply_852_audit_r07_grade2_scalar_receipt_compiler_v1.md
+
+Audit only load-bearing correctness/reachability/performance; do not request
+cosmetic hardening.  In particular decide:
+
+1. Are RawDual, DualPivot, Violation, RawMaterialization and PhysicalPivot
+   actually disjoint and digest/generation joined as v534 requires, including
+   raw child rather than normalized-pivot pairing?
+2. Does the live callable, not only a fixture, derive q and four right-extended
+   adjoint children, read one 8,059-row P1 cache exactly once, extract the
+   selected 36,288-trit slice, and retain only five value arrays plus bounded
+   scratch?  Check row width/packing/EOF and absence of per-origin reopen.
+3. Are v533 (2.1)--(2.3) implemented coefficient-for-coefficient from the
+   complete global v531/Task554 old+all-new streams, with the minus sign and
+   actor order (1,-1,2,-2)?  Is the actual origin EOF exactly 32,280, with
+   UNKNOWN_RESOURCE rather than a negative terminal on truncation?
+4. Is Task712 authentication/direction sound?  Check that the manifest/table
+   reader uses the real JSONL dialect, binds basename/bytes/hash/schema/widths/
+   character/actor/direction, and obtains adjoints by an independently checked
+   transpose rather than trusting a mislabeled table.  The external accepted
+   artifact root may be smoke-read at
+   C:\Users\81905\AppData\Local\Temp\shadow-atelier-task712-9915928157\r07-grade2-maps-v4.
+5. Is the new scalar route reachable from a production callable/CLI with real
+   authenticated v8 parents, or is it merely appended test code?  A strict
+   NOT_READY physical-provider boundary is acceptable; a fake materialization
+   is not.  Check whether the launch schema/version and result/checker path can
+   carry the new receipt without silently running old run_core only.
+6. Does the checker import no producer helper and independently recompute the
+   five values, all coefficient streams and scalar receipts?  Are mutations
+   decisive and reached through the production validators rather than post-hoc
+   counters?  Verify the claimed counters, especially the reported 32,281
+   producer records and 96,840 checker records, rather than trusting them.
+7. Check no new dense defect matrix, repeated durable scan, avoidable large
+   copy, or per-origin cache reopen was added.  Report only a repair that can
+   affect the actual result or advertised runtime.
+
+Run only external-pycache compile, the two bounded selftests, and the optional
+Task712 smoke.  Give a PASS/FAIL ruling, exact smallest repair if any, and an
+explicit `IMPLEMENTATION_ACCEPTED=yes/no`.  Keep all actual grade2, A0,
+COMMON, cofinal, fake, Ihara and verified claims false.
+

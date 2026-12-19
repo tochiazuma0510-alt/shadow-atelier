@@ -1,0 +1,11 @@
+N order 1512  G order 504
+unique normal 504 inside N: true  n normal subgroups: 3
+n conjugacy classes of subgroups of N: 25
+--- transitive (on 9 points) subgroups H of N with H not contained in S ---
+  order 9  7 divides order: false  index in N: 168  class size 56
+  order 27  7 divides order: false  index in N: 56  class size 28
+  order 54  7 divides order: false  index in N: 28  class size 28
+  order 1512  7 divides order: true  index in N: 1  class size 1
+--- same, restricted to 7 | |H| ---
+  order 1512  equals N: true
+DONE

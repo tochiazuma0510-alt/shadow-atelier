@@ -1,0 +1,24 @@
+LoadPackage("lins");;
+Read("search/gaplib_common.g");;
+Read("search/week3-battery-common.g");;
+F := FreeGroup("s1","s2");;
+s1 := F.1;; s2 := F.2;;
+B3 := F / [ s1*s2*s1*(s2*s1*s2)^-1 ];;
+S3 := SymmetricGroup(3);;
+g3 := MakeGn(3);;
+
+gr := LowIndexNormalSubgroupsSearchForIndex(B3, 1944, infinity);;
+subs := ComputedNormalSubgroups(gr);;
+Print("count(index=1944 exact)=", Length(subs), "\n");
+node := subs[1];;
+H := Grp(node);;
+Print("Index(node)=", Index(node), "  H gens = ", GeneratorsOfGroup(H), "\n");
+Q := B3/H;;
+Print("|Q|=", Size(Q), "\n");
+b1 := Image(NaturalHomomorphismByNormalSubgroup(B3,H), s1);;
+b2 := Image(NaturalHomomorphismByNormalSubgroup(B3,H), s2);;
+Print("b1,b2 constructed. order b1=", Order(b1), " order b2=", Order(b2), "\n");
+rhoOK := GroupHomomorphismByImages(Q, S3, [b1,b2], [(1,2),(2,3)]) <> fail;;
+Print("factors through rho:B3->S3 ? ", rhoOK, "\n");
+Print("PROBE5_DONE\n");
+QUIT;

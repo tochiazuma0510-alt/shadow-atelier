@@ -1,0 +1,1934 @@
+{
+ "schema": "pilot2-ben5-recognise/v1",
+ "weight0_invariants": [
+  {
+   "kind": "ratio",
+   "num_index": [
+    4,
+    5
+   ],
+   "den_index": [
+    3,
+    4
+   ],
+   "wt": 2,
+   "value_re": "-1.000000000000000000000777",
+   "value_im": "2.0398916044e-22",
+   "rational": "-1/1",
+   "rel_residual": 7.774567956592349e-22,
+   "N538_deviation": 7.856414434010128e-18,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    2,
+    5
+   ],
+   "den_index": [
+    1,
+    4
+   ],
+   "wt": 4,
+   "value_re": "-1.000000000000000000006518",
+   "value_im": "4.82944884479e-22",
+   "rational": "-1/1",
+   "rel_residual": 6.517921668898823e-21,
+   "N538_deviation": 8.890234649999637e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    3,
+    6
+   ],
+   "den_index": [
+    1,
+    4
+   ],
+   "wt": 4,
+   "value_re": "1.000000000000000000005553",
+   "value_im": "-1.00996390195e-21",
+   "rational": "1/1",
+   "rel_residual": 5.552703263826953e-21,
+   "N538_deviation": 6.165618128746198e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    4,
+    7
+   ],
+   "den_index": [
+    1,
+    4
+   ],
+   "wt": 4,
+   "value_re": "-1.00000000000000000000691",
+   "value_im": "9.3442805117e-22",
+   "rational": "-1/1",
+   "rel_residual": 6.910337499646338e-21,
+   "N538_deviation": 5.790882896359637e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    2,
+    7
+   ],
+   "den_index": [
+    1,
+    6
+   ],
+   "wt": 6,
+   "value_re": "-1.000000000000000000003155",
+   "value_im": "5.19910777812e-22",
+   "rational": "-1/1",
+   "rel_residual": 3.155265475581486e-21,
+   "N538_deviation": 4.891881283186285e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    4,
+    9
+   ],
+   "den_index": [
+    1,
+    6
+   ],
+   "wt": 6,
+   "value_re": "0.6666666666666666666681358",
+   "value_im": "-2.18715800882e-22",
+   "rational": "2/3",
+   "rel_residual": 1.469149532227943e-21,
+   "N538_deviation": 1.3266797894281709e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    3,
+    10
+   ],
+   "den_index": [
+    2,
+    9
+   ],
+   "wt": 8,
+   "value_re": "-2.000000000000000000000185",
+   "value_im": "-1.90322686007e-22",
+   "rational": "-2/1",
+   "rel_residual": 9.244960215260743e-23,
+   "N538_deviation": 5.392840947672679e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    4,
+    11
+   ],
+   "den_index": [
+    2,
+    9
+   ],
+   "wt": 8,
+   "value_re": "-1.000000000000000000002013",
+   "value_im": "1.61349021534e-22",
+   "rational": "-1/1",
+   "rel_residual": 2.0126199185167904e-21,
+   "N538_deviation": 1.6196140226762075e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    2,
+    11
+   ],
+   "den_index": [
+    1,
+    10
+   ],
+   "wt": 10,
+   "value_re": "-0.8333333333333333333341723",
+   "value_im": "2.66542182156e-22",
+   "rational": "-5/6",
+   "rel_residual": 8.389709135748105e-22,
+   "N538_deviation": 6.727447708363148e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    3,
+    12
+   ],
+   "den_index": [
+    1,
+    10
+   ],
+   "wt": 10,
+   "value_re": "-1.000000000000000000001744",
+   "value_im": "-4.12621690392e-23",
+   "rational": "-1/1",
+   "rel_residual": 1.7444762894210627e-21,
+   "N538_deviation": 2.6002501078274717e-18,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    4,
+    13
+   ],
+   "den_index": [
+    1,
+    10
+   ],
+   "wt": 10,
+   "value_re": "0.7499999999999999999997922",
+   "value_im": "9.67341578977e-24",
+   "rational": "3/4",
+   "rel_residual": 2.0784704073647063e-22,
+   "N538_deviation": 2.1153973572655335e-18,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    2,
+    13
+   ],
+   "den_index": [
+    1,
+    12
+   ],
+   "wt": 12,
+   "value_re": "-2.749999999999999999959291",
+   "value_im": "-5.93835270811e-21",
+   "rational": "-11/4",
+   "rel_residual": 1.4803124348703944e-20,
+   "N538_deviation": 4.676255045829681e-16,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    3,
+    14
+   ],
+   "den_index": [
+    1,
+    12
+   ],
+   "wt": 12,
+   "value_re": "2.166666666666666666632829",
+   "value_im": "4.0282734001e-21",
+   "rational": "13/6",
+   "rel_residual": 1.5617408201930367e-20,
+   "N538_deviation": 2.5072041554023653e-16,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    4,
+    15
+   ],
+   "den_index": [
+    1,
+    12
+   ],
+   "wt": 12,
+   "value_re": "0.0833333333333333333356633",
+   "value_im": "-3.70529682219e-22",
+   "rational": "1/12",
+   "rel_residual": 2.3299642495849473e-21,
+   "N538_deviation": 1.2051268534403904e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    2,
+    15
+   ],
+   "den_index": [
+    1,
+    14
+   ],
+   "wt": 14,
+   "value_re": "-0.16666666666666666666956",
+   "value_im": "-4.07898615642e-22",
+   "rational": "-1/6",
+   "rel_residual": 2.8932999973747276e-21,
+   "N538_deviation": 2.7483262162986137e-16,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    3,
+    16
+   ],
+   "den_index": [
+    1,
+    14
+   ],
+   "wt": 14,
+   "value_re": "-2.666666666666666666707976",
+   "value_im": "5.8717102375e-21",
+   "rational": "-8/3",
+   "rel_residual": 1.5491131932700407e-20,
+   "N538_deviation": 3.477420951567035e-16,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    3,
+    18
+   ],
+   "den_index": [
+    1,
+    16
+   ],
+   "wt": 16,
+   "value_re": "-0.5092592592592592592589668",
+   "value_im": "2.47136725631e-22",
+   "rational": "-55/108",
+   "rel_residual": 2.9241086461992517e-22,
+   "N538_deviation": 1.462928219909993e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    4,
+    19
+   ],
+   "den_index": [
+    1,
+    16
+   ],
+   "wt": 16,
+   "value_re": "0.8425925925925925925943232",
+   "value_im": "-1.92646012117e-22",
+   "rational": "91/108",
+   "rel_residual": 1.730635620447429e-21,
+   "N538_deviation": 1.8283432680861856e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    2,
+    19
+   ],
+   "den_index": [
+    1,
+    18
+   ],
+   "wt": 18,
+   "value_re": "-0.107559474602737209516294",
+   "value_im": "1.16172423311e-22",
+   "rational": "-1171/10887",
+   "rel_residual": 3.5754080880117155e-22,
+   "N538_deviation": 3.059866223938657e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    3,
+    20
+   ],
+   "den_index": [
+    1,
+    18
+   ],
+   "wt": 18,
+   "value_re": "-0.7552585652613208413729149",
+   "value_im": "5.09425873761e-22",
+   "rational": "-16445/21774",
+   "rel_residual": 2.4731272385528185e-21,
+   "N538_deviation": 2.5164967000703772e-17,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    4,
+    21
+   ],
+   "den_index": [
+    1,
+    18
+   ],
+   "wt": 18,
+   "value_re": "-0.409065858363185450536742",
+   "value_im": "-8.59002974857e-23",
+   "rational": "-2969/7258",
+   "rel_residual": 5.960788792299635e-22,
+   "N538_deviation": 2.8039644004269673e-18,
+   "recognised": true
+  },
+  {
+   "kind": "ratio",
+   "num_index": [
+    2,
+    21
+   ],
+   "den_index": [
+    1,
+    20
+   ],
+   "wt": 20,
+   "value_re": "-0.4146341463414634146309003",
+   "value_im": "-8.41783304063e-22",
+   "rational": "-17/41",
+   "rel_residual": 3.2460665750699874e-21,
+   "N538_deviation": 1.950675265949572e-16,
+   "recognised": true
+  },
+  {
+   "kind": "multiplicative",
+   "expr": "bt_{1,6}^2 / bt_{1,4}^3",
+   "value_re": "4.000000000000000000051513",
+   "value_im": "-6.52049374167e-21",
+   "rational": "4/1",
+   "rel_residual": 1.2878177494276572e-20,
+   "N538_deviation": 4.578317255577279e-16,
+   "recognised": true
+  },
+  {
+   "kind": "multiplicative",
+   "expr": "bt_{1,10}^2 / bt_{1,4}^5",
+   "value_re": "64.00000000000000000191201",
+   "value_im": "-2.53141309807e-19",
+   "rational": "64/1",
+   "rel_residual": 2.9875157659090485e-20,
+   "N538_deviation": 1.6242747724624144e-14,
+   "recognised": true
+  },
+  {
+   "kind": "multiplicative",
+   "expr": "bt_{2,9} / bt_{1,4}^2",
+   "value_re": "-3.66666666666666666671353",
+   "value_im": "6.46051093179e-21",
+   "rational": "-11/3",
+   "rel_residual": 1.2781027749744848e-20,
+   "N538_deviation": 4.942854150288522e-16,
+   "recognised": true
+  },
+  {
+   "kind": "multiplicative",
+   "expr": "bt_{1,4} / bt_{3,4}^2",
+   "value_re": "0.2499999999999999999983109",
+   "value_im": "1.73979342978e-22",
+   "rational": "1/4",
+   "rel_residual": 1.6890835007146925e-21,
+   "N538_deviation": 1.24500353460955e-17,
+   "recognised": true
+  }
+ ],
+ "weight0_summary": {
+  "n": 26,
+  "n_recognised": 26,
+  "max_denominator": 21774,
+  "worst_rel_residual": 2.9875157659090485e-20
+ },
+ "normalisations": {
+  "method_1_series_side": {
+   "rule": "mu = lambda^2 = 1/bt_{3,4}",
+   "mu_re": "-0.123447998084246203220443390771",
+   "mu_im": "0.700108387203387327643009231914",
+   "outcome": "X rational; A in GL_4(Q(sqrt(-3/2))); P_1,P_inf conjugate; phi NOT rational"
+  },
+  "method_2_belyi_side": {
+   "rule": "Lambda^2 = mu * nu^2, nu^2 = -3/2 (the quadratic twist that rationalises A)",
+   "Lambda_squared_re": "0.185171997126369304830665086156",
+   "Lambda_squared_im": "-1.05016258080508099146451384787",
+   "outcome": "Q, C, A, P_0, P_1, P_inf, phi ALL rational"
+  },
+  "mssv_claim_confirmed": "the Belyi-side normalisation is strictly stronger here: method 1 cannot rationalise phi at ANY precision, because it is the wrong quadratic twist"
+ },
+ "number_field_scan": {
+  "bt_{4,5}/bt_{3,4}": {
+   "Q": {
+    "coeffs": [
+     -1
+    ],
+    "den": 1,
+    "rel": 8.037727581187698e-22,
+    "size_bits": 1
+   },
+   "Q(i)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 8.037727581187698e-22,
+    "size_bits": 1
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 8.037727581187698e-22,
+    "size_bits": 1
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 8.037727581187698e-22,
+    "size_bits": 1
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 8.037727581187698e-22,
+    "size_bits": 1
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -1,
+     0,
+     0
+    ],
+    "den": 1,
+    "rel": 8.037727581187698e-22,
+    "size_bits": 1
+   }
+  },
+  "bt_{2,5}/bt_{1,4}": {
+   "Q": {
+    "coeffs": [
+     -1
+    ],
+    "den": 1,
+    "rel": 6.535789060499544e-21,
+    "size_bits": 1
+   },
+   "Q(i)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 6.535789060499544e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 6.535789060499544e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 6.535789060499544e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 6.535789060499544e-21,
+    "size_bits": 1
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -1,
+     0,
+     0
+    ],
+    "den": 1,
+    "rel": 6.535789060499544e-21,
+    "size_bits": 1
+   }
+  },
+  "bt_{3,6}/bt_{1,4}": {
+   "Q": {
+    "coeffs": [
+     1
+    ],
+    "den": 1,
+    "rel": 5.643805508640451e-21,
+    "size_bits": 1
+   },
+   "Q(i)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 1,
+    "rel": 5.643805508640451e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 1,
+    "rel": 5.643805508640451e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 1,
+    "rel": 5.643805508640451e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 1,
+    "rel": 5.643805508640451e-21,
+    "size_bits": 1
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     1,
+     0,
+     0
+    ],
+    "den": 1,
+    "rel": 5.643805508640451e-21,
+    "size_bits": 1
+   }
+  },
+  "bt_{4,7}/bt_{1,4}": {
+   "Q": {
+    "coeffs": [
+     -1
+    ],
+    "den": 1,
+    "rel": 6.973228817544342e-21,
+    "size_bits": 1
+   },
+   "Q(i)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 6.973228817544342e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 6.973228817544342e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 6.973228817544342e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 6.973228817544342e-21,
+    "size_bits": 1
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -1,
+     0,
+     0
+    ],
+    "den": 1,
+    "rel": 6.973228817544342e-21,
+    "size_bits": 1
+   }
+  },
+  "bt_{2,7}/bt_{1,6}": {
+   "Q": {
+    "coeffs": [
+     -1
+    ],
+    "den": 1,
+    "rel": 3.197812914834409e-21,
+    "size_bits": 1
+   },
+   "Q(i)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 3.197812914834409e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 3.197812914834409e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 3.197812914834409e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 3.197812914834409e-21,
+    "size_bits": 1
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -1,
+     0,
+     0
+    ],
+    "den": 1,
+    "rel": 3.197812914834409e-21,
+    "size_bits": 1
+   }
+  },
+  "bt_{4,9}/bt_{1,6}": {
+   "Q": {
+    "coeffs": [
+     2
+    ],
+    "den": 3,
+    "rel": 1.485340684691981e-21,
+    "size_bits": 2
+   },
+   "Q(i)": {
+    "coeffs": [
+     2,
+     0
+    ],
+    "den": 3,
+    "rel": 1.485340684691981e-21,
+    "size_bits": 2
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     2,
+     0
+    ],
+    "den": 3,
+    "rel": 1.485340684691981e-21,
+    "size_bits": 2
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     2,
+     0
+    ],
+    "den": 3,
+    "rel": 1.485340684691981e-21,
+    "size_bits": 2
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     2,
+     0
+    ],
+    "den": 3,
+    "rel": 1.485340684691981e-21,
+    "size_bits": 2
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     2,
+     0,
+     0
+    ],
+    "den": 3,
+    "rel": 1.485340684691981e-21,
+    "size_bits": 2
+   }
+  },
+  "bt_{3,10}/bt_{2,9}": {
+   "Q": {
+    "coeffs": [
+     -2
+    ],
+    "den": 1,
+    "rel": 1.3267482858626347e-22,
+    "size_bits": 2
+   },
+   "Q(i)": {
+    "coeffs": [
+     -2,
+     0
+    ],
+    "den": 1,
+    "rel": 1.3267482858626347e-22,
+    "size_bits": 2
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -2,
+     0
+    ],
+    "den": 1,
+    "rel": 1.3267482858626347e-22,
+    "size_bits": 2
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -2,
+     0
+    ],
+    "den": 1,
+    "rel": 1.3267482858626347e-22,
+    "size_bits": 2
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -2,
+     0
+    ],
+    "den": 1,
+    "rel": 1.3267482858626347e-22,
+    "size_bits": 2
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -2,
+     0,
+     0
+    ],
+    "den": 1,
+    "rel": 1.3267482858626347e-22,
+    "size_bits": 2
+   }
+  },
+  "bt_{4,11}/bt_{2,9}": {
+   "Q": {
+    "coeffs": [
+     -1
+    ],
+    "den": 1,
+    "rel": 2.019077126600272e-21,
+    "size_bits": 1
+   },
+   "Q(i)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 2.019077126600272e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 2.019077126600272e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 2.019077126600272e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 2.019077126600272e-21,
+    "size_bits": 1
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -1,
+     0,
+     0
+    ],
+    "den": 1,
+    "rel": 2.019077126600272e-21,
+    "size_bits": 1
+   }
+  },
+  "bt_{2,11}/bt_{1,10}": {
+   "Q": {
+    "coeffs": [
+     -5
+    ],
+    "den": 6,
+    "rel": 8.802936604866173e-22,
+    "size_bits": 3
+   },
+   "Q(i)": {
+    "coeffs": [
+     -5,
+     0
+    ],
+    "den": 6,
+    "rel": 8.802936604866173e-22,
+    "size_bits": 3
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -5,
+     0
+    ],
+    "den": 6,
+    "rel": 8.802936604866173e-22,
+    "size_bits": 3
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -5,
+     0
+    ],
+    "den": 6,
+    "rel": 8.802936604866173e-22,
+    "size_bits": 3
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -5,
+     0
+    ],
+    "den": 6,
+    "rel": 8.802936604866173e-22,
+    "size_bits": 3
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -5,
+     0,
+     0
+    ],
+    "den": 6,
+    "rel": 8.802936604866173e-22,
+    "size_bits": 3
+   }
+  },
+  "bt_{3,12}/bt_{1,10}": {
+   "Q": {
+    "coeffs": [
+     -1
+    ],
+    "den": 1,
+    "rel": 1.7449642090730973e-21,
+    "size_bits": 1
+   },
+   "Q(i)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 1.7449642090730973e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 1.7449642090730973e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 1.7449642090730973e-21,
+    "size_bits": 1
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 1,
+    "rel": 1.7449642090730973e-21,
+    "size_bits": 1
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -1,
+     0,
+     0
+    ],
+    "den": 1,
+    "rel": 1.7449642090730973e-21,
+    "size_bits": 1
+   }
+  },
+  "bt_{4,13}/bt_{1,10}": {
+   "Q": {
+    "coeffs": [
+     3
+    ],
+    "den": 4,
+    "rel": 2.080720243472194e-22,
+    "size_bits": 3
+   },
+   "Q(i)": {
+    "coeffs": [
+     3,
+     0
+    ],
+    "den": 4,
+    "rel": 2.080720243472194e-22,
+    "size_bits": 3
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     3,
+     0
+    ],
+    "den": 4,
+    "rel": 2.080720243472194e-22,
+    "size_bits": 3
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     3,
+     0
+    ],
+    "den": 4,
+    "rel": 2.080720243472194e-22,
+    "size_bits": 3
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     3,
+     0
+    ],
+    "den": 4,
+    "rel": 2.080720243472194e-22,
+    "size_bits": 3
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     3,
+     0,
+     0
+    ],
+    "den": 4,
+    "rel": 2.080720243472194e-22,
+    "size_bits": 3
+   }
+  },
+  "bt_{2,13}/bt_{1,12}": {
+   "Q": {
+    "coeffs": [
+     -11
+    ],
+    "den": 4,
+    "rel": 1.4959796225089667e-20,
+    "size_bits": 4
+   },
+   "Q(i)": {
+    "coeffs": [
+     -11,
+     0
+    ],
+    "den": 4,
+    "rel": 1.4959796225089667e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -11,
+     0
+    ],
+    "den": 4,
+    "rel": 1.4959796225089667e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -11,
+     0
+    ],
+    "den": 4,
+    "rel": 1.4959796225089667e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -11,
+     0
+    ],
+    "den": 4,
+    "rel": 1.4959796225089667e-20,
+    "size_bits": 4
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -11,
+     0,
+     0
+    ],
+    "den": 4,
+    "rel": 1.4959796225089667e-20,
+    "size_bits": 4
+   }
+  },
+  "bt_{3,14}/bt_{1,12}": {
+   "Q": {
+    "coeffs": [
+     13
+    ],
+    "den": 6,
+    "rel": 1.5727684989900387e-20,
+    "size_bits": 4
+   },
+   "Q(i)": {
+    "coeffs": [
+     13,
+     0
+    ],
+    "den": 6,
+    "rel": 1.5727684989900387e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     13,
+     0
+    ],
+    "den": 6,
+    "rel": 1.5727684989900387e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     13,
+     0
+    ],
+    "den": 6,
+    "rel": 1.5727684989900387e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     13,
+     0
+    ],
+    "den": 6,
+    "rel": 1.5727684989900387e-20,
+    "size_bits": 4
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     13,
+     0,
+     0
+    ],
+    "den": 6,
+    "rel": 1.5727684989900387e-20,
+    "size_bits": 4
+   }
+  },
+  "bt_{4,15}/bt_{1,12}": {
+   "Q": {
+    "coeffs": [
+     1
+    ],
+    "den": 12,
+    "rel": 2.359242600867816e-21,
+    "size_bits": 4
+   },
+   "Q(i)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 12,
+    "rel": 2.359242600867816e-21,
+    "size_bits": 4
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 12,
+    "rel": 2.359242600867816e-21,
+    "size_bits": 4
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 12,
+    "rel": 2.359242600867816e-21,
+    "size_bits": 4
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 12,
+    "rel": 2.359242600867816e-21,
+    "size_bits": 4
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     1,
+     0,
+     0
+    ],
+    "den": 12,
+    "rel": 2.359242600867816e-21,
+    "size_bits": 4
+   }
+  },
+  "bt_{2,15}/bt_{1,14}": {
+   "Q": {
+    "coeffs": [
+     -1
+    ],
+    "den": 6,
+    "rel": 2.921911387337319e-21,
+    "size_bits": 3
+   },
+   "Q(i)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 6,
+    "rel": 2.921911387337319e-21,
+    "size_bits": 3
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 6,
+    "rel": 2.921911387337319e-21,
+    "size_bits": 3
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 6,
+    "rel": 2.921911387337319e-21,
+    "size_bits": 3
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -1,
+     0
+    ],
+    "den": 6,
+    "rel": 2.921911387337319e-21,
+    "size_bits": 3
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -1,
+     0,
+     0
+    ],
+    "den": 6,
+    "rel": 2.921911387337319e-21,
+    "size_bits": 3
+   }
+  },
+  "bt_{3,16}/bt_{1,14}": {
+   "Q": {
+    "coeffs": [
+     -8
+    ],
+    "den": 3,
+    "rel": 1.5646836550094416e-20,
+    "size_bits": 4
+   },
+   "Q(i)": {
+    "coeffs": [
+     -8,
+     0
+    ],
+    "den": 3,
+    "rel": 1.5646836550094416e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -8,
+     0
+    ],
+    "den": 3,
+    "rel": 1.5646836550094416e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -8,
+     0
+    ],
+    "den": 3,
+    "rel": 1.5646836550094416e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -8,
+     0
+    ],
+    "den": 3,
+    "rel": 1.5646836550094416e-20,
+    "size_bits": 4
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -8,
+     0,
+     0
+    ],
+    "den": 3,
+    "rel": 1.5646836550094416e-20,
+    "size_bits": 4
+   }
+  },
+  "bt_{3,18}/bt_{1,16}": {
+   "Q": {
+    "coeffs": [
+     -55
+    ],
+    "den": 108,
+    "rel": 3.828585573074466e-22,
+    "size_bits": 7
+   },
+   "Q(i)": {
+    "coeffs": [
+     -55,
+     0
+    ],
+    "den": 108,
+    "rel": 3.828585573074466e-22,
+    "size_bits": 7
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -55,
+     0
+    ],
+    "den": 108,
+    "rel": 3.828585573074466e-22,
+    "size_bits": 7
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -55,
+     0
+    ],
+    "den": 108,
+    "rel": 3.828585573074466e-22,
+    "size_bits": 7
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -55,
+     0
+    ],
+    "den": 108,
+    "rel": 3.828585573074466e-22,
+    "size_bits": 7
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -55,
+     0,
+     0
+    ],
+    "den": 108,
+    "rel": 3.828585573074466e-22,
+    "size_bits": 7
+   }
+  },
+  "bt_{4,19}/bt_{1,16}": {
+   "Q": {
+    "coeffs": [
+     91
+    ],
+    "den": 108,
+    "rel": 1.7413248222965057e-21,
+    "size_bits": 7
+   },
+   "Q(i)": {
+    "coeffs": [
+     91,
+     0
+    ],
+    "den": 108,
+    "rel": 1.7413248222965057e-21,
+    "size_bits": 7
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     91,
+     0
+    ],
+    "den": 108,
+    "rel": 1.7413248222965057e-21,
+    "size_bits": 7
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     91,
+     0
+    ],
+    "den": 108,
+    "rel": 1.7413248222965057e-21,
+    "size_bits": 7
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     91,
+     0
+    ],
+    "den": 108,
+    "rel": 1.7413248222965057e-21,
+    "size_bits": 7
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     91,
+     0,
+     0
+    ],
+    "den": 108,
+    "rel": 1.7413248222965057e-21,
+    "size_bits": 7
+   }
+  },
+  "bt_{2,19}/bt_{1,18}": {
+   "Q": {
+    "coeffs": [
+     -1171
+    ],
+    "den": 10887,
+    "rel": 3.7594076913264802e-22,
+    "size_bits": 14
+   },
+   "Q(i)": {
+    "coeffs": [
+     -1171,
+     0
+    ],
+    "den": 10887,
+    "rel": 3.7594076913264802e-22,
+    "size_bits": 14
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -1171,
+     0
+    ],
+    "den": 10887,
+    "rel": 3.7594076913264802e-22,
+    "size_bits": 14
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -1171,
+     0
+    ],
+    "den": 10887,
+    "rel": 3.7594076913264802e-22,
+    "size_bits": 14
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -1171,
+     0
+    ],
+    "den": 10887,
+    "rel": 3.7594076913264802e-22,
+    "size_bits": 14
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -1171,
+     0,
+     0
+    ],
+    "den": 10887,
+    "rel": 3.7594076913264802e-22,
+    "size_bits": 14
+   }
+  },
+  "bt_{3,20}/bt_{1,18}": {
+   "Q": {
+    "coeffs": [
+     -16445
+    ],
+    "den": 21774,
+    "rel": 2.5250491201023255e-21,
+    "size_bits": 15
+   },
+   "Q(i)": {
+    "coeffs": [
+     -16445,
+     0
+    ],
+    "den": 21774,
+    "rel": 2.5250491201023255e-21,
+    "size_bits": 15
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -16445,
+     0
+    ],
+    "den": 21774,
+    "rel": 2.5250491201023255e-21,
+    "size_bits": 15
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -16445,
+     0
+    ],
+    "den": 21774,
+    "rel": 2.5250491201023255e-21,
+    "size_bits": 15
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -16445,
+     0
+    ],
+    "den": 21774,
+    "rel": 2.5250491201023255e-21,
+    "size_bits": 15
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -9855,
+     -7256,
+     2527
+    ],
+    "den": 19914,
+    "rel": 1.439204580789892e-18,
+    "size_bits": 15
+   }
+  },
+  "bt_{4,21}/bt_{1,18}": {
+   "Q": {
+    "coeffs": [
+     -2969
+    ],
+    "den": 7258,
+    "rel": 6.022365742564783e-22,
+    "size_bits": 13
+   },
+   "Q(i)": {
+    "coeffs": [
+     -2969,
+     0
+    ],
+    "den": 7258,
+    "rel": 6.022365742564783e-22,
+    "size_bits": 13
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -2969,
+     0
+    ],
+    "den": 7258,
+    "rel": 6.022365742564783e-22,
+    "size_bits": 13
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -2969,
+     0
+    ],
+    "den": 7258,
+    "rel": 6.022365742564783e-22,
+    "size_bits": 13
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -2969,
+     0
+    ],
+    "den": 7258,
+    "rel": 6.022365742564783e-22,
+    "size_bits": 13
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -2969,
+     0,
+     0
+    ],
+    "den": 7258,
+    "rel": 6.022365742564783e-22,
+    "size_bits": 13
+   }
+  },
+  "bt_{2,21}/bt_{1,20}": {
+   "Q": {
+    "coeffs": [
+     -17
+    ],
+    "den": 41,
+    "rel": 3.353438137313062e-21,
+    "size_bits": 6
+   },
+   "Q(i)": {
+    "coeffs": [
+     -17,
+     0
+    ],
+    "den": 41,
+    "rel": 3.353438137313062e-21,
+    "size_bits": 6
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -17,
+     0
+    ],
+    "den": 41,
+    "rel": 3.353438137313062e-21,
+    "size_bits": 6
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -17,
+     0
+    ],
+    "den": 41,
+    "rel": 3.353438137313062e-21,
+    "size_bits": 6
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -17,
+     0
+    ],
+    "den": 41,
+    "rel": 3.353438137313062e-21,
+    "size_bits": 6
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -17,
+     0,
+     0
+    ],
+    "den": 41,
+    "rel": 3.353438137313062e-21,
+    "size_bits": 6
+   }
+  },
+  "bt_{1,6}^2 / bt_{1,4}^3": {
+   "Q": {
+    "coeffs": [
+     4
+    ],
+    "den": 1,
+    "rel": 1.2981010187084723e-20,
+    "size_bits": 3
+   },
+   "Q(i)": {
+    "coeffs": [
+     4,
+     0
+    ],
+    "den": 1,
+    "rel": 1.2981010187084723e-20,
+    "size_bits": 3
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     4,
+     0
+    ],
+    "den": 1,
+    "rel": 1.2981010187084723e-20,
+    "size_bits": 3
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     4,
+     0
+    ],
+    "den": 1,
+    "rel": 1.2981010187084723e-20,
+    "size_bits": 3
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     4,
+     0
+    ],
+    "den": 1,
+    "rel": 1.2981010187084723e-20,
+    "size_bits": 3
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     4,
+     0,
+     0
+    ],
+    "den": 1,
+    "rel": 1.2981010187084723e-20,
+    "size_bits": 3
+   }
+  },
+  "bt_{1,10}^2 / bt_{1,4}^5": {
+   "Q": {
+    "coeffs": [
+     64
+    ],
+    "den": 1,
+    "rel": 3.0135852731119774e-20,
+    "size_bits": 7
+   },
+   "Q(i)": {
+    "coeffs": [
+     64,
+     0
+    ],
+    "den": 1,
+    "rel": 3.0135852731119774e-20,
+    "size_bits": 7
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     64,
+     0
+    ],
+    "den": 1,
+    "rel": 3.0135852731119774e-20,
+    "size_bits": 7
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     64,
+     0
+    ],
+    "den": 1,
+    "rel": 3.0135852731119774e-20,
+    "size_bits": 7
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     64,
+     0
+    ],
+    "den": 1,
+    "rel": 3.0135852731119774e-20,
+    "size_bits": 7
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     64,
+     0,
+     0
+    ],
+    "den": 1,
+    "rel": 3.0135852731119774e-20,
+    "size_bits": 7
+   }
+  },
+  "bt_{2,9} / bt_{1,4}^2": {
+   "Q": {
+    "coeffs": [
+     -11
+    ],
+    "den": 3,
+    "rel": 1.2901787919374292e-20,
+    "size_bits": 4
+   },
+   "Q(i)": {
+    "coeffs": [
+     -11,
+     0
+    ],
+    "den": 3,
+    "rel": 1.2901787919374292e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     -11,
+     0
+    ],
+    "den": 3,
+    "rel": 1.2901787919374292e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     -11,
+     0
+    ],
+    "den": 3,
+    "rel": 1.2901787919374292e-20,
+    "size_bits": 4
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     -11,
+     0
+    ],
+    "den": 3,
+    "rel": 1.2901787919374292e-20,
+    "size_bits": 4
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     -11,
+     0,
+     0
+    ],
+    "den": 3,
+    "rel": 1.2901787919374292e-20,
+    "size_bits": 4
+   }
+  },
+  "bt_{1,4} / bt_{3,4}^2": {
+   "Q": {
+    "coeffs": [
+     1
+    ],
+    "den": 4,
+    "rel": 1.6980364017838537e-21,
+    "size_bits": 3
+   },
+   "Q(i)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 4,
+    "rel": 1.6980364017838537e-21,
+    "size_bits": 3
+   },
+   "Q(sqrt-3)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 4,
+    "rel": 1.6980364017838537e-21,
+    "size_bits": 3
+   },
+   "Q(sqrt-7)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 4,
+    "rel": 1.6980364017838537e-21,
+    "size_bits": 3
+   },
+   "Q(sqrt-6)": {
+    "coeffs": [
+     1,
+     0
+    ],
+    "den": 4,
+    "rel": 1.6980364017838537e-21,
+    "size_bits": 3
+   },
+   "3.3.81.1 = Q(zeta9)+": {
+    "coeffs": [
+     1,
+     0,
+     0
+    ],
+    "den": 4,
+    "rel": 1.6980364017838537e-21,
+    "size_bits": 3
+   }
+  }
+ },
+ "number_field_verdict": {
+  "all_recognised_over_Q": true,
+  "max_denominator_over_Q": 21774,
+  "max_height_bits": 15,
+  "tolerance_used": 1.9134347883499906e-16,
+  "targets_are": "the MEASURED weight-0 invariants of (F1), read off the certified N=717 basis -- not exact-model quantities (that would be circular)",
+  "note": "the tolerance comes from the fit diagnostics (exact-zero probe and the N=538 vs N=717 refinement), never from the recognised answer",
+  "caveat": "the larger fields also report PASS because Q is contained in each of them; the verdict is minimality, not exclusivity of Q"
+ },
+ "P_FIELD": {
+  "verdict": "CONFIRMED (sufficient condition of spec sec.4.4 L7'-d met)",
+  "grade": "candidate / cross-checked (two independent systems); NOT 'verified' (no Lean)",
+  "refutation_branch": "vacuous -- (d5) items 3,4,5 are only reachable after a recognition FAILURE"
+ }
+}

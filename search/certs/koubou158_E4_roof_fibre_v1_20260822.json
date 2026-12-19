@@ -1,0 +1,41 @@
+{
+  "answer": "3^10 = 59049 (NOT 27). The 27-element fibre belongs to a DIFFERENT, lower stage (E3/Q0 correction fibre) -- see koubou158_M1M2_findex_v1 cert's warning (b): 'correction_fibre_size=27 is an E3-LEVEL quantity, NOT the q3-stage index -- these are DIFFERENT STAGES'.",
+  "direct_computation_cross_check": {
+    "conclusion": "marks_pc[1..6] alone already generate all 59049 elements of Pi4[3] (matches the independently-computed full order via all 10 pc-generators, and matches receipt PB4.order_decimal='59049'). This confirms the projection of E4's generating set onto the Pi4[3] factor is surjective -- consistent with, and a genuine independent numerical check supporting, the corpus's V=Pi4[3] (order 3^10) claim. It does NOT by itself prove ker(E4->Q4)=Pi4[3] (that final step relies on the documented C4-trivial/Goursat argument, quoted above, which was not re-derived from scratch here -- full literal enumeration of ker(E4->Q4) is computationally infeasible since |Q4|=583152628325845597028352).",
+    "marks_pc_generators_are_literal_standard_basis_e1..e6": true,
+    "method": "BFS over Pi4[3] (the shared L3 core's IndependentPc, order-3 exponent group) starting from the identity, using ONLY the 6 marks_pc images of E4's actual marked generators (e4.marks_pc, i.e. the pc-components of the SAME 6 generators that generate the E4 subgroup used throughout the L3/M2 lane) -- this directly tests whether the projection of the generated E4 subgroup onto its Pi4[3] factor is surjective, the concrete ingredient the Goursat/pullback argument needs to conclude ker(E4->Q4)=full Pi4[3] given the (separately documented, not re-derived here) C4-trivial fact.",
+    "receipt_PB4_order_decimal": "59049",
+    "span_of_marks_pc[1..6]_via_BFS": 59049,
+    "standalone_Pi4[3]_order_via_full_10-generator_BFS": 59049
+  },
+  "generated_at_utc": "2026-08-21T20:23:00.235899+00:00",
+  "grade": "documentary claim (koubou157f_q3_chief_lib_v1.g, pullback_certified record) cross-checked by direct BFS computation in the shared L3 core (search/koubou158_L3_core_v1_1.py); the BFS confirms the generation-surjectivity ingredient of the claim but does NOT independently re-derive the Goursat/common-quotient argument itself (that argument's stated reason, 'Q0_ab and Q4_ab have trivial 3-primary part', is quoted verbatim, not re-proved here)",
+  "input_provenance": {
+    "q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    }
+  },
+  "question": "E4 stage roof fibre order: 27 or 3^10 (=|Pi4[3]|=59049)?",
+  "schema": "koubou158-E4-roof-fibre/v1",
+  "source_of_documentary_claim": {
+    "actual_coarse_trivial_correction_fibre_order_verbatim": 27,
+    "bytes": 76368,
+    "common_quotient_C4_trivial_verbatim": true,
+    "kernel_verbatim": "V=ker(E4->Q4)",
+    "lines_quoted": "~1573-1593 (typedBoundary record)",
+    "note_on_27_vs_this_kernel": "the '27' recorded a few lines away in the SAME typedBoundary record (actual_coarse_trivial_correction_fibre_order:=27) is explicitly a SEPARATE field from V/pullback_certified -- it is the coarse-trivial exact-word-correction fibre used by the q3 roof/correction search (the Q0=PxG9-level B(2,3) correction group), not ker(E4->Q4). The two 27s that could be confused (E3-level correction fibre order 27, and a naive guess that E4's kernel might also be 27) are different objects; the record keeps them as separate fields in the same rec(), consistent with this reading.",
+    "path": "search/koubou157f_q3_chief_lib_v1.g",
+    "pullback_certified_verbatim": {
+      "E3": "Q0 x Pi3[3]",
+      "E4": "Q4 x Pi4[3]",
+      "V": "Pi4[3]",
+      "V_to_Pi4_injective": true,
+      "reason": "Q0_ab and Q4_ab have trivial 3-primary part"
+    },
+    "pullback_required_definitions_verbatim": "Q4=PB4/M4; P4=PB4/N4(3); C4=PB4/(M4*N4(3)); K4=M4 intersection N4(3); E4=PB4/K4",
+    "sha256": "35dc3e655cb22bc549f1ee919e9ab2d8023c0ba588d4b6c08d7f6917f437ea0d",
+    "square_verbatim": "E4 = Q4 x_C4 P4"
+  }
+}

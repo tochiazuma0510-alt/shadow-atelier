@@ -1,0 +1,50 @@
+{
+  "schema": "d972-r07-actual-a5-a6-fused-slice-compiler/v1/selftest",
+  "status": "COMPLETE",
+  "terminal": "R07_ACTUAL_A5_A6_FUSED_SLICE_COMPILER_V1_PRODUCER_SELFTEST_PASS",
+  "production_input": false,
+  "literal_group": {"modulus": 3, "marked_action": "permutation of occurrence keys"},
+  "literal_cases": [
+    {
+      "name": "member-noncycle-anchor", "input_digest": "toy-input:member-noncycle-anchor", "word_binding": "u_z=[1];q=z0", "checkpoint_resource": {"cap": 100, "used": 0}, "lambda": {"g0": 1}, "w": {"o0": 1}, "boundary_quotient": [], "roof_evaluator": {"coordinates": ["z0"], "rule": "free_reduce equality"}, "d1": {"d": 1}, "e1": {"z": 1}, "kappa0": {}, "kappa0_times_d1": {}, "noncycle_endpoint": 1,
+      "projections": [{"word": [1], "exponent": 2}, {"word": [2], "exponent": 0}],
+      "seeds": {"o0": {"a": 1}, "o1": {"b": 1}, "o2": {}, "o3": {}, "o4": {}, "o5": {}, "o6": {}, "o7": {}, "o8": {}, "o9": {}, "o10": {}},
+      "actions": [["x", {"a": "a", "b": "b", "z": "z", "t": "t"}], ["x^-1", {"a": "a", "b": "b", "z": "z", "t": "t"}], ["y", {"a": "b", "b": "a", "z": "z", "t": "t"}], ["y^-1", {"a": "b", "b": "a", "z": "z", "t": "t"}]],
+      "C": {"a": [["z", 1]], "b": [["z", 2]]}, "target": {"z": 1}, "expected_member": true,
+      "pairs": [{"u": [1], "v": [2], "coefficient": 1, "source": "s(g)u_z-s(g)"}, {"u": [1], "v": [2], "coefficient": 1, "source": "g u_i-g"}]
+    },
+    {
+      "name": "nonmember-dual", "input_digest": "toy-input:nonmember-dual", "word_binding": "u_z=[1];q=z0", "checkpoint_resource": {"cap": 100, "used": 0}, "lambda": {"g0": 1}, "w": {"o0": 1}, "boundary_quotient": [], "roof_evaluator": {"coordinates": ["z0"], "rule": "free_reduce equality"}, "d1": {"d": 1}, "e1": {"t": 1}, "kappa0": {}, "kappa0_times_d1": {}, "noncycle_endpoint": 1,
+      "projections": [{"word": [1], "exponent": 2}, {"word": [2], "exponent": 0}],
+      "seeds": {"o0": {"a": 1}, "o1": {"b": 1}, "o2": {}, "o3": {}, "o4": {}, "o5": {}, "o6": {}, "o7": {}, "o8": {}, "o9": {}, "o10": {}},
+      "actions": [["x", {"a": "a", "b": "b", "z": "z", "t": "t"}], ["x^-1", {"a": "a", "b": "b", "z": "z", "t": "t"}], ["y", {"a": "b", "b": "a", "z": "z", "t": "t"}], ["y^-1", {"a": "b", "b": "a", "z": "z", "t": "t"}]],
+      "C": {"a": [["z", 1]], "b": [["z", 2]]}, "target": {"t": 1}, "expected_member": false,
+      "pairs": [{"u": [1], "v": [2], "coefficient": 1, "source": "s(g)u_z-s(g)"}, {"u": [1], "v": [2], "coefficient": 1, "source": "g u_i-g"}]
+    },
+    {
+      "name": "zero-slice-zero-target", "input_digest": "toy-input:zero-slice-zero-target", "word_binding": "u_z=[1];q=z0", "checkpoint_resource": {"cap": 100, "used": 0}, "lambda": {"g0": 1}, "w": {"o0": 1}, "boundary_quotient": [], "roof_evaluator": {"coordinates": ["z0"], "rule": "free_reduce equality"}, "d1": {"d": 1}, "e1": {}, "kappa0": {}, "kappa0_times_d1": {}, "noncycle_endpoint": 1,
+      "projections": [{"word": [1], "exponent": 2}, {"word": [2], "exponent": 0}],
+      "seeds": {"o0": {}, "o1": {}, "o2": {}, "o3": {}, "o4": {}, "o5": {}, "o6": {}, "o7": {}, "o8": {}, "o9": {}, "o10": {}},
+      "actions": [["x", {"a": "a", "b": "b", "z": "z", "t": "t"}], ["x^-1", {"a": "a", "b": "b", "z": "z", "t": "t"}], ["y", {"a": "b", "b": "a", "z": "z", "t": "t"}], ["y^-1", {"a": "b", "b": "a", "z": "z", "t": "t"}]],
+      "C": {"a": [], "b": []}, "target": {}, "expected_member": true,
+      "pairs": [{"u": [1], "v": [2], "coefficient": 1, "source": "s(g)u_z-s(g)"}, {"u": [1], "v": [2], "coefficient": 1, "source": "g u_i-g"}]
+    },
+    {
+      "name": "zero-slice-nonzero-target", "input_digest": "toy-input:zero-slice-nonzero-target", "word_binding": "u_z=[1];q=z0", "checkpoint_resource": {"cap": 100, "used": 0}, "lambda": {"g0": 1}, "w": {"o0": 1}, "boundary_quotient": [], "roof_evaluator": {"coordinates": ["z0"], "rule": "free_reduce equality"}, "d1": {"d": 1}, "e1": {"t": 1}, "kappa0": {}, "kappa0_times_d1": {}, "noncycle_endpoint": 1,
+      "projections": [{"word": [1], "exponent": 2}, {"word": [2], "exponent": 0}],
+      "seeds": {"o0": {}, "o1": {}, "o2": {}, "o3": {}, "o4": {}, "o5": {}, "o6": {}, "o7": {}, "o8": {}, "o9": {}, "o10": {}},
+      "actions": [["x", {"a": "a", "b": "b", "z": "z", "t": "t"}], ["x^-1", {"a": "a", "b": "b", "z": "z", "t": "t"}], ["y", {"a": "b", "b": "a", "z": "z", "t": "t"}], ["y^-1", {"a": "b", "b": "a", "z": "z", "t": "t"}]],
+      "C": {"a": [], "b": []}, "target": {"t": 1}, "expected_member": false,
+      "pairs": [{"u": [1], "v": [2], "coefficient": 1, "source": "s(g)u_z-s(g)"}, {"u": [1], "v": [2], "coefficient": 1, "source": "g u_i-g"}]
+    },
+    {
+      "name": "occurrence-cancel-post-C", "input_digest": "toy-input:occurrence-cancel-post-C", "word_binding": "u_z=[1];q=z0", "checkpoint_resource": {"cap": 100, "used": 0}, "lambda": {"g0": 1}, "w": {"o0": 1}, "boundary_quotient": [], "roof_evaluator": {"coordinates": ["z0"], "rule": "free_reduce equality"}, "d1": {"a": 1}, "e1": {}, "kappa0": {}, "kappa0_times_d1": {}, "noncycle_endpoint": 1,
+      "projections": [{"word": [1], "exponent": 2}, {"word": [2], "exponent": 0}],
+      "seeds": {"o0": {"a": 1}, "o1": {"b": 1}, "o2": {}, "o3": {}, "o4": {}, "o5": {}, "o6": {}, "o7": {}, "o8": {}, "o9": {}, "o10": {}},
+      "actions": [["x", {"a": "a", "b": "b", "z": "z", "t": "t"}], ["x^-1", {"a": "a", "b": "b", "z": "z", "t": "t"}], ["y", {"a": "b", "b": "a", "z": "z", "t": "t"}], ["y^-1", {"a": "b", "b": "a", "z": "z", "t": "t"}]],
+      "C": {"a": [], "b": []}, "target": {}, "expected_member": true,
+      "pairs": [{"u": [1], "v": [2], "coefficient": 1, "source": "s(g)u_z-s(g)"}, {"u": [1], "v": [2], "coefficient": 1, "source": "g u_i-g"}]
+    }
+  ],
+  "mutation_roster": ["input_digest", "word_binding", "sign", "noncycle_endpoint", "a4_word_projection", "anchor_index", "occurrence_tag", "premature_block_sum", "action_parent", "boundary_coefficient", "nullspace", "target", "member_ancestry", "dual_pairing", "pair_order", "roof_equality", "m_digest", "terminal", "checkpoint_resource"]
+}

@@ -1,0 +1,17 @@
+check X*Y*Z=id : True
+
+(A,B) = (the generator read as m(x), the one read as m(y));  C = (AB)^-1 must be the third
+For each assignment: pin L by  L^-1 SH L = A  and  L^-1 INV L = RM(A,B) ; then count census hits.
+hits are reported as  (#reading pi=F , #reading pi=F^-1)  aggregated over the 9 possible e0,
+as 'u' = number of e0 giving exactly one hit.
+
+  (A,B)   RM exists | m=0   m=2   m=3   m=5   m=6   m=8   m=9   m=11  m=12  m=14  m=15  m=17
+  (X,Y)      yes     | 1/9  1/9  1/9  1/9  1/9  1/9  1/9  1/9  1/9  1/9  1/9  1/9  
+  (X,Z) : third element not in the triple -- skipped
+  (Y,X) : third element not in the triple -- skipped
+  (Y,Z)      yes     | 2/4  0/2  2/0  2/0  0/2  2/4  2/4  0/2  2/0  2/0  0/2  2/4  
+  (Z,X)      yes     | 2/4  0/2  2/0  2/0  0/2  2/4  2/4  0/2  2/0  2/0  0/2  2/4  
+  (Z,Y) : third element not in the triple -- skipped
+
+legend: 'uA/uB' = (# of the 9 possible e0 for which reading pi=F resp. pi=F^-1 gives exactly one census hit)
+standard assignment is (X,Y).  If any other row shows a large uB, CONT-3 is a live, undetected convention bit.

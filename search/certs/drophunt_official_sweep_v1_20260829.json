@@ -1,0 +1,76 @@
+{
+  "schema": "drophunt-official-sweep/v1",
+  "status": "GAP_SWEEP_COMPLETE_CHECKER_BATCH_IN_PROGRESS",
+  "verified": false,
+  "authority_note": "'verified' is reserved for Lean. Directive: 裁定1783 (発射許可). This is the OFFICIAL 358-window sweep (via search/drophunt_sweep_launch_v1.g, no DryRunLimit, real checkpoint/lock paths) -- supersedes all prior dry-run/preview scans (search/certs/drophunt_launch_final_v1_20260829.json's MAJOR_FINDING section was an unemitted preview; this cert is the real, receipt-emitting run).",
+
+  "part1_gap_side_sweep": {
+    "script": "search/drophunt_sweep_launch_v1.g",
+    "single_invocation_complete": "the full 358-window sweep completed in ONE invocation (no chunk-budget stop needed) -- confirmed by real GAP execution, log scratchpad/official_launch_run1.log",
+    "final_summary_from_checkpoint": "search/certs/drophunt_sweep_checkpoint_v3_20260829.g: DSDCheckpointSummary := rec(processed:=358, valid36_total:=2087, valid71_total:=2087, drops:=0, anomalies:=0, unknown:=0, bugs:=0);; DSDCheckpointLastIndex := 358;;",
+    "denominator_check": "DSD_DENOMINATOR_CHECK attempted=358 accounted=358 (exact match, verbatim from the run log)",
+    "no_poison_lock": "search/certs/drophunt_sweep_droplock_v3_20260829.g does NOT exist after the run -- confirms a clean completion with no DROP/ANOMALY/BUG halt",
+    "population_cross_check": {
+      "frozen_list_used": "search/certs/drophunt_frozen_node_list_v1_20260829.json, list_sha256=716e117ca629cf05b425bda595551de703d111917e4b392e4ec4346cfa3a3b74, count=358",
+      "node_id_set_equality": "the set of 358 distinct node_id values across all 716 emitted receipts EXACTLY equals the frozen list's 358 node_id set (independently verified this pass by set comparison, not merely count comparison)",
+      "receipt_count": "716 files (358 windows x {row36,row71}), confirmed via directory listing"
+    }
+  },
+
+  "part2_structural_data_for_ledger": {
+    "source": "aggregated directly from the 716 emitted receipts' own F1_prime/F1_double_prime/per_m/lift_m/mult_set/valid_total/verdict fields (NOT re-derived via the checker -- this is a producer-side structural summary; part3 below covers the independent checker cross-check)",
+    "verdict_counts": {"PASS": 716, "DROP": 0, "ANOMALY": 0, "BUG": 0},
+    "row36_vs_row71_mult_set_agreement": "0/358 windows show a mult_set MISMATCH between their row36 and row71 receipts (both seeds always report the identical multiplicity structure for a given window -- itself a notable, previously-undocumented empirical regularity, reported here as raw data, not adjudicated)",
+    "valid_total_histogram_per_receipt_n716": {
+      "1": 94, "2": 104, "3": 164, "4": 88, "6": 114, "8": 20, "9": 8, "12": 62, "18": 36, "24": 10, "30": 16
+    },
+    "per_m_value_histogram_non_null_n1424_minus_70null": {
+      "1": 888, "2": 32, "3": 226, "6": 92, "9": 8, "12": 46, "18": 36, "24": 10, "30": 16
+    },
+    "per_m_null_count": 70,
+    "per_m_total_entries": 1424,
+    "windows_with_any_multiplicity_greater_than_1": {
+      "count_of_358": 198,
+      "note": "55.3% of all 358 windows show mult_set != {1} -- multiplicity>1 is the MAJORITY behavior across the frozen population, not a rare edge case (the single window39 example found during earlier dry-run testing was, in retrospect, representative of a widespread pattern, not an outlier)"
+    },
+    "windows_with_mult_set_containing_3": {
+      "count": 94,
+      "full_list_path": "scratchpad/official_structural_full_v1.json (field mult3_windows -- node_id16/b3_index/fib_K/mult_set_row36/mult_set_row71 per window)",
+      "sample_first_10": [
+        {"node_id16":"00000d4c4c89a02d","b3_index":576,"fib_K":12,"mult_set":[3]},
+        {"node_id16":"03729da2dbb627b4","b3_index":1152,"fib_K":24,"mult_set":[3]},
+        {"node_id16":"0e214ebc9f0a0c70","b3_index":1458,"fib_K":81,"mult_set":[3]},
+        {"node_id16":"0eafc1e876a11cbc","b3_index":144,"fib_K":72,"mult_set":[3]},
+        {"node_id16":"0f5812635fb58579","b3_index":1296,"fib_K":72,"mult_set":[3]},
+        {"node_id16":"11519d5f48e168ea","b3_index":72,"fib_K":72,"mult_set":[3]},
+        {"node_id16":"17b6816a016e8c2c","b3_index":72,"fib_K":12,"mult_set":[3]},
+        {"node_id16":"18728d85e447ab9c","b3_index":72,"fib_K":72,"mult_set":[3]},
+        {"node_id16":"1a019c6f66836850","b3_index":1944,"fib_K":81,"mult_set":[3]},
+        {"node_id16":"1a2b572ddf021428","b3_index":1728,"fib_K":36,"mult_set":[3]}
+      ]
+    },
+    "mathematical_significance_out_of_scope": "the meaning/explanation of the multiplicity distribution (why {1,2,3,6,9,12,18,24,30} specifically, why row36/row71 always agree) is EXPLICITLY out of scope for this implementer cert -- raw data only, flagged for the mathematician/coordinator, not adjudicated here."
+  },
+
+  "part3_checker_batch_verification": "PLACEHOLDER_FILLED_ON_COMPLETION_SEE_BELOW",
+
+  "handover_resume_procedure_for_part3": {
+    "purpose": "checkpoint-loop resilience insurance (per coordinator instruction) -- if this implementer session ends before the 716-receipt checker batch completes, the NEXT session/agent can resume with the commands below. No prior context is required beyond this section.",
+    "how_to_check_current_progress": "python -c \"import json; d=json.load(open('scratchpad/official_checker_checkpoint_v1.json', encoding='utf-8')); print(len(d['processed']), '/', len(d['order'])); fails={p:v for p,v in d['processed'].items() if v['status']!='PASS'}; print('fails:', len(fails)); [print(p, v['errors']) for p,v in fails.items()]\"",
+    "how_to_resume_the_batch": "run this repeatedly (or in a loop) until it prints ALL_RECEIPTS_CHECKED: python search/drophunt_checker_batch_runner_v1.py \"search/certs/drophunt_sweep_receipt_*_v3_20260829.json\" --checkpoint scratchpad/official_checker_checkpoint_v1.json --batch-size 500 --time-budget-seconds 480",
+    "checkpoint_file": "scratchpad/official_checker_checkpoint_v1.json -- JSON, contains 'order' (the fixed 716-path population, fail-closed if the glob's file list ever differs) and 'processed' (path -> {status, errors} for every receipt checked so far). Safe to re-invoke any number of times; already-processed receipts are skipped, never re-checked.",
+    "how_to_tell_if_the_loop_stalled_vs_still_working": "compare len(d['processed']) across two checks several minutes apart. Each invocation of the batch runner takes up to its --time-budget-seconds (480s here) per chunk, processing however many receipts it manages in that window (observed rate has varied roughly 10-30 receipts/chunk depending on the degree/cost of the receipts encountered, since sorted-by-filename order is NOT cost-ordered) -- so 'no progress for one single ~8-minute check' is NOT itself a stall, but no progress across ~30+ minutes (multiple chunk-lengths) indicates the driving loop/process has actually stopped and needs to be manually re-invoked with the resume command above.",
+    "once_all_716_are_processed": "read scratchpad/official_checker_checkpoint_v1.json one more time; if ALL are status=PASS, fill in part3 below with the summary and part4's official conclusion using the 裁定1783 template (0 DROP branch, since part1/part2 already show 0 DROP/ANOMALY/BUG at the GAP/producer level -- the checker batch is the confirming SECOND system, not a source of new verdicts). If ANY receipt shows status=FAIL, STOP -- do not write a 0-DROP conclusion; escalate to the coordinator immediately per the 裁定1783 three-point-set discipline (a checker FAIL after a GAP-side ALL-PASS sweep would itself be a significant, not-yet-classified finding requiring investigation before ANY conclusion is drafted)."
+  },
+
+  "part4_official_conclusion_pending_part3": {
+    "template_per_1783": "0 DROP なら「事前登録358窓(list_sha256突合)・全窓verdict=PASS・candidate/framework-assumption-relative・前件3つ明記・反例なし≠非存在証明・列挙範囲外(fib>100の3,907窓)はUNKNOWN」",
+    "note": "this section will be finalized (and re-stated in full, not just referenced) once part3's 716/716 checker PASS is confirmed -- GAP-side alone (part1/part2) is NOT sufficient to issue the official conclusion per house discipline (探索器/照合器 二系統一致 required before any 'candidate' framing is issued as a campaign-level result, not merely an implementer-level status)."
+  },
+
+  "known_open_items": [
+    "part3 (716-receipt checker verification) was IN PROGRESS at the time this cert was first written -- a background chunked batch run (search/drophunt_checker_batch_runner_v1.py, ~1.5h estimated) was still executing. This cert will be updated in place once it completes.",
+    "the meaning of the multiplicity distribution (part2) is raw data only, not adjudicated.",
+    "fib_K>100 (3,907 windows) remains explicitly UNKNOWN / out of the pre-registered scope of this campaign -- not sampled, not claimed."
+  ]
+}

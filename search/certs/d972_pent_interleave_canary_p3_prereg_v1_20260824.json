@@ -1,0 +1,106 @@
+{
+  "schema": "d972-pent-interleave-canary-p3-prereg/v1",
+  "date": "2026-08-24",
+  "author_role": "Luna producer",
+  "status": "FROZEN_BEFORE_P3_MEASUREMENT",
+  "scope": "separate bounded p=3 Brunnian/commutator instrument and exact actual-charming+onto gate required by the 159o routing addendum",
+  "producer_outer": {
+    "path": "search/d972_pent_interleave_canary_p3_v1.g",
+    "bytes": 3272,
+    "sha256": "92d6d61299203b0d9a0a7f18563320034f7d0db275b893678c1f7ad8f228f874"
+  },
+  "producer_math": {
+    "path": "search/d972_pent_interleave_canary_p3_math_v1.g",
+    "bytes": 52396,
+    "sha256": "ecc6a10befc8b37c627a90f29588b7ff4c992f31384642aa22a0fe4d76608c49",
+    "derivation_base": {
+      "description": "authenticated successful GHA p2 v9 effective source, mechanically prime-specialized and independently statically audited",
+      "path_in_downloaded_run_artifact": "ci/pent159n_p2_v9_artifacts_32651230906/d972_pent_interleave_canary_p2_effective_v9.g",
+      "bytes": 47496,
+      "sha256": "1d020d26a7aedb34a6b2d5732b0d95e36cc13b7c2a5e0424209d012d1695643d",
+      "runtime_dependency": false
+    }
+  },
+  "p2_trigger": {
+    "run_id": 32651230906,
+    "receipt_path_in_downloaded_artifact": "ci/pent159n_p2_v9_artifacts_32651230906/d972_pent_interleave_canary_p2_receipt_v9_20260824.json",
+    "receipt_bytes": 211971,
+    "receipt_sha256": "bc1e3e0e610f6043567017b220c4e7947da9c5541a2130dbd63116b28ea9c84e",
+    "run_log_bytes": 7855,
+    "run_log_sha256": "b93a3a082d15e50263e86be0268320fbd6b49b7de5428c59e53865d9ec8b0f91",
+    "terminal": "PENT159N_P2_INSTRUMENT_SENSITIVE_ACTUAL_CHARMING_BLIND__P3_REQUIRED",
+    "instrument": {"universe": 8, "nonzero": 4},
+    "actual_gate": {"survivors": 8, "nonzero_survivors": 0}
+  },
+  "prime_local_window": {
+    "prime": 3,
+    "definition": "D4_3(G)=G^9 gamma2(G)^3 gamma4(G)",
+    "nq_identical_relators_in_literal_order": ["u^9", "Comm(u,v)^3"],
+    "nilpotency_class_bound": 3,
+    "direct_marked_api": "NqCallANU_NQ -> NqInitFromTheLeftCollector -> NqPcpGroupByCollector + NqPcpElementByWord(nqrec.Images)",
+    "Q2_expected_order": 2187,
+    "Q2_expected_class": 3,
+    "marked_generator_expected_order": 9,
+    "integral_commutator_normalization_modulus": 9,
+    "Q3_order": "MEASURE",
+    "Q4_order": "MEASURE",
+    "derived_universe_size": "MEASURE",
+    "instrument_nonzero_count": "MEASURE",
+    "N_ord": "MEASURE",
+    "actual_gate_survivors": "MEASURE",
+    "actual_gate_nonzero_survivors": "MEASURE"
+  },
+  "frozen_conventions": {
+    "original_W2": "ORIGINAL_W2_REJECTED_EXPONENT2_COLLAPSE",
+    "raw_lie": "RAW_LIE_CALIBRATION_ONLY",
+    "paper_product_native_rule": "paper f1*...*fk evaluates as native GAP fk*...*f1",
+    "dpap_paper_factor_order": [
+      "phi12_3_4^-1",
+      "phi1_2_34^-1",
+      "phi234",
+      "phi1_23_4",
+      "phi123"
+    ],
+    "dpap_definition": "RHS^-1 * LHS",
+    "ordinary_deletions_required": 4,
+    "cofaces_required": 5,
+    "A5_full_twist_native_bridge_required": true,
+    "tau_native_word": "X^-1*Y^-1",
+    "rejected_tau_mutant": "(X*Y)^-1"
+  },
+  "registered_universes": {
+    "commutator_instrument": "every element of DerivedSubgroup(Q2) exactly once, using an integral exponent-sum-zero representative",
+    "actual_gate": "every m in 0..N_ord-1 times every one of the 2187 Q2 elements; unit, derived, both literal gentle hexagons, onto, then Dpap",
+    "coverage": "exact coordinate uniqueness, counts, full trace, histograms, and SHA-256 digests; no omissions or duplicates"
+  },
+  "wrong_order_control": {
+    "required_source": "an actual f from the complete Q2 universe evaluated through the five literal cofaces",
+    "required_residual_relation": "literal Dpap residual differs from the reversed-order residual",
+    "required_noncommutation": "at least one pair among the five actual coface factors is noncommuting",
+    "receipt_fields": ["f_word", "f_coords", "factor_labels", "factor_coords", "noncommuting_factor_pairs", "correct_coords", "mutant_coords"],
+    "arbitrary_S3_canary_is_calibration_only": true,
+    "fail_closed_if_absent": true
+  },
+  "routing": {
+    "p2_and_p3_must_be_reported_separately": true,
+    "no_p2_or_p3_to_all_class3_prime_inference": true,
+    "no_automatic_K2_naming": true,
+    "row36_M_isolation_diamond_claim_cover_deferred": true
+  },
+  "runtime_receipt": {
+    "path": "ci/out/d972_pent_interleave_canary_p3_receipt_v1_20260824.json",
+    "state": "ABSENT_UNTIL_AUTHORITATIVE_GHA_RUN"
+  },
+  "local_preflight": {
+    "gap_attempted": false,
+    "reason": "known local GAP Win32 signal-pipe startup failure; GHA Linux lane required",
+    "first_live_missing_datum": "p3 direct NQ Q2 return and order/class gate"
+  },
+  "firewall": {
+    "checker_source_opened_or_imported": false,
+    "checker_verdict_opened_or_imported": false,
+    "checker_report_opened_or_imported": false,
+    "p2_sources_or_receipt_overwritten": false,
+    "producer_checker_helpers_shared": false
+  }
+}

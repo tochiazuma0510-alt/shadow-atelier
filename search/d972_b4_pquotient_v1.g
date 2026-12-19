@@ -113,6 +113,16 @@ if IsBound(D972_P2_SELFTEST) and D972_P2_SELFTEST=true then
     Print("P2_TARGET_INDEX_SELFTEST_PASS index=",D972_P2_TARGET_INDEX,
       " label=",P2SelfTargetLabel,"\n");
   fi;
+  if IsBound(D972_P2_CLASS_ONLY) then
+    if IsBound(D972_P2_TARGET) or IsBound(D972_P2_TARGET_INDEX) then
+      Error("P2: class-only and SmallGroup selectors are mutually exclusive");
+    fi;
+    if not IsInt(D972_P2_CLASS_ONLY) or
+       D972_P2_CLASS_ONLY < 1 or D972_P2_CLASS_ONLY > 5 then
+      Error("P2: D972_P2_CLASS_ONLY out of range");
+    fi;
+    Print("P2_CLASS_SELECTOR_SELFTEST_PASS class=",D972_P2_CLASS_ONLY,"\n");
+  fi;
   Print("P2_EVAL_SELFTEST_PASS identity_images=true multiplication=true\n");;
   Print("P2_SELFTEST_PASS source_sha256=",P2SelfSha,
     " worker_sha256=",P2WorkerSha,"\n");;
@@ -338,8 +348,24 @@ if P2RunMode="full" then
 ## mistaken for the default all-target scan.
 P2TargetSelection:=fail;;
 P2TargetSelectionJson:="null";;
+P2ClassSelection:=fail;;
+P2ClassSelectionJson:="null";;
 if IsBound(D972_P2_TARGET) and IsBound(D972_P2_TARGET_INDEX) then
   Error("P2: specify only one bounded target selector");
+fi;
+if IsBound(D972_P2_CLASS_ONLY) and
+   (IsBound(D972_P2_TARGET) or IsBound(D972_P2_TARGET_INDEX)) then
+  Error("P2: class-only and SmallGroup selectors are mutually exclusive");
+fi;
+if IsBound(D972_P2_CLASS_ONLY) then
+  if not IsInt(D972_P2_CLASS_ONLY) or
+     D972_P2_CLASS_ONLY < 1 or D972_P2_CLASS_ONLY > 5 then
+    Error("P2: D972_P2_CLASS_ONLY out of range");
+  fi;
+  P2ClassSelection:=D972_P2_CLASS_ONLY;;
+  P2ClassSelectionJson:=P2Json(P2ClassSelection);;
+  Print("P2_CLASS_SELECTION bounded class=",P2ClassSelection,
+    " exhaustive=false\n");
 fi;
 if IsBound(D972_P2_TARGET_INDEX) then
   if not IsInt(D972_P2_TARGET_INDEX) or
@@ -419,24 +445,32 @@ P2ScanTarget:=function(label,G)
   od;;
   Print("P2_SG_DONE label=",label," epis=",count,"\n");
 end;;
-if P2TargetSelection=fail or P2TargetSelection="Q8_8_4" then
+if P2ClassSelection=fail and
+   (P2TargetSelection=fail or P2TargetSelection="Q8_8_4") then
   P2ScanTarget("Q8_8_4",SmallGroup(8,4));;
 fi;
-if P2TargetSelection=fail or P2TargetSelection="D8_8_3" then
+if P2ClassSelection=fail and
+   (P2TargetSelection=fail or P2TargetSelection="D8_8_3") then
   P2ScanTarget("D8_8_3",SmallGroup(8,3));;
 fi;
 for i in [1..NumberSmallGroups(16)] do
-  if P2TargetSelection=fail or
-     P2TargetSelection=Concatenation("SG16_",String(i)) then
+  if P2ClassSelection=fail and
+     (P2TargetSelection=fail or
+      P2TargetSelection=Concatenation("SG16_",String(i))) then
     P2ScanTarget(Concatenation("SG16_",String(i)),SmallGroup(16,i));
   fi;
 od;;
+if P2ClassSelection<>fail then
+  Print("P2_SG_SKIP class_only=",P2ClassSelection,"\n");
+fi;
 
 ## p=2 lower exponent-2 / p-central quotients, class 1..5.
 if P2TargetSelection<>fail then
   Print("P2_CLASS_SKIP bounded_target=",P2TargetSelection,"\n");
 else
-for cls in [1..5] do
+P2ClassBoundsToRun:=[1..5];;
+if P2ClassSelection<>fail then P2ClassBoundsToRun:=[P2ClassSelection];; fi;
+for cls in P2ClassBoundsToRun do
   Print("P2_CLASS_BEGIN class=",cls,"\n");;
   qs:=PQuotient(Ufp,2,cls,4096,"combinatorial":noninteractive);;
   if qs=fail then
@@ -481,7 +515,9 @@ P2Out:=Concatenation(
   ",\"prime\":2,\"collector\":\"combinatorial\",\"collector_capacity\":4096",
   ",\"class_bounds\":[1,2,3,4,5],\"relator_count\":158,\"roof_count\":972",
   ",\"target_selection\":",P2TargetSelectionJson,
-  ",\"exhaustive\":",P2Json(P2TargetSelection=fail),
+  ",\"class_selection\":",P2ClassSelectionJson,
+  ",\"exhaustive\":",
+    P2Json(P2TargetSelection=fail and P2ClassSelection=fail),
   ",\"all_relators_sha256\":",P2Json(P2RelDigest),
   ",\"target_key_digest\":",P2Json(P2TargetDigest),
   ",\"roof_words_sha256\":",P2Json(P2RoofDigest),

@@ -1,0 +1,54 @@
+You are Sol(max), an adversarial release auditor. Process this mail and every
+numbered section first to last. Read all commissioned inputs completely. Do
+not implement, use git/GHA/credentials, open production artifacts, or change
+any file except the specified reply.
+
+Read in order:
+
+1. sol/luna_reply_864_r07_grade2_violation_materializer_v1.md
+2. sol/luna_task_864_r07_grade2_violation_materializer_v1.md
+3. search/d972_r07_grade2_violation_materializer_v1.py
+4. search/check_d972_r07_grade2_violation_materializer_v1.py
+5. sol/proof_r07_actual_grade2_defect_roster_on_demand_v531.md
+6. sol/proof_r07_grade2_dual_scalar_defect_compiler_v533.md
+7. sol/proof_r07_grade2_joined_scalar_violation_receipts_v534.md
+8. sol/proof_r07_targeted_grade2_direct_relative_literal_compiler_v518.md
+9. the exact parent implementation files and receipts named by Reply864.
+
+Audit the public producer/checker paths, not helper names or printed labels.
+
+1. Confirm a sealed v534 Violation names exactly one v531 seed or actor
+   origin, the complete coefficient stream, the exact RawDual word node and
+   the same nonzero scalar; reject foreign/resealed joins.
+2. Independently reconstruct the complete 96,776-coordinate precision-one
+   defect and require all entries zero before projection. Check all four
+   character projectors and exact 36,288-trit output, not a digest/count
+   substitute.
+3. Check the forward, nonreversed actor path edge by edge and one forward
+   `B_a`, with exact accepted Task712 directions/identities. Include a
+   genuinely noncommuting two-letter control and reversed-path mutation.
+4. Recompute both pairings
+   `<q,d>=<lambda,G>=Violation.scalar in {1,2}`; ensure neither producer nor
+   checker trusts supplied scalar/vector digests.
+5. Audit the separate PhysicalPivot against a file-backed current S: every
+   prior reduction, actual lead, raw scalar, scale, normalized row, rank/head
+   transition, and lambda equality. A scalar violation must not be accepted
+   as dependent. Check S/lambda/generation/row/scale mutations.
+6. Confirm exact literal/P1 ancestry is sufficient for v518 reverse
+   expansion and no physical inverse, full closure, A4, desired MEMBER, or
+   fixture oracle is imported.
+7. Confirm producer/checker executable independence, bounded memory/I/O,
+   honest resource/EOF classification, production/fixture separation, exact
+   source receipts, and that all tests reach ordinary public validators.
+8. The scalar-parent join remains conditional on Task865/Task867. Do not
+   promote it merely because a bounded fixture exists.
+
+Run only bounded external-temp compile/selftests and targeted adversarial
+mutations. Write only:
+
+sol/sol_reply_869_audit_r07_grade2_violation_materializer_v1.md
+
+Conclude PASS, PASS_WITH_EXPLICIT_NARROW_REPAIRS, or FAIL with the smallest
+exact blockers. A PASS accepts only the J2 materialization/pivot primitive;
+it is not an actual run or grade2/A0/COMMON/cofinal/fake/Ihara result.
+`verified=false`.

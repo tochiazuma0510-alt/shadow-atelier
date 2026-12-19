@@ -1,0 +1,18 @@
+LAYERS2 pc3 center 9 derived 3 frattini [ 81, 3, 1 ]
+LAYERS2 pc4 center 243 derived 81 frattini [ 59049, 81, 1 ] abinv 
+[ 3, 3, 3, 3, 3, 3 ]
+LAYERS2 Gamma order 243 abinv [ 9, 9 ] exponent 9 class 2 frattini 
+[ 243, 27, 1 ]
+LAYERS2 coord 1 image_order 39680928 kernel_order 9
+LAYERS2 coord 2 image_order 39680928 kernel_order 9
+LAYERS2 coord 3 image_order 39680928 kernel_order 9
+LAYERS2 coord 4 image_order 39680928 kernel_order 9
+LAYERS2 coord 5 image_order 39680928 kernel_order 9
+LAYERS2 coord 6 image_order 357128352 kernel_order 1
+LAYERS2 coord 7 image_order 357128352 kernel_order 1
+LAYERS2 coord 8 image_order 357128352 kernel_order 1
+LAYERS2 coord 9 image_order 119042784 kernel_order 3
+LAYERS2 coord 10 image_order 119042784 kernel_order 3
+LAYERS2 E4coord6 image order 357128352 abinv [ 2, 2, 9, 9 ]
+LAYERS2 E4coord6 coarse(Q4) image order 119042784 fine kernel order 
+3 fine kernel abinv [ 3 ] fine kernel frattini [ 3, 1 ]

@@ -1,0 +1,232 @@
+==============================================================================
+A0  field and transcription
+==============================================================================
+  nu^2 + nu + 2 == 0                                   True
+  printed quartic support (of 15 monomials)            [(0, 0, 4), (0, 2, 2), (0, 4, 0), (1, 0, 3), (1, 2, 1), (2, 0, 2), (2, 2, 0), (3, 0, 1)]
+  n_monomials_present                                  8
+  f^4 coefficient is absent (=> (1:0:0) on X)          True
+  monomials of ODD degree in g                         []
+  A0-iota: (f:g:h)->(f:-g:h) preserves the quartic     True
+
+==============================================================================
+A1  the three special points lie on the printed quartic
+==============================================================================
+  Q(1:0:0)   [= phi^{-1}(0)]                           0
+  Q(0:-nu:1) [= phi^{-1}(1)]                           0
+  Q(0:nu:1)  [= phi^{-1}(inf)]                         0
+  A1_all_three_on_curve                                True
+
+==============================================================================
+A2  the polar line  L_inf : g = nu*h   meets X in  P_0 + P_inf + R_1 + R_2
+==============================================================================
+  Q|_{g=nu h} coefficients [f^0..f^4]                  [0, (-88 + -44*nu), (24 + 16*nu), 11, 0]
+  A2-a  f^4 and f^0 coefficients vanish                True
+  A2-b  factor f  <=> P_inf=(0:nu:1) on L              True
+  residual quadratic  A3 f^2 + A2 f + A1               (11, (24 + 16*nu), (-88 + -44*nu))
+
+==============================================================================
+A3  ** THE DECISIVE EXACT TEST **   div(phi) = 7 P_0 - 7 P_inf  forces
+    (p2(nu) : p1(nu) : p0(nu))  ==  (A3 : A2 : A1)
+==============================================================================
+  reason: div(44(y-nu)^7)|_X = 7(P_0 + P_inf + R_1 + R_2), so for phi to have
+  divisor 7P_0 - 7P_inf the numerator N = p2 x^2 + p1 x + p0 must vanish to order 7
+  at R_1 and R_2.  On the line g = nu h the numerator restricts to the QUADRATIC
+  p2(nu) f^2 + p1(nu) f + p0(nu) (in the chart h=1), and R_1,R_2 are exactly the
+  roots of A3 f^2 + A2 f + A1.  Two quadratics with the same two roots are
+  proportional.  This probes p1(nu) -- i.e. exactly the coefficient list whose y^5
+  entry the spec flagged as a suspected transcription loss.
+  p2(nu)                                               (528 + 88*nu)
+  p1(nu)                                               (896 + 832*nu)
+  p0(nu)                                               (-3520 + -2464*nu)
+  lambda := p2(nu)/A3                                  (48 + 8*nu)
+  p1(nu) - lambda*A2                                   0
+  p0(nu) - lambda*A1                                   0
+  A3_PROPORTIONAL (exact)                              True
+
+==============================================================================
+A4  the same test for phi - 1 on the line g = -nu*h  (P_1 side)
+==============================================================================
+  Q|_{g=-nu h} coefficients [f^0..f^4]                 [0, (-88 + -44*nu), (24 + 16*nu), 11, 0]
+  A4-a  f^4 and f^0 coefficients vanish                True
+  A4-b  A|_{-nu} == A|_{nu} (forced by iota)           True
+  D on the line g=-nu h  (constant in f)               (-56320 + -39424*nu)
+  (p2(-nu), p1(-nu), p0(-nu) - D)                      (2816, (-3712 + 576*nu), 0)
+  lambda' := p2(-nu)/A3                                256
+  p1(-nu)     - lambda'*A2                             (-9856 + -3520*nu)
+  p0(-nu) - D - lambda'*A1                             (22528 + 11264*nu)
+  A4_PROPORTIONAL (exact)                              False
+
+==============================================================================
+A5  what a y^5 term in p_1 would have done  (counterfactual for the quarantine)
+==============================================================================
+  nu^5 = (-6 + -1*nu)
+  A3 requires  p1(nu) = lambda*A2 exactly; a lost term c*y^5 shifts p1(nu) by c*nu^5,
+  which is nonzero for every c != 0 (nu^5 is a unit).  A3 therefore has NO blind spot
+  at the flagged position: it would have detected any nonzero y^5 coefficient.
+  A5_test_is_sensitive_to_the_flagged_slot             True
+  A5_p2_const_slot_sensitive (nu^0 = 1)                True
+  A5_p1_const_slot_sensitive (nu^0 = 1)                True
+
+==============================================================================
+A6  s-free (PGL_3-diagonal-invariant) ratios of the printed quartic
+==============================================================================
+  Our echelon basis uses the variable w/rho, KMSV's uses Theta*w.  If both put the
+  pivots at n = 0,1,2 then the two bases differ by the DIAGONAL A = diag(1, s, s^2),
+  s = Theta*rho, which multiplies the monomial f^i g^j h^k by s^(j + 2k).  Ratios of
+  coefficients inside one (j+2k) class are therefore independent of s AND of the
+  overall scale: they are predictions our computation must reproduce EXACTLY.
+  weight 2: f^3g^0h^1, f^2g^2h^0
+      ratio (2, 2, 0) / (3, 0, 1) = -1
+  weight 4: f^2g^0h^2, f^1g^2h^1, f^0g^4h^0
+      ratio (1, 2, 1) / (2, 0, 2) = (-17/4 + -15/4*nu)
+      ratio (0, 4, 0) / (2, 0, 2) = 1
+  weight 6: f^1g^0h^3, f^0g^2h^2
+      ratio (0, 2, 2) / (1, 0, 3) = (1/5 + -1/5*nu)
+  weight 8: f^0g^0h^4
+  A6_n_s_free_ratios                                   4
+
+==============================================================================
+A7  monomial support of the printed phi (for the ben3 receipt)
+==============================================================================
+  p2 support (powers of y)                             [1, 2, 3, 4]
+  p1 support (powers of y)                             [1, 2, 3, 4, 6]
+  p0 support (powers of y)                             [0, 1, 2, 3, 4, 5, 6, 7]
+  p2 has no constant term                              True
+  p1 has no y^5 and no constant term                   True
+  p0 is full (all of y^0..y^7)                         True
+
+==============================================================================
+VERDICT of step A
+==============================================================================
+  A1 (three points on X)                      : True
+  A3 (divisor test for phi, exact in Q(nu))   : True
+  A4 (divisor test for phi-1, exact in Q(nu)) : False
+  A5 (the test SEES the flagged y^5 slot)     : True
+
+  ==> INCONSISTENT -- escalate under the quarantine rule.
+
+wrote C:\Users\81905\Desktop\shadow-atelier\scratchpad\pilot2_ben3_a_printed_out.json
+==============================================================================
+G0  pre-registered tolerance
+==============================================================================
+  attained precision D_CAL (production cert)                 22.20795510733785
+  eps = 10^(-D_CAL/2)                                        7.8708647e-12
+  eps used (spec absolute cap 1e-6)                          7.8708647e-12
+  spec floor: D_CAL >= 12                                    True
+
+==============================================================================
+G1  s-free ratios: no free parameter
+==============================================================================
+  branch nu:  worst relative discrepancy = 2.32201e-24
+      (2, 2, 0)/(3, 0, 1)        printed (-1.0 + 0.0j)            ours (-1.0 + 1.0470819825405333817e-25j) d=1.450e-25
+      (1, 2, 1)/(2, 0, 2)        printed (-2.375 - 4.9607837082461073572j) ours (-2.375 - 4.9607837082461073572j) d=2.177e-24
+      (0, 4, 0)/(2, 0, 2)        printed (1.0 + 0.0j)             ours (1.0 + 2.0098220757534497283e-24j) d=2.322e-24
+      (0, 2, 2)/(1, 0, 3)        printed (0.3 - 0.26457513110645905905j) ours (0.3 - 0.26457513110645905905j) d=2.041e-24
+  branch nubar:  worst relative discrepancy = 1.80392
+      (2, 2, 0)/(3, 0, 1)        printed (-1.0 + 0.0j)            ours (-1.0 + 1.0470819825405333817e-25j) d=1.450e-25
+      (1, 2, 1)/(2, 0, 2)        printed (-2.375 + 4.9607837082461073572j) ours (-2.375 - 4.9607837082461073572j) d=1.804e+00
+      (0, 4, 0)/(2, 0, 2)        printed (1.0 + 0.0j)             ours (1.0 + 2.0098220757534497283e-24j) d=2.322e-24
+      (0, 2, 2)/(1, 0, 3)        printed (0.3 + 0.26457513110645905905j) ours (0.3 - 0.26457513110645905905j) d=5.292e-01
+  G1 chosen branch (smaller discrepancy)                     nu
+  G1 worst s-free ratio residual                             2.3220074070193023e-24
+  G1 other branch residual (control)                         1.80392134845313
+  G1_PASS (< eps)                                            True
+
+==============================================================================
+G2  the gauge s from the geometry
+==============================================================================
+  c_inf = G/H at P_inf (our model)                           (-0.944992264913067345754829 + 0.899303566901791927674903j)
+  nu (branch nu)                                             (-0.5 + 1.32287565553229529525081j)
+  s := c_inf / nu                                            (0.831081464022136523769079 + 0.400227739234463227949355j)
+  |s|                                                        0.92243083377232533912
+  arg(s)/pi                                                  0.14285714285714285714
+  Theta implied = s / rho                                    (0.92805405174646647766 + 0.4469272762025870571j)
+    KMSV printed Theta = 0.9280540... + 0.4469272...i        (0.92805405 + 0.44692728j)
+  c_1 / c_inf  (predicted -1 from iota)                      (-1.0 + 2.6868690478199713142e-24j)
+  G2 |c_1/c_inf + 1|                                         6.640966222555478e-24
+
+==============================================================================
+G3  [CAL-b] full quartic under A = diag(1, s, s^2)
+==============================================================================
+  printed coefficient c_m  ->  c_m * s^(j+2k);  compare after max|.| = 1.
+    (3, 0, 1)    printed*s^w (0.354352935080646154 - 1.95100682124907078e-23j) ours (0.354352935080646154 - 1.86660248643145367e-78j) |d|=2.027e-23
+    (2, 2, 0)    printed*s^w (-0.354352935080646154 + 1.95100682124907078e-23j) ours (-0.354352935080646154 + 3.71036573783299895e-26j) |d|=2.025e-23
+    (2, 0, 2)    printed*s^w (-0.150291730625509095 + 0.102324224625739692j) ours (-0.150291730625509095 + 0.102324224625739692j) |d|=3.957e-25
+    (1, 2, 1)    printed*s^w (0.864551206717868704 + 0.5025447352850063j) ours (0.864551206717868704 + 0.5025447352850063j) |d|=0.000e+00
+    (1, 0, 3)    printed*s^w (0.739012188115614279 + 0.228480894387943982j) ours (0.739012188115614279 + 0.228480894387943982j) |d|=4.460e-23
+    (0, 4, 0)    printed*s^w (-0.150291730625509095 + 0.102324224625739692j) ours (-0.150291730625509095 + 0.102324224625739692j) |d|=1.362e-25
+    (0, 2, 2)    printed*s^w (0.282154019022695589 - 0.126979978243576639j) ours (0.282154019022695589 - 0.126979978243576639j) |d|=1.785e-23
+    (0, 0, 4)    printed*s^w (-0.270368290782198511 + 0.742094475148540659j) ours (-0.270368290782198511 + 0.742094475148540659j) |d|=9.028e-23
+  G3 worst residual over the 8 printed monomials             9.028338753463828e-23
+  G3 largest |coeff| among the 7 ABSENT monomials (normalised) 8.240172438468571e-25
+  G3_PASS (both < eps)                                       True
+
+==============================================================================
+G4  Gauss-Newton over the full PGL_3 -- is the solution the diagonal one?
+==============================================================================
+  A general A in PGL_3 acts on the printed quartic by substitution.  We start from
+  diag(1,s,s^2), let all 8 free parameters move, and minimise the normalised coefficient
+  residual.  Aut(X, phi) = C_{S_7}(PSL(2,7)) = 1, so the carrying A is unique; if the
+  optimiser does not move away from the diagonal, the diagonal one IS that A.
+  G4 residual at the diagonal start (max)                    9.028338753463828e-23
+    GN step 1: residual 4.439e-25   ||offdiag move|| 9.877e-25
+    GN step 2: residual 4.439e-25   ||offdiag move|| 9.877e-25
+    GN step 3: residual 4.439e-25   ||offdiag move|| 9.877e-25
+  G4 final residual                                          4.439329559002473e-25
+  G4 max off-diagonal parameter after GN                     9.877442589085485e-25
+  G4 diag drift (s, s^2)                                     (2.5851457871689058e-23, 4.873314287032384e-23)
+
+==============================================================================
+G5  [CAL-d] the same A must carry the printed phi
+==============================================================================
+    max|printed transported| = 95.63908535   max|ours| = 95.63908535
+  G5 overall scale/phase factor ours/printed                 (1.0 - 1.00024367678362208e-23j)
+  G5 |scale - 1| (predicted 1 -- both are phi(P_1)=1 normalised) 4.535519040897417e-23
+    (0, 0, 7)    pred (7.3872029915093 + 10.524070307631j) ours (7.3872029915093 + 10.524070307631j) d=6.097e-24
+    (0, 1, 6)    pred (-18.902950730357 + 61.21513988546j) ours (-18.902950730357 + 61.21513988546j) d=2.316e-23
+    (0, 2, 5)    pred (-67.516310482891 + 20.899408527223j) ours (-67.516310482891 + 20.899408527223j) d=5.425e-23
+    (0, 3, 4)    pred (-77.275562547526 + 15.855906147075j) ours (-77.275562547526 + 15.855906147075j) d=7.702e-23
+    (0, 4, 3)    pred (-66.752334830191 - 68.490586513168j) ours (-66.752334830191 - 68.490586513168j) d=0.000e+00
+    (0, 5, 2)    pred (8.1339449350008 - 32.841132853027j) ours (8.1339449350008 - 32.841132853027j) d=3.817e-23
+    (0, 6, 1)    pred (1.6284570702587 - 8.6964914037193j) ours (1.6284570702587 - 8.6964914037193j) d=3.911e-24
+    (0, 7, 0)    pred (1.625 + 2.3150323971815j)         ours (1.625 + 2.3150323971815j)         d=9.893e-25
+    (1, 0, 6)    pred (0.0 + 0.0j)                       ours (1.7530920508471e-22 - 1.5929433238972e-23j) d=1.841e-24  <-- printed slot EMPTY
+    (1, 1, 5)    pred (13.49853630108 - 3.3831586785428j) ours (13.49853630108 - 3.3831586785428j) d=1.284e-23
+    (1, 2, 4)    pred (21.797960666371 + 19.679758898277j) ours (21.797960666371 + 19.679758898277j) d=1.414e-23
+    (1, 3, 3)    pred (-0.67621731294041 + 7.4401694638219j) ours (-0.67621731294041 + 7.4401694638219j) d=2.257e-23
+    (1, 4, 2)    pred (9.2558069051344 + 3.1029738254428j) ours (9.2558069051344 + 3.1029738254428j) d=7.548e-24
+    (1, 5, 1)    pred (0.0 + 0.0j)                       ours (5.3030886368622e-22 + 7.43842841589e-22j) d=9.552e-24  <-- printed slot EMPTY
+    (1, 6, 0)    pred (3.5859092832518 + 0.26280721365458j) ours (3.5859092832518 + 0.26280721365458j) d=1.722e-24
+    (2, 0, 5)    pred (0.0 + 0.0j)                       ours (-4.0629481985687e-23 - 2.2230609063395e-23j) d=4.843e-25  <-- printed slot EMPTY
+    (2, 1, 4)    pred (-3.3898761918456 + 11.545892449639j) ours (-3.3898761918456 + 11.545892449639j) d=2.037e-23
+    (2, 2, 3)    pred (-16.066898354202 - 1.9812620595671j) ours (-16.066898354202 - 1.9812620595671j) d=9.581e-24
+    (2, 3, 2)    pred (-1.625 - 2.3150323971815j)        ours (-1.625 - 2.3150323971815j)        d=1.047e-23
+    (2, 4, 1)    pred (-3.5859092832518 - 0.26280721365458j) ours (-3.5859092832518 - 0.26280721365458j) d=1.703e-24
+    (2, 5, 0)    pred (0.0 + 0.0j)                       ours (1.1790407056177e-25 - 1.4325487489471e-25j) d=1.940e-27  <-- printed slot EMPTY
+  G5 worst normalised residual over the 21 slots             7.702313280495286e-23
+  G5 printed-empty slots                                     [(1, 0, 6), (1, 5, 1), (2, 0, 5), (2, 5, 0)]
+  G5 worst residual on the printed-EMPTY slots               9.551805604156731e-24
+  G5_PASS (< eps)                                            True
+
+==============================================================================
+G6  [CAL-c] LLL recognition of the s-free invariants in Q(sqrt(-7))
+==============================================================================
+    (2, 2, 0)/(3, 0, 1)    LLL -> (-1 + 0nu)/1   printed -1   MATCH   err 1.45e-25
+    (1, 2, 1)/(2, 0, 2)    LLL -> (-17 + -15nu)/4   printed (-17/4 + -15/4*nu)   MATCH   err 2.18e-24
+    (0, 4, 0)/(2, 0, 2)    LLL -> (1 + 0nu)/1   printed 1   MATCH   err 2.32e-24
+    (0, 2, 2)/(1, 0, 3)    LLL -> (1 + -1nu)/5   printed (1/5 + -1/5*nu)   MATCH   err 2.04e-24
+  G6 all s-free invariants recognised and equal to the printed values True
+  G6 recognition scale (digits used)                         19
+
+==============================================================================
+CAL VERDICT
+==============================================================================
+  G1 s-free ratios (no free parameter)                 True
+  G3 [CAL-b] full quartic under diag(1,s,s^2)          True
+  G4 PGL_3 solution is the diagonal one                True
+  G5 [CAL-d] phi carried by the same A                 True
+  G6 [CAL-c] Q(sqrt(-7)) recognition                   True
+
+  ==> PASS
+
+wrote pilot2_ben3_g_match_k2N522_out.json

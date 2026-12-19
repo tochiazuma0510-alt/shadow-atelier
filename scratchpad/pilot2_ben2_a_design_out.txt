@@ -1,0 +1,27 @@
+﻿=== PILOT-2 ben2 / step A : held-out sampling design (answer to U-B2) ===
+rho          = 0.9377554273752921170603763306836099648351503943957203827542286212412530428524939
+FD inradius  = 0.8294933739891691288903530221432447433471679687500000000000000000000000000000079   (ben1 boundary scan)
+band         = (inradius, rho] ; inradius/rho = 0.8845519308918953
+prec bits    = 256
+
+fit shells   |w| = [0.9358799165205416, 0.9265023622467886, 0.9002452102802805]   (= [0.998, 0.988, 0.96] * rho)
+held-out     |w| = 0.9372865496616045   (= 0.9995 * rho)
+all inside the band?  fit: true   held-out: true
+held-out radius strictly greater than every fit radius?  true   (min gap in |w| = 1.406633e-03)
+radius sets disjoint as exact BigFloats?  true
+
+--- trivial-row fraction per shell (measured, 360 directions each) ---
+  fit1  |w| = 0.9358799 (0.9980 rho) : trivial  0.00 %   oversample 1.000   max|w'| 0.9348395
+  fit2  |w| = 0.9265024 (0.9880 rho) : trivial  5.00 %   oversample 1.053   max|w'| 0.9200134
+  fit3  |w| = 0.9002452 (0.9600 rho) : trivial 10.00 %   oversample 1.111   max|w'| 0.8988575
+  hold  |w| = 0.9372865 (0.9995 rho) : trivial  0.00 %   oversample 1.000   max|w'| 0.9298563
+
+--- measured Gamma'-independence of the held-out set (N-independent) ---
+fit points 303 -> 288 non-trivial reduced ; held-out 61 -> 61  [1.0 s]
+min hyperbolic distance  held-out(reduced) <-> fit(reduced) : 6.633566e-03
+min hyperbolic distance  inside the fit cloud itself        : 2.652169e-02   (scale reference)
+min euclidean distance in w                                 : 8.277486e-04
+held-out cloud disjoint from the fit cloud (> 1e-6 apart) : true
+
+EXPORTED= scratchpad/pilot2_ben2_a_design_out.json
+DONE

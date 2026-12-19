@@ -1,0 +1,86 @@
+{
+  "schema": "gdyn-p-dyn1prime-stage2/v4",
+  "generated_by": {
+    "tool": "GAP 4.16.0",
+    "scripts": [
+      "scratchpad/gdyn_topdown_v1.g (sha16 1e09390998f3ee14) -- G16 calibration + C3 setup + N_f measurement",
+      "scratchpad/gdyn_theta_validate_v1.g (sha16 69f0ef906e17016b) -- theta-composition method validation against known 576 baseline"
+    ],
+    "task": "Top-down FLIP re-design (spec v1.2 sec.9.4), executed in the commanded order: G16 first, then G15/menu, then C3 (real measurement), C5 deferred pending this finding"
+  },
+  "pins": {
+    "math_source": "scratchpad/gdyn_t_measurement_spec_v1_2.md",
+    "math_source_sha16": "a410825508373519",
+    "a_b_pair": "a=(2,3,4), b=(1,2,3) in A4 (unchanged, type (3,3,2))",
+    "coset_convention": "RIGHT cosets, g|_u := psi_T(r_u g r_{u pi(g)}^-1), unchanged",
+    "Nf_subset_Hphi": true,
+    "reduction_index_order": "not reached this session (blocked before T5/T6/T7, see below)"
+  },
+
+  "G16_calibration_bundle": {
+    "instruction_compliance": "Run FIRST, full bundle, before any further step, per instruction",
+    "Hbar_size": 48,
+    "Hbar_IdGroup": [48, 50],
+    "Hbar_ab": [3],
+    "common_nontrivial_quotients_G576_Hbar": [[3,1],[12,3]],
+    "chi_vector_14": [0,0,0,0,0,0,0,0,2,2,2,2,2,2],
+    "support_chi": [9,10,11,12,13,14],
+    "lambda1_vector_14": [1,0,0,0,0,0,0,2,0,0,0,0,0,0],
+    "lambda2_vector_14": [0,0,0,0,1,0,0,2,0,0,0,0,0,0],
+    "support_lambda": [1,5,8],
+    "special_indices_0_1_inf": [1,5,8],
+    "rank_lambda1_lambda2": 2,
+    "rank_with_chi": 3,
+    "chi_in_span_lambda": false,
+    "verdict": "G16 FULL PASS -- every value matches the mathematician's own reported machine output (spec sec.9.2.2) EXACTLY, including the full 14-entry chi/lambda1/lambda2 vectors, not just the summary numbers. Independent reproduction is strong."
+  },
+
+  "C3_construction": {
+    "N_c_choice": "type-(3,3,3) A4 kernel, found by exhaustive search: a'=(2,4,3), b'=(1,4,2), z'=(a'b')^-1=(1,3,4), all order 3",
+    "F2_over_Nc_index": 12,
+    "psi_T_c3": "H_T -> A4c via the 14-inertia-generator domain (same template as the type-(3,3,2) source case -- NO parametrization by order-2-slot was needed here, since only the psi_T CODOMAIN changes to a type-(3,3,3) copy, not the source H_T's own structure, which remains type (3,3,2) as always)",
+    "psi_T_c3_well_defined": true,
+    "combined_beta_psiTc3_hom_well_defined": true,
+    "H_T_over_K_size": 144,
+    "K_index_in_F2": 1728,
+    "K_definition": "K := N_c cap psi_T^-1(N_c) = kernel of (beta, psi_T_c3) : H_T -> A4c x A4c (order 144, matching [F2:K]=12*144=1728, well within the informal 12*[F2:Nc]^2=1728 estimate)"
+  },
+
+  "theta_composition_method_validation": {
+    "purpose": "Before trusting the method at degree-5184 scale, validated it against the ALREADY-KNOWN N1^sym=576 result using the simpler degree-12 pi-action (H_T itself)",
+    "method": "For an action rho:F2->Sym(n) with generator images (PX,PY), the S3-image s(ker rho) for s=theta is obtained by taking the SAME action but re-evaluating generator images at theta^2(x)=y^-1x^-1, theta^2(y)=x (since ker(rho o theta^-1) = theta(ker rho), and theta^-1=theta^2 as theta has order 3); similarly for theta^2(ker rho) using theta(x)=y, theta(y)=y^-1x^-1",
+    "validation_result": "EXACT MATCH: 576, IdGroup=[576,8664], reproducing the known N1^sym result exactly via this alternative (automorphism-composition) construction method, independent of the original direct-relabeling method used in all prior certs",
+    "verdict": "Method independently validated before use at scale"
+  },
+
+  "CRITICAL_FINDING_N_f_blowup": {
+    "instruction_compliance": "Computed [F2:N_f] as explicitly required by T3, per instruction to measure before proceeding, not guess",
+    "single_copy_Core_K_index": 5283615080448,
+    "single_copy_Core_K_index_note": "This is Core_{F2}(K) alone (BEFORE S3-symmetrization), already computed via the validated theta-method's degree-1728 base action (kernel of F2 acting on 1728 cosets of K = its own core by definition of a coset action)",
+    "full_S3_symmetrized_Nf_index": "37937373208185859539884984116445184 (approx 3.79 x 10^37)",
+    "spec_predicted_upper_bound": 5184,
+    "discrepancy_factor_vs_spec_bound": "approx 7.3 x 10^33 (single-copy Core(K) alone already exceeds the FULL S3-symmetrized bound by a factor of ~1.0 x 10^9; the actual 3-fold-symmetrized N_f exceeds it by ~7.3 x 10^33)",
+    "diagnosis": "K = N_c cap psi_T^-1(N_c) (index 1728 in F2, confirmed structurally sound and matching the informal estimate) is evidently very far from normal in F2. Core_{F2}(K) -- the LARGEST NORMAL SUBGROUP CONTAINED IN K -- can blow up combinatorially for a non-normal finite-index subgroup of a free group (a well-known phenomenon; worst case the core's index can approach [F2:K]!). This implementer's construction computed the LITERAL group-theoretic core (via F2's faithful coset action on F2/K, kernel = Core(K) by definition), which is mathematically the correct/unambiguous meaning of 'Core_{F2}(K)' as written in spec sec.9.4.4's boxed formula. The resulting number, while enormous, was computed reliably (GAP's permutation-group order algorithms do not require enumerating group elements, only maintaining a degree-5184 stabilizer chain, so this is a genuine machine-computed value, not a crash or approximation).",
+    "not_attributed_to_implementation_bug": "The theta-composition symmetrization method was independently validated against the KNOWN correct answer (576) on the simpler degree-12 case BEFORE being applied at the degree-1728/5184 scale (see validation block above), using the exact same code pattern. The K construction itself (index 1728, matching the informal 12*[F2:Nc]^2 estimate) also checks out structurally. The blowup appears specifically in the Core_{F2}() operation applied to this particular (evidently far-from-normal) K, not in any step this implementer controls independently of the spec's own formula.",
+    "action_taken": "STOPPED per instruction (values diverging sharply from prediction, and 5184-scale computation revealing this required immediate report rather than proceeding to T4 (G8'), T5 (GT(N_c) enumeration), T6 (R map), or T7 (DYN test) -- none of which were attempted, since N_f at index ~3.8x10^37 cannot be built as an explicit finite group with any means available (would require a permutation degree matching this astronomical order, or worse)."
+  },
+
+  "three_number_report": {
+    "GT_Nc": "NOT MEASURED (blocked upstream)",
+    "Im_R": "NOT MEASURED (blocked upstream)",
+    "DYN_T_Nc": "NOT MEASURED (blocked upstream)",
+    "note": "No placeholder values reported, per project discipline against fabricating numbers when the underlying construction is blocked"
+  },
+
+  "C5_probe": {
+    "status": "NOT ATTEMPTED",
+    "reason": "Given C3's Core(K) already blows up to ~3.8x10^37 (vastly beyond the 10^6 threshold specified for C5's own go/no-go decision), and C5 targets N_c=N1^sym (index 576, LARGER than C3's index-12 N_c), the SAME Core_{F2}(K) blowup mechanism would apply there too, likely producing an even more extreme number (K's index would be 576*[Hbar analog], plausibly larger baseline non-normality). Given the C3 finding already establishes the core issue, running C5 was judged not to add new information before this is resolved, and was not attempted to conserve time given the instruction's own priority ordering (C3 first, C5 only 'if C3 result warrants it')."
+  },
+
+  "headline_one_line": "G16 calibration bundle: FULL PASS, exact match to the mathematician's reported values (including full 14-entry chi/lambda vectors). C3 setup (N_c=type-(3,3,3) A4 kernel, K=N_c cap psi_T^-1(N_c), index 1728): confirmed sound and matching informal estimates. BUT Core_{F2}(K) -- required by the spec's own top-down N_f formula -- blows up to approximately 3.79x10^37 (single-copy Core(K) alone: ~5.28x10^12), roughly 33 orders of magnitude beyond the spec's stated upper bound of 5184. This implementer's construction method was independently validated against the known-correct N1^sym=576 answer before being applied at this scale, so the blowup is reported as a genuine finding about Core_{F2}(K)'s non-tameness for this particular K, not attributed to implementer error. No 3-number measurement (|GT(N_c)|, |Im(R)|, |DYN_T(N_c)|) was produced -- N_f as literally specified is not constructible with available means at this index.",
+  "grade": "candidate, single-system; G16 is solid confirmed calibration; the C3 blowup finding is a solid machine-computed number (validated method) requiring mathematician review of the Core_{F2}() step in the top-down N_f formula before any further measurement can proceed",
+  "open_questions_for_mathematician": [
+    "Is 'Core_{F2}(K)' in the boxed formula (sec.9.4.4) meant literally (largest normal subgroup of F2 contained in the S3-intersection), or is some WEAKER/different closure operation intended that would stay within the 5184-ish bound (e.g., normal closure of a well-chosen finite generating set, or a Core taken only relative to H_T rather than all of F2, or perhaps the FLIP-BOUND derivation implicitly assumed K is already normal and that assumption should be checked/enforced by a different choice of N_c or construction)?",
+    "Was the '<=36*[F2:Nc]^2' bound derivation (sec.9.4.5) perhaps intended as a bound on [F2:(Nc cap psi_T^-1(Nc), pre-S3, pre-core)] rather than on the FINAL N_f after Core_{F2}? This implementer's K alone (pre-Core) does match that bound (1728 <= 5184) -- the blowup happens specifically in the Core_{F2} step, which the bound derivation in sec.9.4.5 does not appear to separately account for (it only multiplies by 3 for S3, not by any core-related factor)."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "schema": "shadow-atelier/koubou158-sat-newcoord/v1",
+  "generated_by": "search/koubou158_sat_newcoord_v1.py",
+  "generated_at_unix": 1787336397.0467927,
+  "phi_source": {
+    "path": "search/certs/koubou158_ladder_L1_v2_2_20260822.json",
+    "sha256": "845151cd72798efe920112c6780a66f1d080fc735d69a79f816f6bff3a92489f",
+    "field": "block_table_16[idx].separator_46_canonical.terms for idx in {0,4,5,6}"
+  },
+  "nm_blocks": {
+    "0": {
+      "phi_terms": [
+        [
+          4,
+          "000604070208010305",
+          1
+        ],
+        [
+          6,
+          "030105040806000702",
+          2
+        ]
+      ],
+      "size_Ebar_measured": 504,
+      "size_Ebar_from_source_cert": null
+    },
+    "36": {
+      "phi_terms": [
+        [
+          4,
+          "000102030405060708",
+          1
+        ],
+        [
+          6,
+          "010008070605040302",
+          2
+        ]
+      ],
+      "size_Ebar_measured": 18,
+      "size_Ebar_from_source_cert": null
+    },
+    "45": {
+      "phi_terms": [
+        [
+          4,
+          "010203040506070800",
+          1
+        ],
+        [
+          6,
+          "000102030405060708",
+          2
+        ]
+      ],
+      "size_Ebar_measured": 18,
+      "size_Ebar_from_source_cert": null
+    },
+    "54": {
+      "phi_terms": [
+        [
+          4,
+          "000102030405060708",
+          1
+        ],
+        [
+          6,
+          "010008070605040302",
+          2
+        ]
+      ],
+      "size_Ebar_measured": 18,
+      "size_Ebar_from_source_cert": null
+    }
+  },
+  "search_space_note": "ALL legal (freely-reduced) correction words in the 6 marked E4 generators -- NO a priori shape exclusion (2026-08-22 same-day correction withdrew the earlier 'exclude W-FORM' plan; W-FORM words ARE included in this search space).",
+  "method_note": "exhaustive DFS enumeration per stage (not a SAT/CNF solve) for the lengths reached this run -- see module docstring 'SEARCH METHOD' and SAT_ESCALATION_DESIGN for the disclosed, not-yet-implemented CNF path for longer lengths.",
+  "sat_escalation_design": "\nDesigned, not implemented (flagged in the cert, not silently skipped):\nFor lengths beyond exhaustive-DFS reach, encode word letters as one-hot\nchoices among 12 signed generators per position (koubou158_sat_f3lib_v1\none-hot pattern), plus 4 one-hot \"current quotient element\" position\nregisters (sizes 504, 18, 18, 18 -- one per NM block), each transitioned by\na Tseitin lookup table built from that block's own restrict()ed generator\nimages (search/sat/encode_d972_b4_perm_v1.py's existing 'one-hot state\ntransition from a permutation-table row' pattern is the direct precedent\nin this repo). At each position, accumulate the F3 contribution to each\nblock's running inner product (koubou158_sat_f3lib_v1's mod-3 accumulator\ngate) using the CURRENT one-hot state and the letter choice to select which\nphi_B(coord) constant applies (a lookup, since phi_B has only 2 nonzero\nsupport coordinates per block -- the accumulator gate only needs to detect\n\"is the current one-hot state one of at most 2 specific values\", cheap).\nFinal clause: NOT (ip_B == 0) for all 4 B simultaneously, i.e. NOT-all-zero\nover 4 F3 one-hot indicators -- a small OR of AND-of-nonzero terms.\n",
+  "stages": [
+    {
+      "L": 2,
+      "n_legal_words_of_length_L_total": 132,
+      "n_words_examined": 132,
+      "exhausted": true,
+      "wall_seconds": 0.004349946975708008,
+      "verdict": "UNSAT_EXHAUSTIVE",
+      "claim": "exhaustively enumerated ALL 132 freely-reduced legal words of length EXACTLY 2 -- none satisfies the 4-block screen. This is a complete (non-probabilistic, non-proof-checker-dependent) bounded negative result for length exactly 2."
+    },
+    {
+      "L": 4,
+      "n_legal_words_of_length_L_total": 15972,
+      "n_words_examined": 15972,
+      "exhausted": true,
+      "wall_seconds": 0.7384252548217773,
+      "verdict": "UNSAT_EXHAUSTIVE",
+      "claim": "exhaustively enumerated ALL 15972 freely-reduced legal words of length EXACTLY 4 -- none satisfies the 4-block screen. This is a complete (non-probabilistic, non-proof-checker-dependent) bounded negative result for length exactly 4."
+    },
+    {
+      "L": 6,
+      "n_legal_words_of_length_L_total": 1932612,
+      "n_words_examined": 80999,
+      "exhausted": false,
+      "wall_seconds": 3.6373696327209473,
+      "verdict": "SAT",
+      "witness": {
+        "word": [
+          1,
+          6,
+          6,
+          -4,
+          6,
+          6
+        ],
+        "dfs_inner_products": {
+          "0": 2,
+          "36": 2,
+          "45": 2,
+          "54": 2
+        },
+        "independent_reverification_inner_products": {
+          "0": 2,
+          "36": 2,
+          "45": 2,
+          "54": 2
+        },
+        "independent_reverification_all_nonzero": true
+      }
+    }
+  ],
+  "wall_seconds": 23.71049475669861,
+  "mathematician_correction_2026_08_22": {
+    "verbatim_line_1": "L=2,4 \u6089\u7686 UNSAT \u306f\u5b87\u5b99\u304c\u5e83\u3044\u5206 a fortiori \u3067\u6709\u52b9\u306a\u6709\u754c\u9670\u6027",
+    "verbatim_line_2": "L=6 \u967d\u6027\u306f\u5b87\u5b99\u9055\u3044\u3067\u7121\u52b9",
+    "reason": "the search space in this file (free words over the 6 marked PB4 generators) is STRICTLY LARGER than the true legal-correction space (2-letter words c(x,y) in F2, per the mathematician's corrected spec). The L=2/L=4 exhaustive UNSAT results are over-inclusive searches finding no witness -- a fortiori valid as bounded negatives for the (smaller) true legal space. The L=6 witness w=[1,6,6,-4,6,6] is a 6-generator PB4 word, not a 2-letter c(x,y) word, and its exponent sum (1,0,0,2,0,1) is nonzero mod 3 (outside the D1-cycle) -- it does not satisfy the legality condition and is WITHDRAWN as a candidate."
+  }
+}

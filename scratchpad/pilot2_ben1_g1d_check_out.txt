@@ -1,0 +1,113 @@
+﻿gap.exe : Syntax warning: Unbound global variable in search/week3-psl-common.g:309
+At C:\Users\81905\Desktop\shadow-atelier\gap.ps1:13 char:1
++ & "$gapRoot\runtime\opt\gap-4.16.0\gap.exe" -q --quitonbreak -o 2g @E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Syntax warning:...sl-common.g:309:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  LastRunCInN := rec(sBarSquaredIsIdentity:=(cfg.Sperm^2 = ()));;
+  ^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:335
+  result := EnumerateReducedHexagon(qrec, charmingSet);;
+            ^^^^^^^^^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:350
+  LastRunEnum := rec(gSize:=gSize, dwordsCount:=result.dwords_count,
+  ^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:356
+  qt := BuildQTGeneral(Gg, Xperm, Yperm, ());;
+        ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:391
+    targetY := AbstractProd([f^-1, Yperm^u, f]);;
+               ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:410
+  LastRunSettled := rec(settledCount:=settledCount, settledDetail:=settledDetail, shadowTotal:=Length(result.shadows));;
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:419
+  kernelEqDetail := [];;
+  ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:422
+    psi := GroupHomomorphismByImages(Gg, Gg, [Xperm, Yperm], [Xperm^u, AbstractProd([f^-1, Yperm^u, f])]);;
+    ^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:422
+    psi := GroupHomomorphismByImages(Gg, Gg, [Xperm, Yperm], [Xperm^u, AbstractProd([f^-1, Yperm^u, f])]);;
+                                                                       ^^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:423
+    if psi = fail then
+       ^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:424
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=false, kernel_trivial:=false, kernel_size:=fail));
+          ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:426
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=true, kernel_trivial:=(Size(Kernel(psi))=1), kernel_size:=Size(Kernel(psi))));
+          ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:426
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=true, kernel_trivial:=(Size(Kernel(psi))=1), kernel_size:=Size(Kernel(psi))));
+                                                                                                      ^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:426
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=true, kernel_trivial:=(Size(Kernel(psi))=1), kernel_size:=Size(Kernel(psi))));
+                                                                                                                                         ^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:431
+  LastRunKernelEq := rec(detail:=kernelEqDetail);;
+  ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:431
+  LastRunKernelEq := rec(detail:=kernelEqDetail);;
+                                 ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:438
+    "{\"S\":", JStr(cfg.SmatStr), ",\"T\":", JStr(cfg.TmatStr),
+               ^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:438
+    "{\"S\":", JStr(cfg.SmatStr), ",\"T\":", JStr(cfg.TmatStr),
+                                             ^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:445
+    Add(genDetailJson, Concatenation("{\"m\":", String(gd.m), ",\"f_word\":", WordToJson(gd.f_word),
+                                                                              ^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:446
+        ",\"pass\":", JB(gd.pass), ",\"stage\":\"", gd.stage, "\"}"));
+                      ^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:452
+      Add(settledJson, Concatenation("{\"m\":", String(sd.m), ",\"f_word\":", WordToJson(sd.f_word),
+                                                                              ^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:455
+      Add(settledJson, Concatenation("{\"m\":", String(sd.m), ",\"f_word\":", WordToJson(sd.f_word),
+                                                                              ^^^^^^^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:461
+  for gm in centW.generator_mats do Add(centGenJson, JStr(cfg.autElementToStr(gm))); od;
+                                                     ^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:479
+    ",\"n_ord\":", String(nOrd), ",\"charming_set\":", JArr(List(charmingSet,String)),
+                                                       ^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:485
+    "\"generation_detail\":", JArr(genDetailJson), ",",
+                              ^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:486
+    "\"frobenius_zero\":", JArr(List(frobeniusZero,String)), ",",
+                           ^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:487
+    "\"m_missing\":", JArr(List(mMissing,String)), ",",
+                      ^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:488
+    "\"settled_detail\":", JArr(settledJson), ",",
+                           ^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:490
+    "\"centralizer_witness\":{\"order\":", String(centW.order), ",\"generator_mats\":", JArr(centGenJson), "},",
+                                                                                        ^^^^
+Syntax warning: Unbound global variable in search/week3-psl-common.g:496
+
+week3-psl-common.g loaded.
+  WriteFile(Concatenation("certificates/", cfg.id, ".v2.json"), s);;
+  ^^^^^^^^^
+G1d_sa_sb  GAP= [ 7, 8, 5, 3, 1, 4, 9, 6, 2 ]  JULIA= [ 7, 8, 5, 3, 1, 4, 9, 6, 2 ]  MATCH= true
+G1d_sb_sa  GAP= [ 7, 1, 9, 5, 3, 8, 6, 4, 2 ]  JULIA= [ 7, 1, 9, 5, 3, 8, 6, 4, 2 ]  MATCH= true
+G1d_sc_sb_sa  GAP= [ 1, 2, 3, 4, 5, 6, 7, 8, 9 ]  JULIA= [ 1, 2, 3, 4, 5, 6, 7, 8, 9 ]  MATCH= true
+G1d_sa_sb_sc  GAP= [ 1, 6, 4, 5, 2, 8, 3, 7, 9 ]  JULIA= [ 1, 6, 4, 5, 2, 8, 3, 7, 9 ]  MATCH= true
+G1d_sa_inv  GAP= [ 4, 6, 2, 7, 9, 5, 3, 1, 8 ]  JULIA= [ 4, 6, 2, 7, 9, 5, 3, 1, 8 ]  MATCH= true
+G1d_sa_pow5  GAP= [ 2, 8, 9, 6, 4, 1, 5, 3, 7 ]  JULIA= [ 2, 8, 9, 6, 4, 1, 5, 3, 7 ]  MATCH= true
+G1d_sa_pow9  GAP= [ 1, 2, 3, 4, 5, 6, 7, 8, 9 ]  JULIA= [ 1, 2, 3, 4, 5, 6, 7, 8, 9 ]  MATCH= true
+G1d_conj_sa_by_g  GAP= [ 2, 9, 5, 8, 4, 7, 1, 6, 3 ]  JULIA= [ 2, 9, 5, 8, 4, 7, 1, 6, 3 ]  MATCH= true
+G1d_conj_sc_by_S  GAP= [ 3, 4, 8, 9, 2, 1, 5, 7, 6 ]  JULIA= [ 3, 4, 8, 9, 2, 1, 5, 7, 6 ]  MATCH= true
+G1d_conj_x_by_c  GAP= [ 8, 5, 2, 1, 9, 7, 4, 3, 6 ]  JULIA= [ 8, 5, 2, 1, 9, 7, 4, 3, 6 ]  MATCH= true
+G1d_word_bAcB  GAP= [ 4, 6, 5, 9, 8, 3, 1, 7, 2 ]  JULIA= [ 4, 6, 5, 9, 8, 3, 1, 7, 2 ]  MATCH= true
+G1d_ROUNDTRIP_ALL_MATCH= true
+G1d_RELATOR_sc_sb_sa_IS_ID= true
+DONE
+

@@ -1,0 +1,66 @@
+Sol(max) Task811: hostile mathematical audit of conservative source exactification v520
+
+Role: independent mathematical auditor only. Process every numbered section
+below, first to last. Do not edit proof/code, run GHA, commit, push, or perform
+a large calculation. Write the complete ruling only to
+`sol/sol_reply_811_audit_r07_conservative_source_exactification_v520.md`.
+
+1. Read in full:
+
+- `sol/proof_r07_recursive_affine_return_source_lift_v519.md`
+- `sol/sol_reply_807_audit_r07_recursive_affine_source_v519.md`
+- `sol/proof_r07_conservative_source_exactification_v520.md`
+- `sol/proof_r07_normal_closure_reached_dag_relative_owner_v511.md`
+- `sol/proof_r07_return_closed_normal_kernel_symmetrizer_v514.md`
+- `sol/proof_r07_free_seed_filtered_commutator_materialization_v369.md`
+- the definition and Proposition 3.2 of
+  `sol/proof_r07_physical_jet_instruction_newton_lift_v504.md`.
+
+2. Audit Theorem 2.1 adversarially. Decide whether the proof-carrying record
+`(T,pi_r)` and exact kernel equality
+`ker(q_r:C^r -> C^r/C^(r+1))=C^(r+1)` really permit the identical literal
+tree to be typed one depth deeper, or merely rename the open problem. Keep
+three levels distinct: ambient group membership, authenticated correction-
+source grade, and eleven-occurrence physical image. Reject if zero in the
+wrong quotient is used.
+
+3. Check conservativity. The exactified grammar must assign no new word,
+coefficient or physical value and must not permit a target-dependent formal
+preimage like rejected v505. Decide whether taking the same existing tree
+with a finite source-membership receipt changes only proof/type data. Check
+whether finite-dimensional finite owners, side tags and the pre-registered
+source relations remain legitimate, and identify any exact premise v520 has
+silently moved into the definition.
+
+4. Audit the base leaf. From the exact same-coarse-R07 equality, check
+`Delta0=w0^-1 return(w0) in U0`, return of that word, and
+`<<R0 union {Delta0,return(Delta0)}>>=U0`. Decide whether this redundant
+relator leaf is a conservative presentation macro or an illicit enlargement
+of the actual correction source. Check which normalized/side tags follow
+structurally and which remain actual finite replay. Confirm that no huge
+Schreier expansion or physical MEMBER solve is mathematically required;
+if an old-roster expansion is genuinely necessary, state why.
+
+5. Check reduction and all-depth induction. Verify the exact hypotheses
+needed for `r RetypeZero = RetypeZero r`, and that v519's already audited
+ordered tree supplies the source-grade-zero receipt used by v520. Decide
+whether v520 truly removes every later kernel-to-source inverse while still
+leaving ordinary corrections and `PHYSICAL-JET-SATURATION` open. Look for
+circular reliance on the desired compatible lift.
+
+6. State the smallest honest actual ABI left after the theorem. In
+particular decide whether `SOURCE-GRADE-EXACT` is fully paper-discharged,
+conditionally reduced to explicit source-filtration/reduction receipts, or
+still an independent surjectivity gate. Do not demand preferred formation
+ancestry, mixed-prime work or unrelated computations.
+
+7. Give exactly one terminal:
+
+- `VERDICT=PASS_CONSERVATIVE_SOURCE_EXACTIFICATION_V520`; or
+- `VERDICT=FAIL_CONSERVATIVE_SOURCE_EXACTIFICATION_V520`, naming the smallest
+  precise mathematical defect and repair.
+
+Also state separately the status of
+`BASE_DELTA0`, `RETYPEZERO`, `LATER_KERNEL_TO_SOURCE_INVERSE`,
+`ACTUAL_SOURCE_SERIALIZATION`, `A0`, `PHYSICAL_JET_SATURATION`,
+`COMPATIBLE_LIFT`, `FAKE`, and `IHARA`, and state `verified=false`.

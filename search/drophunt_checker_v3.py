@@ -481,6 +481,13 @@ def check_receipt(path: str) -> dict:
     require(F3 == F1 * F2, "FIB_FORMULA_CHECK", "")
     require(F2 * 1469664 == F5, "CK2_F2_TIMES_MORD_NE_F5", f"F2={F2} F5={F5}")
 
+    # 裁定1781 item5, 4 lines:
+    require(receipt.get("F1_prime") == F1, "TOPLEVEL_F1_PRIME_MISMATCH", f"top-level F1_prime={receipt.get('F1_prime')} window.F1_m_factor={F1}")
+    c_in_K_recomputed = (JC == pid(deg))
+    require(c_in_K_recomputed == receipt.get("c_in_K"), "C_IN_K_REDERIVATION_MISMATCH", f"recomputed(JC==identity)={c_in_K_recomputed} top-level declared={receipt.get('c_in_K')}")
+    require(c_in_K == receipt.get("c_in_K"), "C_IN_K_WINDOW_TOPLEVEL_MISMATCH", f"window.c_in_K={c_in_K} top-level c_in_K={receipt.get('c_in_K')}")
+    require(receipt.get("c_in_M_grounding") == "FRAMEWORK_ASSUMPTION_NOT_INDEPENDENTLY_MEASURED", "C_IN_M_GROUNDING_UNEXPECTED_VALUE", str(receipt.get("c_in_M_grounding")))
+
     g_chain = build_stabilizer_chain([JX, JY], deg)
     g_order = chain_order(g_chain)
     require(g_order == F5, "F5_SIZE_G_MISMATCH", f"computed={g_order} declared={F5}")

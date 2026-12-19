@@ -1,0 +1,12 @@
+K0  compact gens rebuilt; orders:
+     order(compactX) = 18   order(compactY) = 18
+K1  words evaluated in GAP order on the rebuilt 36-point compact group:
+     FULL key (27-block D9 coords AND 9-block image list) reproduced : 972 / 972
+     9-block alone reproduced, GAP order : 972 / 972  ; reversed order : 108 / 972
+K2  => d_00 := key[1][0][0] IS the r-exponent of the block-1 restriction of the
+     actual shadow element f, in the producer's own D_9 normal form r^a s^e.
+K3  row 0 (empty word) key = [0, [[0, 0], [0, 0], [0, 0]], [1, 2, 3, 4, 5, 6, 7, 8, 9]]  (identity check)
+K4  distribution of (d_00 + d_10) mod 9 over 972 rows: {0: 972}
+K5  third D_9 block r-exponent per layer: {0: [0], 2: [7], 3: [4], 5: [6], 6: [3], 8: [1], 9: [1], 11: [3], 12: [6], 14: [4], 15: [7], 17: [0]}
+
+wrote fal_c3_key_out.json

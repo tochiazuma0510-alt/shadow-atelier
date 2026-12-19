@@ -1,0 +1,223 @@
+{
+  "audit_table": [
+    {
+      "action": "none -- reference point",
+      "cert": "search/certs/q4_denom_v1_20260813.json",
+      "item": 1,
+      "script": "search/q4_denom_v1.g",
+      "script_sha256": "0a640a72014e53e8000c13ab61612b3bf8fccc4a8bbc68db272b26ab68d200d1",
+      "seed_matches_baseline": true,
+      "status": "BASELINE (established via koubou83_b1_linear_v2's S1)",
+      "target": "裁定1076系(GT^settled全数)",
+      "trace_matches_231": true,
+      "witness_id": {
+        "generator_level": "xbar=sigma1^2, ybar=sigma2^2 (PB3-level, Hensel-lifted mod 691^2)",
+        "seed_ahat": [
+          [
+            483,
+            28
+          ],
+          [
+            59,
+            208
+          ]
+        ],
+        "seed_bhat": [
+          [
+            245,
+            158
+          ],
+          [
+            69,
+            445
+          ]
+        ],
+        "trace_mod_691": 231
+      }
+    },
+    {
+      "action": "NO RE-RUN NEEDED at trace 231 -- would only reproduce the already-pinned xbar from the 1076-series cert (same seed, same construction chain).",
+      "doc": "docs/notes/F_stage2_completion_v1.md",
+      "doc_sha256": "6e22017e9004fd24ded19989c9186cf20c19728920ad81145929b4b217f32404",
+      "item": 2,
+      "reproduces_doc_quote_from_seed": true,
+      "seed_matches_baseline": true,
+      "status": "SAME WINDOW as baseline (identical seed, verified by direct re-derivation matching the doc's own quoted matrices) -- trace mismatch (353 vs 231) is EXPECTED: this is sigma1 itself (B3-level, unlifted), not xbar=sigma1^2 (PB3-level, Hensel-lifted mod 691^2) which the 1076 pipeline uses. NOT a window mix-up (unlike item seen for 'witness B' in the earlier b1_linear_v1 test, which used a genuinely DIFFERENT seed).",
+      "target": "裁定1058系(段2完結・braid witness・c->1)",
+      "trace_matches_231": false,
+      "witness_id": {
+        "generator_level": "sigma1=bhat^-1*ahat, sigma2=ahat*bhat^2 (B3-level, mod 691 ONLY, NOT DiagMod-normalized/Hensel-lifted/squared)",
+        "seed_ahat": [
+          [
+            483,
+            28
+          ],
+          [
+            59,
+            208
+          ]
+        ],
+        "seed_bhat": [
+          [
+            245,
+            158
+          ],
+          [
+            69,
+            445
+          ]
+        ],
+        "trace_mod_691": 353
+      }
+    },
+    {
+      "action": "none needed",
+      "cert": "search/certs/sg_gap1_v1_20260813.json",
+      "item": 3,
+      "script": "search/sg_gap1_v1.g",
+      "script_sha256": "3398f7a962ec63252a5a1cf3a27ec4cf09eceeb42e511850a9bc4040bff1cdaf",
+      "seed_matches_baseline": true,
+      "status": "SAME WINDOW as baseline (identical seed literal, byte-verified)",
+      "target": "裁定1068系(83窓回帰の根拠、gt_settled_identification_v1.md)",
+      "trace_matches_231": true,
+      "witness_id": {
+        "generator_level": "xbar=sigma1^2, ybar=sigma2^2 (identical construction to q4_denom_v1.g)",
+        "seed_ahat": [
+          [
+            483,
+            28
+          ],
+          [
+            59,
+            208
+          ]
+        ],
+        "seed_bhat": [
+          [
+            245,
+            158
+          ],
+          [
+            69,
+            445
+          ]
+        ],
+        "trace_mod_691": 231
+      }
+    },
+    {
+      "action": "none needed -- the true-embedding claim is already for the trace-231 window",
+      "cert": "search/certs/sg_gap1_v1_20260813.json",
+      "item": 4,
+      "script": "search/sg_gap1_v1.g",
+      "script_sha256": "3398f7a962ec63252a5a1cf3a27ec4cf09eceeb42e511850a9bc4040bff1cdaf",
+      "seed_matches_baseline": true,
+      "status": "SAME WINDOW as baseline (identical seed literal, byte-verified) -- SG-GAP-1's 476,789-element full scan is over C_Q(ybar) for THIS SAME window's ybar",
+      "target": "SG-GAP-1=NO(全数476,789)",
+      "trace_matches_231": true,
+      "witness_id": {
+        "generator_level": "ybar=sigma2^2 (centralizer C_Q(ybar), same construction as item 1/3)",
+        "seed_ahat": [
+          [
+            483,
+            28
+          ],
+          [
+            59,
+            208
+          ]
+        ],
+        "seed_bhat": [
+          [
+            245,
+            158
+          ],
+          [
+            69,
+            445
+          ]
+        ],
+        "trace_mod_691": 231
+      }
+    },
+    {
+      "action": "note only -- impact of any window mismatch here is small, no verification performed against the trace-231 baseline (out of scope per instruction)",
+      "item": 5,
+      "status": "C-14 does not use this result directly (per commander instruction) -- COUNT-PSL's estimate |GT(N')| ~ 3x10^4..10^6-7 is a WINDOW-RELATIVE estimate technique (class-formula counting over PB3/N image structure), not tied to a specific single (ahat,bhat) witness the way items 1-4/6 are.",
+      "target": "裁定1105/1109(COUNT-PSL・計数上界)",
+      "witness_id": null
+    },
+    {
+      "action": "none needed -- N'_ord=47679 is already for the trace-231 window, B2 stands",
+      "cert": "search/certs/q3_m1_v1_20260813.json",
+      "item": 6,
+      "script": "search/q3_m1_v1.g",
+      "script_sha256": "42c75b6e2fdf49635bde511dc398d935b46e063795842d0df42eaf2b288d85a5",
+      "seed_matches_baseline": true,
+      "status": "SAME WINDOW as baseline (identical seed literal, byte-verified)",
+      "target": "B2の算出元(N'_ord=47679)",
+      "trace_matches_231": true,
+      "witness_id": {
+        "generator_level": "N_ord = ord(xbar)=ord(ybar) mod 691^2, same xbar/ybar construction as item 1/3/4",
+        "seed_ahat": [
+          [
+            483,
+            28
+          ],
+          [
+            59,
+            208
+          ]
+        ],
+        "seed_bhat": [
+          [
+            245,
+            158
+          ],
+          [
+            69,
+            445
+          ]
+        ],
+        "trace_mod_691": 231
+      }
+    }
+  ],
+  "baseline": {
+    "established_in": "search/certs/koubou83_b1_linear_v2_20260822.json (S1)",
+    "seed_ahat": [
+      [
+        483,
+        28
+      ],
+      [
+        59,
+        208
+      ]
+    ],
+    "seed_bhat": [
+      [
+        245,
+        158
+      ],
+      [
+        69,
+        445
+      ]
+    ],
+    "trace_mod_691": 231
+  },
+  "c_touched": false,
+  "existing_certs_unmodified": true,
+  "generated_at_utc": "2026-08-22T02:46:44.533603+00:00",
+  "grade": "candidate, single-system producer measurement (own Python re-derivation cross-checked against each script's own literal seed values and, for item 2, against the doc's own quoted matrices); no independent second-system cross-check has been run yet",
+  "n_items_mismatched_seed": 0,
+  "n_items_same_window_as_baseline": 5,
+  "new_rule": "③系の主張はwitness_idなしに登録しない(trace, surjection_sha256, generatorsの3点セット必須) -- registered by this cert per commander instruction 2026-08-22.",
+  "overall_finding": "ALL 6 items trace back to the SAME underlying seed/window as the 1076 baseline (trace 231) -- items 1/3/4/6 via byte-identical (ahat,bhat) literals in their respective GAP scripts; item 2 (裁定1058) via direct re-derivation confirming its quoted witness (trace 353) is sigma1 itself (B3-level, unlifted) from the IDENTICAL seed, not a different seed -- the earlier 'window mix-up' finding in koubou83_b1_linear_v1/v2 concerned a DIFFERENT situation ('witness B', trace 283, from search/certs/w691_gen23_braid_backconv_v1_20260812.json, which DOES use a genuinely different, unrelated seed a=[[608,300],[364,83]], b=[[192,158],[6,498]] -- that comparison stands unchanged). No re-runs are needed for items 1-4/6; item 5 is out of scope by instruction. No existing cert's values are modified by this audit -- only this new audit cert and additive notes (already appended in the b1_linear_v1/v2 certs from the prior turn) record the window-relative findings.",
+  "reruns_awaiting_commander_decision": [],
+  "reruns_performed": false,
+  "schema": "koubou83-witness-audit/v1",
+  "spec_source": "commander instruction 2026-08-22, mathematician checklist (C-14 registered): retroactive witness_id audit across 6 targets of the (F)/691 line",
+  "u_touched": false
+}

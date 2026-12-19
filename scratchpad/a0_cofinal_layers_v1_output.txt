@@ -1,0 +1,9 @@
+LAYERS pc3 order 81 abinv [ 3, 3, 3 ] exponent 3 class 2 center 
+9 frattini_series [ 81, 3, 1 ] lower_central [ 81, 3, 1 ]
+LAYERS pc4 order 59049 abinv [ 3, 3, 3, 3, 3, 3 ] exponent 3 class 2 center 
+243 frattini_series [ 59049, 81, 1 ] lower_central [ 59049, 81, 1 ]
+LAYERS Q0 order 1469664 Q4 order 583152628325845597028352
+LAYERS e3 order 119042784 index_of_<a,c>_image 3 z3_in_<a,c> false z3_order 
+3 z3_central true
+LAYERS ker(e3->Q0) order 81 abinv [ 3, 3, 3 ] frattini_series [ 81, 3, 1 ]
+LAYERS rank_lower_bound_N0capF(a,c) 39680929

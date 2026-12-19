@@ -1,0 +1,229 @@
+{
+  "branch_results_so_far": {},
+  "j_progression_so_far": [
+    {
+      "depth_requirement_observational_ok": true,
+      "dim_Lambda_over_aj": 756,
+      "j": 2,
+      "n_branches_resolved_this_level": 0,
+      "n_branches_still_undetermined_after": 18,
+      "per_relator_closure_receipts": [
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 114,
+          "total_vectors_explored": 1158
+        },
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 114,
+          "total_vectors_explored": 1158
+        },
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 72,
+          "total_vectors_explored": 738
+        },
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 24,
+          "total_vectors_explored": 258
+        },
+        {
+          "max_depth_reached": 1,
+          "new_pivots": 18,
+          "total_vectors_explored": 198
+        },
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 66,
+          "total_vectors_explored": 678
+        },
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 24,
+          "total_vectors_explored": 258
+        },
+        {
+          "max_depth_reached": 1,
+          "new_pivots": 18,
+          "total_vectors_explored": 198
+        },
+        {
+          "max_depth_reached": 1,
+          "new_pivots": 18,
+          "total_vectors_explored": 198
+        },
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 45,
+          "total_vectors_explored": 468
+        },
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 42,
+          "total_vectors_explored": 438
+        }
+      ],
+      "rank_D2bar_alone": 555,
+      "rank_V": 51,
+      "rank_combined": 606,
+      "wall_seconds": 18.032118200033437
+    },
+    {
+      "depth_requirement_observational_ok": true,
+      "dim_Lambda_over_aj": 3456,
+      "j": 3,
+      "n_branches_resolved_this_level": 0,
+      "n_branches_still_undetermined_after": 18,
+      "per_relator_closure_receipts": [
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 526,
+          "total_vectors_explored": 5182
+        },
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 526,
+          "total_vectors_explored": 5182
+        },
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 351,
+          "total_vectors_explored": 3474
+        },
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 151,
+          "total_vectors_explored": 1522
+        },
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 126,
+          "total_vectors_explored": 1278
+        },
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 326,
+          "total_vectors_explored": 3230
+        },
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 151,
+          "total_vectors_explored": 1522
+        },
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 126,
+          "total_vectors_explored": 1278
+        },
+        {
+          "max_depth_reached": 2,
+          "new_pivots": 126,
+          "total_vectors_explored": 1278
+        },
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 135,
+          "total_vectors_explored": 1341
+        },
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 128,
+          "total_vectors_explored": 1274
+        }
+      ],
+      "rank_D2bar_alone": 2672,
+      "rank_V": 121,
+      "rank_combined": 2793,
+      "wall_seconds": 58.355784100014716
+    },
+    {
+      "depth_requirement_observational_ok": true,
+      "dim_Lambda_over_aj": 11448,
+      "j": 4,
+      "n_branches_resolved_this_level": 0,
+      "n_branches_still_undetermined_after": 18,
+      "per_relator_closure_receipts": [
+        {
+          "max_depth_reached": 4,
+          "new_pivots": 1758,
+          "total_vectors_explored": 17204
+        },
+        {
+          "max_depth_reached": 4,
+          "new_pivots": 1754,
+          "total_vectors_explored": 17166
+        },
+        {
+          "max_depth_reached": 4,
+          "new_pivots": 1242,
+          "total_vectors_explored": 12168
+        },
+        {
+          "max_depth_reached": 4,
+          "new_pivots": 635,
+          "total_vectors_explored": 6257
+        },
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 559,
+          "total_vectors_explored": 5517
+        },
+        {
+          "max_depth_reached": 4,
+          "new_pivots": 1117,
+          "total_vectors_explored": 10954
+        },
+        {
+          "max_depth_reached": 4,
+          "new_pivots": 573,
+          "total_vectors_explored": 5660
+        },
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 489,
+          "total_vectors_explored": 4843
+        },
+        {
+          "max_depth_reached": 3,
+          "new_pivots": 457,
+          "total_vectors_explored": 4531
+        },
+        {
+          "max_depth_reached": 4,
+          "new_pivots": 288,
+          "total_vectors_explored": 2817
+        },
+        {
+          "max_depth_reached": 4,
+          "new_pivots": 261,
+          "total_vectors_explored": 2567
+        }
+      ],
+      "rank_D2bar_alone": 9133,
+      "rank_V": 191,
+      "rank_combined": 9324,
+      "wall_seconds": 319.65937940002186
+    }
+  ],
+  "still_undetermined": [
+    "r0_c13",
+    "r0_c18",
+    "r0_c8",
+    "r1_c17",
+    "r1_c2",
+    "r1_c23",
+    "r2_c15",
+    "r2_c2",
+    "r2_c22",
+    "r3_c16",
+    "r3_c2",
+    "r3_c21",
+    "r4_c1",
+    "r4_c16",
+    "r4_c22",
+    "r5_c10",
+    "r5_c26",
+    "r5_c3"
+  ]
+}

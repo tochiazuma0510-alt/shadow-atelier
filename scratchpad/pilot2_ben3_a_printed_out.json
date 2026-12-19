@@ -1,0 +1,101 @@
+{
+ "nu^2 + nu + 2 == 0": true,
+ "printed quartic support (of 15 monomials)": [
+  "(0, 0, 4)",
+  "(0, 2, 2)",
+  "(0, 4, 0)",
+  "(1, 0, 3)",
+  "(1, 2, 1)",
+  "(2, 0, 2)",
+  "(2, 2, 0)",
+  "(3, 0, 1)"
+ ],
+ "n_monomials_present": 8,
+ "f^4 coefficient is absent (=> (1:0:0) on X)": true,
+ "monomials of ODD degree in g": [],
+ "A0-iota: (f:g:h)->(f:-g:h) preserves the quartic": true,
+ "Q(1:0:0)   [= phi^{-1}(0)]": "0",
+ "Q(0:-nu:1) [= phi^{-1}(1)]": "0",
+ "Q(0:nu:1)  [= phi^{-1}(inf)]": "0",
+ "A1_all_three_on_curve": true,
+ "Q|_{g=nu h} coefficients [f^0..f^4]": [
+  "0",
+  "(-88 + -44*nu)",
+  "(24 + 16*nu)",
+  "11",
+  "0"
+ ],
+ "A2-a  f^4 and f^0 coefficients vanish": true,
+ "A2-b  factor f  <=> P_inf=(0:nu:1) on L": true,
+ "residual quadratic  A3 f^2 + A2 f + A1": "(11, (24 + 16*nu), (-88 + -44*nu))",
+ "p2(nu)": "(528 + 88*nu)",
+ "p1(nu)": "(896 + 832*nu)",
+ "p0(nu)": "(-3520 + -2464*nu)",
+ "lambda := p2(nu)/A3": "(48 + 8*nu)",
+ "p1(nu) - lambda*A2": "0",
+ "p0(nu) - lambda*A1": "0",
+ "A3_PROPORTIONAL (exact)": true,
+ "Q|_{g=-nu h} coefficients [f^0..f^4]": [
+  "0",
+  "(-88 + -44*nu)",
+  "(24 + 16*nu)",
+  "11",
+  "0"
+ ],
+ "A4-a  f^4 and f^0 coefficients vanish": true,
+ "A4-b  A|_{-nu} == A|_{nu} (forced by iota)": true,
+ "D on the line g=-nu h  (constant in f)": "(-56320 + -39424*nu)",
+ "(p2(-nu), p1(-nu), p0(-nu) - D)": "(2816, (-3712 + 576*nu), 0)",
+ "lambda' := p2(-nu)/A3": "256",
+ "p1(-nu)     - lambda'*A2": "(-9856 + -3520*nu)",
+ "p0(-nu) - D - lambda'*A1": "(22528 + 11264*nu)",
+ "A4_PROPORTIONAL (exact)": false,
+ "A5_test_is_sensitive_to_the_flagged_slot": true,
+ "A5_p2_const_slot_sensitive (nu^0 = 1)": true,
+ "A5_p1_const_slot_sensitive (nu^0 = 1)": true,
+ "A6_n_s_free_ratios": 4,
+ "A6_ratios": {
+  "(2, 2, 0)/(3, 0, 1)": [
+   "-1",
+   "0"
+  ],
+  "(1, 2, 1)/(2, 0, 2)": [
+   "-17/4",
+   "-15/4"
+  ],
+  "(0, 4, 0)/(2, 0, 2)": [
+   "1",
+   "0"
+  ],
+  "(0, 2, 2)/(1, 0, 3)": [
+   "1/5",
+   "-1/5"
+  ]
+ },
+ "p2 support (powers of y)": [
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "p1 support (powers of y)": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "6"
+ ],
+ "p0 support (powers of y)": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "p2 has no constant term": true,
+ "p1 has no y^5 and no constant term": true,
+ "p0 is full (all of y^0..y^7)": true
+}

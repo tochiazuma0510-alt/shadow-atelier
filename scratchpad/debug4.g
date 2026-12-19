@@ -1,0 +1,15 @@
+LoadPackage("lins");
+F := FreeGroup("a", "b");
+a := F.1;; b := F.2;;
+rel := a * b * a * (b * a * b)^-1;
+B3 := F / [rel];
+gr := LowIndexNormalSubgroupsSearch(B3, 24);
+nodes := ComputedNormalSubgroups(gr);
+nd := nodes[1];
+N := Grp(nd);
+Print("N = ", N, "\n");
+Print("Index(nd) = ", Index(nd), "\n");
+Print("N = B3? ", N = B3, "\n");
+Q := FactorGroup(B3, N);
+Print("Q order = ", Order(Q), "\n");
+QUIT;

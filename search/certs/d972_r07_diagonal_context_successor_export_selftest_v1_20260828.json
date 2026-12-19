@@ -1,0 +1,4 @@
+{
+  "schema": "d972-r07-diagonal-context-successor-export/v1/selftest-fixture",
+  "expected": {"model": "S3_x_C3^2", "contexts": 7, "delta1_order": 54, "delta0_order": 6, "kernel_order": 9, "kernel_rank": 2, "nilpotence_exponent": 5, "mutations": 18}
+}

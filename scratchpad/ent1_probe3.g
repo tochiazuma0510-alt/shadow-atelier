@@ -1,0 +1,14 @@
+LoadPackage("lins");;
+F := FreeGroup("s1","s2");;
+s1 := F.1;; s2 := F.2;;
+B3 := F / [ s1*s2*s1*(s2*s1*s2)^-1 ];;
+gr := LowIndexNormalSubgroupsSearchForIndex(B3, 108, infinity);;
+subs := List(gr);;
+Print("count=", Length(subs), "\n");
+h := subs[1];;
+Print("h = ", h, "\n");
+Print("IsSubgroupFpGroup: ", IsSubgroup(B3,h), "\n");
+Print("Index: ", Index(B3,h), "\n");
+Print("TypeInfo: ", TypeObj(h), "\n");
+Print("PROBE3_DONE\n");
+QUIT;

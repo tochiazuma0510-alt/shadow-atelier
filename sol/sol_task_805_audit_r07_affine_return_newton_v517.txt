@@ -1,0 +1,64 @@
+Sol(max) Task805: hostile audit of affine-return whole-point Newton v517
+
+Role: mathematical auditor only. Process every numbered section below from
+first to last. Do not edit the proof, code, run GHA, commit, push, or delegate.
+Write the complete ruling only to
+`sol/sol_reply_805_audit_r07_affine_return_newton_v517.md`.
+
+1. Read these sources in full:
+
+- `sol/proof_r07_affine_return_whole_point_newton_v517.md`
+- `sol/sol_reply_798_audit_r07_return_fixed_newton_v515.md`
+- `sol/proof_r07_return_fixed_newton_no_extra_obstruction_v515.md`
+- `sol/proof_r07_return_closed_normal_kernel_symmetrizer_v514.md`
+- `sol/proof_r07_physical_jet_instruction_newton_lift_v504.md`
+- `sol/sol_reply_770_audit_r07_physical_jet_newton_v504.md`
+- `sol/proof_r07_return_orbit_doubled_instruction_lift_v400.md`
+- `sol/proof_r07_return_midpoint_psl_cycle_onto_v77.md`
+- `sol/proof_r07_normal_closure_reached_dag_relative_owner_v511.md`
+
+2. Check the exact group-side formula for a right update under the return
+anti-involution. Verify or refute
+
+`ARet_w(c)=w^-1 return(c) return(w)` and
+`return(w c)=w ARet_w(c)`, including the assertion that this is an affine
+involution in the correction coordinate.
+
+3. Pass to one active elementary F3 layer without silently commuting free
+words. Check the factorization into translation `delta_r` and linear part
+`theta_{w,r}`, the identities `theta^2=1`, `theta(delta)=-delta`, and the
+correct average `(d+delta+theta d)/2`. Check literal coefficient two and the
+ordered representative `c^-1 ARet_w(c)^-1`.
+
+4. Hostile source-legality audit. Decide whether v517 actually proves that
+the whole-point partner and its average remain in the same complete direct
+relative/depth/normalized/side/localization source, or whether it smuggles in
+surjectivity of a normal-closure syntax, a preferred formation lane, or a
+formal evaluated-state node. Distinguish a literal word known to lie in the
+kernel from an unavailable normal-relator decomposition. State the smallest
+additional hypothesis or finite repair if needed.
+
+5. Check Theorem 3.1 depth by depth. The induction invariant is only return
+fixedness modulo `C^r`. Verify that the returned whole point is a second
+actual solution in the same truncated fibre, affine averaging cancels the
+same leading residual, v504 moves the nonlinear remainder one depth deeper,
+and the new return discrepancy is retained as `delta_{r+1}`. Check base case,
+update side, reduction compatibility, Cauchy/topological limit and exact use
+of v504's still-open premises.
+
+6. Check Section 4's claim boundary. Decide whether v517 validly eliminates
+a *second symmetric membership solve* after an ordinary actual member, or
+whether any new physical/source membership is hidden in the affine-partner
+step. It must not promote the initial A0 member, actual
+`PHYSICAL-JET-SATURATION`, formation ancestry, compatible lift, fake or Ihara.
+
+7. Give exactly one terminal ruling:
+
+- `VERDICT=PASS_AFFINE_RETURN_NEWTON_V517`; or
+- `VERDICT=FAIL_AFFINE_RETURN_NEWTON_V517`, naming the smallest load-bearing
+  defect and whether it is a finite paper repair or an actual membership
+  gate.
+
+Also state `SEPARATE_SYMMETRIC_MEMBERSHIP_SEARCH_REQUIRED=yes/no/conditional`,
+`INITIAL_A0=OPEN`, `PHYSICAL_JET_SATURATION=OPEN`,
+`COMPATIBLE_LIFT/FAKE/IHARA=NOT_CLAIMED`, and `verified=false`.

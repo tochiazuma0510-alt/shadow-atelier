@@ -1,0 +1,30 @@
+H1  numeric leaves of the cert NOT present in any machine-output json:
+      /inherited_frozen/c0_class_mod_9th                                     = 6912
+      total: 1
+
+H2  reproduce the two remaining cert tables independently
+    p=7 L-shift grid (81 pairs) : {'NN-09': 81}  ; cert says NN-09 81, NN-12 0, other 0 : True
+    grid agrees cell by cell with the cert : True
+    T-1/T-3 existence hits reproduced:
+      m0_A_dir1      [1, 0, 0, 0, 0, 0, 0, 0, 0]   cert: [1, 0, 0, 0, 0, 0, 0, 0, 0]   match: True
+      m0_A_dir2      [1, 0, 0, 0, 0, 0, 0, 0, 0]   cert: [1, 0, 0, 0, 0, 0, 0, 0, 0]   match: True
+      m0_B_dir1      [1, 1, 1, 1, 1, 1, 1, 1, 1]   cert: [1, 1, 1, 1, 1, 1, 1, 1, 1]   match: True
+      m0_B_dir2      [1, 1, 1, 1, 1, 1, 1, 1, 1]   cert: [1, 1, 1, 1, 1, 1, 1, 1, 1]   match: True
+      m9_A_dir1      [1, 0, 0, 0, 0, 0, 0, 0, 0]   cert: [1, 0, 0, 0, 0, 0, 0, 0, 0]   match: True
+      m9_A_dir2      [1, 0, 0, 0, 0, 0, 0, 0, 0]   cert: [1, 0, 0, 0, 0, 0, 0, 0, 0]   match: True
+      m9_B_dir1      [1, 1, 1, 1, 1, 1, 1, 1, 1]   cert: [1, 1, 1, 1, 1, 1, 1, 1, 1]   match: True
+      m9_B_dir2      [1, 1, 1, 1, 1, 1, 1, 1, 1]   cert: [1, 1, 1, 1, 1, 1, 1, 1, 1]   match: True
+
+H3  declaration gate
+    cert SELECT.declared = NN-09  ; three_valued_field = ['NN-09', 'NN-12', 'CONDITIONAL']
+    FINAL_VERDICT.all_gates_and_controls_pass = True
+    generator gates `declared` on all_pass (fail-closed to CONDITIONAL) : see
+    connect_ben2_cert.py line ~92: declared = SELECT if all_pass and SELECT in
+    ('NN-09','NN-12') else 'CONDITIONAL'   -- verified by reading the source.
+    required cert fields of spec sec.7 rule 2: {'kummer_object': True, 'word_convention': True, 'equivariance_dir': True, 'branch_assignment': True, 'word_order': True}  root_prime_P present as part_controls/DC-14prime_root_prime_P : True
+    root_prime_P contents: (i) min poly of gamma: [3, 0, 0, 0, 0, 0, 0, 0, 0, 1]  (ii) zeta_9bar value: [0, 0, 0, 1, 0, 0, 0, 0, 0]  -- min poly OF ZETA_9BAR itself: ABSENT  (iii) reading: zeta_9bar^e = gamma^(p-1)
+    [falsifier supplies the missing (ii)]: zeta_9bar = gamma^3 satisfies Y^3 - 4 = 0
+      over F_7; cubes in F_7^x are {1,6}, 4 is not a cube => Y^3-4 irreducible,
+      so zeta_9bar generates F_{7^3} and mu_9 subset F_{7^3} (9 | 7^3-1 = 342): True  ; 4 in cubes(F_7): False
+
+(no json written; this is an audit)

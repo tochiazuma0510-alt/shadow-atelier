@@ -1,0 +1,53 @@
+Sol Task 868 -- hostile audit of A4 v10 direct production repair
+
+Role: independent Sol(max) code/mathematical auditor. Read this FULL mail and
+then read completely:
+
+1. `sol/sol_reply_859_audit_r07_a4_direct_production_repair_v9.md`;
+2. `sol/luna_task_861_r07_a4_direct_production_repair_v10.md`;
+3. `sol/luna_reply_861_r07_a4_direct_production_repair_v10.md`;
+4. the v35 producer, v45 checker and v57 GAP driver named there.
+
+Write only `sol/sol_reply_868_audit_r07_a4_direct_production_repair_v10.md`.
+Do not implement, use git/GHA/credentials/es7ops, open/download the 841 MB
+archive or run production. Use external temp/pycache. Audit only Task859's
+four failed gates plus regression of its three retained gates; request no
+generic hardening.
+
+1. Recompute the producer/checker bridge recurrence and its one-item known
+   answer. Confirm physical origin/base/local/terminal bodies arise at actual
+   physical replay sites, never from ordinary seed/suffix data; seeds are
+   correctly typed; all three per-kind `(count,head)` pairs are compared; a
+   resealed unequal stream fails through the public validator.
+2. Confirm the exact real MEMBER and ZERO terminal dialects, including ZERO's
+   absence of `row_digest`. Expected terminal bodies must be independently
+   derived from physical authority, not producer ordinary-terminal maps.
+   Resealed empty/forged coefficients and every load-bearing field mutation,
+   including resume, must fail.
+3. Exercise a nonempty local shard through the installed public
+   terminal-route -> RESOURCE -> physical chain. The wrapper must call a
+   captured original and cannot recurse through the patched global. Confirm
+   no K construction/materialization on RESOURCE and the accepted one-pass
+   O(B), one-packed-owner memory route.
+4. Exercise the nonfixture production positive branch through its bounded
+   authority/reader seam. Candidate reduction, generated positive result and
+   kernel comparator used by main must all run. Producer/source and checker
+   K/kernel/closure data must be independent, with no copying between them;
+   recompute the raw-scale-2/stored-scale-1 case.
+5. Re-run the retained authenticated row-27 origin/arbitrary row-28
+   continuation and genuine sequential EOF publish/reload through public
+   paths. Confirm v57 only prepares an external shell and does not falsely
+   claim that the GAP driver itself ran production.
+
+Compile/run only bounded fixtures and source-patch-info. Give a compact seven-
+gate table (four repaired plus O(B), row27/28, EOF), exact callable/line
+evidence, adversarial outcomes, commands and byte/LF/SHA receipts. A PASS on
+these files authorizes preparation of the missing dedicated workflow; it is
+not itself an archive run or a safe existing workflow dispatch. End exactly:
+
+VERDICT=PASS or FAIL
+IMPLEMENTATION_ACCEPTED=yes or no
+SAFE_TO_PREPARE_GHA_WORKFLOW=yes or no
+A4=1/3 THROUGH ROW26
+COMMON/COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false

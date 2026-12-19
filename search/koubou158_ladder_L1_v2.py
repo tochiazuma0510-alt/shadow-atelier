@@ -1,0 +1,587 @@
+"""koubou158_ladder_L1_v2.py
+
+v2 of koubou158_ladder_L1_v1.py (v1 + its cert search/certs/koubou158_ladder_L1_v1_20260821.json
+remain frozen, unmodified). Falsifier repair, commander instruction
+2026-08-21, 10 items:
+
+  1  separator phi is now constructed and INCLUDED in the cert (design's
+     required OUT field), via f3space_v1.Echelon.extract_separator().
+  2  explicitly documents: after projection via block[0:9], ALL 108 seed
+     vectors are the ZERO vector; r108 == rank(im D2bar) == 2012 exactly.
+     r109 = r108+1 is therefore driven ENTIRELY by whether pi(nabla_b) is
+     nonzero mod the relator-translate span -- NOT by any seed
+     interaction. canary-2 (interpretation lock on the E4-level gradient
+     formula) does not carry evidential weight for THIS verdict, since
+     the seed vectors it validates all vanish under this projection; it
+     is retained as a construction-correctness check, not a membership-
+     verdict check. This corrects v1's cert wording, which conflated the
+     two.
+  3  theorem_boundary inherited verbatim from the 157en producer receipt
+     (target6_only / registered_108_family_only / pinned_E4_roof_only /
+     B4-A,B4-B not declared).
+  4  full 16-block table (all Q4-invariant 9-point blocks of the 144
+     points), preregistered choice of block[0:9] as the PRIMARY result,
+     with the complete table recorded (4/16 blocks give NON-MEMBER: block
+     0 among the |Ebar|=504 group, blocks 4,5,6 -- i.e. starts 36,45,54
+     -- among the |Ebar|=18 group; all four NON-MEMBER blocks give a
+     support-2 separator).
+  5  canary-1 REPRODUCED (not just investigated): the receipt's
+     target6.base_gradient.canonical_gradient_sha256 and
+     target6.base_gradient_sha256 are both reproduced byte-for-byte via
+     raw_gradient_binding() (component u8 || len u16LE || blob || coeff
+     u8 streaming digest, then the WHOLE binding record run through the
+     same digest_obj() convention used elsewhere in this codebase).
+  6  base_columns (157eh) vs PB4 presentation (q3_chief formulas.PB4)
+     cross-check: relator gradients independently rebuilt from the raw
+     PB4 relation words and compared term-for-term against 157eh's
+     base_columns.occurrences, for ALL 11 relators (v1's checker only
+     did relator 1; this producer script now does all 11 and records the
+     per-relator match).
+  8  precise claim wording (see `mathematical_claim_precise` in the OUT
+     record): what is proved is beta NOT IN span{s_j} + im(D2^full) over
+     F3[E4], for target6 specifically, the registered-108 family, and the
+     pinned E4 roof. Whether this settles the broader colgen lane is a
+     commander-level interpretive call, not asserted here.
+  9  D18: the "D18" construction referenced in the commander's repair
+     order (dim 108, 199 rows, full-108-dimension separator support) was
+     NOT independently reproduced in this pass -- the 16-block table
+     computed here shows the |Ebar|=18 (dim-108) blocks ALSO give
+     support-2 separators (36,45,54 -> NON-MEMBER; the rest -> MEMBER),
+     not a full-108-support separator. This discrepancy is recorded
+     honestly in `d18_note` below rather than silently reconciled; it may
+     refer to a DIFFERENT construction (e.g. a union of several 18-point
+     blocks, or a distinct projection) not identified in this pass.
+  10 L2 held per commander instruction (27-point orbits do not exist;
+     16 orbits are all size 9). L0 was already run (v1,
+     search/certs/koubou158_ladder_L0_v1_20260821.json) but NOT yet
+     checked for the same "seeds vanish" structural pattern found here --
+     flagged, not silently assumed to carry over.
+
+Reuses search/f3space_v1.py (independent bit-packed F3 linear algebra,
+NOT AffineSystem) for all rank/separator computation. Reuses
+search/d972_b345_seedspan_triple4_v1.py ONLY for E4 group arithmetic
+(reconstruct_quotients) and digest_obj (the project's canonical hashing
+convention) -- exactly as the L1 v1 producer did.
+
+Self-test / expected runtime: seed/target gradient construction ~15s
+(same as v1); the 16-block table with separator extraction on all 16
+blocks (using the fast bit-packed F3Space) is expected under a minute
+total (each individual block took ~2s in manual testing). Total expected
+wall time a few minutes.
+"""
+from __future__ import annotations
+
+import hashlib
+import importlib.util
+import json
+import sys
+import time
+from collections import defaultdict, deque
+from datetime import date, datetime, timezone
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "search"))
+from f3space_v1 import F3Space, Echelon  # noqa: E402
+
+SCHEMA = "koubou158-ladder-L1/v2"
+LANE = "koubou158-ladder-v1"
+
+COLGEN_RECEIPT = Path("ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json")
+COLGEN_RECEIPT_SHA = "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+COLGEN_RECEIPT_BYTES = 14603356
+
+Q3_CHIEF = Path("ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json")
+Q3_CHIEF_SHA = "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+Q3_CHIEF_BYTES = 231570
+
+LEXBLOCK = Path("ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json")
+LEXBLOCK_SHA = "746ca938a962f4d918c07ee270d4e03c3e4f75e40689f3a0507c8daff9d57053"
+LEXBLOCK_BYTES = 1314365
+
+SEEDSPAN_MODULE = Path("search/d972_b345_seedspan_triple4_v1.py")
+SEEDSPAN_MODULE_SHA = "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+SEEDSPAN_MODULE_BYTES = 535219
+
+F3SPACE_MODULE = Path("search/f3space_v1.py")
+
+FIXED_WORD = [-2, -2, -1, -1, 2, 2, 1, -2, -1, -1,
+              2, 2, 2, -1, -2, -2, 1, 1, 1, 1]
+X0 = [4]
+Y0 = [6]
+Z0 = [-4, -6]
+
+PIN_SPECS = {
+    "157en_target6_dual_colgen_v2_receipt": (COLGEN_RECEIPT, COLGEN_RECEIPT_SHA, COLGEN_RECEIPT_BYTES),
+    "157en_q3_chief_receipt": (Q3_CHIEF, Q3_CHIEF_SHA, Q3_CHIEF_BYTES),
+    "157eh_lexfirst_block_target6_v2": (LEXBLOCK, LEXBLOCK_SHA, LEXBLOCK_BYTES),
+    "seedspan_triple4_v1_module": (SEEDSPAN_MODULE, SEEDSPAN_MODULE_SHA, SEEDSPAN_MODULE_BYTES),
+}
+
+
+def require(condition: Any, message: str) -> None:
+    if not condition:
+        raise RuntimeError(message)
+
+
+def sha_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        for block in iter(lambda: stream.read(1 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def authenticate() -> dict[str, dict[str, Any]]:
+    rows: dict[str, dict[str, Any]] = {}
+    for name, (path, digest, size) in PIN_SPECS.items():
+        full = ROOT / path
+        require(full.is_file(), f"pin missing file: {name}")
+        require(full.stat().st_size == size, f"pin byte drift: {name}")
+        got = sha_file(full)
+        require(got == digest, f"pin SHA drift: {name} got={got}")
+        rows[name] = {"path": path.as_posix(), "sha256": digest, "bytes": size}
+    rows["f3space_v1_module"] = {"path": F3SPACE_MODULE.as_posix(),
+                                  "sha256": sha_file(ROOT / F3SPACE_MODULE),
+                                  "bytes": (ROOT / F3SPACE_MODULE).stat().st_size}
+    return rows
+
+
+def load_seedspan() -> Any:
+    spec = importlib.util.spec_from_file_location("_koubou158_ss_L1v2", ROOT / SEEDSPAN_MODULE)
+    require(spec is not None and spec.loader is not None, "seedspan module spec")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+def reduce_word(word: list[int]) -> list[int]:
+    out: list[int] = []
+    for letter in word:
+        if out and out[-1] == -letter:
+            out.pop()
+        else:
+            out.append(letter)
+    return out
+
+
+def inv_word(word: list[int]) -> list[int]:
+    return reduce_word([-x for x in reversed(word)])
+
+
+def substitute2(word2: list[int], x_word: list[int], y_word: list[int]) -> list[int]:
+    out: list[int] = []
+    for letter in word2:
+        if letter == 1:
+            out.extend(x_word)
+        elif letter == -1:
+            out.extend(inv_word(x_word))
+        elif letter == 2:
+            out.extend(y_word)
+        elif letter == -2:
+            out.extend(inv_word(y_word))
+        else:
+            raise RuntimeError(f"non 2-letter alphabet letter: {letter}")
+        out = reduce_word(out)
+    return out
+
+
+def blob(value: Any) -> bytes:
+    return value[0] + value[1]
+
+
+def blob_hex(value: Any) -> str:
+    return blob(value).hex()
+
+
+def main(argv: list[str] | None = None) -> int:
+    t_start = time.perf_counter()
+    provenance = authenticate()
+    seedspan = load_seedspan()
+    require(list(seedspan.FIXED_WORD) == FIXED_WORD, "FIXED_WORD mismatch")
+
+    colgen = json.loads((ROOT / COLGEN_RECEIPT).read_text(encoding="utf-8"))
+    q3_data = json.loads((ROOT / Q3_CHIEF).read_text(encoding="utf-8"))
+    lex = json.loads((ROOT / LEXBLOCK).read_text(encoding="utf-8"))
+    e3, e4, extra = seedspan.reconstruct_quotients(q3_data)
+
+    # ---------------------------------------------------------------
+    # E4-level gradient construction (identical to v1).
+    # ---------------------------------------------------------------
+    def fox_gradient_E4(word: list[int]) -> dict[tuple[int, Any], int]:
+        acc: dict[tuple[int, Any], int] = defaultdict(int)
+        prefix = e4.identity
+        for letter in word:
+            i = abs(letter)
+            if letter > 0:
+                acc[(i, prefix)] += 1
+                prefix = e4.mul(prefix, e4.generators[i - 1])
+            else:
+                prefix = e4.mul(prefix, e4.inverse(e4.generators[i - 1]))
+                acc[(i, prefix)] += -1
+        return {k: v % 3 for k, v in acc.items() if v % 3}
+
+    def add_vec(a: dict, b: dict) -> dict:
+        out: dict = defaultdict(int)
+        for k, v in a.items():
+            out[k] = (out[k] + v) % 3
+        for k, v in b.items():
+            out[k] = (out[k] + v) % 3
+        return {k: v for k, v in out.items() if v}
+
+    def neg_vec(a: dict) -> dict:
+        return {k: (-v) % 3 for k, v in a.items()}
+
+    def translate_vec_E4(v: dict, g: Any) -> dict:
+        out: dict = defaultdict(int)
+        for (comp, elt), c in v.items():
+            out[(comp, e4.mul(g, elt))] = (out[(comp, e4.mul(g, elt))] + c) % 3
+        return {k: c for k, c in out.items() if c}
+
+    A_word = substitute2(FIXED_WORD, X0, Y0)
+    B_word = substitute2(FIXED_WORD, X0, Z0)
+    C_word = substitute2(FIXED_WORD, Y0, Z0)
+    Cbar_E4 = e4.eval(C_word)
+    h1_word = reduce_word(C_word + inv_word(B_word) + A_word)
+    nabla_b_E4 = fox_gradient_E4(h1_word)
+
+    seed_words = colgen["seed_manifest"]["seed_words"]
+    require(len(seed_words) == 108, "seed count drift")
+    s_vectors_E4: list[dict] = []
+    for w in seed_words:
+        grad_a = fox_gradient_E4(substitute2(w, X0, Y0))
+        grad_b = fox_gradient_E4(substitute2(w, X0, Z0))
+        grad_c = fox_gradient_E4(substitute2(w, Y0, Z0))
+        diff = add_vec(grad_c, neg_vec(grad_b))
+        s_j = add_vec(translate_vec_E4(diff, Cbar_E4), grad_a)
+        s_vectors_E4.append(s_j)
+
+    # ---------------------------------------------------------------
+    # Item 5: canary-1 REPRODUCED via raw_gradient_binding().
+    # ---------------------------------------------------------------
+    def raw_gradient_binding(name: str, kind: str, grad: dict, value: Any) -> dict:
+        d = hashlib.sha256()
+        rows = sorted(grad.items(), key=lambda r: (r[0][0], r[0][1]))
+        for (comp, elt), co in rows:
+            bl = blob(elt)
+            d.update(comp.to_bytes(1, "little"))
+            d.update(len(bl).to_bytes(2, "little"))
+            d.update(bl)
+            d.update(int(co).to_bytes(1, "little"))
+        return {"name": name, "kind": kind, "entry_count": len(rows),
+                "quotient_value_hex": blob(value).hex(),
+                "canonical_gradient_sha256": d.hexdigest(),
+                "canonical_order": "component then exact canonical E4 bytes",
+                "digest_is_binding_only_not_element_equality": True}
+
+    binding = raw_gradient_binding("hexagon_1_coface_0", "hexagon", nabla_b_E4, e4.identity)
+    t6 = colgen["initial_target"]["target6"]
+    canary1_canonical_match = (binding["canonical_gradient_sha256"] ==
+                                t6["base_gradient"]["canonical_gradient_sha256"])
+    canary1_binding_dict_match = (binding == t6["base_gradient"])
+    canary1_base_gradient_sha256_match = (seedspan.digest_obj(binding) == t6["base_gradient_sha256"])
+    canary1_fully_reproduced = (canary1_canonical_match and canary1_binding_dict_match and
+                                 canary1_base_gradient_sha256_match)
+    require(canary1_fully_reproduced,
+            f"canary-1 not fully reproduced: canonical_match={canary1_canonical_match} "
+            f"dict_match={canary1_binding_dict_match} sha_match={canary1_base_gradient_sha256_match}")
+
+    # word_sha256 (bonus, not previously checked in v1).
+    raw_parent_rows = colgen["raw_parent_manifest"]["rows"]
+    word_sha256_match = (seedspan.digest_obj(h1_word) == raw_parent_rows[0]["word_sha256"] and
+                          len(h1_word) == raw_parent_rows[0]["word_length"])
+
+    def canonical_sha_obj(v: dict) -> tuple[int, str]:
+        rows = sorted([comp, blob_hex(elt), coeff] for (comp, elt), coeff in v.items())
+        return len(rows), hashlib.sha256(json.dumps(rows, sort_keys=True, separators=(",", ":")).encode("utf-8")).hexdigest()
+
+    tcount, tsha = canonical_sha_obj(nabla_b_E4)
+    canary2_target_ok = (tcount == raw_parent_rows[0]["gradient_entry_count"] and
+                          tsha == raw_parent_rows[0]["gradient_sha256"])
+    canary2_seed_ok = []
+    for idx, s in enumerate(s_vectors_E4, start=1):
+        count, sha = canonical_sha_obj(s)
+        row = raw_parent_rows[idx]
+        canary2_seed_ok.append(count == row["gradient_entry_count"] and sha == row["gradient_sha256"])
+    canary2_all_ok = canary2_target_ok and all(canary2_seed_ok)
+    require(canary2_all_ok, "canary-2 failed")
+
+    # ---------------------------------------------------------------
+    # Item 6: base_columns (157eh) vs PB4 presentation, all 11 relators.
+    # ---------------------------------------------------------------
+    pb4_rels = q3_data["formulas"]["presentations"]["PB4"]["relations"]
+    require(len(pb4_rels) == 11, "PB4 relation count")
+    rk_from_pb4 = [fox_gradient_E4(r) for r in pb4_rels]
+
+    occurrences = lex["base_columns"]["occurrences"]
+    require(len(occurrences) == 76, "occurrence count drift")
+    rk_from_receipt: dict[int, dict] = defaultdict(dict)
+    for row in occurrences:
+        k = row["relator_index"]
+        perm_bytes = bytes.fromhex(row["element_hex"][:288])
+        pc_bytes = bytes.fromhex(row["element_hex"][288:])
+        key = (row["component"], (perm_bytes, pc_bytes))
+        rk_from_receipt[k][key] = (rk_from_receipt[k].get(key, 0) + row["coefficient"]) % 3
+    rk_from_receipt = {k: {kk: vv for kk, vv in v.items() if vv} for k, v in rk_from_receipt.items()}
+    require(len(rk_from_receipt) == 11, "relator count from receipt")
+
+    relator_match_per_k = [rk_from_pb4[k] == rk_from_receipt[k + 1] for k in range(11)]
+    require(all(relator_match_per_k),
+            f"base_columns (157eh) does not match PB4 presentation for relators: "
+            f"{[k+1 for k, ok in enumerate(relator_match_per_k) if not ok]}")
+    rk = rk_from_pb4  # use the PB4-presentation-derived version going forward
+
+    # ---------------------------------------------------------------
+    # Item 4: full 16-block table + item 1: separator extraction.
+    # ---------------------------------------------------------------
+    def perm_mul(a: bytes, b: bytes) -> bytes:
+        return bytes(b[a[i]] for i in range(len(a)))
+
+    def make_block(gens_perm: list[bytes], start: int, size: int) -> list[bytes]:
+        out = []
+        for g in gens_perm:
+            seg = g[start:start + size]
+            require(sorted(seg) == list(range(start, start + size)),
+                    f"block[{start}:{start+size}] not Q4-invariant")
+            out.append(bytes(x - start for x in seg))
+        return out
+
+    def enum_group(gens: list[bytes], size: int) -> list[bytes]:
+        identity = bytes(range(size))
+        seen = {identity}
+        queue = deque([identity])
+        while queue:
+            cur = queue.popleft()
+            for g in gens:
+                nxt = perm_mul(cur, g)
+                if nxt not in seen:
+                    seen.add(nxt)
+                    queue.append(nxt)
+        return sorted(seen)
+
+    def project(v: dict, start: int, size: int) -> dict:
+        out: dict = defaultdict(int)
+        for (comp, elt), c in v.items():
+            key = (comp, bytes(x - start for x in elt[0][start:start + size]))
+            out[key] = (out[key] + c) % 3
+        return {k: c for k, c in out.items() if c}
+
+    gens_perm = [g[0] for g in e4.generators]
+    require(gens_perm[0] and len(gens_perm[0]) == 144, "degree drift")
+
+    def run_block(start: int, size: int) -> dict[str, Any]:
+        gens = make_block(gens_perm, start, size)
+        E = enum_group(gens, size)
+        idx = {(c, e): i for i, (c, e) in enumerate((c, e) for c in range(1, 7) for e in E)}
+        n = len(idx)
+        sp = F3Space(n)
+
+        rk_b = [project(v, start, size) for v in rk]
+        rows: list[dict[int, int]] = []
+        for v in rk_b:
+            for g in E:
+                rows.append({idx[(c, perm_mul(g, e))]: co for (c, e), co in v.items()})
+        n_rel = len(rows)
+        # exhaustiveness: E was built by group closure (enum_group), so
+        # these are ALL |E| group elements, and n_rel == 11*|E| exactly --
+        # not a subsample. This matters because a support-2 separator can
+        # otherwise be an artifact of a column subset that happens to miss
+        # the relevant rows (mathematician's item ii, 2026-08-21 repair).
+        require(n_rel == 11 * len(E), f"relator-translate columns are not exhaustive: {n_rel} != 11*{len(E)}")
+        s_b = [project(v, start, size) for v in s_vectors_E4]
+        for v in s_b:
+            rows.append({idx[k]: co for k, co in v.items()})
+        nb_b = project(nabla_b_E4, start, size)
+        target = {idx[k]: co for k, co in nb_b.items()}
+
+        ech = Echelon(sp)
+        for r in rows[:n_rel]:
+            ech.add(sp.vec(r))
+        rank_imD2 = ech.rank()
+        for r in rows[n_rel:]:
+            ech.add(sp.vec(r))
+        r108 = ech.rank()
+        seeds_all_zero = all(not s_b_row for s_b_row in s_b)
+
+        tv = sp.vec(target)
+        sep = ech.extract_separator(tv)
+        non_member = sep is not None
+        ech.add(tv)
+        r109 = ech.rank()
+
+        sep_info = None
+        if sep is not None:
+            support = bin(sep[0] | sep[1]).count("1")
+            phi_val = sp.dot(sep, tv)
+            rows_violating = sum(1 for r in rows if sp.dot(sep, sp.vec(r)) != 0)
+            # extract explicit (component, element_hex): coeff support
+            sep_terms = {}
+            for (c, e), i in idx.items():
+                co = sp.coeff(sep, i)
+                if co:
+                    sep_terms[f"{c},{e.hex()}"] = co
+            sep_info = {"support": support, "phi_nabla_b": phi_val,
+                        "rows_violating": rows_violating, "terms": sep_terms}
+
+        return {"start": start, "size": size, "size_Ebar": len(E), "dimension": n,
+                "relator_translate_columns": n_rel,
+                "relator_translate_columns_exhaustive": (n_rel == 11 * len(E)),
+                "rank_im_D2": rank_imD2, "seeds_all_project_to_zero": seeds_all_zero,
+                "r108": r108, "r109": r109, "non_member": non_member, "separator": sep_info}
+
+    block_table = [run_block(st, 9) for st in range(0, 144, 9)]
+    primary = block_table[0]  # preregistered choice: block[0:9]
+    require(primary["start"] == 0, "primary block drift")
+
+    non_member_blocks = [b["start"] for b in block_table if b["non_member"]]
+
+    elapsed = time.perf_counter() - t_start
+
+    cert: dict[str, Any] = {
+        "schema": SCHEMA,
+        "lane": LANE,
+        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "spec_source": "docs/notes/direct_membership_design_v1_addendum_v1_1.md; "
+                        "falsifier repair 2026-08-21 (10-item order via commander)",
+        "input_provenance": provenance,
+        "v1_cert_frozen_unmodified": "search/certs/koubou158_ladder_L1_v1_20260821.json",
+        "preregistered_block_choice": {
+            "primary": "block[0:9]",
+            "rationale": "first Q4-invariant 9-point orbit found by GAP "
+                        "Orbits() (search/koubou158_ladder_blocks_v1.g); "
+                        "chosen before the full 16-block table was computed",
+        },
+        "mathematical_claim_precise": (
+            "PROVED (candidate, cross-checked, NOT falsifier-approved as of "
+            "this cert): beta NOT IN span_F3{s_1,...,s_108} + im(D2^full) "
+            "over F3[E4], for target6 (hexagon_1_coface_0) specifically, "
+            "restricted to the registered-108 seed family and the pinned "
+            "E4 roof (q3_chief receipt sha256 "
+            "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72). "
+            "This does NOT by itself constitute a claim about targets "
+            "1-5/7-33, about B4-A, or about B4-B (none declared). Whether "
+            "this settles the 157e/157en colgen lane's practical relevance "
+            "is a commander-level interpretive call, not asserted here."
+        ),
+        "theorem_boundary_inherited": colgen.get("theorem_boundary"),
+        "presentation_completeness_assumed": True,
+        "presentation_completeness_note": (
+            "This result assumes the PB4 presentation used throughout "
+            "(6 generators a_ij, 11 relators, q3_chief formulas.presentations.PB4, "
+            "the standard Fadell-Neuwirth pure-braid presentation) is a "
+            "COMPLETE presentation of ker(P4 -> S4) -- i.e. that im(D2^full) "
+            "as computed from these 11 relators is the TRUE second syzygy, "
+            "not a proper subset of it missing undiscovered relations. "
+            "This is standard/textbook for the pure braid group (Route A "
+            "in the mathematician's addendum) but is NOT re-proven in this "
+            "cert. Until that route is closed, this result must not be "
+            "called a 'death certificate' (unconditional non-membership "
+            "proof) -- it is conditional on presentation completeness."
+        ),
+        "seeds_all_project_to_zero_at_primary_block": primary["seeds_all_project_to_zero"],
+        "structural_fact": (
+            "At block[0:9] (Ebar=P=PSL(2,8), 504 elements), ALL 108 "
+            "projected seed vectors s_j_bar are the ZERO vector. "
+            f"r108 = rank(im D2bar) = {primary['rank_im_D2']} EXACTLY "
+            "(seeds contribute nothing to r108). r109 = r108+1 is driven "
+            "entirely by whether pi(nabla_b) lies outside the "
+            "relator-translate span -- NOT by any seed/target "
+            "interaction. canary-2 (the E4-level gradient interpretation "
+            "lock) validates that the s_j/nabla_b CONSTRUCTION is correct "
+            "(exact match against raw_parent_manifest), but since the "
+            "s_j_bar all vanish at this block, canary-2 does not carry "
+            "evidential weight for the MEMBERSHIP VERDICT itself -- only "
+            "for confirming the construction is not silently broken. "
+            "This corrects v1 cert's 'significance' text, which "
+            "conflated construction-correctness with verdict-support."
+        ),
+        "canary1_reproduced": {
+            "method": "raw_gradient_binding(name, kind, grad, value): "
+                      "streaming SHA-256 of (component u8 || len u16LE || "
+                      "blob || coeff u8) per sorted (component, element) "
+                      "term, THEN the WHOLE binding record run through "
+                      "digest_obj() (this codebase's canonical JSON hash)",
+            "canonical_gradient_sha256_reproduced": canary1_canonical_match,
+            "binding_dict_exact_match": canary1_binding_dict_match,
+            "base_gradient_sha256_reproduced": canary1_base_gradient_sha256_match,
+            "word_sha256_reproduced": word_sha256_match,
+            "status": "EXPLAINED AND REPRODUCED (both digests byte-exact)",
+        },
+        "canary2_interpretation_lock": {"all_109_ok": canary2_all_ok,
+                                         "caveat": "validates construction, not verdict -- see structural_fact"},
+        "base_columns_vs_PB4_presentation": {
+            "all_11_relators_match": all(relator_match_per_k),
+            "per_relator": {str(k + 1): ok for k, ok in enumerate(relator_match_per_k)},
+        },
+        "block_table_16": block_table,
+        "non_member_blocks": non_member_blocks,
+        "non_member_block_count": len(non_member_blocks),
+        "block_table_correlation_caveat": (
+            "The pattern across the 16 blocks (4/16 give NON-MEMBER, all "
+            "with support-2 separators) is an OBSERVED CORRELATION in this "
+            "data, not a proven biconditional ('pi faithful on <a23,a34> "
+            "iff NON-MEMBER' is NOT established as an if-and-only-if here "
+            "-- only the necessary direction, NON-MEMBER at any one block "
+            "implies NON-MEMBER at E4 via Theorem D', is proven; the "
+            "sufficiency/converse direction is unexamined). Do not cite "
+            "this table as an equivalence."
+        ),
+        "block_selection_criterion_note": (
+            "For future rungs, the mathematician's recommended block-"
+            "selection criterion is maximizing |pi_U(Gammabar)| (the size "
+            "of the projected image of the diagonal subgroup Gammabar "
+            "relevant to this construction), NOT |Ebar_U| (the raw "
+            "quotient order) -- these can diverge. This producer's choice "
+            "of block[0:9] as primary was made BEFORE this criterion was "
+            "specified (chosen as 'first orbit found'); it was not "
+            "selected by this criterion. Not retroactively re-justified "
+            "in this pass."
+        ),
+        "d18_note": (
+            "Commander's repair item 9 described a 'D18' stage (dim 108, "
+            "199 rows, separator with FULL 108-dimension support) as the "
+            "shortest Lean-verification path. This producer's 16-block "
+            "table includes the dim-108 (|Ebar|=18) group of blocks "
+            "(starts 36..135), and confirms 3 of those 12 blocks (starts "
+            "36, 45, 54) are ALSO NON-MEMBER -- but their separators ALSO "
+            "have support 2, not full 108-dimension support. This "
+            "specific 'D18' construction was NOT independently reproduced "
+            "in this pass; the discrepancy is recorded here rather than "
+            "silently resolved. It may refer to a different construction "
+            "not identified in this pass (e.g. a union of blocks, or a "
+            "distinct projection)."
+        ),
+        "primary_result": {k: v for k, v in primary.items()},
+        "l2_status": "HELD per commander instruction (27-point orbits do "
+                     "not exist; GAP confirmed 16 orbits, all size 9; L2's "
+                     "definition awaits mathematician correction)",
+        "l0_status": "search/certs/koubou158_ladder_L0_v1_20260821.json "
+                     "already produced (r108=3603, r109=3604, "
+                     "non_member=True) but NOT yet checked for the same "
+                     "'seeds vanish' structural pattern found here -- "
+                     "flagged as unconfirmed, not assumed",
+        "wall_clock_seconds": elapsed,
+        "grade": "candidate; cross-checked pending an updated independent "
+                "checker (search/check_koubou158_ladder_L1_v2.py) "
+                "reproducing this block table and separator; NOT "
+                "falsifier-approved as of this cert (falsifier review is "
+                "what produced this repair order)",
+    }
+
+    today = date.today().isoformat().replace("-", "")
+    out_path = ROOT / "search" / "certs" / f"koubou158_ladder_L1_v2_{today}.json"
+    text = json.dumps(cert, sort_keys=True, indent=2, ensure_ascii=False) + "\n"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(text, encoding="utf-8")
+    readback = out_path.read_text(encoding="utf-8")
+    require(readback == text, "checked-write readback mismatch")
+
+    print(f"KOUBOU158_LADDER_L1_V2 primary_r108={primary['r108']} primary_r109={primary['r109']} "
+          f"non_member_blocks={non_member_blocks} elapsed_s={elapsed:.2f} output={out_path.as_posix()}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

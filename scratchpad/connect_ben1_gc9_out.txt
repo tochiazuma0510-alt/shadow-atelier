@@ -1,0 +1,47 @@
+== [G-C9](a)-(e) : chi != +-1 control run with an explicit prime P | p of L ==
+c0 = -27/2 (exact) ; L = Q(zeta_9, c0^{1/9})
+Kummer object (frozen) : c0 = (phi/s^9)(P_0)
+
+-- prime scan (chi != +-1, p does not divide num/den of c0) --
+   p   chi  m   deg(gamma)  ord(gamma^{p-1})   status
+    7   7   3      9            9          OK   e0 = 2
+   13   4   6      9            9          OK   e0 = 7
+   61   7  12      9            9          OK   e0 = 2
+   67   4  15      9            9          OK   e0 = 1
+   79   7   3      9            9          OK   e0 = 2
+   97   7  12      9            9          OK   e0 = 5
+  103   4  15      9            9          OK   e0 = 4
+  139   4  15      9            9          OK   e0 = 1
+  151   7   3      9            9          OK   e0 = 5
+
+=== CHOSEN CONTROL PRIME  p = 7 ===
+   chi = p mod 9 = 7  (!= +-1 : the DIR pin is NON-VACUOUS here)
+   layer m = (p-1)/2 mod 18 = 3 ,  chi(m) = 2m+1 mod 9 = 7  (consistent: True)
+   c0 mod p = 4
+
+-- root_prime_P (spec sec.5.5 step 3 ; ruling 1812 C7) --
+   X^9 - c0  factors over F_7 as:
+       (X^9 + 3)   [deg 9]
+   (i)   min poly of gamma over F_7 :  X^9 + 3   [deg 9, irreducible: True]
+         gamma := X in K = F_7[X]/(min poly) = F_7^9
+         canonical choice = smallest factor by (degree, coefficient vector)
+   (ii)  zeta_9bar in K, as a polynomial in gamma :  X^3
+         Phi_9 = X^6 + X^3 + 1 factors over F_7 as:
+             (X^3 + 3)  [deg 3]  kills zeta_9bar : True
+             (X^3 + 5)  [deg 3]  kills zeta_9bar : False
+         => min poly of zeta_9bar over F_7 :  X^3 + 3
+         zeta_9bar = (gamma^{p-1})^5   [canonical index u = 5 in (Z/9)^*]
+   (iii) reading :  zeta_9bar^{e0} = gamma^{p-1}   ==>  e0 = 2
+         check : zeta_9bar^2 == gamma^{p-1} : True
+         e0 mod 3 = 2  (non-zero => the control is not degenerate)
+
+-- [G-C9] pass conditions --
+   (a) census hits with dir1 : 1   (require exactly 1)
+       pi = [5, 8, 4, 6, 9, 3, 2, 7, 1]
+   (b) that pi is NOT of monomial form Xbar^a Ybar^-a : True
+   (c) L -> L o SH^b moves the hit : 6 / 8   (require 6..8, K-16)
+   (d) DC-21 : same prime, dir2 -> census hits = 0   (require 0)
+       and over all 9 values of e0 in this layer: dir1 9/9 single hits, dir2 0/9
+   (e) root_prime_P recorded above (three items) : True
+
+   [G-C9] VERDICT = PASS

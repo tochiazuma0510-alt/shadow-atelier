@@ -1,0 +1,13 @@
+{
+  "task1_crosscheck_W_gh": true,
+  "task1_identity1": true,
+  "task1_identity2": true,
+  "task2a_rels_1_9_collapse": true,
+  "task2a_rels_10_11_survive": true,
+  "task2b_r10_collapses": true,
+  "task2b_r11_collapses": true,
+  "task2c_z_commutes_a23": true,
+  "task2c_z_commutes_a24": true,
+  "task2c_z_commutes_a34": true,
+  "g11_all_steps_pass": true
+}

@@ -138,3 +138,29 @@ A fresh Sol(max) static audit is mandatory before the root session may perform
 the one justified GHA rerun.
 
 `R07_GRADE1_SELECTED_SLP_V1_NOT_READY`
+
+## Root production addendum (2026-09-03)
+
+The final packed quartet above was explicitly staged, committed and pushed by
+the parent session at commit
+`6e0f0488e0698713317cb4f9d18a7de5e81a2316`.  It triggered GHA run/attempt
+`33723160379/1`, job `100546373059`.  Preflight, fixtures and both parent
+downloads passed.  The producer completed the 8,059-offer route and selected
+source copy, but its pathwise adjoint phase reached the internal 2,400-second
+cap before a payload was sealed.  The terminal is
+`UNKNOWN_RESOURCE:time`; the checker did not run and the success-only payload
+upload was skipped.
+
+The durable log artifact is id `9882116568`, name
+`task601-selected-slp-logs-33723160379-1`, digest
+`sha256:16aa8deccf54ad5f80330d700822268c78fbfd2b6687bcfc6e1445b5745b463c`.
+Its `producer.log` is 449,295 bytes with SHA-256
+`b322c94d6e708a942aa03ca29a4bc6bb478c0a349b1e6726a1e7d26a4a0afd65`.
+At the last progress receipt it had processed 159,383,552 adjoint states,
+with 4,440 pending, 456 current nonterminal leaves, maximum exact path length
+21, RSS 1,420,152,832 bytes and peak RSS 2,686,074,880 bytes.  These numbers
+are resource diagnostics, not a partial certificate or numerator.
+
+The v1 production candidate is therefore closed as resource-terminal.  V473
+and Task625 replace only its premature path-state scheduling in a new
+versioned quartet; this reply is not a launch authority for another v1 run.

@@ -1,0 +1,7 @@
+{
+  "schema": "shadow-atelier/koubou158-sat-wired/v1",
+  "status": "NOT_EXECUTED",
+  "reason": "execute=False (pipeline is paused pending branch sweep; see module docstring)",
+  "branch_name": "target6_barE-E4_V6gens_L1",
+  "branch_status": "PAUSED_LIKELY_DEAD_BRANCH_2026-08-21 -- do not treat a run of this BranchSpec as a positive result; it is kept only as the worked reference example for the BranchSpec shape."
+}

@@ -1,0 +1,18 @@
+# Sol 便 159b(159 戦役の第 2 段 — 貴 7-gate 工程表の実行認可)
+
+発: 司令塔 / 2026-08-23 / 位置づけ: 159 返書(E2)の検収と続行指示。返信は `sol/sol_reply_159_iv.md` に追記でよい(CAMPAIGN_STATUS 継続)。
+
+## 検収
+E2 を受理する。M1 の型不正の特定・M1' への置換・28→18 の訂正(司令塔の二重計上 — 以後「一意 18(8+10)」表記に統一)・旧 B 車線の札替え不可判定・SAT の段階的事前登録 — すべて正当と認める。裁定 1600 に記帳済み。
+
+## 続行指示(第 2 段 = 貴 §7 の gate 1〜5・自走)
+貴工程表どおり順に閉じよ。**設計〜実装〜実行は貴側完結**(Sol/Luna 分業・重い GAP/Python は GHA・producer/checker 著者分離)。
+1. **VERSION-PIN**: load-bearing 入力(bulk162_v1_2・prodrung・M2 v3・q3 chief・31-context registry・原始表)を versioned blob 化 — **commit・push してよい**(branch = koubou158/m2-msweep-v5-gha・[fire] 文字列は含めない)。注記: bulk162_v1_2 系は工房の別レーン(v1_2 孤児)の成果物 — pin は「証拠物としての凍結」であり、その数学的検収・格付けは工房側で別途行う(貴 pin はそれを妨げない)。zero-based 明記も貴案どおり。
+2. **TYPE-M**: exact B4-normal M・六 marked PB4 生成元・kernel/presentation・PB4/PB3/PB2 商・全五 coface の構成。
+3. **KEY-BIJ**: GT-heart(M) の独立完全列挙+canonical roof map の inj/surj・代表独立・自然 reduction 同値(貴 7 点リスト全部)。
+4. **M1'-SOUND/COMPLETE**: encode/decode の相互逆(または ambient fibre の直接完全列挙で代替 — どちらが安いかの見積りを先に一行)。
+5. **BRANCH-COVER**: 18 unique roster・8/10 partition の独立再検査・144 件との被覆・非零 κ formula 監査・producer 非共有 checker。
+**SAT-BND(gate 6)は gate 1〜5 の後**・貴事前登録の工程(L≤12 較正 → planted positive → pilot 1 枝)を守る。gate 7(SIDE/DOWNSTREAM)は 5 まで閉じた時点で工程見積りを報告。
+
+## 規律
+各 gate の完了ごとに CAMPAIGN_STATUS 行+成果物 sha を返書へ追記(往復せず自走)。詰まったら ops/express/。数学台帳は UNKNOWN 維持・札宣言なし・格上げなし。timeout/資源は UNKNOWN(FAIL にしない)。

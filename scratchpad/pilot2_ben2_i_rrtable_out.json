@@ -1,0 +1,59 @@
+{
+    "dim_Sk_gamma_prime": [
+        4,
+        9,
+        15,
+        21,
+        27,
+        33
+    ],
+    "G4e_bis_residue_mod9": 5,
+    "G4e_bis_k": 8,
+    "deg_Lk_delta": [
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+    ],
+    "delta_cone_orders": [
+        9,
+        9,
+        9
+    ],
+    "G4e_predicted_pivot_n": 6,
+    "G4e_bis_dim_M8_delta": 2,
+    "dim_Mk_delta": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        4
+    ],
+    "k_list": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+    ],
+    "schema": "pilot2-ben2-rrtable/v1",
+    "gamma_prime_genus": 4,
+    "G4e_predicted_residue_mod9": 6,
+    "deg_Lk_gamma_prime": [
+        6,
+        12,
+        18,
+        24,
+        30,
+        36
+    ],
+    "dim_M6_delta": 1,
+    "G4e_bis_predicted_pivots": [
+        5,
+        14
+    ]
+}

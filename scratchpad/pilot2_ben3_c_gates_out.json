@@ -1,0 +1,112 @@
+{
+    "rho closed form sqrt(2cos(pi/7)-1)": "0.8955097630985595527574893974523501462053524219906923239828266036286923769521256",
+    "rho from the 14 flower vertices": "0.8955097630985595527574893974523501462053524219906923239828266036286923769521515",
+    "G1g |C_{S_7}(G)| = |Aut(dessin)|": 1,
+    "N(D=15)": 313,
+    "N(D=30)": 626,
+    "G3b max |gamma.z_red - z|": 1.9541418716087393e-76,
+    "G1b relator sigma_inf*sigma_1*sigma_0 = id": true,
+    "transversal exponents KEXP": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "FD inradius |w| (min over 14 edge midpoints)": 0.8189169489109098,
+    "G3e max |w| of reduced points - rho (<=0)": -0.0134749498970659,
+    "G3f non-convergent reductions / 200": 0,
+    "G1c transitive": true,
+    "cycle types (sigma_a,sigma_b,sigma_c)": [
+        [
+            7
+        ],
+        [
+            7
+        ],
+        [
+            7
+        ]
+    ],
+    "G3b exact membership failures (gamma_perm[1]!=1)": 0,
+    "KEXP": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+    ],
+    "G1e 2g-2 = -2d + 3(d-1)": 4,
+    "sigma_c": [
+        5,
+        4,
+        6,
+        7,
+        3,
+        2,
+        1
+    ],
+    "G2d areas agree": true,
+    "G2a delta_a^7 = +-I": true,
+    "  <= closed form": true,
+    "G2b delta_c*delta_b*delta_a = +-I": true,
+    "G3a idempotence failures": 0,
+    "G1c |<sigma_0,sigma_1>|": 168,
+    "rho_boundary": "0.8955097630985595527574893974523501459077583517930253211325279901322631958874235",
+    "G2c |tr(delta_a)| vs 2cos(pi/7)": 0,
+    "G1c is PSL(2,7) order 168": true,
+    "  agreement with closed form": 2.97594070197667e-37,
+    "G2d Gauss-Bonnet 2pi(2g-2) = 8pi": 25.132741228718345,
+    "N(D=20)": 418,
+    "G2d FD area = 7*kite": 25.132741228718345,
+    "fd_inradius_w": "0.8189169489109098616182216612222379260291659283335758124898753269712981470141788",
+    "  all 14 vertices equidistant (max spread)": 2.5908505665283334e-77,
+    "sigma_a": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        1
+    ],
+    "G2d kite area (2 triangles) = 2pi(1-3/7)": 3.5903916041026207,
+    "G1b other order sigma_0*sigma_1*sigma_inf = id": false,
+    "G2a delta_b^7 = +-I": true,
+    "N_of_D": {
+        "40": 835,
+        "20": 418,
+        "10": 209,
+        "15": 313,
+        "25": 522,
+        "30": 626
+    },
+    "N(D=40)": 835,
+    "rho_vertices": "0.8955097630985595527574893974523501462053524219906923239828266036286923769521515",
+    "rho_random_lower": "0.891764067588520216276378571414349573953119834797138434813261600398815926335605",
+    "rho from boundary bisection (60 directions)": "0.8955097630985595527574893974523501459077583517930253211325279901322631958874235",
+    "rho from 400 random reduced points (lower bd)": "0.891764067588520216276378571414349573953119834797138434813261600398815926335605",
+    "G1e genus": 3,
+    "G2a delta_c^7 = +-I": true,
+    "G2d triangle area = pi - 3pi/7": 1.7951958020513104,
+    "rho_closed": "0.8955097630985595527574893974523501462053524219906923239828266036286923769521256",
+    "N(D=25)": 522,
+    "transversal check 1^(sigma_a^KEXP[j]) == j": true,
+    "N(D=10)": 209,
+    "sigma_b": [
+        6,
+        5,
+        4,
+        1,
+        7,
+        2,
+        3
+    ],
+    "G2c equilateral: d(za,zb) == d(za,zc)": 8.290721812890667e-76,
+    "G2a delta_a^1..6 != +-I": true,
+    "G2c cosh(d(za,zb)) == l_k = cos A/(1-cos A)": 1.3817869688151111e-76
+}

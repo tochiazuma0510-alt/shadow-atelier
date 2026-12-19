@@ -1,0 +1,25 @@
+{
+  "schema":"drophunt-checker-producer/v2",
+  "status":"CANDIDATE_GAP_PRODUCER",
+  "verified":false,
+  "predicate_rule":"F2_quotient_BLOCKED_c_notin_K",
+  "c_in_K":false,
+  "tau_descends":false,
+  "F4_isolated":"NOT_EVALUATED",
+  "positive_recordability":"NONE",
+  "node_id":"00fcf7ead7b82c4abf92fe8cd3510874f263296f92782206eda84b1db4c28a11",
+  "seed_key":{"word":[-2,-2,-1,-1,2,2,1,-2,-1,-1,2,2,2,-1,-2,-2,1,1,1,1],"seed_name":"row36","digest":"4b084e639968d441d6138e84da875b39bf0e64782e405056fc7c50a05fbcac55"},
+  "reduction_index_order":"source_first",
+  "wcp5d_ref":"docs/notes/wcp5d_resolution_v1.md (裁定164/165)",
+  "window":{"node_id":"00fcf7ead7b82c4abf92fe8cd3510874f263296f92782206eda84b1db4c28a11","b3_index_of_L":12,"c_in_K":false,"K_ord":18,"M_ord":18,"F1_m_factor":1,"F2_ratio":3,"F3_fib":3,"F5_size_G":4408992,"degree":48,"JX_one_line":[2,3,4,5,6,7,8,9,1,10,18,17,16,15,14,13,12,11,19,27,26,25,24,23,22,21,20,35,32,29,28,36,34,31,30,33,41,42,38,37,39,40,47,48,44,43,45,46],"JY_one_line":[2,1,9,8,7,6,5,4,3,11,12,13,14,15,16,17,18,10,20,19,27,26,25,24,23,22,21,29,33,34,32,35,31,28,36,30,41,42,38,37,39,40,47,48,44,43,45,46]},
+  "seed":"row36",
+  "cc1_candidate_coverage":{"evaluated_count":3,"expected_count":3,"match":true},
+  "valid_count":0,
+  "blocked_count":3,
+  "total_elapsed_ms":737,
+  "rows":[
+{"m":0,"f_word_codes":[-1,-1,-1,-1,2,2,1,1,1,1,-2,-2,-2,-1,-1,2,-1,-2,1,1,2,1,-2,-2,-2,-2,1,1,1,1],"charming":null,"hex310":null,"hex311":null,"onto":null,"reduction_match":null,"verdict":null,"stage":"BLOCKED_c_notin_K"},
+{"m":0,"f_word_codes":[1,1,1,1,-2,-2,-2,-1,-1,-2,-1,-1,2,1,-2,-1,-1,2,-1,-2,1,1],"charming":null,"hex310":null,"hex311":null,"onto":null,"reduction_match":null,"verdict":null,"stage":"BLOCKED_c_notin_K"},
+{"m":0,"f_word_codes":[1,1,1,1,1,2,2,1,-2,-2,-1,-1,2,2,1,2,-1,-2,-2,1,-2,-1],"charming":null,"hex310":null,"hex311":null,"onto":null,"reduction_match":null,"verdict":null,"stage":"BLOCKED_c_notin_K"}
+  ]
+}

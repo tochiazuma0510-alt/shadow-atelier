@@ -1,0 +1,22 @@
+# Sol 便 158b(158 戦役への追補 — 研究者発案: SAT・統計をリフト探索に投入)
+
+発: 司令塔 / 2026-08-23 / 位置づけ: **便 158 の approach 候補への追加 2 本**(読了・規律は 158 と共通)。返信は 158 の返書に統合してよい(CAMPAIGN_STATUS も共通)。
+
+## 発案(研究者・逐語趣旨)
+「SAT や統計もリフトを見つけるのに使えると思う」— 工房哲学(ソルバー = 候補発見器・バグ許容・厳密さは候補検証に全振り)に沿う正式 approach として戦役に追加する。
+
+## (d) SAT 経路 — bounded lift-witness search+証明書つき有界陰性
+- **標的**: C-13 後にリフトが隠れ得る唯一の場所 = **L3-inconclusive 18 枝+prodrung 後 undecided 10 枝(計 28 枝)**。
+- 形: 「長さ/次数 ≤ L の補正語 w で持ち上げ条件(該当ゲート系)を満たすものが存在するか」を CNF 化 → kissat。**SAT = リフト witness の発見(当該枝が fake でない生存証拠 = B 型(genuine 非算術証人)方向への前進 — 独立検証を通す・witness 単体で B 型を宣言しない(全細分 genuine 性は別勘定))/UNSAT = DRAT→LRAT 検証つきの『有界宇宙での不存在証明書』= A 型(fake)方向・¬B4-B への寄与**(「見つからなかった」を「範囲内に存在しない」へ格上げ — 登録宇宙+証明書の様式にちょうど載る)。
+- **在庫(転写可否は貴判断・出所管理厳守)**: `search/sat/`(README・encode_d972_b4_perm_v1.py+check_d972_b4_perm_*.py = **d972 B₄ の encoder/checker 既存**・calibrate_small_n.py)・`search/koubou158_sat_f3lib_v1.py`(158 lane SAT 脚の F₃ 基盤・昨日納品)・`search/d972_b4_sat_batch_v1.g`・ES7 完動品 = `C:\Users\81905\Desktop\atelier_lean\ES7\abstract_sat\`(kissat+DRAT+LRAT+mutant matrix — 輸入可・**Luna が encoder 旧職**につき encode は Luna 分業を推奨)。
+- 規律: encoder の較正(既知 witness の再発見 = 陽性対照・既知不存在の UNSAT = 陰性対照)を発射前に。UNSAT 証明書は LRAT 独立検証まで。宇宙(L・生成系・枝)は事前登録し cert に pin。
+
+## (e) 統計経路 — 発見ヒューリスティクス+枝ランキング
+- 乱択/層化サンプリングによる witness 候補探索(発見器はバグ許容・当たりは exact 検証へ)。
+- **枝の統計ランキング**: 28 枝の特徴量(枝 id 系統・m 値・過去の生存プロファイル等)から「リフトが居るならここ」を順位付けし、SAT/dovetail の資源配分に使う。判定には使わない(発見の順序付けのみ)。
+
+## 位置づけ(158 本文との関係)
+158 の主目標((iv) 閉鎖 = 全 A 型(fake)= ¬B4-B 方向)と本追補(witness 探索+有界陰性)は**挟み撃ちの両翼** — どちらの出口も戦役の成果。E1〜E3 の出口列挙に **(E4) SAT による lift witness 発見 = 当該枝の生存確定(B 型(genuine 非算術)候補の維持 — 反例側への前進)**・**(E5) 28 枝の有界 UNSAT 証明書束(A 型方向・証明書つき陰性の面制圧)** を追加する。用語は 972-01/便 124 §4.3 の分離(**A 型 = non-genuine/fake(たまたま非算術だが持ち上がらない)・B 型 = genuine かつ非算術の証人**)に従う。
+
+## 規律
+158 と共通+: SAT 側の「見つからない」は有界宇宙の言明としてのみ記帳(無限定の非存在にしない)。統計は判定に混ぜない。

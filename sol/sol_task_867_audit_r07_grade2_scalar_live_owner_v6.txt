@@ -1,0 +1,53 @@
+Sol Task 867 -- hostile audit of grade-two scalar live owner v6
+
+Role: independent Sol(max) auditor. Read this FULL mail, then read completely:
+
+1. `sol/sol_reply_863_audit_r07_grade2_scalar_live_owner_v5.md`;
+2. `sol/luna_task_865_r07_grade2_scalar_live_owner_v6.md`;
+3. `sol/luna_reply_865_r07_grade2_scalar_live_owner_v6.md`;
+4. v533/v534 and the two v14 files named by Task865.
+
+Write only `sol/sol_reply_867_audit_r07_grade2_scalar_live_owner_v6.md`.
+Do not implement, use git/GHA/credentials/es7ops, open the 641 MB artifact or
+run production. Use external temp/pycache. Audit exactly Task863's repaired
+gates; no generic hardening.
+
+1. Compare all 44 direct seed evaluations against the registered affine-Fox
+   and character-projector semantics. Producer/checker implementations must
+   be executable-independent. Reproduce seed index 2, character 0, q=e0 -> 2
+   and reject any old coordinate-sampling/fixture-zero shortcut.
+2. Confirm current-S is genuinely row-streamed, not retained; all separator
+   equations and exact generation/head/order/rho2 joins hold. Independently
+   run the five separately resealed S-row/S-head/generation/lambda/rho2
+   mutations through the public validator.
+3. Check every main and four child RawDual edge binds exact word node,
+   predecessor, direction/order/table and q receipt digest. Replay the
+   DualPivot coefficients/remainder/lead/raw scalar/scale/normalized row/id/
+   rank transition. Re-run the resealed false-child-digest and unrelated
+   normalized-pivot attacks.
+4. Publicly produce/check both a legal ScalarEOF and genuine first Violation.
+   Confirm schema-specific result reporting, exact EOF/Violation joins and
+   rejection of Task857's wrong-RawDual EOF attack.
+5. Canonically mutate the exact Task712 workflow/checker receipt semantics as
+   in Task863 and prove both sides reject them, while retaining full selected-
+   table body/header/footer/count/dimension/encoding/kind/slot/transpose
+   checks and exact checker-result byte join.
+6. Confirm the coherently resealed completed 15/16 cache is REJECTED by both
+   programs, while a genuine resource interruption alone is
+   UNKNOWN_RESOURCE. Production/fixture counts remain 8059/32280 and 16/108.
+7. Regress the accepted one-pass scalar path: one cache/instruction pass,
+   five value arrays, zero extra opens, no `Presentation1.lift2`, 96,776-trit
+   reconstruction or eager defect matrix. Public CLI and production/fixture
+   dimension separation remain exact.
+
+Compile/run only bounded tests and adversarial probes. Give a seven-row
+PASS/FAIL table, exact callable/line evidence, command outcomes, throughput,
+extra-open count and byte/LF/SHA receipts. A PASS accepts a scalar primitive,
+not a production base launch, physical provider or grade-two decision. End:
+
+VERDICT=PASS or FAIL
+IMPLEMENTATION_ACCEPTED=yes or no
+ACTUAL_GRADE2_SCALAR_RUN=false
+GRADE2_MEMBER/NONMEMBER=NOT_DECIDED
+A0/COMMON/COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false

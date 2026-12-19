@@ -1,0 +1,177 @@
+{
+  "schema": "b3-lins-index48-sources-independent-baseline/v1",
+  "status": "PREREGISTERED_BEFORE_PRODUCER_HANDOFF",
+  "date": "2026-08-23",
+  "frame": "B3_GENTLE",
+  "authority": "mail 159j section 2",
+  "checker_path": "crosscheck/check_b3_lins_index48_sources_v1.py",
+  "author_separation": {
+    "new_producer_receipt_opened": false,
+    "new_producer_manifest_opened": false,
+    "new_producer_source_or_helper_opened": false,
+    "new_producer_report_opened": false,
+    "handoff_boundary": "only immutable producer receipt and manifest path/bytes/SHA256 may be supplied after this baseline"
+  },
+  "paper_image_audit": {
+    "paper": "papers/2401.06870-gt-shadows-gentle-version.pdf",
+    "pdf_pages": [10, 11, 13, 14, 19, 20, 21],
+    "load_bearing_items": [
+      "(3.1)-(3.4): N_ord, N_F2 and both ordered hexagons",
+      "Definition 3.1: charming means unit plus commutator membership",
+      "Proposition 3.6 and Definition 3.7: onto is the full GT-shadow gate",
+      "Proposition 3.12 and (3.60): direct coordinate reduction"
+    ]
+  },
+  "selection": {
+    "inventory_path": "ci/lins_marked_artifacts_32626064970/lins_marked_export/lins_marked_strictness_export_v1_20260823.json",
+    "fixed_inventory_rows": 4265,
+    "predicate": {
+      "b3_index": 48,
+      "F2_ratio_MF_over_KF": 2,
+      "PB3_ratio_M_over_K": 2,
+      "strict_F2": true,
+      "strict_PB3": true
+    },
+    "expected_selected_count": 2,
+    "selected_node_ids": [
+      "43fefcb39d96f5bbd7ea2885869562fdd8c75af8f86137b41d152dedfc8fa9af",
+      "a30e1d8cdf310efc79af078b17fb56b8311da2b240e70c54c7fc262df2f316cb"
+    ]
+  },
+  "selected_sources": [
+    {
+      "node_id": "43fefcb39d96f5bbd7ea2885869562fdd8c75af8f86137b41d152dedfc8fa9af",
+      "row_canonical_json_sha256": "0339158962901b266501d45661d5e98e440afaa82239038b1698e0b7712abfc0",
+      "source_digest_sha256": "9a909100ccc3032cdae1d58d7bae1908300bed2185dd8403d0bc54f799696a26",
+      "sigma1_text_sha256": "0efcfae9eaa161cb661745daeff47e94f174fc836b04ab5cd2dcab776a10791f",
+      "sigma2_text_sha256": "951a288edd868e523563a771bfe3eea9a936abe2db6a3b3fc972b2dca9418952",
+      "canonical_id_words": [
+        "(a^-1*b*a^-1)^2",
+        "(a^-1*b^-1*a^-1)^2",
+        "(b*a^-2)^2",
+        "(b^-1*a*b^-1)^2",
+        "(b^-1*a^2)^2",
+        "(b^-2*a)^2",
+        "(b^2*a^-1)^2",
+        "a*(b*a^-2)^2*a^-1",
+        "a^-3*b^4*a^-1",
+        "a^-8"
+      ],
+      "marked_PB3_quotient": "Q8",
+      "marked_images": {"x": "i", "y": "j", "c": "1"},
+      "source_identity": "EXACT_DUPLICATE_OF_EXISTING_N_Q",
+      "source_K": "M intersection N_Q",
+      "new_mathematical_window": false
+    },
+    {
+      "node_id": "a30e1d8cdf310efc79af078b17fb56b8311da2b240e70c54c7fc262df2f316cb",
+      "row_canonical_json_sha256": "c92b9d31e1533e2e9bc772444a3a55feb555779df85467b47a33aab38d721702",
+      "source_digest_sha256": "459798f5239b4be9bf8cd259ab90c2b347360d2f50ad41a747867d8e5c22bef5",
+      "sigma1_text_sha256": "0536e7736d9e8fbc64dea4756b268e9da97efaf4a395fed89bd05bae568c1a54",
+      "sigma2_text_sha256": "94731f45d057d041dd30876fb0528176510f5ce3eadbbb680f7121168b269cf6",
+      "canonical_id_words": [
+        "a*b^-1*a^2*b^-1*a^-3",
+        "a^-1*b*a^2*b*a^-1",
+        "a^-1*b^-1*a^2*b^-1*a^-1",
+        "a^-8",
+        "b*a^-2*b*a^2",
+        "b^-1*a^2*b^-1*a^-2"
+      ],
+      "marked_PB3_quotient": "Q8",
+      "marked_images": {"x": "i", "y": "j", "c": "-1"},
+      "source_identity": "DISTINCT_CENTRAL_TWIST_OF_N_Q",
+      "source_K": "M intersection L_twist",
+      "new_mathematical_window": true
+    }
+  ],
+  "q8_component_full_census": {
+    "N_ord": 36,
+    "candidate_rows": 48,
+    "both_hexagons_and_onto_pass": 24,
+    "both_hexagons_fail": 24,
+    "pass_f_by_m": {
+      "0": "1", "2": "-1", "3": "1", "5": "-1", "6": "-1", "8": "1",
+      "9": "-1", "11": "1", "12": "1", "14": "-1", "15": "1", "17": "-1",
+      "18": "-1", "20": "1", "21": "-1", "23": "1", "24": "1", "26": "-1",
+      "27": "1", "29": "-1", "30": "-1", "32": "1", "33": "-1", "35": "1"
+    },
+    "same_pass_set_for_both_selected_rows": true
+  },
+  "expected_gate_result_per_selected_source": {
+    "marked_F2_quotient": "(G9 fiber-product-over-C2^2 Q8) direct-product PSL(2,8)",
+    "G9_Q8_joint_order": 5832,
+    "PSL2_8_order": 504,
+    "F2_quotient_order": 2939328,
+    "derived_order": 734832,
+    "M_F2_quotient_order": 1469664,
+    "strict_F2_ratio": 2,
+    "strict_PB3_ratio": 2,
+    "N_ord": 36,
+    "raw_cartesian_universe": 105815808,
+    "charming_candidate_universe": 17635968,
+    "joint_GT_rows": 216,
+    "source_GT_rows": 1944,
+    "target_GT_rows": 972,
+    "evaluated_reductions": 1944,
+    "fibre_histogram": {"2": 972},
+    "empty_fibres": 0,
+    "terminal_token": "B3_SURVIVES_IN_NAMED_K",
+    "verified": false
+  },
+  "duplicate_audit": {
+    "mail_named_row": "95cf80cfdf5c5089872f58b0a8eb8a629b86e4fc1c32214e6c96ba2282122ad7",
+    "row_canonical_json_sha256": "f2a876d92904455cc739cac9a2d169ebc93b8539c031cab23b3ec15df8009299",
+    "actual_structure": "B3 quotient C8 with sigma1=sigma2; F2 and PB3 image C4; c has order 4",
+    "PB3_ratio": 4,
+    "same_as_existing_K_Q": false,
+    "reason": "its marked F2 image is C4, not Q8, and its PB3 strictness ratio is 4 rather than 2"
+  },
+  "claim_cover": {
+    "mode": "two separately named finite sources; no early stop",
+    "source_windows": 2,
+    "total_raw_members_accounted": 211631616,
+    "total_source_GT_rows": 3888,
+    "total_evaluated_reductions": 3888,
+    "target_rows_per_window": 972,
+    "claim_object_identity_must_match_receipt": true
+  },
+  "terminal_policy": {
+    "allowed_positive": "B3_SURVIVES_IN_NAMED_K",
+    "fixed_target_negative_only_if_empty_fibre": "B3_FAKE_FIXED_TARGET",
+    "forbidden_without_additional_arithmetic_or_IDX3_pins": [
+      "B3_ALL_648_FAKE",
+      "B3_GENUINE",
+      "B3_ARITHMETIC",
+      "VERIFIED"
+    ],
+    "duplicate_source_may_not_create_a_new_OBS_row": true
+  },
+  "destructive_controls": [
+    "selected-source omission",
+    "selected-source duplication",
+    "node-id or row-digest substitution",
+    "one-cycle deletion from a marked permutation",
+    "canonical kernel-word mutation",
+    "c=1/c=-1 source-identity swap",
+    "direct product substituted for the C2^2 fibre product",
+    "source roster omission or duplicate",
+    "target/reduction key flip",
+    "CLAIM-COVER count mismatch",
+    "fake/genuine/648/arithmetic/verified token overpromotion"
+  ],
+  "frozen_input_pins": [
+    {"path": "ops/inbox_codex/sol_task_159j_frobenius_lins_next.txt", "bytes": 2882, "sha256": "0598357052cdbffb549a31cae8905f698023e610473187a83da6ab13688360db"},
+    {"path": "docs/week1-定義ノート.md", "bytes": 26498, "sha256": "24db1372fd191659f1f0149cb669870dff470db1f779d3e5f83dba4171501c6c"},
+    {"path": "docs/notes/用語改定_fake型証人型_20260823.md", "bytes": 2450, "sha256": "97d89b81585a66cad24b7685d056b7b126ff41149785bd87aa4f3360210fd56a"},
+    {"path": "papers/2401.06870-gt-shadows-gentle-version.pdf", "bytes": 500548, "sha256": "4e0a29e19825810eb9db24ebda120a6805c42fee4eb51679d409c5437e0943ab"},
+    {"path": "certificates/1a.v2.json", "bytes": 3296, "sha256": "64ab61e30df4c73827a2259452283df247c00261cd89022b203caae621b3d475"},
+    {"path": "search/certs/b3_gentle_q8_joint_preflight_v1_20260823.json", "bytes": 1146639, "sha256": "f138aba3e768e314f5f347df7fea9e0980d37878528228848d86b93f7efe0f02"},
+    {"path": "search/certs/b3_gentle_q8_execution_manifest_v1_20260823.json", "bytes": 9028, "sha256": "8ebcd08cfb5c1bbf15c90410de19728d850b04e75a92009440ca24a12a506c71"},
+    {"path": "crosscheck/verdicts/b3_q8_source_census_v1_20260823.json", "bytes": 12535, "sha256": "724863b78a0a21554ff74a5ff85e404ddfa2b2752ab55f109d3df67ec1615914"},
+    {"path": "ci/lins_marked_artifacts_32626064970/lins_marked_export/lins_marked_strictness_export_v1_20260823.json", "bytes": 51546606, "sha256": "9fa4fff101d641688b858550e77e3543d7461bc00d149470b81dfdce91fa8324"},
+    {"path": "search/certs/lins_marked_strictness_export_manifest_v1_20260823.json", "bytes": 5075, "sha256": "c15d7dc422b9b1e3aa5caad7a825210ee31d2e1fc51071de6c936053a0cc3272"},
+    {"path": "ci/lins_marked_artifacts_32626064970/run.log", "bytes": 2388, "sha256": "f40b3ec6ec830a0c4b8bb3a2f66cb22d17e5f79b8fc513e4b991b204673012d1"}
+  ],
+  "cross_checked": false,
+  "verified": false
+}

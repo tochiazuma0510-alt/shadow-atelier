@@ -1,0 +1,100 @@
+{
+  "canary1_target_gradient": {
+    "attempted_canonical_sha256": "0cb9f2a4c2a76c6042091b4a484d1d74e8170810cd30f3049410be41e713b7b8",
+    "entry_count": 72,
+    "entry_count_matches_72": true,
+    "note": "entry_count==72 is exact and confirmed independently; the SHA match is best-effort (canonical serialization of the gradient rows was not independently specified beyond 'component then exact canonical E4 bytes' -- if false, that is a labeling/serialization mismatch, not evidence the gradient itself is wrong (entry_count already confirms the term count independently)",
+    "receipt_base_gradient_sha256": "788fd8712f76a3ca254bb2179b5498fed3ca00e649ba0321ef297d2d985cc71e",
+    "sha_match": false
+  },
+  "canary2_interpretation_lock": {
+    "all_108_seeds_ok": true,
+    "all_109_ok": true,
+    "method": "compare all 109 gradients (target6 + 108 seeds) against raw_parent_manifest.rows[*].gradient_sha256 / gradient_entry_count, an INDEPENDENT field populated by the original 157en producer run (already Stage-C cross-checked), using this script's own canonical serialization (sorted [component, element_hex, coefficient], sha_obj)",
+    "seed_failures": [],
+    "significance": "THIS is the interpretation lock (commander 2026-08-21): if all 109 match exactly, the s_j = Cbar.([c]-[b])+[a] formula and this script's Fox-gradient/substitution/translate implementation are confirmed correct by exact independent byte comparison, not merely by internal consistency (D1=0) or by trusting the derivation.",
+    "target_ok": true
+  },
+  "canary3_D1_zero": {
+    "all_108_seeds_ok": true,
+    "all_109_ok": true,
+    "seed_failures": [],
+    "target_ok": true
+  },
+  "fixed_word_g9": {
+    "cross_checked_against_live_import": true,
+    "source": "search/d972_b345_seedspan_triple4_v1.py",
+    "value": [
+      -2,
+      -2,
+      -1,
+      -1,
+      2,
+      2,
+      1,
+      -2,
+      -1,
+      -1,
+      2,
+      2,
+      2,
+      -1,
+      -2,
+      -2,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "generated_at_utc": "2026-08-21T13:40:14.843885+00:00",
+  "grade": "candidate; the projection and rank computation are real and machine-computed; canary-1's SHA match is best-effort (see note); not falsifier-reviewed",
+  "input_provenance": {
+    "157eh_lexfirst_block_target6_v2": {
+      "bytes": 1314365,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json",
+      "sha256": "746ca938a962f4d918c07ee270d4e03c3e4f75e40689f3a0507c8daff9d57053"
+    },
+    "157en_q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "157en_target6_dual_colgen_v2_receipt": {
+      "bytes": 14603356,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json",
+      "sha256": "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "lane": "koubou158-ladder-v1",
+  "preregistered": {
+    "matches_prediction": false,
+    "predicate": "P-L1: r109 > r108 (NON-MEMBER at L1)",
+    "prediction": "FALSE (r109 == r108, consistent at this rung)",
+    "result": "TRUE"
+  },
+  "projection": {
+    "Ebar": "P = PSL(2,8)",
+    "G7_pi_is_homomorphism_spot_check": true,
+    "method": "byte-slice: pi(perm,pc) := perm[0:9] (GAP-verified Q4-invariant orbit of size 9, image order 504; see search/koubou158_ladder_blocks_v1.g)",
+    "rung": "L1",
+    "size_Ebar": 504
+  },
+  "s4_membership_test": {
+    "dimension_6_times_Ebar": 3024,
+    "non_member_proved": true,
+    "r108": 2012,
+    "r109": 2013,
+    "relator_translate_columns": 5544,
+    "seed_columns": 108,
+    "total_pre_target_columns": 5652
+  },
+  "schema": "koubou158-ladder-L1/v1",
+  "spec_source": "docs/notes/direct_membership_design_v1_addendum_v1_1.md sections 2.3', 3, 5",
+  "wall_clock_seconds": 59.77789989998564
+}

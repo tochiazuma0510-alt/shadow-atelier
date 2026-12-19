@@ -1,0 +1,13 @@
+[   0.0s] tau_G data: Gamma_G^ab invariants [2, 2, 9, 9], d3=2, [gamma_k] in H_1(Gamma_G;F3) = [(0, 0), (0, 0), (2, 1), (2, 1), (1, 1)]
+tau_G(J_G(r_i)) == 0 for the 44 seeds: True
+tau_G(J_G(q_j)) == [Theta(q_j)] in H_1(Gamma_G;F3) for the 19 raw relators: True [(2, 2), (0, 0), (0, 0), (1, 1), (2, 2), (0, 0), (0, 1), (0, 0), (0, 0), (0, 2), (0, 2), (0, 1), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (0, 0)]
+tau_G(J_G(s_k)) == [gamma_k] for k=1..5: True
+A_g^G(J_G(r_i)) == direct G-level column for the 44 seeds: True
+A_g^G(J_G(q_j)) == direct G-level column for the 19 raw relators: True
+[   2.8s] chain map A_g^G verified
+dim Z_G = 505 ; rank tau_G rows = 2 ; dim K_G = 503 ; rank [A;tau] = 407 ; dim A_g^G(K_G) = 405 ; rank A_g^G(Z_G) = 406 ; dim ker(A_g^G|K_G) = 98
+seed columns (44) all members of A_g^G(K_G): True ; non-members: []
+T_G in A_g^G(K_G) ? -> YES
+solution z: 122 nonzero chord coefficients, A_g^G(z) == T_G and tau_G(z) == 0 : True ; sha256 of coefficient vector 863a2bef27465e4e5b762f15ad1ded66acb5660356ab58b5f178b83b9013fa8c
+READING: quotient membership only (Sol 537 F3): the 504 floor does not decide A0; the Q0-level system (3.4) is the next exact stage
+[  76.7s] A0V2_FLOOR504_DONE

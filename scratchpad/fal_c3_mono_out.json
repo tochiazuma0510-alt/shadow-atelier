@@ -1,0 +1,7 @@
+{
+ "gamma0_zeta_power": 8,
+ "gamma1_is_INV": true,
+ "u_inverts": true,
+ "r9_inverts_no_extra_zeta": true,
+ "X_cap_Y_trivial": true
+}

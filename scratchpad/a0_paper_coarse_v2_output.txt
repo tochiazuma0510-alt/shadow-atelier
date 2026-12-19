@@ -1,0 +1,66 @@
+selfcheck boundary_translates_zero: PASS (44 translates x 2 relators)
+coarse image of s_i under fxy trivial? [True, True, True, True, True]
+coarse image of s_i under fxz trivial? [True, True, True, True, True]
+coarse image of s_i under fyz trivial? [True, True, True, True, True]
+coarse image of s_i under fux trivial? [True, True, True, True, True]
+coarse image of s_i under fuy trivial? [True, True, True, True, True]
+selfcheck relators_trivial_in_Q0_all_five_substitutions: PASS
+hex_1(g760) length 2450, coarse nnz 188
+hex_2(g760) length 2746, coarse nnz 204
+target coarse nnz 392
+selfcheck seed1_orbit_rows_coarse_constant_eN1: PASS (14 conjugators)
+seed  1 len  204 nnz     1 N=(1, 0)
+seed  2 len 1116 nnz     2 N=(2, 2)
+seed  3 len  484 nnz   225 N=(2, 0)
+seed  4 len  790 nnz   224 N=(0, 0)
+seed  5 len  548 nnz     0 N=(0, 0)
+seed  6 len  746 nnz     0 N=(0, 0)
+seed  7 len  226 nnz     0 N=(0, 0)
+seed  8 len  704 nnz     0 N=(0, 0)
+seed  9 len  430 nnz     0 N=(0, 0)
+seed 10 len  840 nnz     0 N=(0, 0)
+seed 11 len  388 nnz     0 N=(0, 0)
+seed 12 len  294 nnz     0 N=(0, 0)
+seed 13 len  520 nnz     0 N=(0, 0)
+seed 14 len  386 nnz   225 N=(1, 0)
+seed 15 len 1602 nnz     1 N=(0, 1)
+seed 16 len  136 nnz   413 N=(0, 0)
+seed 17 len  136 nnz   405 N=(0, 0)
+seed 18 len  746 nnz   413 N=(0, 0)
+seed 19 len  742 nnz   405 N=(0, 0)
+seed 20 len 1578 nnz   652 N=(2, 1)
+seed 21 len  460 nnz   683 N=(1, 0)
+seed 22 len  396 nnz   669 N=(1, 0)
+seed 23 len 1744 nnz   738 N=(0, 1)
+seed 24 len 1646 nnz   600 N=(2, 1)
+seed 25 len  290 nnz   444 N=(0, 0)
+seed 26 len 1496 nnz  1370 N=(0, 2)
+seed 27 len 1032 nnz   904 N=(2, 2)
+seed 28 len  190 nnz  1191 N=(0, 2)
+seed 29 len  884 nnz  1787 N=(2, 2)
+seed 30 len 1798 nnz  2004 N=(0, 1)
+seed 31 len 1004 nnz   768 N=(1, 1)
+seed 32 len 1710 nnz  1082 N=(0, 2)
+seed 33 len  236 nnz  1350 N=(0, 0)
+seed 34 len  344 nnz  2288 N=(1, 2)
+seed 35 len 1194 nnz  2180 N=(2, 0)
+seed 36 len 1082 nnz  4516 N=(2, 0)
+seed 37 len 2220 nnz  4794 N=(2, 1)
+seed 38 len  768 nnz  4744 N=(1, 2)
+seed 39 len 1392 nnz   472 N=(2, 1)
+seed 40 len   70 nnz   414 N=(0, 0)
+seed 41 len 1422 nnz   648 N=(2, 1)
+seed 42 len   30 nnz   150 N=(0, 0)
+seed 43 len 1360 nnz   265 N=(0, 1)
+seed 44 len    0 nnz     0 N=(0, 0)
+rank of 44 coarse identity columns: 27
+rank after adjoining e_N1 (seed-1 orbit image): 27
+RESULT: coarse target NOT in span(V0bar)+k e_N1 ; remainder nnz 803 ; dual support 12 ; dual(target)=1 ; dual on columns all zero: True
+dual support by (block,label): Counter({(1, 'b'): 12})
+dual sha256(canonical) = ddce112223c0c950e1b6c431d94199ea87a79e0d814e1da8ae8c779c7c51b7c8
+A0P_COARSE_DONE
+dual keys written: scratchpad/a0_paper_coarse_dual_v1.json (12 keys)
+stress seed1/seed2 orbit rows coarse-blind (300 random conjugators, len<=40): violations = 0
+seeds with a dual-active conjugate among 17 short conjugators: {3: 6, 4: 6, 14: 6, 16: 9, 17: 9, 18: 9, 19: 9, 20: 6, 21: 8, 22: 8, 23: 6, 24: 7, 25: 2, 26: 9, 27: 5, 28: 4, 29: 9, 30: 8, 31: 7, 32: 9, 33: 4, 34: 1, 35: 6, 36: 8, 37: 9, 38: 1, 39: 7, 40: 3, 41: 9, 42: 1, 43: 4}
+seeds with no dual-active short conjugate: [1, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15]
+A0P_COARSE_V2_DONE

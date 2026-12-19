@@ -1,0 +1,45 @@
+# Sol Task 539 -- audit the R07 A0 PSL504 MEMBER and its lift payload
+
+Role: Sol(max), independent mathematical/code auditor.  Do not redesign or
+implement the search.  Audit the completed bounded Task538 result and write
+only `sol/sol_reply_539_audit_r07_a0_psl504_member_v1.md`.
+
+Read in full:
+
+- `sol/proof_r07_a0_psl504_occurrence_floor_v437.md`;
+- `sol/sol_reply_537_audit_r07_a0_psl504_floor_v1.md`;
+- `sol/luna_task_538_r07_a0_psl504_occurrence_floor_v1.md`;
+- `sol/luna_reply_538_r07_a0_psl504_occurrence_floor_v1.md`;
+- `search/d972_r07_a0_psl504_occurrence_floor_v1.py`;
+- `search/check_d972_r07_a0_psl504_occurrence_floor_v1.py`;
+- the two frozen inputs named in Task538.
+
+Audit, first to last:
+
+1. Check the permutation convention, first-orbit quotient, six occurrence
+   substitutions, Fox normal form, normalized exponent plane, four correlated
+   actions, and fixed aggregation against v437.  Check all arithmetic is truly
+   over F3 (including dtype/subtraction behavior).
+2. Check that the queue is an exhaustive invariant-span algorithm with no
+   truncation, that rank 505 and 2,020 action attempts imply exhaustion, and
+   that the two implementations are independent enough for the reported core
+   MEMBER result.  You may run the two bounded programs sequentially if useful;
+   do not start parallel Python processes.
+3. Adversarially inspect the claimed MEMBER payload.  Determine whether
+   `member_coefficients`, `image_expressions`, and `basis_expressions` really
+   form an acyclic replayable DAG from the target back to the 44 seed rows and
+   four actor letters.  Identify any missing persisted data or false
+   `replayable` claim.  Distinguish core quotient MEMBER from payload quality.
+4. Note whether Task538's requested mutation gates and frozen-precondition
+   checks are actually present.  Missing non-load-bearing test scaffolding must
+   not by itself demote a mathematically reconstructed MEMBER, but any missing
+   load-bearing check must.
+5. Return exactly one core verdict:
+   `PSL504_MEMBER_AUDIT_PASS`, `PSL504_MEMBER_CORE_PASS_PAYLOAD_REPAIR`, or
+   `PSL504_MEMBER_AUDIT_FAIL`.  Separately state whether the current output is
+   sufficient, without rerunning and capturing new data, to construct a literal
+   Q0 correction and hence the order-2916 residual.
+
+This result is quotient membership only.  Never assert A0 COMMON, a compatible
+lift, fake, Ihara, or Lean verification.  Include exact file bytes/hashes and
+reproduction commands for every run you actually perform.

@@ -1,0 +1,16 @@
+=== PILOT-2 ben3 / CAL production tag=k2N522 k=2 N=522 budget=235.0 s ===
+[resume] step 270/523  t_mgs so far 235.3 s  (call #2)
+    step  300/ 523  pivnorm 3.0067e-01  [19 s]
+    step  350/ 523  pivnorm 1.8512e-01  [43 s]
+    step  400/ 523  pivnorm 1.0598e-01  [67 s]
+    step  450/ 523  pivnorm 3.6712e-02  [78 s]
+    step  500/ 523  pivnorm 5.4587e-03  [83 s]
+[mgs] 253 steps this call (84.2 s)  ->  523/523 done  total mgs 319.4 s
+[rank] D2 largest-gap: rank=520 dim=3 gap=3.435000e+23 runner-up=1.5626
+[rank] D1 threshold  : rank=496 dim=27 gap=1.076939e+00
+[echelon] pivots (machine output, not chosen by hand): [0, 1, 2]
+  basis 1 (pivot n=0): scaled defect max 6.195e-23 median 1.599e-25 | relative max 9.764e-22
+  basis 2 (pivot n=1): scaled defect max 4.880e-23 median 1.052e-25 | relative max 5.827e-23
+  basis 3 (pivot n=2): scaled defect max 3.206e-23 median 5.937e-26 | relative max 3.782e-23
+[precision] attained D (globally scaled defect) = 22.208 digits ; truncation scale rho^(N+1) = 8.566e-26
+wrote C:\Users\81905\Desktop\shadow-atelier\scratchpad\pilot2_ben3_e_prod_k2N522_out.json

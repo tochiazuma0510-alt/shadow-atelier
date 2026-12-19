@@ -1,0 +1,32 @@
+You are Sol(max), an adversarial result-scope auditor. Process all numbered sections of this task and read the complete relevant inputs. Do not implement or run heavy computation.
+
+1. Audit the completed GHA run/attempt 33839962829/1, head 17a8439c766d92719d7ae7d35846ea444da598fa, using the already downloaded repository-external artifacts at:
+   C:/Users/81905/Desktop/shadow-atelier-artifacts/gha/run33839962829-attempt1-20260904/
+   Read task640-verdict.json, the accepted payload manifest, checker.log and producer.log completely. Large binary/JSON payload arrays need not be printed, but authenticate the manifest-listed sizes/digests and inspect every status/claim field.
+
+2. Read completely:
+   - sol/proof_r07_first_rung_witness_presentation_dovetail_v479.md
+   - sol/sol_reply_641_audit_r07_first_rung_dovetail_v479.md
+   - .github/workflows/d972-r07-a0-fresh-precision2-endpoint-v17.yml
+   - search/d972_r07_a0_fresh_precision2_endpoint_signature_v9.py
+   - search/check_d972_r07_a0_fresh_precision2_endpoint_signature_v9.py
+   - sol/proof_r07_endpoint_signature_precision2_consumer_v471.md
+   - sol/sol_reply_613_audit_r07_endpoint_signature_precision2_consumer_v1.md
+
+3. Decide precisely what the checker PASS proves. In particular distinguish:
+   - accepted/replayed precision-two endpoint target rho2;
+   - a grade-two MEMBER/NONMEMBER result;
+   - full A0 COMMON;
+   - a compatible/cofinal lift.
+   Explain whether the artifact's explicit cross_checked=false prevents us from calling the rho2 result cross-checked, or whether a narrower phrase such as independently replayed/accepted endpoint candidate is required under the atelier vocabulary.
+
+4. Verify the actual counts/digests: lower 32,260, top 48,384, packed 12,096, coefficient count 3,317, rho2 support 32,165, reached seeds 23, and the manifest/verdict/rho2 hashes. Reject any mismatch.
+
+5. State the exact next dependency graph. Determine whether this rho2 is an input to canonical P1 production, targeted grade-two join, both, or neither; identify the required adapter/authentication if it is not already implemented. Do not infer a dependency from names alone.
+
+6. Map the result to v220 counters. Say whether A0 remains 0/1, whether any first-rung grade numerator changes, and the exact denominator/state advance.
+
+7. Use one verdict from PASS / PASS_WITH_EXPLICIT_NARROW_REPAIRS / FAIL. End with a compact terminal block including A0, GRADE2_MEMBER, RHO2_ENDPOINT, CROSS_CHECKED, VERIFIED, and NEXT_OWNER. `verified` is false unless Lean evidence exists.
+
+Reply only to:
+sol/sol_reply_824_audit_a0_v17_rho2_result_scope.md

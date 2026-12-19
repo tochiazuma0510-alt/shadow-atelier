@@ -79,6 +79,11 @@ fi;
 B4WKRowJson:=List(B4WKRows,r->D972WKJson([r.m,r.key,r.word]));;
 B4WKRowsJson:=Concatenation("[",D972Join(B4WKRowJson,","),"]");;
 B4WKDigest:=HexSHA256(B4WKRowsJson);;
+B4WKTupleJson:=D972WKJson(List(B4WKRows,r->r.key));;
+B4WKTupleDigest:=HexSHA256(B4WKTupleJson);;
+if B4WKTupleDigest<>"32e78ca5b97cd8a6fa59a150dac77719c1b8cb527f0467570c4d284600465a91" then
+  Error("word/key producer: frozen tuple digest drift");
+fi;
 ## gap-run.yml can bind this as a GAP global in its preamble.  This is
 ## necessary on Linux because the generic workflow preamble is GAP source,
 ## not a shell environment assignment.
@@ -96,6 +101,7 @@ B4WKJson:=Concatenation(
   "\"count\":972,",
   "\"source_target_key_digest\":\"",
   B4WKRes.target_key_set_sorted_sha256,"\",",
+  "\"frozen_tuple_sha256\":\"",B4WKTupleDigest,"\",",
   "\"canonical_bytes_sha256\":\"",B4WKDigest,"\",",
   "\"rows\":",B4WKRowsJson,"}");
 WriteFile(B4WKOut,Concatenation(B4WKJson,"\n"));;

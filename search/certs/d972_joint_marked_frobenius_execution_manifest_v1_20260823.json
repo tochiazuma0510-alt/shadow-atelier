@@ -1,0 +1,52 @@
+{
+  "schema": "d972_joint_marked_frobenius_execution_manifest/v1",
+  "version": 1,
+  "date": "2026-08-23",
+  "scope": "159j order 1 joint marked Frobenius preproduction",
+  "status": "NOT_RUN",
+  "terminal": "IDX3-JFROB-NOT_RUN_P5_U0_EQ_US4_UNCONFIRMED",
+  "preregistration": {
+    "path": "search/certs/d972_joint_marked_frobenius_preregistration_v1_20260823.json",
+    "bytes": 21336,
+    "sha256": "449a0eec372cbafa7c7cfb8806fcaa7febddfe25ff16b560f667f9ce7b1f5980"
+  },
+  "inventory_result": {
+    "exact_degree9_S4_model_found": true,
+    "marked_arithmetic_number_field_or_splitting_field_pin_found": false,
+    "marked_PGL_PSL_C3_resolvent_orientation_found": false,
+    "original_even_coset_role_after_TYPE_ODD": "NON_LINKAGE_CONTROL_ONLY",
+    "corrected_odd_S3_Kummer_source_ready": false,
+    "corrected_odd_source_first_blocker": "exact P5 u0=uS4 is unconfirmed; P5-prime only identifies generated cyclic subgroups and explicitly does not claim representative equality"
+  },
+  "execution": {
+    "producer_path": null,
+    "checker_path": null,
+    "command": null,
+    "run_id": null,
+    "commit_sha": null,
+    "started": false,
+    "observed_row_count": 0,
+    "observed_rows": [],
+    "receipt_path": null
+  },
+  "not_run_gates": [
+    "P5 exact representative-level arithmetic identity or equivalent witness",
+    "zeta9/zeta3 embeddings and arithmetic Frobenius orientation",
+    "D972 normalization unit c and canonical row/key map",
+    "authenticated odd S3/Kummer quotient and Q-to-Q(zeta3) base-change/conjugation diagram",
+    "candidate-to-unit/conjugator/sign map for IDX3-NN-09 versus IDX3-NN-12"
+  ],
+  "prediction_observation_separation": {
+    "prediction_rows_in_preregistration": 12,
+    "full_mod9_predictions_distinguish": 12,
+    "oriented_mod3_predictions_distinguish": 9,
+    "orientation_free_zero_nonzero_predictions_distinguish": 5,
+    "actual_observations": 0,
+    "promotion": "NONE"
+  },
+  "cross_checked": false,
+  "verified": false,
+  "github_actions": "NOT_USED",
+  "git_commit_or_push": "NOT_USED",
+  "external_ops": "NOT_USED"
+}

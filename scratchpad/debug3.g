@@ -1,0 +1,26 @@
+LoadPackage("lins");
+F := FreeGroup("a", "b");
+a := F.1;; b := F.2;;
+rel := a * b * a * (b * a * b)^-1;
+B3 := F / [rel];
+ga := B3.1;; gb := B3.2;;
+S3 := SymmetricGroup(3);
+phi := GroupHomomorphismByImages(B3, S3, [ga, gb], [(1,2), (2,3)]);
+PB3 := Kernel(phi);
+gr := LowIndexNormalSubgroupsSearch(B3, 24);
+nodes := ComputedNormalSubgroups(gr);
+for i in [1 .. Length(nodes)] do
+    nd := nodes[i];
+    Print("=== node ", i, " index=", Index(nd), " ===\n");
+    N := Grp(nd);
+    Print("Grp obtained\n");
+    inPB3 := IsSubset(PB3, N);
+    Print("in_PB3 = ", inPB3, "\n");
+    Q := FactorGroup(B3, N);
+    Print("FactorGroup obtained, order=", Order(Q), "\n");
+    abinv := AbelianInvariants(Q);
+    Print("abinv = ", abinv, "\n");
+    qstruct := StructureDescription(Q);
+    Print("qstruct = ", qstruct, "\n");
+od;
+QUIT;

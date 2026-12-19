@@ -1,0 +1,1658 @@
+{
+  "generated_at_utc": "2026-08-21T16:13:34.428052+00:00",
+  "independent_checker_python_v1": {
+    "checker_cert": "crosscheck/check_koubou158_completeness_d1_v1_20260822.json",
+    "checker_script": "crosscheck/check_koubou158_completeness_d1_v1.py",
+    "design_ref": "commander instruction 2026-08-22 (fourth followup), item 2: a checker that does NOT import the producer, reimplements free reduction / substitution / PC-1 rewrite from scratch, and independently re-judges (a) w.v=id 6/6, (b) closure words 6/6 empty, (c) core 11/11 trivial, (d) bidirectional self-test.",
+    "falsifier_lesson_applied": "per commander instruction (round-3 falsifier lesson): intermediate rewrite-sequence / internal representation byte-identity is NOT required -- only the mathematical claim (true/false verdicts) is cross-checked.",
+    "independence_note": "does not import search/koubou158_completeness_d1_python_v1.py or search/d972_b345_seedspan_triple4_v1.py; free reduction, substitution, and the PC-1 rewrite search are fresh implementations, using a DIFFERENT search strategy (greedy shortening-first + bounded-width BFS fallback) than the producer's priority-queue best-first search. During development the checker's first draft of the theta'-triangle inversion had an independent bug (a v[k]-key/value transposition, unrelated to the producer's own bug history) that was caught and fixed by its own step-a verification (w.v=id) failing 6/6 -> a genuine instance of the self-test doing its job, not smoothed over.",
+    "results": {
+      "all_pass": true,
+      "step_a_w_then_v_6_6": true,
+      "step_b_canary_6_6": true,
+      "step_c_core_11_11": true,
+      "step_d_bidirectional_selftest": true
+    },
+    "verdict": "PASS (D1 independently cross-checked)"
+  },
+  "independent_checker_python_v2": {
+    "checker_cert": "crosscheck/check_koubou158_completeness_d1_v2_20260822.json",
+    "checker_script": "crosscheck/check_koubou158_completeness_d1_v2.py",
+    "design_ref": "independent checker re-run with the same 5 repairs, own implementation (does not import the producer or the v1 checker).",
+    "results": {
+      "all_pass": true,
+      "repair_1_receipt": true,
+      "repair_2_rev": true,
+      "repair_3_abelianization": true,
+      "step_a": true,
+      "step_b": true,
+      "step_c": true,
+      "step_d": true
+    },
+    "verdict": "PASS (D1 v3.2 independently cross-checked, 5 repairs verified)"
+  },
+  "independent_reproduction_gap": {
+    "all_a_ij_words_in_kernel": true,
+    "comparison_method": "GAP LetterRepAssocWord (canonical signed-letter list GAP itself uses internally) equality between this run's freshly-computed values and the previously recorded values, transcribed as GAP words over the same 6-generator free group for a direct machine comparison -- not a string/pretty-print comparison.",
+    "design_ref": "commander instruction 2026-08-22 (fourth followup), item 1: re-run the theta'-computation GAP session from a separate script file, machine-compare against the values already used.",
+    "kernel_index": 24,
+    "pfp_gen_count": 6,
+    "pfp_rel_count": 11,
+    "pfp_relators_reproduction_match": true,
+    "raw_output": "search/certs/koubou158_completeness_d1_reproduce_v1_raw.json",
+    "script": "search/koubou158_completeness_d1_reproduce_v1.g",
+    "sha256_pins": {
+      "search/koubou158_completeness_d1_reproduce_v1.g": "b433fdb52fe5a9cf8f30691037cfe4d2e1fc20195f6acb1187a1766637a43c4c",
+      "search/koubou158_completeness_d1_v1.g": "1993da880610a9e3c71c8e7804d449162f94f3638ec774c716df75a2563ba34c"
+    },
+    "theta_prime_reproduction_match": true
+  },
+  "lane": "koubou158-completeness-v0",
+  "open_items_for_next_session": [
+    "(D2): closable but NOT claimed here -- falsifier's own Artin-representation check found M subset M_true; combined with this lane's (D1) result (M_true subset M, via psi's well-definedness), M = M_true (i.e. Phat = P4) appears to follow. However, Artin representation FAITHFULNESS is outside the canon this project uses without a literature pin (mathematician note: Artin 1925/1947, Birman 1974 -- pin pending). v3.2 records this as CLOSABLE, pending the literature-gate pin, NOT as an established claim."
+  ],
+  "overall_grade": "falsifier verdict on v3.1: CONFIRMED (発効維持), 5 repairs required and now applied: (1) PHAT_RELATORS require-checked against the frozen receipt (closes mutant M4's blind spot), (2) REV_CATALOGUE self-consistency machine-proved (11/11), (3) the vacuous [1]-search negative control replaced by a proved exponent-sum invariant theorem (22/22 rules checked) with [1] and [1,1] as provably-nontrivial examples, (4) direction wording corrected throughout (psi: P4 -> Phat, not theta: Phat -> P4) and the Hopf argument's role elevated to load-bearing, (5) steps-counter off-by-one fixed, mojibake sweep clean. Both producer and the independent checker re-ran with all 5 repairs and agree: quotient_direction_certified: true, presentation_completeness_assumed: false. (D2) recorded as closable-pending-literature-pin, not claimed.",
+  "raw_inputs": {
+    "checker_v2": "crosscheck/check_koubou158_completeness_d1_v2_20260822.json",
+    "task_1_2": "search/certs/koubou158_completeness_v3.1_20260822.json",
+    "task_3": "search/certs/koubou158_completeness_d1_v3.2_20260822.json"
+  },
+  "schema": "koubou158-completeness/v3.2",
+  "scripts": [
+    "search/koubou158_completeness_v2_g11g12_v1.g",
+    "search/koubou158_completeness_d1_v1.g",
+    "search/koubou158_completeness_phiinv_v1.g",
+    "search/koubou158_completeness_d1_python_v1.py",
+    "search/koubou158_completeness_d1_reproduce_v1.g",
+    "crosscheck/check_koubou158_completeness_d1_v1.py",
+    "search/koubou158_completeness_d1_python_v2.py",
+    "crosscheck/check_koubou158_completeness_d1_v2.py"
+  ],
+  "spec_source": "falsifier verdict on v3.1: CONFIRMED (発効維持), 5 repairs required before the completeness lane closes (commander instruction 2026-08-22, fifth followup).",
+  "supersedes": "search/certs/koubou158_completeness_v3.1_20260822.json (frozen, unchanged); earlier v1/v2/v3 certs (frozen, unchanged)",
+  "task_1_G12_V2": {
+    "design_ref": "mathematician correction: phi_g(h) := h^g = g^-1 h g is a RIGHT action / anti-homomorphism under ordinary left-to-right composition; GAP's '*' (apply-left-then-right) is the correct convention to test the V2 identities against. This implementer's earlier V2 attempt (v1 cert) used an ad hoc composite that did not match this convention -- FALSE was an artifact of the wrong convention, not a disconfirmation of PC-1.",
+    "identity_1": {
+      "result": true,
+      "statement": "phi_g2 phi_g1 phi_g2 phi_g3 = phi_g1 phi_g2 phi_g3 phi_g2 (g1=a12, g2=a13, g3=a23; GAP '*' = left-to-right)"
+    },
+    "identity_2": {
+      "result": true,
+      "statement": "phi_g3 phi_g1 phi_g2 = phi_g1 phi_g2 phi_g3"
+    },
+    "note": "reproduces the mathematician's own autonomous-run result (TRUE x2) via this implementer's independent GAP construction. G12/V2 is now CLOSED (V1 already PASS in v1 cert; V2 now also PASS).",
+    "script": "search/koubou158_completeness_v2_g11g12_v1.g",
+    "verdict": "PASS",
+    "w_gh_crosscheck_against_v1_extraction": true
+  },
+  "task_2_G11": {
+    "abelianization_step_mathematician_proved_not_rechecked": {
+      "statement": "Gamma cap <z> = 1: forced by the e_24 component of the abelianization map being 0 for any element of Gamma = <a23,a34> (since a24 does not appear), while <z> maps onto the e_24 component with coefficient 1 per generator of z -- so a nontrivial power of z in Gamma would force n=0, i.e. triviality. Logic transcribed per mathematician instruction ('cert には論理の記述のみ'), not independently re-derived via GAP this session."
+    },
+    "all_steps_pass": true,
+    "conclusion": "Steps (a)+(b)+(c) establish: Phat3 -> F2 (killing central z) is a well-defined surjection sending a23,a34 to a free basis of F2; combined with the abelianization step (Gamma cap <z> = 1), Gamma = <a23,a34> maps ISOMORPHICALLY onto F2, i.e. Gamma is free of rank 2. G11 CLOSED, literature-free, as instructed.",
+    "design_ref": "3 machine steps, literature-free (mathematician spec, commander instruction 2026-08-22 followup). Abelianization-level step (Gamma cap <z> = 1, forced by the e24 component at n=0) is mathematician-proved and recorded here as a logic statement only, not independently re-derived by GAP.",
+    "script": "search/koubou158_completeness_v2_g11g12_v1.g",
+    "step_a_retraction": {
+      "rels_10_11_survive": true,
+      "rels_1_9_collapse": true,
+      "statement": "setting a12=a13=a14=1 (free reduction only): relators 1-9 collapse to the empty word; relators 10,11 (which do not involve a12,a13,a14 at all) survive unchanged."
+    },
+    "step_b_z_eliminates_a24": {
+      "r10_collapses": true,
+      "r11_collapses": true,
+      "statement": "in Phat3 = <a23,a24,a34 | r10,r11>, substituting a24 -> a23^-1*a34^-1 (i.e. imposing z := a23*a24*a34 = 1) makes r10,r11 collapse to the empty word under free reduction alone -- confirming Phat3/<<z>> is presented as <a23,a34 | (empty)> = F2, freely on the images of a23,a34."
+    },
+    "step_c_z_central": {
+      "statement": "z := a23*a24*a34 commutes with a23, a24, a34 in Phat3, verified by direct free reduction using r10,r11 (W10 = a24*a34*a24*a34^-1*a24^-1, W11 = a24*a34*a24^-1): W10*W11 = a24*a34 (=> [z,a23]=1); W10*(a24*a34) = a24*a34*a24 (=> [z,a24]=1); W11*(a24*a34) = a24*a34*a34 (=> [z,a34]=1) -- all confirmed by literal free reduction, no group presentation / word-problem solving needed.",
+      "z_commutes_a23": true,
+      "z_commutes_a24": true,
+      "z_commutes_a34": true
+    },
+    "verdict": "PASS"
+  },
+  "task_3_D1": {
+    "design_ref": "one-directional check, DIRECTION CORRECTED (repair 4): the map established by the core-11 check (R_j(v(a)) = 1 in Phat for all j) is psi: P4 -> Phat (Pfp's generators F_k -> v_k(a) in Phat), NOT 'theta: Phat -> P4' (the earlier, backwards labeling in v3/v3.1's prose -- the underlying computation was always correct, only the arrow-direction label in the prose was wrong).",
+    "repairs_applied": {
+      "1_phat_relators_receipt_check": {
+        "all_11_relators_match_receipt": true,
+        "receipt_bytes": 231570,
+        "receipt_path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+        "receipt_sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+      },
+      "2_rev_catalogue_self_consistency": {
+        "all_11_match": true,
+        "per_entry": {
+          "(1,2)": {
+            "expected": [
+              2
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              2
+            ],
+            "w_prime": [
+              -4,
+              2,
+              4
+            ]
+          },
+          "(1,3)": {
+            "expected": [
+              3
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              3
+            ],
+            "w_prime": [
+              -5,
+              3,
+              5
+            ]
+          },
+          "(1,4)": {
+            "expected": [
+              4
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              4
+            ],
+            "w_prime": [
+              -4,
+              -2,
+              4,
+              2,
+              4
+            ]
+          },
+          "(1,5)": {
+            "expected": [
+              5
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              5
+            ],
+            "w_prime": [
+              -5,
+              -3,
+              5,
+              3,
+              5
+            ]
+          },
+          "(1,6)": {
+            "expected": [
+              6
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              6
+            ],
+            "w_prime": [
+              6
+            ]
+          },
+          "(2,3)": {
+            "expected": [
+              3
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              3
+            ],
+            "w_prime": [
+              -6,
+              3,
+              6
+            ]
+          },
+          "(2,5)": {
+            "expected": [
+              5
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              5
+            ],
+            "w_prime": [
+              -6,
+              -3,
+              6,
+              3,
+              5,
+              -3,
+              -6,
+              3,
+              6
+            ]
+          },
+          "(2,6)": {
+            "expected": [
+              6
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              6
+            ],
+            "w_prime": [
+              -6,
+              -3,
+              6,
+              3,
+              6
+            ]
+          },
+          "(4,3)": {
+            "expected": [
+              3
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              3
+            ],
+            "w_prime": [
+              3
+            ]
+          },
+          "(4,5)": {
+            "expected": [
+              5
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              5
+            ],
+            "w_prime": [
+              -6,
+              5,
+              6
+            ]
+          },
+          "(4,6)": {
+            "expected": [
+              6
+            ],
+            "match": true,
+            "phi_g_of_w_prime": [
+              6
+            ],
+            "w_prime": [
+              -6,
+              -5,
+              6,
+              5,
+              6
+            ]
+          }
+        }
+      },
+      "3_abelianization_invariant": {
+        "all_22_rules_preserve_abelianization": true,
+        "fwd_all_match": true,
+        "fwd_checks": {
+          "(1,2)": {
+            "exp_W": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "(1,3)": {
+            "exp_W": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "(1,4)": {
+            "exp_W": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "(1,5)": {
+            "exp_W": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "(1,6)": {
+            "exp_W": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "(2,3)": {
+            "exp_W": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "(2,5)": {
+            "exp_W": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "(2,6)": {
+            "exp_W": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "(4,3)": {
+            "exp_W": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "(4,5)": {
+            "exp_W": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "(4,6)": {
+            "exp_W": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "rev_all_match": true,
+        "rev_checks": {
+          "(1,2)": {
+            "exp_W'": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "(1,3)": {
+            "exp_W'": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "(1,4)": {
+            "exp_W'": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          },
+          "(1,5)": {
+            "exp_W'": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "(1,6)": {
+            "exp_W'": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "(2,3)": {
+            "exp_W'": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "(2,5)": {
+            "exp_W'": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "(2,6)": {
+            "exp_W'": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "(4,3)": {
+            "exp_W'": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "(4,5)": {
+            "exp_W'": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "(4,6)": {
+            "exp_W'": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "match": true,
+            "unit(h)": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        "theorem": "since every one of the 22 catalogue entries satisfies exp(W or W') = unit(h), and each of the 8 rewrite-rule shapes (I-VIII) is an algebraic rearrangement of one catalogue entry's defining relation that changes a word's exponent-sum by +-(exp(W or W') - unit(h)) = 0, EVERY move in the PC-1 rewrite search preserves a word's total exponent-sum (abelianization) vector. COROLLARY: a word with nonzero exponent-sum vector can NEVER be rewritten to the empty word (whose exponent sum is the zero vector)."
+      },
+      "4_direction_wording": "corrected throughout this cert section (design_ref, step5_grading, theorem_boundary_final.claim_scope/soundness_consequence below) plus Hopf argument elevated to load-bearing (see step1_triangle_inversion.hopf_argument_role_repair_4 below).",
+      "5_steps_counter_and_encoding": "steps-counter off-by-one fixed in both producer and checker's search functions (an early return on discovering an empty candidate now reports steps+1). Mojibake sweep: checked all existing lane JSON certs (search/certs/koubou158_completeness_*.json, crosscheck/check_koubou158_completeness_*.json) for UTF-8 decode errors and known mojibake byte patterns -- none found; all writes already used ensure_ascii=False with explicit utf-8 encoding throughout this lane, so no field needed rewriting."
+    },
+    "step1_triangle_inversion": {
+      "all_verified": true,
+      "hopf_argument_role_repair_4": "ELEVATED (was mis-described as merely explaining the canary): theta': Phat -> Pfp (structurally well-defined via Reidemeister-Schreier) being surjective ALONE is NOT enough to conclude M_true subset M -- w^-1(N_R) could strictly contain v(N_R) unless w is ALSO injective. This step (w-then-v = id on F(F), both free of rank 6) plus the core-11 check together give injectivity via the Hopfian property of finitely generated free groups, which is what makes the 11-word check SUFFICIENT for D1's conclusion -- not merely corroborating.",
+      "note": "psi'(v_k(a)) free-reduces to the bare generator F_k for all k=1..6 (theta' composed with v = id_{F(F)}, checked by free reduction, NOT by Pfp equality) -- constructive proof that a_ij generate U, no word-problem solving. LOAD-BEARING.",
+      "v_k": {
+        "1": [
+          -1
+        ],
+        "2": [
+          -4
+        ],
+        "3": [
+          -6
+        ],
+        "4": [
+          4,
+          1,
+          -2,
+          -1,
+          -4
+        ],
+        "5": [
+          6,
+          4,
+          -5,
+          -4,
+          -6
+        ],
+        "6": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6
+        ]
+      },
+      "verification": {
+        "1": {
+          "expected": [
+            1
+          ],
+          "match": true,
+          "theta_prime_of_v_k": [
+            1
+          ],
+          "v_k": [
+            -1
+          ]
+        },
+        "2": {
+          "expected": [
+            2
+          ],
+          "match": true,
+          "theta_prime_of_v_k": [
+            2
+          ],
+          "v_k": [
+            -4
+          ]
+        },
+        "3": {
+          "expected": [
+            3
+          ],
+          "match": true,
+          "theta_prime_of_v_k": [
+            3
+          ],
+          "v_k": [
+            -6
+          ]
+        },
+        "4": {
+          "expected": [
+            4
+          ],
+          "match": true,
+          "theta_prime_of_v_k": [
+            4
+          ],
+          "v_k": [
+            4,
+            1,
+            -2,
+            -1,
+            -4
+          ]
+        },
+        "5": {
+          "expected": [
+            5
+          ],
+          "match": true,
+          "theta_prime_of_v_k": [
+            5
+          ],
+          "v_k": [
+            6,
+            4,
+            -5,
+            -4,
+            -6
+          ]
+        },
+        "6": {
+          "expected": [
+            6
+          ],
+          "match": true,
+          "theta_prime_of_v_k": [
+            6
+          ],
+          "v_k": [
+            6,
+            4,
+            5,
+            -4,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            4,
+            -5,
+            -4,
+            -6
+          ]
+        }
+      }
+    },
+    "step2_17_words": {
+      "canary_6_closure_words": {
+        "closure_1": [],
+        "closure_2": [],
+        "closure_3": [],
+        "closure_4": [],
+        "closure_5": [],
+        "closure_6": []
+      },
+      "core_11_pfp_relators": {
+        "pfp_relator_1": [
+          -6,
+          -1,
+          6,
+          1
+        ],
+        "pfp_relator_10": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          4,
+          1,
+          -2,
+          -1,
+          -4,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          1,
+          2,
+          -1,
+          -4,
+          -6
+        ],
+        "pfp_relator_11": [
+          4,
+          6,
+          4,
+          5,
+          -4,
+          -6,
+          1,
+          -2,
+          -1,
+          6,
+          4,
+          -5,
+          -4,
+          -6,
+          1,
+          2,
+          -1,
+          -4
+        ],
+        "pfp_relator_2": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          4,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          -4
+        ],
+        "pfp_relator_3": [
+          4,
+          1,
+          -2,
+          -1,
+          -4,
+          -1,
+          4,
+          1,
+          2,
+          -4
+        ],
+        "pfp_relator_4": [
+          6,
+          4,
+          -5,
+          -4,
+          -6,
+          5
+        ],
+        "pfp_relator_5": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          4,
+          1,
+          -2,
+          -1,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          1,
+          2,
+          -1,
+          -4
+        ],
+        "pfp_relator_6": [
+          6,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          -1,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -6,
+          1
+        ],
+        "pfp_relator_7": [
+          1,
+          -2,
+          4,
+          1,
+          2,
+          -1,
+          -4,
+          -1
+        ],
+        "pfp_relator_8": [
+          4,
+          -5,
+          -4,
+          -6,
+          -4,
+          6,
+          4,
+          5
+        ],
+        "pfp_relator_9": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          -1,
+          6,
+          4,
+          5,
+          -4,
+          -6,
+          1,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          -5,
+          -4,
+          -6
+        ]
+      },
+      "note": "no syntax-match shortcut anywhere: every one of the 17 words is v-substituted and reduced from scratch."
+    },
+    "step3_free_reduction": {
+      "canary_6_all_vanish_freely": true,
+      "core_11_all_vanish_freely": false,
+      "results": {
+        "closure_1": {
+          "length": 0,
+          "length_budget": {
+            "reduced_length_over_a": 0,
+            "source_length_over_F": 1
+          },
+          "vanishes_freely": true,
+          "word": []
+        },
+        "closure_2": {
+          "length": 0,
+          "length_budget": {
+            "reduced_length_over_a": 0,
+            "source_length_over_F": 5
+          },
+          "vanishes_freely": true,
+          "word": []
+        },
+        "closure_3": {
+          "length": 0,
+          "length_budget": {
+            "reduced_length_over_a": 0,
+            "source_length_over_F": 13
+          },
+          "vanishes_freely": true,
+          "word": []
+        },
+        "closure_4": {
+          "length": 0,
+          "length_budget": {
+            "reduced_length_over_a": 0,
+            "source_length_over_F": 1
+          },
+          "vanishes_freely": true,
+          "word": []
+        },
+        "closure_5": {
+          "length": 0,
+          "length_budget": {
+            "reduced_length_over_a": 0,
+            "source_length_over_F": 5
+          },
+          "vanishes_freely": true,
+          "word": []
+        },
+        "closure_6": {
+          "length": 0,
+          "length_budget": {
+            "reduced_length_over_a": 0,
+            "source_length_over_F": 1
+          },
+          "vanishes_freely": true,
+          "word": []
+        },
+        "pfp_relator_1": {
+          "length": 4,
+          "length_budget": {
+            "reduced_length_over_a": 4,
+            "source_length_over_F": 4
+          },
+          "vanishes_freely": false,
+          "word": [
+            -6,
+            -1,
+            6,
+            1
+          ]
+        },
+        "pfp_relator_10": {
+          "length": 34,
+          "length_budget": {
+            "reduced_length_over_a": 34,
+            "source_length_over_F": 6
+          },
+          "vanishes_freely": false,
+          "word": [
+            6,
+            4,
+            5,
+            -4,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            4,
+            -5,
+            -4,
+            -6,
+            4,
+            1,
+            -2,
+            -1,
+            -4,
+            6,
+            4,
+            5,
+            -4,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            4,
+            -5,
+            1,
+            2,
+            -1,
+            -4,
+            -6
+          ]
+        },
+        "pfp_relator_11": {
+          "length": 18,
+          "length_budget": {
+            "reduced_length_over_a": 18,
+            "source_length_over_F": 8
+          },
+          "vanishes_freely": false,
+          "word": [
+            4,
+            6,
+            4,
+            5,
+            -4,
+            -6,
+            1,
+            -2,
+            -1,
+            6,
+            4,
+            -5,
+            -4,
+            -6,
+            1,
+            2,
+            -1,
+            -4
+          ]
+        },
+        "pfp_relator_2": {
+          "length": 28,
+          "length_budget": {
+            "reduced_length_over_a": 28,
+            "source_length_over_F": 4
+          },
+          "vanishes_freely": false,
+          "word": [
+            6,
+            4,
+            5,
+            -4,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            4,
+            -5,
+            -4,
+            -6,
+            4,
+            6,
+            4,
+            5,
+            -4,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            4,
+            -5,
+            -4,
+            -6,
+            -4
+          ]
+        },
+        "pfp_relator_3": {
+          "length": 10,
+          "length_budget": {
+            "reduced_length_over_a": 10,
+            "source_length_over_F": 6
+          },
+          "vanishes_freely": false,
+          "word": [
+            4,
+            1,
+            -2,
+            -1,
+            -4,
+            -1,
+            4,
+            1,
+            2,
+            -4
+          ]
+        },
+        "pfp_relator_4": {
+          "length": 6,
+          "length_budget": {
+            "reduced_length_over_a": 6,
+            "source_length_over_F": 6
+          },
+          "vanishes_freely": false,
+          "word": [
+            6,
+            4,
+            -5,
+            -4,
+            -6,
+            5
+          ]
+        },
+        "pfp_relator_5": {
+          "length": 30,
+          "length_budget": {
+            "reduced_length_over_a": 30,
+            "source_length_over_F": 6
+          },
+          "vanishes_freely": false,
+          "word": [
+            6,
+            4,
+            5,
+            -4,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            4,
+            -5,
+            -4,
+            -6,
+            4,
+            1,
+            -2,
+            -1,
+            5,
+            -4,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            4,
+            -5,
+            1,
+            2,
+            -1,
+            -4
+          ]
+        },
+        "pfp_relator_6": {
+          "length": 22,
+          "length_budget": {
+            "reduced_length_over_a": 22,
+            "source_length_over_F": 6
+          },
+          "vanishes_freely": false,
+          "word": [
+            6,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            4,
+            -5,
+            -4,
+            -6,
+            -1,
+            6,
+            4,
+            5,
+            -4,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            -6,
+            1
+          ]
+        },
+        "pfp_relator_7": {
+          "length": 8,
+          "length_budget": {
+            "reduced_length_over_a": 8,
+            "source_length_over_F": 6
+          },
+          "vanishes_freely": false,
+          "word": [
+            1,
+            -2,
+            4,
+            1,
+            2,
+            -1,
+            -4,
+            -1
+          ]
+        },
+        "pfp_relator_8": {
+          "length": 8,
+          "length_budget": {
+            "reduced_length_over_a": 8,
+            "source_length_over_F": 6
+          },
+          "vanishes_freely": false,
+          "word": [
+            4,
+            -5,
+            -4,
+            -6,
+            -4,
+            6,
+            4,
+            5
+          ]
+        },
+        "pfp_relator_9": {
+          "length": 34,
+          "length_budget": {
+            "reduced_length_over_a": 34,
+            "source_length_over_F": 6
+          },
+          "vanishes_freely": false,
+          "word": [
+            6,
+            4,
+            5,
+            -4,
+            1,
+            2,
+            -3,
+            -2,
+            -1,
+            4,
+            -5,
+            -4,
+            -6,
+            -1,
+            6,
+            4,
+            5,
+            -4,
+            -6,
+            1,
+            6,
+            4,
+            5,
+            -4,
+            1,
+            2,
+            3,
+            -2,
+            -1,
+            4,
+            -5,
+            -5,
+            -4,
+            -6
+          ]
+        }
+      }
+    },
+    "step4_pc1_selftest": {
+      "note": "bidirectional: (i) Phat's 11 relators reduce to empty (11/11); (ii) [1] and [1,1] are PROVABLY unreachable-to-empty via the exponent-sum invariant theorem (repair 3 -- replaces the vacuous 1-letter search-based negative control, which passed for the wrong reason: a 1-letter word has no adjacent pair for any rule to act on, so the search was never actually exercised).",
+      "result": {
+        "all_11_reduce_to_empty": true,
+        "bidirectional_selftest_pass": true,
+        "negative_control": {
+          "all_examples_provably_nontrivial": true,
+          "examples": {
+            "a12_alone": {
+              "conclusion": "provably unreachable-to-empty (by the exponent-sum invariant theorem), not just 'search did not find it'",
+              "exponent_sum": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "nonzero": true,
+              "word": [
+                1
+              ]
+            },
+            "a12_squared": {
+              "conclusion": "provably unreachable-to-empty (by the exponent-sum invariant theorem), not just 'search did not find it'",
+              "exponent_sum": [
+                2,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "nonzero": true,
+              "word": [
+                1,
+                1
+              ]
+            }
+          }
+        },
+        "negative_control_ok": true,
+        "per_relator": [
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 1,
+            "steps": 1
+          },
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 2,
+            "steps": 1
+          },
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 3,
+            "steps": 1
+          },
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 4,
+            "steps": 1
+          },
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 5,
+            "steps": 1
+          },
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 6,
+            "steps": 1
+          },
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 7,
+            "steps": 1
+          },
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 8,
+            "steps": 1
+          },
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 9,
+            "steps": 1
+          },
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 10,
+            "steps": 1
+          },
+          {
+            "final_word": [],
+            "reduced_to_empty": true,
+            "relator_index": 11,
+            "steps": 1
+          }
+        ]
+      },
+      "rewriter_trusted": true,
+      "rewriter_trusted_basis": "grounded in the exponent-sum invariant theorem (repair 3) plus the bidirectional relator self-test, not in the retired 1-letter negative control.",
+      "rewriter_was_invoked_on_residue": true
+    },
+    "step4_residue_reduction": {
+      "pfp_relator_1": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 1
+      },
+      "pfp_relator_10": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 17
+      },
+      "pfp_relator_11": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 18
+      },
+      "pfp_relator_2": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 14
+      },
+      "pfp_relator_3": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 2
+      },
+      "pfp_relator_4": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 1
+      },
+      "pfp_relator_5": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 21
+      },
+      "pfp_relator_6": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 10
+      },
+      "pfp_relator_7": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 1
+      },
+      "pfp_relator_8": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 2
+      },
+      "pfp_relator_9": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "steps": 15
+      }
+    },
+    "step5_grading": {
+      "canary_6_established": true,
+      "core_11_established": true,
+      "d1_established_this_run": true,
+      "grading_decision_repair_4": "the map established by the core-11 check (R_j(v(a)) = 1 in Phat for all j) is psi: P4 -> Phat (Pfp's generators F_k -> v_k(a) in Phat), NOT 'theta: Phat -> P4' (the earlier, backwards labeling in v3/v3.1's prose). psi being well-defined means Phat is a quotient of P4's image structure in the sense the design requires; 'Phat = P4' ((D2), i.e. psi injective in the OTHER sense / full presentation identification) is a separate question, not claimed here."
+    },
+    "verdict": "PASS -- 11/11 core words trivial in Phat via psi: P4 -> Phat; 6/6 canary closure words trivial; all 5 falsifier-mandated repairs applied and passing (receipt-checked relators, machine-proved REV catalogue, exponent-sum invariant theorem for the negative side, corrected direction wording, steps-counter fix).",
+    "wall_seconds": 0.018282800039742142
+  },
+  "theorem_boundary_final": {
+    "claim_scope": "psi: P4 -> Phat is well-defined (established one-directionally, via the core-11 check: R_j(v(a)) = 1 in Phat for all 11 of Pfp's relators R_j). 'Phat = P4' ((D2), the stronger bijective identification) is a SEPARATE question -- see open_items_for_next_session for its current (closable-but-unclaimed) status.",
+    "presentation_completeness_assumed": false,
+    "quotient_direction_certified": true,
+    "soundness_consequence": "non-membership at Phat propagates upward to P4 via H_1(H;F3) -> H_1(Hhat;F3) surjecting (induced by the psi/theta' pair established here), closing the false-positive path originally flagged by the falsifier (design note section 7.1)."
+  }
+}

@@ -1,0 +1,17 @@
+{
+    "n_directions": 180,
+    "rho_predicted": "0.9377554273752921170603763306836099648351503943957203827542286212412530428524939",
+    "all_nontrivial": true,
+    "sym_period_2pi_over_9": 0,
+    "side_pairings_closed_under_inverse": true,
+    "min_displacement_elements": 26,
+    "inradius_measured": "0.8294933739891691288903530221432447433471679687500000000000000000000000000000079",
+    "side_pairings_found": 26,
+    "max_w_after_pairing": 0.9377554264356243,
+    "rho_measured_eq_predicted_1e12": true,
+    "all_exact_gamma": true,
+    "schema": "pilot2-ben1-L4-boundary/v1",
+    "sym_period_2pi_over_18": 0,
+    "rho_measured_boundary": "0.9377554273752656968099472578614950180053710937499999999999999999999999999999995",
+    "greedy_words_used": 36
+}

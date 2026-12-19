@@ -1,0 +1,61 @@
+D1  T_9 coefficients (ascending) = [0, 9, 0, -120, 0, 432, 0, -576, 0, 256]
+D1  T_9 - 1 == (x-1)(2x+1)^2(8x^3-6x+1)^2 : True
+D1  T_9 + 1 == (x+1)(2x-1)^2(8x^3-6x-1)^2 : True
+D1  P(s) = s^9 T_9(1/s) coefficients (ascending) = [256, 0, -576, 0, 432, 0, -120, 0, 9, 0]
+D1  mu1: phi = 2/(1+T_9(x)) ,  c_dih = lim phi/s^9 = 1/128
+D1  mu2: phi = 2/(1-T_9(x)) ,  c_dih = lim phi/s^9 = -1/128
+D1  c_dih factorisation = {2: -7}  -> class mod cubes: 2^2  ; mod 9th powers: 2^2
+D1  BR-1: c_dih(s -> 3/5 s) = c_dih * lambda^-9 = 1953125/2519424  (class unchanged mod 9th powers)
+
+D2  Xbar_dih = r         = [2, 3, 4, 5, 6, 7, 8, 9, 1]  order 9  type (9,)
+D2  Ybar_dih = s*r (GAP) = [2, 1, 9, 8, 7, 6, 5, 4, 3]  order 2  type (2, 2, 2, 2, 1)
+D2  z_dih  = (y*x)^-1    = [3, 2, 1, 9, 8, 7, 6, 5, 4]  order 2  type (2, 2, 2, 2, 1)
+D2  |<r,s>| = 18   z*y*x == id : True   <Xd,Yd> == D9 : True
+D2  D972D9Coordinates:  r -> [1, 0]  s -> [0, 1]  Ybar_dih -> [8, 1]  z_dih -> [7, 1]
+
+D3  #{g in S_9 : Xd^g = Xd^-1 and Yd^g = Yd^-1} = 1
+D3  rho_mir_dih = [2, 1, 9, 8, 7, 6, 5, 4, 3]  == Ybar_dih : True  D9 coords [8, 1]
+D4  L_dih: pin (i) alone -> 9  ; pin (i)+(ii) -> 1
+D4  L_dih = [6, 7, 8, 9, 1, 2, 3, 4, 5]   = SH^b with b = [5]
+D4  PREDICTION  X_geom_dih (= m(gamma_0) on BR labels) = [2, 3, 4, 5, 6, 7, 8, 9, 1]  == SH : True
+D4  PREDICTION  Y_geom_dih (= m(gamma_1) on BR labels) = [1, 9, 8, 7, 6, 5, 4, 3, 2]  == INV : True
+
+D5  x-equation gate  rho^-1 Xbar_dih rho == Xbar_dih^chi  for all e : {0: True, 2: True, 3: True, 5: True, 6: True, 8: True, 9: True, 11: True, 12: True, 14: True, 15: True, 17: True}
+D5  x-equation gate under dir2                                : {0: True, 2: False, 3: False, 5: False, 6: False, 8: True, 9: True, 11: False, 12: False, 14: False, 15: False, 17: True}
+D5  d_00 as a function of e_dih  (reading B x dir1):
+      m= 0 chi=1  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m= 2 chi=5  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m= 3 chi=7  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m= 5 chi=2  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m= 6 chi=4  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m= 8 chi=8  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m= 9 chi=1  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m=11 chi=5  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m=12 chi=7  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m=14 chi=2  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m=15 chi=4  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+      m=17 chi=8  d00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]   == e_dih : True
+D5  closed form d_00 = e_dih (mod 9) holds in all 12 layers : True
+D5  MEASUREMENT LAYERS (chi = 1, m = 0 and m = 9):  d_00 = [0, 1, 2, 3, 4, 5, 6, 7, 8]  == e_dih : True
+D5  chi=19 (measurement): d_00(e) for the 4 reading x direction combinations
+      B_dir1   [0, 1, 2, 3, 4, 5, 6, 7, 8]
+      B_dir2   [0, 8, 7, 6, 5, 4, 3, 2, 1]
+      A_dir1   [0, 8, 7, 6, 5, 4, 3, 2, 1]
+      A_dir2   [0, 1, 2, 3, 4, 5, 6, 7, 8]
+D5  robustness: (star)_dih with Y := z_dih (1 <-> inf label swap) : d_00(e) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+D5  robustness: L_dih -> SH^b, chi=19 : d_00(e) identical for all b : True
+D5  control: chi=7, L -> SH^b : d_00(e) identical for all b : False  values: [6, 7, 8, 0, 1, 2, 3, 4, 5]
+
+D6  mu=1  c_dih=1/128  label margin 9.307e+03
+      m(gamma_0) = [2, 3, 4, 5, 6, 7, 8, 9, 1]  == SH : True
+      m(gamma_1) = [1, 9, 8, 7, 6, 5, 4, 3, 2]  == INV : True  reflection j -> c-j with c = [0]
+      complex conjugation = [1, 9, 8, 7, 6, 5, 4, 3, 2]  == INV : True
+      worst swap ratio 0.0547 over 6496 steps
+D6  mu=2  c_dih=-1/128  label margin 9.307e+03
+      m(gamma_0) = [2, 3, 4, 5, 6, 7, 8, 9, 1]  == SH : True
+      m(gamma_1) = [1, 9, 8, 7, 6, 5, 4, 3, 2]  == INV : True  reflection j -> c-j with c = [0]
+      complex conjugation = [1, 9, 8, 7, 6, 5, 4, 3, 2]  == INV : True
+      worst swap ratio 0.0547 over 6496 steps
+D6  [G-C2]_dih (Y_geom_dih = INV reproduced by numerical monodromy) : PASS
+
+wrote connect_ben2_dih_out.json

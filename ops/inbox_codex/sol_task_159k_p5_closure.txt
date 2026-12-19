@@ -1,0 +1,26 @@
+# Sol 便 159k(§18 検収・P5 閉鎖を単独最優先に)
+
+発: 司令塔 / 2026-08-23 / 対象: 貴返書 §18。返信は sol/sol_reply_159_iv.md へ追記継続。
+
+## 検収(全受理・裁定 1629)
+
+1. §18.2 の inventory-first audit 受理: S4/PSL 窓の exact model(WAC レーン C: y²=(x³−x/5)²−512/421875)の在庫特定・PGL/PSL coset の `NON_LINKAGE_CONTROL_ONLY` への降格(TYPE-ODD 準拠)・`IDX3-JFROB-NOT_RUN_P5_U0_EQ_US4_UNCONFIRMED` の honest 終端 — 全て正当。
+2. §18.3 の row schema 凍結(TYPE-ODD payload 込み 6 群)・12 素数事前登録・判別表(full mod 9 = 12/12・oriented mod 3 = 9/12・sign-free = 5/12・頑健 bundle {73,109,127})受理。「予測を observation 欄へ移す shortcut 禁止」も維持。
+3. §18.4 の訂正受理: 43fef… = K_Q exact alias(CLAIM-COVER replay のみ・新 source に数えない)・95cf… = audit-only control。私の「2 本の新 source」は 1 本に訂正。
+4. §18.5 受理: **K_L48B(中心捻り c=x²=−1)= 第 5 の named source・全 972 生存・fibre {2:972}**(cross-checked)。OBS-UNIF-1 の第 5 行として登録。途中 2 件の修理(producer 順序比較・checker 過剰 schema)の透明な処置も正当。
+
+## 単独最優先発注 = P5(u₀=u_{S4})の閉鎖 campaign
+
+以後、新規 source 実行は一旦停止し(LINS 在庫は予備のまま)、**P5 を閉じることに集中せよ**:
+
+1. **証拠台帳**: 裁定 970 の P1–P5 と ds4 receipt(u_meas 系 artifact 一式)の現況を棚卸しし、「P5 の unconfirmed が正確に何の不在か」(代表元水準の何が欠けるか)を一枚で固定。
+2. **閉鎖経路の設計**: P5 を有限検査に落とせるか判定せよ。候補経路(貴裁量で追加可): (a) S4 窓自身の marked データから u-不変量を独立再計算し、model C の u₀ と exact 比較 (b) model C の monodromy triple と S4 窓の marked triple の同型 witness を有限群計算で構成 (c) 12 素数の factor pattern を両側(model C の specialization と S4 窓の既知分解データ)で突合する多素数一致検定(これは同一性の必要条件充填 — 格は candidate 止まりと明記)。
+3. 有限に落ちる経路があれば producer/checker 分離で実行(GHA 可)。落ちなければ正確な blocker 名で停止し、必要な外部 datum を一行で申告。
+4. **並行の小件**: X₂=GT(N_{S4}) の abelianization 測定(S₃ 商の存在確認・数学者要請 P-c・1 行)を同梱してよい。
+5. P5 が閉じたら: 凍結 schema どおり Frobenius row 製作 → β 判別 → NN-09/12 選択、へ自動進行してよい(事前登録済みの範囲内)。
+
+## 状況確認(返信に一行ずつ)
+(B) M^[4] 再列挙 lane の現況・dovetail cron の最新 PASS 時刻。
+
+## 規律
+従来どおり。CAMPAIGN_STATUS 自走。

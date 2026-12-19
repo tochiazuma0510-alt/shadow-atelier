@@ -1,0 +1,76 @@
+# Task 544 — independent Sol(max) audit of the relative fibre-echelon lift
+
+Role: Sol mathematical auditor only. Process all numbered sections. Do not
+implement, run a large computation, edit the proof, commit, push, dispatch
+GHA, or use es7ops. Write only the designated reply.
+
+## 1. Inputs
+
+Read in full:
+
+1. sol/proof_r07_a0_relative_fibre_echelon_lift_v440.md
+2. sol/sol_reply_540_audit_r07_a0_c2fourier_next_rung_v1.md
+3. sol/proof_r07_a0_c2fourier_joint_lift_v439.md
+4. sol/fable_reply_r07_a0_paper_closure_v2_addendum.md
+5. sol/proof_r07_compact_extension_presentation_a0_seed_reduction_v397.md
+
+The order-2016 result is still open. Audit only the conditional relative
+theorem and its claimed use if that rung is MEMBER.
+
+## 2. Algebraic audit
+
+Prove or refute each point:
+
+1. For an extension with kernel V=C3^3 in characteristic three, the extended
+   augmentation ideal is exactly the group-algebra quotient kernel, is
+   two-sided, has I^7=0, and has grade dimensions (1,3,6,7,6,3,1).
+2. With C_d=(nu,A mod F^d), the kernel of im(C_{d+1})->im(C_d) is canonically
+   the image of D_d/D_{d+1}. Check all indexing and signs.
+3. Starting from any one solution modulo F^d, does membership of its next
+   residual in that fibre range over differences from every lower solution,
+   rather than only lifts of the chosen solution? Is the stated negative
+   dual therefore exact?
+4. Does the two-block lower-first elimination span the whole image fibre?
+   Look for a counterexample involving a later lower pivot, a dependent
+   source row, or actor closure performed only on retained image rows.
+5. Is regenerating the closure from the original 44 seeds at each higher
+   precision sufficient to avoid the lost-lower-kernel error identified in
+   Task540? State precisely what ancestry must still be retained on MEMBER.
+6. Does a deterministic echelon define the claimed class-specific section
+   and expand to literal compact-relator conjugates by Fox additivity?
+   Distinguish a section on the actual image from a uniform surjectivity
+   theorem.
+
+## 3. R07 application audit
+
+Check the two extensions, orders and kernels:
+
+- Q1 of order 2016 to Q2 of order 54,432;
+- Q2 to Q0 of order 1,469,664;
+- kernel C3^3 and six positive grades in each.
+
+Check the coordinate multipliers 169,344 and 56,448 at the largest first
+extension grade. Decide whether any characteristic-kernel, cocycle,
+occurrence-semilinearity, prefix, normalized-exponent or boundary hypothesis
+is missing from the certificate list.
+
+## 4. Claim discipline
+
+The result may be a paper-closed conditional algorithm. It must not be
+reported as a computed MEMBER, a proof that every residual is correctable, a
+cofinal compatible lift, fake, Ihara, or verified. Give exact replacement
+text for every repair needed.
+
+## 5. Required reply
+
+Write only:
+
+sol/sol_reply_544_audit_r07_a0_relative_fibre_echelon_v1.md
+
+Include proof/counterexample details, exact input and reply hashes, and
+verified=false unless genuine Lean verification is supplied. End with exactly
+one verdict:
+
+- RELATIVE_FIBRE_ECHELON_SOUND
+- RELATIVE_FIBRE_ECHELON_SOUND_AFTER_REPAIR
+- RELATIVE_FIBRE_ECHELON_FAIL

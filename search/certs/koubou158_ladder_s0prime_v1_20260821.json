@@ -1,0 +1,497 @@
+{
+  "all_62_checks_matched": true,
+  "candidate_pool_size": 276,
+  "generated_at_utc": "2026-08-21T13:24:47.695812+00:00",
+  "grade": "candidate; genuine search/crosscheck separation instance (reconstructs frozen values from formulas.cofaces_3_4 + published conventions only, never imports or reruns the producer); not falsifier-reviewed",
+  "input_provenance": {
+    "157en_q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "157en_target6_dual_colgen_v2_receipt": {
+      "bytes": 14603356,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json",
+      "sha256": "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "lane": "koubou158-ladder-v1",
+  "matched_context_checks": 62,
+  "method": "value-based match: build a wide candidate pool of PB4 words explicitly licensed by the addendum (per-slot cofaces_3_4 x/mid/y, paper_product/product_many-based z/u pairs in both conventions, and all 1-2 generator products), evaluate each via e4.eval, and match each of the 31 receipt contexts' left_hex/right_hex against the pool BY BYTE VALUE -- not by assuming the addendum's terse enumeration order. See module docstring METHOD NOTE.",
+  "per_context_matches": [
+    {
+      "context_id": 1,
+      "left_candidate_names": [
+        "x_0",
+        "y_4",
+        "gen_4"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "y_0",
+        "y_1",
+        "gen_6"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 2,
+      "left_candidate_names": [
+        "x_0",
+        "y_4",
+        "gen_4"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "z_0",
+        "u_0_fwd",
+        "gen2_-4_-6"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 3,
+      "left_candidate_names": [
+        "y_0",
+        "y_1",
+        "gen_6"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "z_0",
+        "u_0_fwd",
+        "gen2_-4_-6"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 4,
+      "left_candidate_names": [
+        "u_0",
+        "z_0_fwd",
+        "gen2_-6_-4"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "x_0",
+        "y_4",
+        "gen_4"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 5,
+      "left_candidate_names": [
+        "u_0",
+        "z_0_fwd",
+        "gen2_-6_-4"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "y_0",
+        "y_1",
+        "gen_6"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 6,
+      "left_candidate_names": [
+        "x_1",
+        "pm_midy_4",
+        "pp_ymid_4",
+        "gen2_2_4"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "y_0",
+        "y_1",
+        "gen_6"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 7,
+      "left_candidate_names": [
+        "x_1",
+        "pm_midy_4",
+        "pp_ymid_4",
+        "gen2_2_4"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "z_1",
+        "u_1_fwd"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 8,
+      "left_candidate_names": [
+        "y_0",
+        "y_1",
+        "gen_6"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "z_1",
+        "u_1_fwd"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 9,
+      "left_candidate_names": [
+        "u_1",
+        "z_1_fwd"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "x_1",
+        "pm_midy_4",
+        "pp_ymid_4",
+        "gen2_2_4"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 10,
+      "left_candidate_names": [
+        "u_1",
+        "z_1_fwd"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "y_0",
+        "y_1",
+        "gen_6"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 11,
+      "left_candidate_names": [
+        "x_2",
+        "pm_xmid_4",
+        "pp_midx_4",
+        "gen2_1_2"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "pm_midy_0",
+        "pp_ymid_0",
+        "y_2",
+        "gen2_5_6"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 12,
+      "left_candidate_names": [
+        "x_2",
+        "pm_xmid_4",
+        "pp_midx_4",
+        "gen2_1_2"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "z_2",
+        "u_2_fwd"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 13,
+      "left_candidate_names": [
+        "pm_midy_0",
+        "pp_ymid_0",
+        "y_2",
+        "gen2_5_6"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "z_2",
+        "u_2_fwd"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 14,
+      "left_candidate_names": [
+        "u_2",
+        "z_2_fwd"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "x_2",
+        "pm_xmid_4",
+        "pp_midx_4",
+        "gen2_1_2"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 15,
+      "left_candidate_names": [
+        "u_2",
+        "z_2_fwd"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "pm_midy_0",
+        "pp_ymid_0",
+        "y_2",
+        "gen2_5_6"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 16,
+      "left_candidate_names": [
+        "x_3",
+        "x_4",
+        "gen_1"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "pm_xmid_0",
+        "pp_midx_0",
+        "y_3",
+        "gen2_4_5"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 17,
+      "left_candidate_names": [
+        "x_3",
+        "x_4",
+        "gen_1"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "z_3",
+        "u_3_fwd"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 18,
+      "left_candidate_names": [
+        "pm_xmid_0",
+        "pp_midx_0",
+        "y_3",
+        "gen2_4_5"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "z_3",
+        "u_3_fwd"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 19,
+      "left_candidate_names": [
+        "u_3",
+        "z_3_fwd"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "x_3",
+        "x_4",
+        "gen_1"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 20,
+      "left_candidate_names": [
+        "u_3",
+        "z_3_fwd"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "pm_xmid_0",
+        "pp_midx_0",
+        "y_3",
+        "gen2_4_5"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 21,
+      "left_candidate_names": [
+        "x_3",
+        "x_4",
+        "gen_1"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "x_0",
+        "y_4",
+        "gen_4"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 22,
+      "left_candidate_names": [
+        "x_3",
+        "x_4",
+        "gen_1"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "z_4",
+        "u_4_fwd",
+        "gen2_-1_-4"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 23,
+      "left_candidate_names": [
+        "x_0",
+        "y_4",
+        "gen_4"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "z_4",
+        "u_4_fwd",
+        "gen2_-1_-4"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 24,
+      "left_candidate_names": [
+        "u_4",
+        "z_4_fwd",
+        "gen2_-4_-1"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "x_3",
+        "x_4",
+        "gen_1"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 25,
+      "left_candidate_names": [
+        "u_4",
+        "z_4_fwd",
+        "gen2_-4_-1"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "x_0",
+        "y_4",
+        "gen_4"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 26,
+      "left_candidate_names": [
+        "pp_midy_4",
+        "pm_ymid_4",
+        "gen2_4_2"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "y_0",
+        "y_1",
+        "gen_6"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 27,
+      "left_candidate_names": [
+        "pp_xmid_4",
+        "pm_midx_4",
+        "gen2_2_1"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "pp_midy_0",
+        "pm_ymid_0",
+        "gen2_6_5"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 28,
+      "left_candidate_names": [
+        "x_3",
+        "x_4",
+        "gen_1"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "pp_xmid_0",
+        "pm_midx_0",
+        "gen2_5_4"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 29,
+      "left_candidate_names": [
+        "x_3",
+        "x_4",
+        "gen_1"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "mid_4",
+        "gen_2"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 30,
+      "left_candidate_names": [
+        "x_0",
+        "y_4",
+        "gen_4"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "mid_0",
+        "gen_5"
+      ],
+      "right_matched": true
+    },
+    {
+      "context_id": 31,
+      "left_candidate_names": [
+        "pp_xmid_4",
+        "pm_midx_4",
+        "gen2_2_1"
+      ],
+      "left_matched": true,
+      "right_candidate_names": [
+        "mid_2",
+        "gen_3"
+      ],
+      "right_matched": true
+    }
+  ],
+  "preregistered": {
+    "predicate": "S0' PASSES iff all 31 contexts' left_hex AND right_hex (62 checks total) each equal some candidate word's E4 value, confirming the 31 registered contexts are reconstructible from formulas.cofaces_3_4 + the two documented composition conventions alone",
+    "result": "PASS"
+  },
+  "schema": "koubou158-ladder-s0prime/v1",
+  "spec_source": "docs/notes/direct_membership_design_v1_addendum_v1_1.md sections 2, 2.1, 2.2",
+  "total_context_checks": 62
+}

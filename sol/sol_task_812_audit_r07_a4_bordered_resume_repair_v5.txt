@@ -1,0 +1,81 @@
+Sol(max) Task812: hostile audit of A4 bordered-resume reached-path repair v5
+
+Role: independent mathematical/code/state/performance auditor only. Process
+every numbered section below, first to last. Do not edit code, run production
+or GHA, commit, push, use network, or open the 841 MB archive. Write the
+complete ruling only to
+`sol/sol_reply_812_audit_r07_a4_bordered_resume_repair_v5.md`.
+
+1. Read in full:
+
+- `sol/sol_task_793_audit_r07_a4_bordered_resume_repair_v4.txt`
+- `sol/sol_reply_793_audit_r07_a4_bordered_resume_repair_v4.md`
+- `sol/luna_task_797_r07_a4_bordered_resume_repair_v5.md`
+- `sol/luna_reply_797_r07_a4_bordered_resume_repair_v5.md`
+- `sol/proof_r07_boundary_quotient_bordered_echelon_v434.md`
+- candidate v29/v39/v51 and repaired v30/v40/v52;
+- only the directly pinned v28/v36 generated owners needed to confirm frozen
+  delegation and unchanged authority.
+
+Task793 is controlling. Preserve v434, row-26 authority, roster/order/caps and
+immutable pins. Do not request a redesign or unrelated selftests.
+
+2. Trace the actual fresh-root/nonempty-ordinary-basis/zero-local-shard path.
+Require archive base identity, sequence, tail and chain to be authenticated
+and reconciled into the same packed B owner before the first complete HEAD
+comparison. Every complete HEAD field must be mandatory; no optional/default
+acceptance or synthesis from the expected HEAD. Check stale `obsolete`
+clearing when a new query opens.
+
+3. Trace chronological row binding and v434 normalization. Each physical
+`R:<row>` transition and final EOF must bind to the independently materialized
+ordinary record/event, not a self-sealed producer roster. Reduce raw candidate
+and stored boundary row against the same current reducer, derive both scales,
+and require the K=0 scale-two case to record boundary/combined `2/1`.
+Insertion must precede the next reduction.
+
+4. Trace RESOURCE for an arbitrary honest continuation including row 28.
+Require a single streaming ordinary materialization, an independently derived
+row-27 origin/prefix, base archive stream authentication, physical shard
+semantic replay, complete state/counter/digest authentication and the exact
+ordinary/physical no-progress relation, without constructing K. Reject copied
+final state, missing origin, arbitrary ranks, row-27 hardcodes, duplicate
+materialization or a serialized full-state clone. Route guard must run before
+either RESOURCE or positive helper.
+
+5. Trace the positive route. Independently reconstruct every nonempty K
+discrepancy from mandatory word/raw grammar and candidate/E/Q/c/ancestry/raw-
+coefficient recurrence. Then reconstruct the full B+K invariant and every
+advertised closure input, including authority stream, bridge, queue/action,
+inverse laws and anchor. Reject producer-supplied recurrence/K/closure even
+when compact digests are self-consistent. UNKNOWN/RESOURCE must never imply
+NONMEMBER.
+
+6. Perform the Task793 hidden-work audit on the repaired reached paths. Confirm
+exactly two physical passes, one packed B owner, one decoded row/body and
+bounded scratch; incremental counters; no duplicate metadata dictionary list;
+no repeated chain/archive materialization, history sums, full-state clone,
+dense closure copy or other unnecessary slow/memory-heavy work. Name only an
+actual reached defect and its smallest repair; do not demand speculative
+optimization.
+
+7. Run only the bounded commands authorized by Task797, using repository-
+external temporary output for driver generation. Inspect that fixtures call
+the installed production callables rather than monkeypatching the helper under
+test, reach genuine restore, R27/R28 lifecycle, RESOURCE, nonempty raw-K and
+full positive comparison, and reject each commissioned mutation for its
+intended reason. Verify exact byte/LF/CR/BOM/SHA receipts and v52's pins to the
+actual final v30/v40 bytes. No production-sized benchmark or replay.
+
+8. Give exactly one terminal:
+
+- `VERDICT=PASS_A4_BORDERED_RESUME_REPAIR_V5` and
+  `SAFE_TO_DISPATCH_GHA=yes`; or
+- `VERDICT=FAIL_A4_BORDERED_RESUME_REPAIR_V5` and
+  `SAFE_TO_DISPATCH_GHA=no`, naming the first exact reached blocker and
+  smallest bounded repair.
+
+Also state `TASK793_SIX_REPAIRS_CLOSED=<n>/6`,
+`UNNECESSARY_SLOW_OR_MEMORY_HEAVY_REACHED_PATH_REMAINS=yes|no`,
+`A4=1/3 THROUGH ROW26` unless an actual accepted production terminal exists,
+and `A0/COMMON/COMPATIBLE_LIFT/FAKE/IHARA=NOT_CLAIMED`; `verified=false`.

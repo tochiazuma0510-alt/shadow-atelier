@@ -1,0 +1,37 @@
+== (a)/(b) : machine checks of the convention translation ==
+
+-- 1. Ihara (3.1.1)(II) vs Dolgushev (3.13) : same word, cyclic rotation --
+   Ihara  (II)  = F3 z^m F2 y^m F1 x^m
+   Dolg  (3.13) = x^m F3 z^m F2 y^m F1
+   x^m . (Ihara) . x^-m == (Dolgushev) : True
+   opposite-order transcription x^m F1 y^m F2 z^m F3 is a cyclic rotation of Ihara (II) : False
+   ==> the two papers write the SAME word in the SAME order; had one used the
+       opposite product convention the transcription would not be a rotation.
+
+-- 2. W-1 translation of  sigma(y) = f^-1 y^chi f   [Ih-ICM (2.3.2) = Dol (2.1)] --
+   W-1: paper 'AB' <-> GAP 'B*A'.  Paper word f^-1 . y^chi . f
+        -> GAP   f * Ybar^chi * f^-1  =  pi * Ybar^chi * pi^-1   (pi := image of f)
+   eval_W2(f^-1 y^chi f) == pi * Ybar^chi * pi^-1 : True  (= reading B)
+   the other (append) reading gives pi^-1 * Ybar^chi * pi : True  (= reading A)
+   the two readings are genuinely different here : True
+
+-- 3. Ihara p.103 : sigma o p_f o sigma^-1 = p_{sigma(f-path)}  ==>  dir1 --
+   Ihara's o is function composition ((2.1.1): pi_1(b,c) x pi_1(a,b) -> pi_1(a,c)).
+   Writing P^g for the GAP right action, (F o G)~ = G~ F~, so
+        (sigma o m(gamma) o sigma^-1)~ = rho^-1 m(gamma) rho ,  rho := sigma~ .
+   for all chi in {1,2,4,5,7,8} and e0 in Z/9 :  (sigma o SH o sigma^-1)~ == rho^-1 SH rho : True
+   dir1 == dir2 as maps, per chi : {1: True, 2: False, 4: False, 5: False, 7: False, 8: True}  (vacuous exactly on chi = +-1)
+
+-- 4. census relator z_census = (Ybar*Xbar)^-1 cuts 6 orderings down to 3 --
+   orderings (Xbar,Ybar,z) = (m(.),m(.),m(.)) and whether cyclic: [(['g0', 'g1', 'ginf'], True), (['g0', 'ginf', 'g1'], False), (['g1', 'g0', 'ginf'], False), (['g1', 'ginf', 'g0'], True), (['ginf', 'g0', 'g1'], True), (['ginf', 'g1', 'g0'], False)]
+   census z*Ybar*Xbar == id : True
+   ben1 relator Zbar = (Xbar*Ybar)^-1 is a DIFFERENT element (CC-8) : True
+
+== summary ==
+   ihara_II_is_conjugate_of_dol_313     True
+   opposite_order_is_rotation           False
+   W1_gives_reading_B                   True
+   readings_differ                      True
+   ihara_212_equals_dir1                True
+   dir1_eq_dir2_by_chi                  {'1': True, '2': False, '4': False, '5': False, '7': False, '8': True}
+   census_relator_ok                    True

@@ -1,0 +1,128 @@
+==============================================================================
+M1.  census (X4,Y4,Z4) rebuilt from the GF(8) marking  [d972 core L85-92 / ben1 L87-89]
+==============================================================================
+  rebuilt X4 = [8, 5, 2, 1, 9, 7, 4, 3, 6]  cert: [8, 5, 2, 1, 9, 7, 4, 3, 6]  MATCH: True
+  rebuilt Y4 = [2, 6, 7, 5, 8, 4, 1, 9, 3]  cert: [2, 6, 7, 5, 8, 4, 1, 9, 3]  MATCH: True
+  rebuilt Z4 = [6, 4, 5, 9, 7, 3, 8, 2, 1]  cert: [6, 4, 5, 9, 7, 3, 8, 2, 1]  MATCH: True
+  orders     = [9, 9, 9]
+  Zrev = (Y4*X4)^-1 = [6, 9, 5, 3, 1, 8, 2, 7, 4]    Zrev == Z4 : False
+  X4*Y4*Z4 == id (GAP)          : True
+  Zrev*Y4*X4 == id (GAP)        : True   <= the AbstractProd relator
+  cycle type of Zrev            : (9,)
+
+==============================================================================
+M2.  which geometric loop is x4 ?   (lam1,lam2,lam3)=(sig_0,sig_1,sig_inf) from BelyiDB
+==============================================================================
+  lam1(sig_0)= [8, 3, 7, 1, 6, 2, 4, 9, 5]  lam2(sig_1)= [3, 4, 8, 9, 2, 1, 5, 7, 6]  lam3(sig_inf)= [2, 9, 5, 8, 4, 7, 1, 6, 3]
+  ben1 workshop (x,y,z) = (lam3,lam2,lam1) : True
+  lam3*lam2*lam1 == id (GAP stored relator) : True
+  lam1*lam2*lam3 == id                      : False
+  (lam3,lam2)->(X4,Y4)   [ben1 / GAP-native hom reading, x ~ sigma_inf]  : 1 conjugator(s)  c=[1, 8, 2, 9, 5, 7, 4, 6, 3]  third: lam_other^c = 
+  (lam1,lam2)->(X4,Y4)   [AbstractProd anti-hom reading, x ~ sigma_0  ]  : 1 conjugator(s)  c=[5, 1, 8, 2, 7, 4, 3, 9, 6]  third: lam_other^c = 
+  (lam2,lam1)->(X4,Y4)                                                   : 1 conjugator(s)  c=[6, 3, 7, 2, 8, 9, 1, 4, 5]  third: lam_other^c = 
+  (lam2,lam3)->(X4,Y4)                                                   : 1 conjugator(s)  c=[3, 7, 2, 4, 6, 8, 9, 5, 1]  third: lam_other^c = 
+  (lam1,lam3)->(X4,Y4)                                                   : 1 conjugator(s)  c=[4, 5, 9, 7, 3, 2, 6, 1, 8]  third: lam_other^c = 
+  (lam3,lam1)->(X4,Y4)                                                   : 1 conjugator(s)  c=[9, 6, 4, 8, 1, 2, 5, 3, 7]  third: lam_other^c = 
+  ben1 reported conjugator_c_image_list = [1, 8, 2, 9, 5, 7, 4, 6, 3]   rebuilt: [1, 8, 2, 9, 5, 7, 4, 6, 3]  MATCH: True
+  anti-hom conjugator c' = [5, 1, 8, 2, 7, 4, 3, 9, 6]   ; (lam3)^c' = [6, 9, 5, 3, 1, 8, 2, 7, 4]  == Zrev : True  == Z4 : False
+
+==============================================================================
+M3.  the (star) equation from the producer:  pi * Ybar^chi * pi^-1 = rho^-1 Ybar rho
+==============================================================================
+  #L with SH^L = X4 : 9  ; adding INV^L = RMIR : 1
+  L (1-based) = [2, 5, 9, 6, 7, 4, 1, 8, 3]    RMIR = [6, 2, 5, 7, 3, 1, 4, 9, 8]
+  Y_geom = Ybar pulled back to branch labels = [4, 8, 9, 6, 7, 2, 1, 3, 5]
+
+  orientation test, all 12 layers x all 9 e0 :
+   m  chi | e0:  0    1    2    3    4    5    6    7    8    (hits of pi in pi_m)
+   0  1  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+   2  5  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+   3  7  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+   5  2  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+   6  4  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+   8  8  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+   9  1  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+  11  5  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+  12  7  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+  14  2  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+  15  4  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+  17  8  | A:   1    0    0    0    0    0    0    0    0
+        | B:   1    1    1    1    1    1    1    1    1
+
+  monomial layers: the a that reading B (star) returns, per e0
+   m= 0  readingB a(e0)= [0, 1, 2, 3, 4, 5, 6, 7, 8]
+         readingA a(e0)= [0, 'x0', 'x0', 'x0', 'x0', 'x0', 'x0', 'x0', 'x0']
+   m= 8  readingB a(e0)= [0, 1, 2, 3, 4, 5, 6, 7, 8]
+         readingA a(e0)= [0, 'x0', 'x0', 'x0', 'x0', 'x0', 'x0', 'x0', 'x0']
+   m= 9  readingB a(e0)= [0, 1, 2, 3, 4, 5, 6, 7, 8]
+         readingA a(e0)= [0, 'x0', 'x0', 'x0', 'x0', 'x0', 'x0', 'x0', 'x0']
+   m=17  readingB a(e0)= [0, 1, 2, 3, 4, 5, 6, 7, 8]
+         readingA a(e0)= [0, 'x0', 'x0', 'x0', 'x0', 'x0', 'x0', 'x0', 'x0']
+
+  coset statement:  pi in X4^{e0} <Y4>  (reading B)   vs   <Y4> X4^{-e0}  (reading A)
+   e0=0  |X4^e0<Y4> cap pi_9| = 1  (a=[0]) ;  |<Y4>X4^-e0 cap pi_9| = 1
+   e0=1  |X4^e0<Y4> cap pi_9| = 1  (a=[1]) ;  |<Y4>X4^-e0 cap pi_9| = 0
+   e0=2  |X4^e0<Y4> cap pi_9| = 1  (a=[2]) ;  |<Y4>X4^-e0 cap pi_9| = 0
+   e0=3  |X4^e0<Y4> cap pi_9| = 1  (a=[3]) ;  |<Y4>X4^-e0 cap pi_9| = 0
+   e0=4  |X4^e0<Y4> cap pi_9| = 1  (a=[4]) ;  |<Y4>X4^-e0 cap pi_9| = 0
+   e0=5  |X4^e0<Y4> cap pi_9| = 1  (a=[5]) ;  |<Y4>X4^-e0 cap pi_9| = 0
+   e0=6  |X4^e0<Y4> cap pi_9| = 1  (a=[6]) ;  |<Y4>X4^-e0 cap pi_9| = 0
+   e0=7  |X4^e0<Y4> cap pi_9| = 1  (a=[7]) ;  |<Y4>X4^-e0 cap pi_9| = 0
+   e0=8  |X4^e0<Y4> cap pi_9| = 1  (a=[8]) ;  |<Y4>X4^-e0 cap pi_9| = 0
+
+==============================================================================
+M4.  can census membership decide the orientation?   (mirror image of the falsifier's Phi)
+==============================================================================
+   e0=1 : rows with a=+e0 : 9   rows with a=-e0 : 9   -> both exist, census is blind
+   e0=2 : rows with a=+e0 : 9   rows with a=-e0 : 9   -> both exist, census is blind
+   e0=3 : rows with a=+e0 : 9   rows with a=-e0 : 9   -> both exist, census is blind
+   e0=4 : rows with a=+e0 : 9   rows with a=-e0 : 9   -> both exist, census is blind
+   e0=5 : rows with a=+e0 : 9   rows with a=-e0 : 9   -> both exist, census is blind
+   e0=6 : rows with a=+e0 : 9   rows with a=-e0 : 9   -> both exist, census is blind
+   e0=7 : rows with a=+e0 : 9   rows with a=-e0 : 9   -> both exist, census is blind
+   e0=8 : rows with a=+e0 : 9   rows with a=-e0 : 9   -> both exist, census is blind
+
+==============================================================================
+M5.  DC-16 replacement : layers where L -> L o SH^b actually moves rho
+==============================================================================
+   m= 0 chi=1 : L-shift moves rho for 0 of 8 shifts   <-- no-op, unusable as a control
+   m= 2 chi=5 : L-shift moves rho for 8 of 8 shifts   <-- USABLE
+   m= 3 chi=7 : L-shift moves rho for 6 of 8 shifts   <-- USABLE
+   m= 5 chi=2 : L-shift moves rho for 8 of 8 shifts   <-- USABLE
+   m= 6 chi=4 : L-shift moves rho for 6 of 8 shifts   <-- USABLE
+   m= 8 chi=8 : L-shift moves rho for 8 of 8 shifts   <-- USABLE
+   m= 9 chi=1 : L-shift moves rho for 0 of 8 shifts   <-- no-op, unusable as a control
+   m=11 chi=5 : L-shift moves rho for 8 of 8 shifts   <-- USABLE
+   m=12 chi=7 : L-shift moves rho for 6 of 8 shifts   <-- USABLE
+   m=14 chi=2 : L-shift moves rho for 8 of 8 shifts   <-- USABLE
+   m=15 chi=4 : L-shift moves rho for 6 of 8 shifts   <-- USABLE
+   m=17 chi=8 : L-shift moves rho for 8 of 8 shifts   <-- USABLE
+
+==============================================================================
+M6.  e0 mod 3 at p=19 for every choice of the prime above 19 (= every zeta9 image)
+==============================================================================
+  order-9 elements of F_19^* : [4, 5, 6, 9, 16, 17]
+   zeta9bar= 4 :  c0^2 mod 19 = 16  ->  e0 = 2 ,  e0 mod 3 = 2
+   zeta9bar= 5 :  c0^2 mod 19 = 16  ->  e0 = 7 ,  e0 mod 3 = 1
+   zeta9bar= 6 :  c0^2 mod 19 = 16  ->  e0 = 8 ,  e0 mod 3 = 2
+   zeta9bar= 9 :  c0^2 mod 19 = 16  ->  e0 = 5 ,  e0 mod 3 = 2
+   zeta9bar=16 :  c0^2 mod 19 = 16  ->  e0 = 1 ,  e0 mod 3 = 1
+   zeta9bar=17 :  c0^2 mod 19 = 16  ->  e0 = 4 ,  e0 mod 3 = 1
+  u_dih = 2^-7 mod 19 = 15
+   zeta9bar= 4 :  u_dih^2 mod 19 = 16  ->  e_dih = 2 , mod 3 = 2
+   zeta9bar= 5 :  u_dih^2 mod 19 = 16  ->  e_dih = 7 , mod 3 = 1
+   zeta9bar= 6 :  u_dih^2 mod 19 = 16  ->  e_dih = 8 , mod 3 = 2
+   zeta9bar= 9 :  u_dih^2 mod 19 = 16  ->  e_dih = 5 , mod 3 = 2
+   zeta9bar=16 :  u_dih^2 mod 19 = 16  ->  e_dih = 1 , mod 3 = 1
+   zeta9bar=17 :  u_dih^2 mod 19 = 16  ->  e_dih = 4 , mod 3 = 1

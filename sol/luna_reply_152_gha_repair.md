@@ -560,3 +560,160 @@ RUN_31908356471_MATH_STATUS=NO_CAMPAIGN_REACHED;
 V9_FAILURE=GAP_4_13_PRINTTO_CORRUPTED_V1_PREFIX;
 V9_STATUS=READY_FOR_PARENT_COMMIT_AND_FRESH_GHA;
 ```
+
+## 14. v10 correction — frozen selftest payload compatibility and smallgrp
+
+Run `31908723553` / job `95070463128` passed the FileString materialization
+repair and loaded the complete worker, but the Python unwrap rejected the
+real v1 selftest payload. Source audit at frozen v1 lines 1479--1496 shows
+that this legacy selftest emits `schema` and `mode` but intentionally has no
+`status`; production candidate/shadow emitters do have `status`. The v10
+adapter therefore permits only the exact legacy selftest shape: v1 schema,
+`mode=selftest`, no status field, envelope status `PASS`, `all_pass=true`, and
+the complete fixed selftest key set. Candidate and shadow-fiber payloads still
+require exact payload/envelope status equality. The producer selftest now
+contains a negative candidate-without-status fixture, which must fail.
+
+The same run showed GAP 4.13 warnings for unbound `SmallGroupsAvailable` and
+`AllSmallGroups`. The v2 preamble now fail-closed loads `smallgrp` before the
+frozen v1 library; the workflow installs the matching `gap-smallgrp` package.
+No frozen v1 source was changed. The manifest binds both compatibility rules.
+
+```text
+run_id                           = 31908723553
+job_id                           = 95070463128
+failure                         = V2_UNWRAP_LEGACY_SELFTEST_STATUS_MISMATCH
+contract_sha256                 = 269357ed40427837c3b71cf695e3a157a37653a6e2632da444f23fde8d8608f2
+provisioning_sha256             = 11b344f5af7c4057f64bbb2a251626b4394b0e12c5a3bc9649dabce34129cfca
+worker_v2_sha256                = 901141fddbbe4ddcb73cb774631d4a4ff0877d23fb32a19b29e008a0895a683e
+manifest_v2_sha256              = 5d6e168f213ab290f1dacccedb3ed3a59acad94651eb1a8507335373a85e631a
+producer_v2_sha256              = a3dc3cd11805d97655a53788b56b2748d7f63341a4e991c8422c266743852c78
+workflow_sha256                 = 86806791346ed4cf9063a7c4fefaaa2c3aa414decc32973a3b4efa5633a41d7f
+binding_set_sha256              = dda302e19c8ca13c99e1eada4f5a5b66ed48b37819fb6e1f7ecb15d060f79b76
+```
+
+```text
+producer v2 self-test (including missing-status negative) PASS
+checker v2 self-test                                   PASS
+Python compile                                         PASS
+canonical contract digest                             PASS
+GAP smallgrp load ordering/static audit                PASS
+local GAP launch                                       BLOCKED (known Win32 signal-pipe error 5)
+```
+
+No commit, push, or dispatch was performed by Luna. The C4 producer completed
+after the earlier 180-second shell bound (the process itself took 278.7 s):
+`COMPLETE_NO_RETAINED_CLASS`, 16 pairs, output SHA
+`3181caf27f5a42431315f235e66873fb9a8a69058befd275079fec673e67fbf6`.
+
+```text
+RUN_31908723553_MATH_STATUS=NO_CAMPAIGN_REACHED;
+V10_FAILURE=LEGACY_SELFTEST_STATUS_ABSENT_AND_SMALLGRP_UNLOADED;
+V10_STATUS=READY_FOR_PARENT_COMMIT_AND_FRESH_GHA;
+```
+
+### v10 audit correction (final hashes)
+
+The post-v10 audit required two fail-closed corrections: GAP package loading
+now uses the repository idiom `LoadPackage("smallgrp") <> true`, and the
+candidate missing-status negative fixture recomputes its authority
+`checkpoint_sha256` before invoking the unwrap gate; the fixture additionally
+asserts the status-mismatch error itself. The contract and bindings below are
+the final values for this lane.
+
+```text
+contract_sha256                 = fc64a274d3236288c4117a223533a3172ac14bb934c4cfcc8564d7c17745aa1f
+worker_v2_sha256                = dded1f9e2822c8cb21be863f6a1b09604628bc8a8e3bb1d8e374961f6b186cd8
+manifest_v2_sha256              = 5d4ac096b657c50cae2887392bb86028ee82e8faed7688c53253f33fce1c07cd
+producer_v2_sha256              = 625e51e8445aa547e97ad0210615a008bbabab11ce6ad4aaa5cfd6d2ea42d753
+workflow_sha256                 = 86806791346ed4cf9063a7c4fefaaa2c3aa414decc32973a3b4efa5633a41d7f
+binding_set_sha256              = 0c4a8066cc3668d5c195a003996a9d35265dd19737f7c3b8576f397d6f0f5787
+```
+
+```text
+producer v2 self-test (real negative authority + status gate) PASS
+```
+
+### v10 audit correction 2 — smallgrp API globals (final)
+
+The GAP 4.13 preamble now also requires `IsBound(SmallGroupsAvailable)` and
+`IsBound(AllSmallGroups)` after the exact `LoadPackage("smallgrp") <> true`
+gate. This closes the next API-availability ambiguity before kernel-catalog
+execution. The final contract and binding values are:
+
+```text
+contract_sha256                 = 78ce564e6a443f95d52763b21d292af71113bb57a30b59cab36f41819f7d6cb8
+worker_v2_sha256                = 868a22e5dd621a01c8765c8bb859a645f71d3f7245cddb93b171fc1e72d06590
+manifest_v2_sha256              = 16dc045696c11adcab7e2f0a911a2700a6f1059917797afeef9c5f9836622e02
+producer_v2_sha256              = 625e51e8445aa547e97ad0210615a008bbabab11ce6ad4aaa5cfd6d2ea42d753
+workflow_sha256                 = 86806791346ed4cf9063a7c4fefaaa2c3aa414decc32973a3b4efa5633a41d7f
+binding_set_sha256              = e51662a3aa4c2b7b64b663e4ab43b7fc62154c7bc0d01862e928bc1e027f8feb
+```
+
+```text
+producer v2 self-test                         PASS
+smallgrp package/API static binding audit     PASS
+```
+
+## 15. v11 correction — GAP 4.12.1 `Group`/MTC compatibility at base-audit
+
+Run `31909445026` / job `95072212083` (source
+`acdefa548931b8e3e420788aaa936d7409e5a66f`) reached the stateful worker after
+the earlier smoke gates, then stopped in `base-audit` with GAP's `Group`
+usage error. The frozen v1 source contains one call at line 277,
+`Size(Group(a1,a2))`, where `a1` and `a2` are mappings. GAP 4.12.1 does not
+accept that varargs mapping form. The exact compatibility form is
+`Size(Group([a1,a2],IdentityMapping(G9)))`; a focused GAP probe accepted it.
+
+The same audit exposed a second GAP 4.12/4.16 API incompatibility in the v2
+exact-embedding gate: `PresentationSubgroupMtc(P,Hsub,"h",0)` rejects the
+optional integer argument. The compatible three-argument call is now used by
+the v2 gate, and the single matching frozen-v1 occurrence is rewritten in the
+temporary materialized prefix. The frozen v1 file remains byte-for-byte
+unchanged and its SHA gate is still checked before either rewrite.
+
+Both rewrites are fail-closed: each needle is counted in the normalized
+prefix and must occur exactly once; count drift aborts before `Read`. The
+manifest separately binds both replacement counts, the exact source needles,
+the replacements, and the frozen-source digest gate. The emitted envelope
+also records both rewrite contracts. No mathematical result was reached by
+the failed run.
+
+```text
+run_id                           = 31909445026
+job_id                           = 95072212083
+source_sha                       = acdefa548931b8e3e420788aaa936d7409e5a66f
+failure                          = GAP_4_12_Group_MAPPING_VARARGS_BASE_AUDIT
+secondary_compatibility          = PresentationSubgroupMtc_OPTIONAL_ARG_REJECTED
+frozen_v1_sha256                  = 323d18de4fadcf4561222995f5b6590bb560cd617048d2e9b54049ae3eea9efd
+contract_sha256                  = fb2ecb913067d7b13d03cc2a9cab41e11082838f6f7f773bff8f19b7d6ad2aff
+worker_v2_sha256                 = 08ef58f47263341e899d941406ab9e8e68f5b9fd934f31ca24c48b84b94130ae
+manifest_v2_sha256               = d817860c44b62f6c206b7abc8835dbd576ac64341db05fe36e9404052a2a2181
+producer_v2_sha256               = 625e51e8445aa547e97ad0210615a008bbabab11ce6ad4aaa5cfd6d2ea42d753
+checker_v2_sha256                = 46445ae5cbea96c87b3548e1df227fc546d895a0d64f3c0a7fd9c74cf8a6e4b2
+workflow_sha256                  = 86806791346ed4cf9063a7c4fefaaa2c3aa414decc32973a3b4efa5633a41d7f
+binding_set_sha256               = b454d3b611b4adcc5b7a29a33103a677cc6a15e543a46a0fb11be84118565238
+```
+
+```text
+producer v2 self-test                         PASS
+checker v2 self-test                          PASS
+Python compile (producer/checker)             PASS
+canonical manifest contract digest            PASS
+frozen-v1 SHA and rewrite-count audit         PASS (1 + 1)
+focused Group mapping compatibility probe     PASS (A=2)
+exact-gate staged probe                       PASS (both positive/negative cases)
+complete v2 GAP selftest                      PASS (prior lane run; PASS/all_pass=true)
+current local GAP rerun                       BLOCKED (Win32 signal-pipe error 5)
+git diff --check (bound files)                 PASS
+```
+
+The current local launch block is an environment/process permission failure,
+not a substituted mathematical outcome. No commit, push, or dispatch was
+performed by Luna; parent remains the sole broker for a fresh GHA run.
+
+```text
+RUN_31909445026_MATH_STATUS=NO_CAMPAIGN_REACHED;
+V11_FAILURE=GAP_4_12_MAPPING_GROUP_AND_MTC_API_COMPATIBILITY;
+V11_STATUS=READY_FOR_PARENT_COMMIT_AND_FRESH_GHA;
+```

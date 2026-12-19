@@ -1,0 +1,35 @@
+﻿
+week3-battery-common.g loaded.
+MakeDn(9): r = (1,2,3,4,5,6,7,8,9)   s = (2,9)(3,8)(4,7)(5,6)
+  order(r) = 9  order(s) = 2  s*r*s^-1 = r^-1 : true
+  r as image list = [ 2, 3, 4, 5, 6, 7, 8, 9, 1 ]
+  s as image list = [ 1, 9, 8, 7, 6, 5, 4, 3, 2 ]
+MakeGn(9) block 1:  x -> [ 2, 3, 4, 5, 6, 7, 8, 9, 1 ]   y -> 
+[ 2, 1, 9, 8, 7, 6, 5, 4, 3 ]
+  x block1 = r        : true
+  y block1 = s*r      : true   ( = r*s ? false )
+  z := (y*x)^-1       = [ 3, 2, 1, 9, 8, 7, 6, 5, 4 ]  order 2
+  z*y*x = id          : true
+  cycle types x,y,z   : [ ,,,,,,, 1 ] [ 4 ] [ 4 ]
+  |<x,y>| block1      = 18
+  block 2:  x -> [ 1, 9, 8, 7, 6, 5, 4, 3, 2 ]  y -> 
+[ 2, 3, 4, 5, 6, 7, 8, 9, 1 ]
+  block 3:  x -> [ 1, 9, 8, 7, 6, 5, 4, 3, 2 ]  y -> 
+[ 2, 1, 9, 8, 7, 6, 5, 4, 3 ]
+D972D9Coordinates-style normal form:  r -> [ 1, 0 ]  s -> 
+[ 0, 1 ]  y_block1 -> [ 8, 1 ]  z -> [ 7, 1 ]
+mirror pin: #{g in S9 : x^g = x^-1 and y^g = y^-1} = 1
+L pin (i) count = 9   (i)+(ii) count = 1
+L = SH^5 satisfies both pins : true
+gap.exe : Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-ateli\
+At C:\Users\81905\Desktop\shadow-atelier\gap.ps1:13 char:1
++ & "$gapRoot\runtime\opt\gap-4.16.0\gap.exe" -q --quitonbreak -o 2g @E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Syntax warning:...p\shadow-ateli\:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(star)_dih chi=19 dir1 readingB: pi(e) = [ 0, 1, 2, 3, 4, 5, 6, 7, 8 ]
+er\scratchpad\connect_ben2_gapwit.g:58
+   (expected d_00 = e = [0..8])
+  Append(res, [First(List([0..8], a -> r^a), pi -> pi*yb*pi^-1 = rhs)]);
+                                                                 ^^^

@@ -1,0 +1,79 @@
+{
+  "schema": "ep-del-mechanical/v2",
+  "generated_by": {
+    "tool": "GAP 4.16.0",
+    "script": "scratchpad/ep_del_infra_probe_v1.g",
+    "script_sha16": "bab6d922f59a4ec2",
+    "task": "EP-DEL mechanical check per ruling 1731(a): wiring memo (scratchpad/ep_del_wiring_memo_v1.md, sha16 b0b7d3a116564784) resolved the prior stop (pinned JSON found, rho_o context IDs identified); this run attempts the alternate (chief_lib reconstruction) route before any blob decoding, per the memo's explicit priority order"
+  },
+
+  "pins_confirmed": {
+    "A1_chief_lib": "search/koubou157f_q3_chief_lib_v1.g -- loaded successfully, no SHA pin required by the memo for this file (Read() only)",
+    "A2_q3_chief_receipt": {
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_q3_chief_v1.json",
+      "sha256_pin_verified": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72",
+      "match": true
+    }
+  },
+
+  "STATUS": "PARTIAL -- infrastructure fully validated (group construction, Pi-side deletion maps), but the 40-test and EP-G2 were NOT run this pass; two distinct, precisely-diagnosed blockers remain (see below). Per instruction discipline, no guessed/rushed result is reported for the ternary outcome.",
+
+  "alternate_route_attempted_per_memo_priority": {
+    "instruction_compliance": "Per memo sec.5's instruction ('まず代替経路を試す'), the chief_lib reconstruction route (D972Q3HexPairs/D972Q3Pairs/D972Q3Deletions applied to freshly-built Q0/Q4/Pi3[3]/Pi4[3]) was attempted BEFORE any blob decoding of the registry (A4) -- the registry (A4, ci/b345_157ee_artifacts_32359956713/...) was NOT read this pass, consistent with 'not needed if chief_lib route works'",
+    "group_construction_results": {
+      "Q0_size": "1469664 (EXACT MATCH to memo W-5 table)",
+      "Q4_size": "583152628325845597028352 (EXACT MATCH to memo W-5 table)",
+      "Pi3[3]_size": "81 = 3^4 (matches q3.groups.PB3.generator_count=4)",
+      "Pi3[3]_marked_generator_labels": ["a12", "a13", "a23"],
+      "Pi4[3]_size": "59049 = 3^10 (matches q3.groups.PB4.generator_count=10)",
+      "Pi4[3]_marked_generator_labels": ["a12", "a13", "a14", "a23", "a24", "a34"],
+      "B2_size": "27 (Group(m3[1]=a12, m3[3]=a23) inside Pi3[3]) -- EXACT MATCH to memo's stated 'order-27 kernel' for B(2,3)",
+      "verdict": "All group-order calibration facts from the memo's W-5/W-6-style table independently reproduced exactly."
+    }
+  },
+
+  "W1_W2_independent_reproduction_instruction_point_5": {
+    "W2_DeleteGenerator_bracket_behavior": {
+      "method": "For all 4 strands x all 6 PB4 pairs (24 combinations), called D972Q3DeleteGenerator(4,strand,pair) and checked: result=[] if and only if strand is in pair",
+      "checked": 24,
+      "all_consistent": true,
+      "verdict": "W-2 REPRODUCED EXACTLY (24/24), independent of the memo's own report of this same fact"
+    },
+    "W1_H1_H2_shared_a_coordinate": {
+      "method": "Re-derived directly from v189 (sol/proof_r07_ten_occurrence_seven_block_action_bridge_v189.md) eq.(1.1)/(2.1): H1=im(a,b,c) with a=rho_xy; H2=im(d,a,e) with d=rho_ux, a=rho_xy (IDENTICAL to H1's first coordinate), e=rho_uy. This is a definitional fact of v189's own formulas, not a registry-dependent claim, so it was verified by direct inspection/re-derivation of the frozen source rather than by matching registry context IDs (this implementer did not load the registry this pass).",
+      "verdict": "W-1 CONFIRMED (structurally, via the frozen formula itself)"
+    }
+  },
+
+  "d_i_induced_maps_diagnostic": {
+    "method": "For each of 4 strands, attempted to build TWO induced homomorphisms via direct generator-index substitution per D972Q3Deletions(4): (a) Pi4[3] -> Pi3[3] using the 3 DIRECTLY AVAILABLE Pi3[3] marks (a12,a13,a23 all present as explicit marked_generators); (b) Q4 -> Q0 using Q0's only 2 marked permutations (q0x,q0y) PLUS a hypothesized third value z0:=(q0x*q0y)^-1 standing in for the 'missing' a13-analog (since Q0, unlike Pi3[3], has only 2 marked_permutations, not 3 -- hypothesis based on D972Q3HexPairs' own x,y,z=(xy)^-1 convention used elsewhere in chief_lib for this same Q0 object)",
+    "Pi4_to_Pi3_result": "WELL-DEFINED for all 4 strands (4/4) -- GroupHomomorphismByImages succeeded and is a genuine homomorphism in every case. This is a SOLID, positive, independently-confirmed result: the Pi-component (Pi4[3]->Pi3[3]) of the d_i strand-deletion maps is now concretely constructed and verified.",
+    "Q4_to_Q0_result": "NOT well-defined for ANY of the 4 strands (0/4) -- GroupHomomorphismByImages returned fail in every case, meaning the hypothesized z0:=(q0x*q0y)^-1 substitution for the 'a13' slot does NOT respect Q4's defining relations under this generator-index assignment.",
+    "diagnosis": "This is a CONCRETE, precisely-localized negative result, not a vague blocker: the hypothesis 'Q0's third pure-braid-pair value (a13-analog) equals (q0x*q0y)^-1, matching D972Q3HexPairs' internal x,y,z convention' is REFUTED by this direct GAP test. The correct correspondence between Q0's 2 marked permutations and PB3's 3 pair-generators (a12,a13,a23) is something OTHER than this natural-looking guess -- possibly a different combination, a sign/twist correction, or Q0's marked_permutations may not correspond to (a12,a23) at all (unlike Pi3[3]'s marks, which are explicitly labeled and directly confirmed correct via the 4/4 Pi-side success).",
+    "not_guessed_further": "Per instruction discipline (no guessed wiring for a first-class claim), this implementer did NOT try further ad hoc guesses (e.g. z0:=(q0y*q0x)^-1, z0:=q0x^-1*q0y, or sign variants) after the first natural hypothesis failed cleanly, since iterating through untested guesses on load-bearing wiring for a PROVED/REFUTED claim is exactly the kind of 'guess a decoding' the memo and prior rulings prohibit."
+  },
+
+  "EP_G2_status": {
+    "status": "NOT RUN",
+    "reason": "EP-G2 requires w_e, 'the corrected residual chain's literal word provenance' per v198 (1.3) (sol/proof_r07_endpoint_only_word_evaluator_v198.md sec.1, eq 1.3: epsilon_B=D_{1,B}e_B). The v198 document defines epsilon_B ABSTRACTLY ('can be computed once from its retained literal word provenance') but the excerpt read this pass does NOT give the literal word itself -- it is presumably in v194, v196, or v197 (referenced but not read this pass, given time budget), or in a separate pinned endpoint-receipt artifact not yet located. Per instruction point 2's own priority (EP-G2 must run FIRST, before the 40-test, and a failure there is a first-class stop), this implementer did not want to guess or synthesize a substitute w_e -- doing so risks a false EP-G2 pass/fail on a gate the instruction explicitly treats as make-or-break for (C-alpha)."
+  },
+
+  "forty_test_status": {
+    "status": "NOT RUN",
+    "reason": "Blocked by the Q4->Q0 wiring gap above. The Pi-component (4/4 wired and verified) alone is insufficient to compute the FULL E3/E4 = (Q-component) x (Pi-component) direct-product images needed for IsAbelian(<d_i(rho_o(x)), d_i(rho_o(y))>) -- both components are required since E3/E4 are direct products and abelianness must hold in the full group (though the memo does note this decomposes into per-factor IsAbelian checks, which is exactly why the Pi-side alone, even if fully computed, cannot yet be combined into a complete 40-cell answer)."
+  },
+
+  "ternary_outcome": "NONE -- this run reached neither PROVED, nor a partial-noncommutative list, nor REFUTED (EP-G2 failure). This is the instruction's own anticipated 'stop and report precisely' outcome for an unresolved wiring detail, now narrowed to ONE specific, concretely-diagnosed gap (Q4->Q0 marked-generator correspondence) plus ONE separate missing datum (w_e for EP-G2).",
+
+  "progress_since_v1": [
+    "v1 (search/certs/ep_del_mechanical_v1_20260830.json) could not locate the pinned JSON chain at all and stopped at a broad 'not found' state.",
+    "v2 (this cert) confirms all pinned artifacts ARE present, builds Q0/Q4/Pi3[3]/Pi4[3] exactly matching the memo's own calibration numbers, reproduces W-1 and W-2 independently, and fully wires the Pi-component of all 4 d_i maps (Pi4[3]->Pi3[3], 4/4 well-defined) -- a substantial, concrete narrowing of the original blocker down to one specific incorrect hypothesis (the Q0 a13-analog) plus the separate w_e datum for EP-G2."
+  ],
+
+  "recommended_next_step": {
+    "for_Q4_to_Q0_gap": "Either (a) the mathematician/Sol supply the correct Q0<->PB3-pair correspondence (which combination of q0x,q0y represents a13, if any -- possibly Q0's marks do not correspond to (a12,a23) at all and a different reading of coarse_models.Q0's semantics is needed), or (b) this implementer reads the registry (A4, already located and pinned) as the memo's designated fallback, since the natural chief_lib-only reconstruction hypothesis for the Q-side specifically (not the Pi-side, which worked) has now been cleanly refuted rather than merely 'not attempted'.",
+    "for_EP_G2_w_e": "Locate the literal word provenance for epsilon_B in v194/v196/v197 or a pinned endpoint-receipt JSON; not attempted this pass given time budget after the Q4->Q0 investigation."
+  },
+
+  "grade": "infrastructure-validated, wiring-incomplete; no EP-DEL verdict reached"
+}

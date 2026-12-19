@@ -1,0 +1,85 @@
+# Task 540 — independent Sol(max) audit of the post-PSL504 C2^2 Fourier rung
+
+Role: Sol mathematical auditor only.  Do not implement, run a large computation,
+edit any source, commit, push, or dispatch GHA.  Read this task fully, then read
+the named papers fully.  Write only the designated reply.
+
+## 1. Inputs and scope
+
+Read in full:
+
+1. `sol/fable_reply_r07_a0_paper_closure_v2_addendum.md`
+2. `sol/proof_r07_a0_post_psl504_c2fourier_lift_v438.md`
+3. `sol/sol_reply_537_audit_r07_a0_psl504_floor_v1.md`
+4. `sol/luna_reply_538_r07_a0_psl504_occurrence_floor_v1.md`
+
+The live premise is only the candidate/core result that the PSL504 floor is
+MEMBER; Task539 independently audits its executable payload in parallel.  Do
+not promote A0, COMMON, compatible lift, fake, Ihara, or Lean verification.
+
+## 2. Load-bearing mathematical audit
+
+Audit, with explicit proofs or counterexamples:
+
+1. From `Q0 = PSL(2,8) x G9`, `|G9|=2916`, derived-series sizes
+   `[2916,729,1]`, and the frozen marked embedding in `D9^3`, is it justified
+   that `G9' = C9^3`, `G9/G9' = C2^2`, and `1 x G9'` is characteristic under
+   every registered occurrence automorphism?
+2. Does the central-idempotent/Fourier split over `F3[C2^2]` apply to the
+   *actual compact-seed correction image*, including the five semilinear
+   occurrence maps and six correlated tags?  In particular, prove or refute
+   that the trivial source character maps only to the trivial target character
+   and the joint three nontrivial source characters map only to the joint
+   nontrivial target characters.
+3. The main possible trap: Fable v2 defines the legal relation subspace at
+   each quotient by `K_Q'=ker(tau_Q')`, whose dimension/action at the 2016 rung
+   was not computed.  Decide whether v438 legitimately avoids computing
+   `tau_Q'` by closing the 44 literal compact seeds under the four source
+   actors.  Does Theorem 1.1/normal generation make that closure exactly the
+   projected legal correction image, or is an additional tau/endpoint gate
+   required?
+4. Check the bounds in v438: per nontrivial character cycle dimension 504;
+   total occurrence ambient 18144, physical ambient 6048, correction rank at
+   most 1512, and seed-plus-four-action attempts at most 6180.  Check whether
+   initial seeds must be 44 total, 3*44, or another number, and whether action
+   closure can mix the three source characters.
+5. Check the iff in Theorem 3.1.  Given an audited trivial-sector MEMBER, does
+   joint nontrivial MEMBER exactly equal the full order-2016 floor MEMBER?
+   Does a nontrivial-sector NONMEMBER dual really imply full A0 NONMEMBER?
+6. Check the subsequent filtered statement: for `G9'=C9^3`, whether the
+   two-sided augmentation ideal in `F3[Q0] -> F3[Q1]` satisfies `I^25=0`, and
+   whether at most 24 positive-degree relative lift equations suffice to reach
+   the exact Q0 coarse equation.  State any twisting/associated-graded data
+   an implementation must retain.
+7. Compare v438 with Fable v2's exact tower (orders 2016, 54432, 1469664).
+   Recommend the fastest mathematically exact next implementation, including
+   the minimum certificate/payload required on MEMBER and NONMEMBER.
+
+## 3. Adversarial claim discipline
+
+Separate:
+
+- facts already cross-checked by independent implementations;
+- paper consequences conditional on the pinned finite inputs;
+- candidate machine facts needing an independent replay;
+- still-open conclusions.
+
+Pay special attention to left/right action conventions, character transport
+`lambda -> lambda o alpha^{-1}`, aggregation after occurrence transport,
+normalised exponent coordinates, and whether idempotent coefficients in F3
+can be replayed by literal conjugates.
+
+## 4. Required reply
+
+Write only:
+
+`sol/sol_reply_540_audit_r07_a0_c2fourier_next_rung_v1.md`
+
+End with exactly one core verdict line:
+
+- `C2FOURIER_NEXT_RUNG_SOUND`
+- `C2FOURIER_SOUND_AFTER_REPAIR`
+- `C2FOURIER_NEXT_RUNG_FAIL`
+
+If repair is needed, give exact replacement statements and corrected numeric
+bounds.  Include `verified=false` unless a genuine Lean proof is supplied.

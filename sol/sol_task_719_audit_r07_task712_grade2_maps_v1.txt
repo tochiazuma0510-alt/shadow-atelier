@@ -1,0 +1,57 @@
+Sol(max) Task719 - Task712 grade-two forward/adjoint map pair v1 release audit
+
+Role: adversarial mathematical/code auditor only. Do not edit implementation,
+run the large actual map build, run GHA, or perform git operations.
+
+Read in full:
+- sol/proof_r07_rho2_cegar_dual_decision_repair_v474.md
+- sol/sol_reply_626_reaudit_r07_rho2_targeted_dual_v474.md
+- sol/sol_reply_647_r07_task640_to_v474_grade2_launch_contract.md
+- sol/proof_r07_grade1_to_grade2_split_presentation_handoff_repair_v451.md
+- sol/luna_task_712_r07_grade2_forward_adjoint_maps_v1.md
+- sol/luna_reply_712_r07_grade2_forward_adjoint_maps_v1.md
+- search/d972_r07_grade2_forward_adjoint_maps_v1.py
+- search/check_d972_r07_grade2_forward_adjoint_maps_v1.py
+
+Parent-remeasured receipts:
+- producer: 42,763 bytes / 928 LF / final LF yes /
+  SHA-256 944ab92b4142ee58c24b6f570081e7a0785c0997a5a5bbf9c6b6dd126a6b77c3
+- checker: 40,753 bytes / 806 LF / final LF yes /
+  SHA-256 373c7fcc47faabc6957a7713c51cf4edeef0224c60269350e65e27d5c0aab5df
+
+Audit only release-critical finite matters; do not request generic hardening,
+style changes, a generalized grade framework, or unrelated optimization.
+
+1. Trace the producer's actual --emit path. Confirm exact dimensions/orders,
+   all 4 characters x 4 actors plus 4 B maps and their 20 adjoints, six coupled
+   monomials, six occurrence triples, exact g760-derived prefixes, correct
+   marked-quotient multiplication convention, and occurrence-before-physical
+   aggregation. No Task565 phase runner or dense matrix may be used.
+2. Check sparse semantics entry by entry: `(source,destination,c)` orientation,
+   duplicate combination mod 3, zero removal, legal ranges, canonical sorting,
+   inverse identities, and the mechanically transposed adjoint. Confirm the
+   word/right-extension convention required by v474 is not reversed.
+3. Establish checker independence: it must import/call neither producer,
+   Task565 producer/checker nor shared executable arithmetic. It must locally
+   reconstruct every expected table and compare the actual 40-table roster,
+   canonical bytes, counts/digests and EOF, not merely sample dot products or
+   trust producer metadata.
+4. Check source pins, fixed coordinate/occurrence/prefix receipts, safe and
+   atomic output directory behavior, exact CLI exclusion, bool-as-int rejection,
+   deterministic perfect-input route, unique terminal marker and false claim
+   boundary. A coordinated mutation of producer metadata and its recomputed
+   digest must not bypass checker-local constants.
+5. Execute only py_compile and both bounded selftests. Verify fixtures enter
+   production compiler/parser/application/transpose/inverse kernels and really
+   cover coefficient 2, cancellation, nontrivial prefix, both inverse pairs,
+   monomial mixing, transpose orientation, truncation and trailing data.
+6. Inspect only obvious performance blockers that would make the actual build
+   vacuous (accidental dense maps, quadratic duplicate handling, repeated full
+   context reconstruction). Do not perform a general optimization review.
+
+Reply only to sol/sol_reply_719_audit_r07_task712_grade2_maps_v1.md with:
+- exact verdict PASS_GRADE2_MAPS_V1_SAFE_FOR_GHA or FAIL_GRADE2_MAPS_V1;
+- SAFE_TO_DISPATCH_GHA=yes/no;
+- finding-by-finding evidence and bounded commands/results;
+- exact reply bytes/LF/final-LF/SHA-256;
+- ACTUAL_MAP_BUILD=DEFERRED_TO_GHA, GRADE2_DECISION=NOT_RUN, verified=false.

@@ -1,0 +1,158 @@
+{
+  "active_distribution": {
+    "active_count": 568,
+    "active_ratio_of_candidates": 0.7845303867403315,
+    "base_target6_lambda": 2,
+    "base_target6_name": "hexagon_1_coface_0",
+    "cancellation_to_zero_count": 156,
+    "cancelled_ratio_of_candidates": 0.2154696132596685,
+    "candidate_count_before_zero_deletion": 724,
+    "complete": true,
+    "first_active_relator_index": 9,
+    "first_active_scalar": 1,
+    "full_E4_enumerated": false,
+    "note": "single lambda (target6/hexagon_1_coface_0) only; see FRZ-B1 deferral for the 8-lambda-bundle union/568 ratio",
+    "pair_attempts": 886,
+    "scalar_distribution": {
+      "1": 284,
+      "2": 284
+    },
+    "source": "157eg full_d2_dual_correlation_v2 .correlation"
+  },
+  "block_overlap_structure": {
+    "all_11_pivots_pairwise_distinct": true,
+    "all_columns_independent": true,
+    "base_columns_distinct_component_element_pairs": 55,
+    "base_columns_elements_reused_across_relators": {
+      "component1": 5,
+      "component2": 3,
+      "component3": 2,
+      "component4": 3,
+      "component5": 2,
+      "component6": 2
+    },
+    "base_columns_occurrence_count": 76,
+    "base_columns_per_component_counts": [
+      10,
+      12,
+      18,
+      10,
+      12,
+      14
+    ],
+    "base_columns_per_relator_counts": [
+      8,
+      6,
+      8,
+      6,
+      4,
+      8,
+      12,
+      6,
+      4,
+      8,
+      6
+    ],
+    "column_count": 11,
+    "independent_flags_by_relator_index": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true,
+      "10": true,
+      "11": true
+    },
+    "pairwise_reduced_row_key_overlap_by_relator_pair": {
+      "10x11": 5,
+      "1x2": 3,
+      "1x3": 2,
+      "1x4": 2,
+      "1x5": 2,
+      "2x3": 5,
+      "2x4": 5,
+      "2x5": 5,
+      "3x4": 7,
+      "3x5": 5,
+      "3x6": 1,
+      "3x9": 1,
+      "4x5": 5,
+      "4x6": 1,
+      "4x9": 1,
+      "6x7": 5,
+      "6x9": 1,
+      "7x8": 8,
+      "9x10": 1
+    },
+    "rank_gain": 11,
+    "reduced_row_entry_count_by_relator_index": {
+      "1": 8,
+      "2": 6,
+      "3": 12,
+      "4": 10,
+      "5": 8,
+      "6": 8,
+      "7": 14,
+      "8": 10,
+      "9": 4,
+      "10": 8,
+      "11": 8
+    },
+    "reused_key_slot_count": 41,
+    "source": "157eh lexfirst_block_target6_v2 .translation_block + .base_columns",
+    "sum_of_per_column_unique_keys": 96,
+    "union_of_all_reduced_row_keys": 55
+  },
+  "generated_at_utc": "2026-08-21T11:34:12.378926+00:00",
+  "grade": "candidate (screening-stage analytics; not falsifier-reviewed; input receipts are themselves cross-checked, not this aggregation)",
+  "greedy_vs_lexfirst_retrodiction": {
+    "column_count": 11,
+    "dependent_or_zero_columns_under_lexfirst_order": 0,
+    "granularity": "11 base D2 relator columns of one lex-first block (NOT the 724-candidate/568-active correlation search stream, which is a separate, finer population -- see scope_limit below)",
+    "interpretation": "rank_gain == column_count == 11: every one of the 11 base relator columns was linearly independent under lex-first processing, i.e. there was zero dependent/cancelling column for a greedy+exclusion reordering to skip in this block. Retrodicted greedy gain over lex-first for this block = 0 columns. This is a first-class (not a failure) null result: lex-first was already optimal here because nothing was skippable, not because greedy and lex-first coincide in general.",
+    "rank_gain": 11,
+    "retrodicted_columns_greedy_could_have_skipped": 0,
+    "scope_limit": "This retrodiction is computed at the base_columns/translation_block granularity (11 relator-differential columns), which is the only granularity in the frozen receipts with an explicit independent/dependent flag per column. The 724-candidate / 568-active correlation search (reported separately under active_distribution) records no per-candidate counterfactual-necessity flag, so a greedy-vs-lex-first retrodiction at THAT finer granularity cannot be computed from these two receipts alone; not attempted here.",
+    "source": "157eh lexfirst_block_target6_v2 .translation_block"
+  },
+  "guard_self_assessment": {
+    "falsifier_grade": "candidate; not falsifier-reviewed",
+    "lane_namespace_koubou157f_only": true,
+    "machine_generated_values_only": true,
+    "no_hand_copied_values": true,
+    "search_crosscheck_separation": "n/a: this lane has no crosscheck counterpart yet; analytics-only aggregation of already-committed receipts",
+    "sol_files_unmodified": true,
+    "universe_preregistration_respected": true
+  },
+  "input_provenance": {
+    "157eg_full_d2_dual_correlation_v2": {
+      "bytes": 605197,
+      "path": "ci/b345_157eg_artifacts_32374248796/d972_b345_full_d2_dual_correlation_v2.json",
+      "sha256": "7c9de4d4aa5dc0facf94cec9c4b2b71d81c1b8cc590e84aa574cace18c1cb7d5"
+    },
+    "157eh_lexfirst_block_target6_v2": {
+      "bytes": 1314365,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json",
+      "sha256": "746ca938a962f4d918c07ee270d4e03c3e4f75e40689f3a0507c8daff9d57053"
+    }
+  },
+  "lane": "koubou157f-analytics-v1",
+  "prereg": {
+    "FRZ-B1": {
+      "predicate": "8 (union bound: <=12 per commander redefinition 2026-08-21) independent generation-ledger lambda duals' ACTIVE union / 568 ratio; >1.3 fires wall1, <=1.1 kills wall1",
+      "reason": "input universe redefined by commander 2026-08-21 to 157en producer run 32458556448's generation_ledger public duals (lambda_g1..lambda_g12); that run had not landed at the time this cert was produced. Do not compute until the artifact SHA is transcribed here per instruction.",
+      "status": "DEFERRED"
+    },
+    "FRZ-B2": {
+      "predicate": "Gamma_cube membership rate among the 724 candidates (>0 fires wall6(c), =0 kills wall6(c) only, wall6(a) survives)",
+      "reason": "commander ruling 2026-08-21: out of scope for this pass (\"計算ほぼゼロ\" analytics framing does not cover a fresh Gamma_cube subgroup-membership test against the 724 candidates; wall6 is not on the critical path at 1.3-2x). No cube-membership computation was attempted; the only Gamma_cube-adjacent data found (ci/b345_157ed_artifacts_32342044284/d972_b345_triple_cube_raw_lambda_census_v1.json, 17576 ordered triples of the 26 cube generators, all zero under the target6 lambda) is a different population from the 724 candidates and was not used.",
+      "status": "DEFERRED"
+    }
+  },
+  "schema": "koubou157f-analytics/v1",
+  "spec_source": "docs/notes/lift_algo_screening_v1.md sections 4.3, 5, 6.3-step-2"
+}

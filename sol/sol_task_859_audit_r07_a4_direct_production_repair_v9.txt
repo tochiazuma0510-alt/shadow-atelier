@@ -1,0 +1,43 @@
+# Sol(max) Task 859 — hostile audit of A4 v9 direct production repair
+
+Role: independent mathematical/code auditor.  Do not edit implementation,
+open the 841,367,330-byte archive, run GHA, use git, or demand cosmetic
+hardening.  Read completely:
+
+- `sol/luna_task_851_r07_a4_direct_production_repair_v9.md`;
+- `sol/luna_reply_851_r07_a4_direct_production_repair_v9.md`;
+- `search/d972_r07_word_independent_successor_kernel_v34.py`;
+- `crosscheck/check_d972_r07_word_independent_successor_kernel_v44.py`;
+- `search/d972_r07_word_independent_successor_kernel_gha_driver_v56.g`;
+- Task849's rejection and the v31/v41 owners named by Task851.
+
+Write only `sol/sol_reply_859_audit_r07_a4_direct_production_repair_v9.md`.
+
+Audit actual public production call paths, not helper presence, wrappers or
+post-hoc counters.  Rule separately on the five Task849 blockers: independent
+ordinary/physical bridge streams; typed MEMBER and ZERO_CORRELATION/K_RANK_RISE
+terminal bridge views with all load-bearing fields; one actual O(B) traversal
+with no inherited eager boundary roster or second scan; K-free real RESOURCE
+validation; and an independent nonempty-K positive path including a genuine
+scale-two owner.  Confirm the retained row-27/arbitrary-row-28 and genuine EOF
+gates still pass.  Check only material performance regressions (dense copies,
+duplicate B scans, K construction on RESOURCE); do not request a generic
+serializer, extra audit architecture or unrelated changes.
+
+Run bounded external-pycache fixtures and bash syntax checks sufficient to
+reproduce the reply.  A fixture counts only if instrumentation is reached
+inside the same production callable used by main.
+
+Return a seven-gate table and exactly one final decision:
+
+```text
+VERDICT=PASS|FAIL
+SAFE_TO_DISPATCH_GHA=yes|no
+A4=1/3 THROUGH ROW26   # unless all production gates are actually accepted
+COMMON/COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false
+```
+
+If FAIL, name only the minimal load-bearing repairs with file/line evidence;
+do not propose a redesign.
+

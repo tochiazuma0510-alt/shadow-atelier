@@ -1,0 +1,5 @@
+probe x^9-x-1 irreducible = true
+probe x^9-x-1 GaloisType = 9T34 order 362880
+probe C9 (subfield of Q(zeta_19)) irreducible = true
+probe C9 GaloisType = 9T1 order 9
+DONE

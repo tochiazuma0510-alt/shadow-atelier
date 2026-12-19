@@ -1,0 +1,285 @@
+{
+  "accepted_abstract_package": {
+    "A_abstract_core_order": 162,
+    "A_abstract_index_in_X": 3,
+    "A_abstract_order": 324,
+    "G1_order": 108,
+    "G2_order": 54,
+    "H_order": 18,
+    "U_order": 6,
+    "X_order": 972,
+    "abstract_description": "A=G1 x_H G2 inside X=G1 x_U G2",
+    "grade": "paper-proof/theorem-framework-relative, not row membership",
+    "source_pin": {
+      "input_pin_name": "dialogue",
+      "locator": "T-37 (including the explicit no-row-classifier caveat)"
+    }
+  },
+  "arithmetic_bridge": {
+    "A_to_image_witness": [],
+    "first_missing_datum": {
+      "additional_relative_marking_gap": "P5' pins equality of cyclic Kummer subgroups only, allows a unit exponent epsilon in (Z/9)^x, and explicitly disclaims equality of representatives.  The restriction maps to the common H are not serialized on the D972 row coordinates.",
+      "code": "IDX3-MARKED-COMMON-H-RESTRICTIONS-MISSING",
+      "repair_payload": {
+        "common_H_marking": [
+          "canonical row list and multiplication table for H",
+          "total res_1 and res_2 tables on the frozen G1/G2 rows",
+          "the unit exponent, conjugator, and representative convention"
+        ],
+        "completion": [
+          "enumerate the image from the generators",
+          "prove exactly 324 distinct rows",
+          "replay subgroup closure/inverses inside X972",
+          "emit rowwise image_to_A and A_to_image witnesses"
+        ],
+        "source_quotient": [
+          "canonical element list for Gamma",
+          "identity, inverse map, total multiplication table",
+          "named generators and a checked presentation"
+        ],
+        "typed_generator_rows": [
+          "chi(gamma_i) mod 36",
+          "Ihara f_{gamma_i} as a signed F2 word",
+          "PR_M image as the frozen canonical D972 key",
+          "restriction images in G1, G2, and common H"
+        ]
+      },
+      "statement": "The frozen corpus does not serialize the marked restriction homomorphisms res_1:G1->H and res_2:G2->H on the canonical K9/S4 rows.  In particular, no frozen unit-exponent/conjugator choice turns the P5' Kummer-subgroup equality into equality of marked representatives.",
+      "why_first": "The marked restriction maps are needed before one can enumerate the fibre product Gamma=G1 x_H G2.  Consequently there is no canonical identity/table/generator serialization for Gamma and no typed generator images under PR_M o Ih; selecting any 324 of the 972 rows would be an untyped membership guess."
+    },
+    "frozen_source_pins": {
+      "abstract_compositum_theorem": {
+        "input_pin_name": "dialogue",
+        "locator": "T-37"
+      },
+      "ihara_definition": {
+        "equations": [
+          "(1.5)",
+          "(1.6)",
+          "(1.7)",
+          "(1.8)",
+          "(1.9)",
+          "(1.10)",
+          "(1.11)",
+          "(1.12)",
+          "(1.13)"
+        ],
+        "input_pin_name": "paper_2405",
+        "physical_pdf_pages": [
+          4,
+          5
+        ]
+      },
+      "relative_kummer_marking": {
+        "input_pin_name": "p5prime",
+        "locators": [
+          "section 4, line 175",
+          "section 4, line 185"
+        ]
+      }
+    },
+    "generator_images": [],
+    "ihara_projection_action_witnesses": [],
+    "image_rows": [],
+    "image_to_A_witness": [],
+    "map_type": "a_M = PR_M o Ih : G_Q -> GT(M)",
+    "source_quotient": {
+      "elements": [],
+      "expected_name": "Gamma = Gal(L_1 L_2/Q)",
+      "expected_order": 324,
+      "generators": [],
+      "identity": null,
+      "identity_index": null,
+      "inverse_map": [],
+      "multiplication_table": [],
+      "presentation": null,
+      "status": "MISSING_FROM_FROZEN_CORPUS"
+    },
+    "status": "NOT_EMITTED_BLOCKED_UNKNOWN"
+  },
+  "canonical_universe": {
+    "checks": {
+      "canonical_key_count_972": true,
+      "canonical_keys_unique": true,
+      "p5prime_exact_representative_disclaimed": true,
+      "p5prime_unit_exponent_present": true,
+      "prior_audit_complete_list_absent": true,
+      "prior_audit_typed_map_absent": true,
+      "row_count_972": true,
+      "t37_abstract_fibre_product_present": true,
+      "t37_no_row_classifier_statement_present": true,
+      "word_artifact_declared_count_972": true,
+      "word_artifact_schema": true
+    },
+    "count": 972,
+    "sorted_key_list_sha256": "14f0bc7984e7e7835a04cbdd89d42436a508b4924ee7a27272114e91682377a6",
+    "status": "AUTHENTICATED_FINITE_UNIVERSE_ONLY",
+    "unique_count": 972,
+    "word_artifact_canonical_bytes_sha256": "283bf9cc728ced084a3b276e4496fbbc69026589813a2f31caa0dcb7a3682930",
+    "word_artifact_frozen_tuple_sha256": "32e78ca5b97cd8a6fa59a150dac77719c1b8cb527f0467570c4d284600465a91"
+  },
+  "claim": "No A_cand list and no arithmetic membership classification are emitted; the first irreducible typed source datum is absent.",
+  "destructive_mutants": [
+    {
+      "first_failure": "finite_subgroup.sorted_keys must contain exactly 324 rows",
+      "name": "MUT-SCALAR-324",
+      "rejected": true
+    },
+    {
+      "first_failure": "identity and subgroup generators are required",
+      "name": "MUT-FIRST-324-KEYS",
+      "rejected": true
+    },
+    {
+      "first_failure": "a full order-324 finite Galois source quotient is required",
+      "name": "MUT-NO-SOURCE-TABLE",
+      "rejected": true
+    },
+    {
+      "first_failure": "generator-level Ihara images are required",
+      "name": "MUT-NO-GENERATOR-IMAGES",
+      "rejected": true
+    },
+    {
+      "first_failure": "A_to_image needs 324 row witnesses",
+      "name": "MUT-ONE-WAY-WITNESS",
+      "rejected": true
+    }
+  ],
+  "finite_subgroup": {
+    "closure_witness": null,
+    "count": 0,
+    "generators": [],
+    "identity": null,
+    "inclusion_witness": null,
+    "inverse_witness": null,
+    "name": "A_cand",
+    "reason": "The marked restriction maps are needed before one can enumerate the fibre product Gamma=G1 x_H G2.  Consequently there is no canonical identity/table/generator serialization for Gamma and no typed generator images under PR_M o Ih; selecting any 324 of the 972 rows would be an untyped membership guess.",
+    "sorted_keys": [],
+    "status": "NOT_EMITTED_BLOCKED_UNKNOWN"
+  },
+  "generated_by": {
+    "author_role": "producer; current independent checker not read",
+    "python": "3.13",
+    "script": "search/d972_idx3_arithmetic_producer_v1.py",
+    "script_sha256": "cb931857f765b9cd117dc277ef0d1e7d04b7054528f1d90f8925f5ac8d05d3b6"
+  },
+  "input_pins": [
+    {
+      "bytes": 2983,
+      "expected_match": true,
+      "name": "mail",
+      "path": "ops/inbox_codex/sol_task_159h_next_axis.txt",
+      "sha256": "92ff294a880ad641325578566a9dd7d2afd06e4a39cc6ba0895377851672a18f"
+    },
+    {
+      "bytes": 1425,
+      "expected_match": true,
+      "name": "reroute",
+      "path": "ops/express/20260823_fable_sol_idx3_supply_reroute.md",
+      "sha256": "17ffadf4f43c88ad649489c9c9512ae7ae09e4f4e3d77dd8e15d307585231838"
+    },
+    {
+      "bytes": 710490,
+      "expected_match": true,
+      "name": "paper_2405",
+      "path": "papers/2405.11725-nonabelian-quotients-gt-elementary.pdf",
+      "sha256": "dafa86c0f9e475800067a27dfeaaf7ef38abfdc66a5686579af6c5b9e3a1bcf3"
+    },
+    {
+      "bytes": 234377,
+      "expected_match": true,
+      "name": "dialogue",
+      "path": "docs/対話帳.md",
+      "sha256": "a5eadcc04468b593e0a1c7896409a59b55c6442ca489df6a91aac60d6e128a06"
+    },
+    {
+      "bytes": 8155,
+      "expected_match": true,
+      "name": "p5prime",
+      "path": "docs/notes/c1prime_s4_p5prime_closure_v2.md",
+      "sha256": "3ce5f53923c63c20de95c5f5d36377457918ab5a7aa5ebb277de09a76e764bfc"
+    },
+    {
+      "bytes": 3753,
+      "expected_match": true,
+      "name": "canonical_addendum",
+      "path": "docs/notes/triad972_canonical_addendum_v2.md",
+      "sha256": "5dc660dd0023bf9b1986cefa65ec9947ad5b3b366f210933dbe09ac2544c7659"
+    },
+    {
+      "bytes": 15379,
+      "expected_match": true,
+      "name": "premise_reconciliation",
+      "path": "sol/luna_reply_157bt_q5_premise_reconciliation.md",
+      "sha256": "1f255b12093934a3944f5ac6a896b3b05d977c1441bdd6814c92b9f2c002817a"
+    },
+    {
+      "bytes": 176474,
+      "expected_match": true,
+      "name": "word_keys",
+      "path": "search/certs/d972_b4_word_key_artifact_v1_20260816.json",
+      "sha256": "564a921be8114bdeb963f679c121e8d9aa90e148c65e95e393874fcba843e9f9"
+    },
+    {
+      "bytes": 173224,
+      "expected_match": true,
+      "name": "k9",
+      "path": "certificates/K9.v1.json",
+      "sha256": "ceac37e0039454d41254e549569aecef415ef4e3e53e484b0fc33ef6bffb8e5e"
+    },
+    {
+      "bytes": 287984,
+      "expected_match": true,
+      "name": "s4",
+      "path": "certificates/S4.v2.json",
+      "sha256": "c878673aa96dc22e0039e2e2b7868d68984d684ffed622de713af4ad566e0f4d"
+    },
+    {
+      "bytes": 43751,
+      "expected_match": true,
+      "name": "nf972",
+      "path": "search/certs/nf972_sourcemap_a_tuples_v2_20260804.json",
+      "sha256": "cfa1f3a917e2cd9d21ceaa7f77539633ccb22e8585da8b3248609008d0391801"
+    },
+    {
+      "bytes": 3620,
+      "expected_match": true,
+      "name": "prior_negative_audit",
+      "path": "search/certs/a_ar_membership_audit_v1_20260816.json",
+      "sha256": "70ce07610e28c3ccceba703fc88a0a4dea55b6c3e2d0f06db73406054cfed212"
+    }
+  ],
+  "nonimplications": [
+    "The abstract equality |A|=324 is not a 324-row classifier.",
+    "The 324 escape28 roof targets are not elements of A_ar by type.",
+    "The equation 972/3=324 does not select rows or prove closure.",
+    "P5' cyclic-subgroup equality does not pin a representative or row map.",
+    "No finite Galois quotient or generator image may be reconstructed by lexicographic choice.",
+    "Nothing here proves arithmetic membership, non-membership, B4-A, or B4-B."
+  ],
+  "paper_page_image_audit": {
+    "equations_checked": [
+      "(1.5)",
+      "(1.6)",
+      "(1.7)",
+      "(1.8)",
+      "(1.9)",
+      "(1.10)",
+      "(1.11)",
+      "(1.12)",
+      "(1.13)"
+    ],
+    "finding": "These pages define Ih, PR_N, Ih_N, GT_arith(N), and the cyclotomic diagrams.  They do not provide a finite source quotient, named Galois generators, or D972 generator rows.",
+    "input_pin_name": "paper_2405",
+    "inspection_mode": "pdftocairo PNG at 150 dpi; page images viewed at original detail",
+    "pdf": "papers/2405.11725-nonabelian-quotients-gt-elementary.pdf",
+    "physical_pages": [
+      4,
+      5
+    ]
+  },
+  "schema": "d972-idx3-arithmetic-receipt/v1",
+  "status": "BLOCKED_UNKNOWN",
+  "verified": false
+}

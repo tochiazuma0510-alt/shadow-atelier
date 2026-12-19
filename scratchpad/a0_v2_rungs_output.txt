@@ -1,0 +1,6 @@
+A0V2 prelude Delta_order 357128352 Gamma_order 243 moved_points 977
+A0V2R Krad_order 2916 Krad_abelian_invariants [ 2, 2 ] N2_order 729 N2_abelian_invariants [ 9, 9, 9 ] N2_abelian true
+A0V2R N3_order 27 N3_abelian_invariants [ 3, 3, 3 ] N3_eq_cubes true N3_char_check_normal_in_Q0 true N2_normal_in_Q0 true
+A0V2R rung2 Qprime_order 2016 GammaQ_order 177147 GammaQ_abelian_invariants [ 9, 9, 9, 9, 9 ] d3 5 H1_N_F3_dim 3 time 250
+A0V2R rung3 Qprime_order 54432 GammaQ_order 6561 GammaQ_abelian_invariants [ 3, 3, 3, 9, 9 ] d3 5 H1_N_F3_dim 3 time 360
+A0V2R_DONE

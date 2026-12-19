@@ -1,0 +1,1351 @@
+{
+  "base_columns_vs_PB4_presentation": {
+    "all_11_relators_match": true,
+    "cited_cert": "C:/Users/81905/Desktop/shadow-atelier/search/certs/koubou158_ladder_L1_v2_1_20260822.json",
+    "cited_cert_sha256": "ebbd4daf93b1b7e7bb2491d99faa3f6f14eaf365aa7077a5e587c583afb0f019",
+    "note": "not re-derived in this D18 script (D18 uses PB4 presentation gradients directly, not 157eh base_columns, so there is nothing to independently match here beyond what L1 v2.1 already established); cited by SHA per item 3",
+    "per_relator": {
+      "1": true,
+      "10": true,
+      "11": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  "block_selection": {
+    "candidates_considered_min_dim_nonmember": [
+      {
+        "size_Ebar": 18,
+        "size_Gammabar": 18,
+        "start": 36
+      },
+      {
+        "size_Ebar": 18,
+        "size_Gammabar": 18,
+        "start": 45
+      },
+      {
+        "size_Ebar": 18,
+        "size_Gammabar": 18,
+        "start": 54
+      }
+    ],
+    "chosen_start": 36,
+    "honesty_correction_2026_08_22": "v1/v1.1 of this cert claimed selection via 'maximize |pi_U(Gammabar)|' applied to candidate_starts=[36,45,54] -- but that candidate list was ALREADY a hardcoded subset of known NON-MEMBER blocks, not the criterion's actual output. Honestly applying |pi_U(Gammabar)| to ALL 16 blocks selects block[0:9] (Gammabar=504, the unique maximum), which is L1's own primary block -- NOT block[36:45]. The criterion as originally stated was a post-hoc justification, not the true selection reason. See winner_by_honest_gamma_criterion below.",
+    "non_member_blocks_source": "search/certs/koubou158_ladder_L1_v2_1_<date>.json block_table_16 (non_member_blocks field)",
+    "tie": true,
+    "tie_break": "lowest start index (same convention as L1's block[0:9] choice)",
+    "true_criterion": "among the KNOWN NON-MEMBER blocks (from koubou158_ladder_L1_v2_1's 16-block table: [0, 36, 45, 54]), the ones with MINIMUM |Ebar| (i.e. distinct from L1's own block[0:9], |Ebar|=504), tie-broken by lowest start index",
+    "winner_by_honest_gamma_criterion_applied_to_all_16_blocks": 0
+  },
+  "canary1_reproduced": {
+    "base_gradient_sha256_reproduced": true,
+    "binding_dict_exact_match": true,
+    "canonical_gradient_sha256_reproduced": true,
+    "status": "EXPLAINED AND REPRODUCED (both digests byte-exact; re-run directly in this D18 script, not merely cited from L1)"
+  },
+  "canary2_interpretation_lock": {
+    "all_109_ok": true,
+    "caveat": "validates the s_j/nabla_b CONSTRUCTION, not the membership verdict at THIS block -- see seeds_all_project_to_zero above (same structural fact as L1)"
+  },
+  "condition_a_independent_second_certificate": {
+    "independent_crosscheck_reference": "crosscheck/check_koubou158_ladder_L1_v2_20260821.json (cited by SHA in input_provenance.L1_v2_independent_check)",
+    "reference": "search/certs/koubou158_ladder_L1_v2_20260821.json (block[0:9], |Ebar|=504) -- NOT re-run here, cited by SHA in input_provenance.L1_v2_cert",
+    "same_verdict": "NON-MEMBER at both block[0:9] (|Ebar|=504) and block[36:45] (|Ebar|=18) -- two structurally different quotients, same conclusion"
+  },
+  "condition_b_exhaustiveness": {
+    "exhaustive": true,
+    "expected": "11 * 18 = 198",
+    "note": "columns built by group-closure enumeration (enum_group), not a subsample -- asserted by require() above, not merely claimed",
+    "relator_translate_columns": 198
+  },
+  "condition_c_separator": {
+    "dense_listing_all_108_components": [
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "000102030405060708",
+        "index": 0
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "000807060504030201",
+        "index": 1
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "010008070605040302",
+        "index": 2
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "010203040506070800",
+        "index": 3
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "020100080706050403",
+        "index": 4
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "020304050607080001",
+        "index": 5
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "030201000807060504",
+        "index": 6
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "030405060708000102",
+        "index": 7
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "040302010008070605",
+        "index": 8
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "040506070800010203",
+        "index": 9
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "050403020100080706",
+        "index": 10
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "050607080001020304",
+        "index": 11
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "060504030201000807",
+        "index": 12
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "060708000102030405",
+        "index": 13
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "070605040302010008",
+        "index": 14
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "070800010203040506",
+        "index": 15
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "080001020304050607",
+        "index": 16
+      },
+      {
+        "coefficient": 0,
+        "component": 1,
+        "element_hex": "080706050403020100",
+        "index": 17
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "000102030405060708",
+        "index": 18
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "000807060504030201",
+        "index": 19
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "010008070605040302",
+        "index": 20
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "010203040506070800",
+        "index": 21
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "020100080706050403",
+        "index": 22
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "020304050607080001",
+        "index": 23
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "030201000807060504",
+        "index": 24
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "030405060708000102",
+        "index": 25
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "040302010008070605",
+        "index": 26
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "040506070800010203",
+        "index": 27
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "050403020100080706",
+        "index": 28
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "050607080001020304",
+        "index": 29
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "060504030201000807",
+        "index": 30
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "060708000102030405",
+        "index": 31
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "070605040302010008",
+        "index": 32
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "070800010203040506",
+        "index": 33
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "080001020304050607",
+        "index": 34
+      },
+      {
+        "coefficient": 0,
+        "component": 2,
+        "element_hex": "080706050403020100",
+        "index": 35
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "000102030405060708",
+        "index": 36
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "000807060504030201",
+        "index": 37
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "010008070605040302",
+        "index": 38
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "010203040506070800",
+        "index": 39
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "020100080706050403",
+        "index": 40
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "020304050607080001",
+        "index": 41
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "030201000807060504",
+        "index": 42
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "030405060708000102",
+        "index": 43
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "040302010008070605",
+        "index": 44
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "040506070800010203",
+        "index": 45
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "050403020100080706",
+        "index": 46
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "050607080001020304",
+        "index": 47
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "060504030201000807",
+        "index": 48
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "060708000102030405",
+        "index": 49
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "070605040302010008",
+        "index": 50
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "070800010203040506",
+        "index": 51
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "080001020304050607",
+        "index": 52
+      },
+      {
+        "coefficient": 0,
+        "component": 3,
+        "element_hex": "080706050403020100",
+        "index": 53
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "000102030405060708",
+        "index": 54
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "000807060504030201",
+        "index": 55
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "010008070605040302",
+        "index": 56
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "010203040506070800",
+        "index": 57
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "020100080706050403",
+        "index": 58
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "020304050607080001",
+        "index": 59
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "030201000807060504",
+        "index": 60
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "030405060708000102",
+        "index": 61
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "040302010008070605",
+        "index": 62
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "040506070800010203",
+        "index": 63
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "050403020100080706",
+        "index": 64
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "050607080001020304",
+        "index": 65
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "060504030201000807",
+        "index": 66
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "060708000102030405",
+        "index": 67
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "070605040302010008",
+        "index": 68
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "070800010203040506",
+        "index": 69
+      },
+      {
+        "coefficient": 2,
+        "component": 4,
+        "element_hex": "080001020304050607",
+        "index": 70
+      },
+      {
+        "coefficient": 0,
+        "component": 4,
+        "element_hex": "080706050403020100",
+        "index": 71
+      },
+      {
+        "coefficient": 1,
+        "component": 5,
+        "element_hex": "000102030405060708",
+        "index": 72
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "000807060504030201",
+        "index": 73
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "010008070605040302",
+        "index": 74
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "010203040506070800",
+        "index": 75
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "020100080706050403",
+        "index": 76
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "020304050607080001",
+        "index": 77
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "030201000807060504",
+        "index": 78
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "030405060708000102",
+        "index": 79
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "040302010008070605",
+        "index": 80
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "040506070800010203",
+        "index": 81
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "050403020100080706",
+        "index": 82
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "050607080001020304",
+        "index": 83
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "060504030201000807",
+        "index": 84
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "060708000102030405",
+        "index": 85
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "070605040302010008",
+        "index": 86
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "070800010203040506",
+        "index": 87
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "080001020304050607",
+        "index": 88
+      },
+      {
+        "coefficient": 0,
+        "component": 5,
+        "element_hex": "080706050403020100",
+        "index": 89
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "000102030405060708",
+        "index": 90
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "000807060504030201",
+        "index": 91
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "010008070605040302",
+        "index": 92
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "010203040506070800",
+        "index": 93
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "020100080706050403",
+        "index": 94
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "020304050607080001",
+        "index": 95
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "030201000807060504",
+        "index": 96
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "030405060708000102",
+        "index": 97
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "040302010008070605",
+        "index": 98
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "040506070800010203",
+        "index": 99
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "050403020100080706",
+        "index": 100
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "050607080001020304",
+        "index": 101
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "060504030201000807",
+        "index": 102
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "060708000102030405",
+        "index": 103
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "070605040302010008",
+        "index": 104
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "070800010203040506",
+        "index": 105
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "080001020304050607",
+        "index": 106
+      },
+      {
+        "coefficient": 0,
+        "component": 6,
+        "element_hex": "080706050403020100",
+        "index": 107
+      }
+    ],
+    "dense_listing_note": "full 108-slot raw vector (zero coefficients included) -- this is what 'dim 108' refers to (the ambient space is small enough to list in full), NOT that the separator's SUPPORT is 108",
+    "dimension": 108,
+    "field_status": "HISTORICAL (v1/v1.1 full-108-dim search; kept with its value per the no-rename policy); superseded as primary by separator_46_restricted",
+    "gamma_localization_not_applicable_to_dual": true,
+    "gamma_localization_not_applicable_to_dual_reason": "v1 of this cert checked whether the SEPARATOR phi's support was contained in components {4,6} and found support_components=[4,5], flagging it as a 'gamma_localization_confirmed: false' discrepancy. Mathematician's ruling 2026-08-22 (relayed by commander): Lemma L2-Gamma constrains the PRIMAL side (pi(nabla_b), pi(s_j)), not the dual separator phi; phi is determined by the condition 'annihilates all relator-translate rows with full-component support', so component-5 mass in phi is expected from cross-cancellation against relator gradients 10/11 (which connect a_23,a_24,a_34 and genuinely have component-5 mass -- per_component_counts shows 12 component-5 terms across the 11 relators). This field is RENAMED (not deleted) from v1's gamma_localization_confirmed to keep that misreading in the record. The correct L2-Gamma check is l2_gamma_strong_check below (on pi(nabla_b)/pi(s_j)), which DOES pass.",
+    "phi_nabla_b": 2,
+    "retraction_2026_08_22": "The mathematician's earlier reservation ('support 2 is anomalously small') is RETRACTED: the annihilator subspace at this block is up to 40-dimensional, so a weight-2 codeword is unremarkable (two independent linear constraints are enough to pin one down). The real thing to have scrutinized was the EXHAUSTIVENESS of the 198 rows, which condition_b_exhaustiveness above confirms directly (group-closure enumeration, not a subsample).",
+    "rows_violating_direct_check": 0,
+    "sparse_support_terms": {
+      "4,080001020304050607": 2,
+      "5,000102030405060708": 1
+    },
+    "support_components": [
+      4,
+      5
+    ],
+    "support_size": 2
+  },
+  "generated_at_utc": "2026-08-21T15:30:31.618496+00:00",
+  "grade": "candidate; cross-checked at block[0:9] independently (crosscheck/check_koubou158_ladder_L1_v2_20260821.json); this D18 block itself not yet independently re-checked by a separate implementation; NOT falsifier-reviewed",
+  "input_provenance": {
+    "157en_q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "157en_target6_dual_colgen_v2_receipt": {
+      "bytes": 14603356,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json",
+      "sha256": "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+    },
+    "L1_v2_cert": {
+      "bytes": 14963,
+      "path": "search/certs/koubou158_ladder_L1_v2_20260821.json",
+      "sha256": "f3d88490c171ec198c3c551a9a0a02e38d05166510e960a7f7bf062cde242ce8"
+    },
+    "L1_v2_independent_check": {
+      "bytes": 4277,
+      "path": "crosscheck/check_koubou158_ladder_L1_v2_20260821.json",
+      "sha256": "07563b0b65ac3f4a513b5c7d0f8229d2f9ad748d962bec3eb91d2f53b21f68d9"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "l2_gamma_strong_check": {
+    "Gammabar_U_equals_Ebar_U": true,
+    "all_108_seeds_project_to_zero": true,
+    "all_nonzero_seed_terms_strong_pass": true,
+    "branch_protocol": {
+      "action_if_triggered": "measure E4-level (pre-projection) nabla_b component support next, in the order: (1) z0 paper_product convention (2) coface slot0 table reading (3) FIXED_WORD alphabet -- NOT PERFORMED because not triggered",
+      "pi_nabla_b_component5_mass": 0,
+      "triggered": false
+    },
+    "l2_gamma_vacuity_note_falsifier_2nd_pass_2026_08_22": "falsifier's 2nd-pass judgement (relayed by commander): all three PASS conditions in this section are structurally guaranteed at THIS rung and carry NO independent testing power here (though the field values above are kept, per the no-rename/no-delete policy). Specifically: (1) the GROUP condition is unfalsifiable because Gammabar_U_equals_Ebar_U=true at all 4 NON-MEMBER blocks -- there is no element of Ebar outside Gammabar to ever violate it against; (2) the SEED condition is a vacuous universal quantification over an empty set (all 108 pi(s_j) are already the zero vector, so 'every nonzero term satisfies X' holds trivially with zero terms to check); (3) the COMPONENT condition is forced by construction, not measured: h1_word (built purely from FIXED_WORD and the letters +-4,+-6 of x0/y0/z0) literally never contains any Artin letter outside {4,6}, so nabla(h1_word) cannot have support outside {4,6} by the definition of the Fox derivative -- this was known before running the computation. The 'branch_protocol.triggered: false' result above is this same fact restated: the branch CANNOT fire, not merely that it happened not to.",
+    "note": "Lemma L2-Gamma, strong form (mathematician's ruling 2026-08-22): every nonzero term of pi(nabla_b) and of each nonzero pi(s_j) must have component in {4,6} AND group element in Gammabar_U = <pi(a_23), pi(a_34)>.",
+    "pi_nabla_b_component_violations": [],
+    "pi_nabla_b_group_violations": [],
+    "pi_nabla_b_nonzero_term_count": 21,
+    "pi_nabla_b_strong_pass": true,
+    "seed_detail": [
+      {
+        "seed": 1,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 2,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 3,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 4,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 5,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 6,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 7,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 8,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 9,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 10,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 11,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 12,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 13,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 14,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 15,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 16,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 17,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 18,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 19,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 20,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 21,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 22,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 23,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 24,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 25,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 26,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 27,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 28,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 29,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 30,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 31,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 32,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 33,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 34,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 35,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 36,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 37,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 38,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 39,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 40,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 41,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 42,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 43,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 44,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 45,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 46,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 47,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 48,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 49,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 50,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 51,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 52,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 53,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 54,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 55,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 56,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 57,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 58,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 59,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 60,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 61,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 62,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 63,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 64,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 65,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 66,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 67,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 68,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 69,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 70,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 71,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 72,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 73,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 74,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 75,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 76,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 77,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 78,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 79,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 80,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 81,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 82,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 83,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 84,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 85,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 86,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 87,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 88,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 89,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 90,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 91,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 92,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 93,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 94,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 95,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 96,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 97,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 98,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 99,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 100,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 101,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 102,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 103,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 104,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 105,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 106,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 107,
+        "strong_pass": true,
+        "zero": true
+      },
+      {
+        "seed": 108,
+        "strong_pass": true,
+        "zero": true
+      }
+    ],
+    "size_Ebar_U": 18,
+    "size_Gammabar_U": 18
+  },
+  "lane": "koubou158-ladder-v1",
+  "lean_formalization_note": "This certificate is sized for direct human/Lean verification: F3 arithmetic only (no group-theoretic library beyond finite permutation composition on 9 points and F3 vector dot products), ~198*avg_nonzero_terms_per_row multiplications (bounded, small). Presentation completeness (PB4's 11 relations forming a complete presentation) remains an assumed premise, not verified here -- see search/certs/koubou158_ladder_L1_v2_20260821.json's presentation_completeness_assumed field.",
+  "mutation_C_row_weight_note": "Falsifier mutation [C] (2026-08-21/22), reconfirmed here directly: dropping relator 1 or relator 7 from the 198-row span leaves rank(im D2)=68 UNCHANGED (measured: drop r1 -> 68, drop r7 -> 68); dropping relator 10 or 11 CHANGES it (measured: drop r10 -> 60, drop r11 -> 60). The 198-column exhaustiveness assert (condition_b) is structurally necessary, but not all 11 relators carry equal rank-weight at this block -- relators 10/11 dominate, 1/7 are redundant with the rest at this specific projection.",
+  "non_member_proved": true,
+  "r108": 68,
+  "r109": 69,
+  "rank_im_D2": 68,
+  "schema": "koubou158-ladder-D18/v1.2",
+  "seeds_all_project_to_zero": true,
+  "separator_46_restricted": {
+    "field_status": "PRIMARY as of v1.2 (mathematician ruling 2026-08-22: the {4,6}-restricted code being nonempty is itself the correct measurement supporting Lemma L2-Gamma's dual statement -- the target lives in Lambda_Gamma, so Lambda_Gamma* alone already separates it; see l2_gamma_vacuity_note below for why the 'strong check on phi' framing in v1.1 was a category error)",
+    "phi_nabla_b": 1,
+    "phi_nabla_b_verified_on_full_unrestricted_row": 1,
+    "restricted_ambient_dimension": 36,
+    "rows_violating_full_unrestricted_check": 0,
+    "selection_rule": "deterministic row-echelon extraction on the {4,6}-restricted coordinate space; observed support-minimal in practice (matches the full-108-dim search's support of 2), NOT proven global minimum over the full annihilator subspace (up to 19-dim here) -- exhaustive search over 3^19 combinations was not attempted",
+    "support": 2,
+    "terms": {
+      "4,010008070605040302": 2,
+      "6,000102030405060708": 1
+    },
+    "verification_method": "phi supported only on {4,6} has dot-product with ANY row equal to its dot-product with that row's {4,6}-part by construction (zero coefficient elsewhere); this was verified directly against the FULL unrestricted rows above (require(), not merely argued)"
+  },
+  "spec_source": "commander instruction 2026-08-21 (task 2, D18 formal certificate)",
+  "wall_clock_seconds": 14.356856099970173
+}

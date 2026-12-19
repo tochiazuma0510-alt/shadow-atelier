@@ -1,0 +1,110 @@
+{
+ "schema": "pilot2-ben5-A3/v1",
+ "alpha_beta": {
+  "alpha_analytic_re": 0.24689599616849214,
+  "alpha_analytic_im": -1.4002167744067746,
+  "beta_analytic_re": -0.08229866538949744,
+  "beta_analytic_im": 0.46673892480225826,
+  "alpha_Q": [
+   -2,
+   1
+  ],
+  "beta_Q": [
+   2,
+   3
+  ],
+  "alpha_imag_residual": 3.537042414169432e-16,
+  "beta_imag_residual": 4.815398528796474e-17,
+  "note": "ben4's float64 solution, twisted by mu; recognised in Q; VERIFIED exactly below"
+ },
+ "W": {
+  "gram": [
+   [
+    "2",
+    "0"
+   ],
+   [
+    "0",
+    "-1"
+   ]
+  ],
+  "b2_minus_ac": "2",
+  "J_squared_scalar": "1/2",
+  "t_squared": "-3/2",
+  "t": null,
+  "A_is_Q_rational_in_this_normalisation": false
+ },
+ "finding": "A|_W = -1/2 I + t J with t^2 = -3/2, which is not a square in Q.  Hence A lies in GL_4(Q(sqrt(-3/2))) and NOT in PGL_4(Q); P_1, P_inf are Galois-conjugate.  Since div(phi) = 9P_0 - 9P_inf is supported at ONE point, a Q-rational phi forces P_inf in X(Q): so the series normalisation CANNOT rationalise phi at any precision.  The quadratic twist nu^2 = t^2 is the repair (step D).",
+ "Q_exact_model_1": {
+  "monomials": [
+   "X1X1",
+   "X1X2",
+   "X1X3",
+   "X1X4",
+   "X2X2",
+   "X2X3",
+   "X2X4",
+   "X3X3",
+   "X3X4",
+   "X4X4"
+  ],
+  "coeffs": [
+   0,
+   0,
+   2,
+   0,
+   -2,
+   0,
+   -1,
+   -1,
+   0,
+   -1
+  ]
+ },
+ "C_exact_model_1": {
+  "monomials": [
+   "X1X1X1",
+   "X1X1X2",
+   "X1X1X3",
+   "X1X1X4",
+   "X1X2X2",
+   "X1X2X3",
+   "X1X2X4",
+   "X1X3X3",
+   "X1X3X4",
+   "X1X4X4",
+   "X2X2X2",
+   "X2X2X3",
+   "X2X2X4",
+   "X2X3X3",
+   "X2X3X4",
+   "X2X4X4",
+   "X3X3X3",
+   "X3X3X4",
+   "X3X4X4",
+   "X4X4X4"
+  ],
+  "coeffs": [
+   0,
+   0,
+   0,
+   12,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   -12,
+   0,
+   12,
+   0,
+   0,
+   -9,
+   0,
+   9,
+   0,
+   5
+  ]
+ }
+}

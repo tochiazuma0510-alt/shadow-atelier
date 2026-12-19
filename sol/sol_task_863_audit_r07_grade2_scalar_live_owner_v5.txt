@@ -1,0 +1,61 @@
+Sol Task 863 -- hostile audit of grade-two scalar live owner v5
+
+Role: independent Sol(max) mathematical/code auditor. Read this FULL mail,
+then read completely:
+
+1. `sol/sol_reply_857_audit_r07_grade2_scalar_live_owner_v4.md`;
+2. `sol/luna_task_860_r07_grade2_scalar_live_owner_v5.md`;
+3. `sol/luna_reply_860_r07_grade2_scalar_live_owner_v5.md`;
+4. `sol/proof_r07_grade2_dual_scalar_defect_compiler_v533.md`;
+5. `sol/proof_r07_grade2_joined_scalar_violation_receipts_v534.md`;
+6. the two v13 implementation files named by Task860.
+
+Write only `sol/sol_reply_863_audit_r07_grade2_scalar_live_owner_v5.md`.
+Do not edit implementation, use git/GHA/credentials/es7ops, run production,
+or open the 641 MB P1 artifact. Put pycache and bounded temporary data outside
+the repository.
+
+Audit exactly these release gates; do not request generic hardening:
+
+1. Both public seed paths execute without undefined names and implement the
+   44 direct seed evaluations independently, without importing a shared
+   executable seed helper.
+2. The separator parent is sealed and file-backed; both sides stream the
+   declared nonempty current-S rows, bind generation/order/width/head, prove
+   lambda(S_i)=0 and lambda(rho2)=1, and reject resealed row/head/generation,
+   lambda and rho2 mutations.
+3. RawDual is a genuine topological chain beginning at B-adjoint lambda and
+   continuing in nonreversed actor order. Every edge binds predecessor,
+   actor, exact accepted Task712 table identity and intermediate packed-q
+   receipt. A separate accepted DualPivot names the final raw node; normalized
+   pivot substitution and parent/order/direction/q/table mutations fail.
+4. ScalarEOF binds RawDual, exact P1 manifest/cache pass, global relation
+   stream, exactly 32,280 production origins and rolling scalar head.
+   Violation additionally binds word-node and scalar-prefix ancestry. Re-run
+   Task857's resealed-wrong-raw-dual attack.
+5. Task712 acquisition/checker/workflow receipt semantics and every selected
+   forward/adjoint table header/footer/count/dimensions/encoding/map kind/
+   filename slot are exact and linked into the RawDual chain.
+6. The scalar producer uses one authenticated sequential degree-two cache
+   pass, no `Presentation1.lift2`, no 96,776-trit precision-one reconstruction,
+   no repeated Task554 opens and no eager defect matrix. Confirm the claimed
+   extra-open counter and bounded throughput are reached on the public path.
+7. Public `--scalar-run` and `--scalar-check` enter the repaired owners. Their
+   nonempty bounded fixture must use the same validators as production and
+   cannot monkey-patch dimensions into an alleged 8,059-row terminal. A
+   malformed/truncated completed input is REJECTED, not UNKNOWN_RESOURCE.
+
+Independently compile and run only bounded tests, and add small adversarial
+probes where needed. Distinguish a sound scalar primitive from the still
+missing production base launch, physical materializer/current-S provider and
+actual grade-two result.
+
+Give a seven-row PASS/FAIL table, concise evidence with exact callable/line
+sites, commands and file byte/LF/SHA receipts. End exactly with:
+
+VERDICT=PASS or FAIL
+IMPLEMENTATION_ACCEPTED=yes or no
+ACTUAL_GRADE2_SCALAR_RUN=false
+GRADE2_MEMBER/NONMEMBER=NOT_DECIDED
+A0/COMMON/COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false

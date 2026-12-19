@@ -1,0 +1,119 @@
+{
+  "schema": "pgl28-independent-window-preregistration/v1",
+  "date": "2026-08-23",
+  "campaign": "sol-task-159i-priority-4-first-window",
+  "status": "FROZEN_BEFORE_EXECUTION",
+  "FRAME": "B3_GENTLE",
+  "DIR": "SURVIVAL_TEST_IN_STRICT_INDEPENDENT_INTERSECTION",
+  "object": {
+    "source": "K_PGammaL = M intersection N_E",
+    "target": "M = K^(9) intersection N_PSL(2,8)",
+    "E": "PGammaL(2,8) = PSL(2,8) semidirect Gal(F8/F2)",
+    "construction_type": "independent-intersection",
+    "type_warning": "There is no natural epimorphism PGammaL(2,8) -> PSL(2,8). This window is not a PSL lift.",
+    "arithmetic_prediction": "NONE"
+  },
+  "frozen_field_and_encoding": {
+    "field": "F2[a]/(a^3+a+1)",
+    "basis": ["1", "a", "a^2"],
+    "element_integer_encoding": "b0+b1*a+b2*a^2 maps to b0+2*b1+4*b2",
+    "projective_point_order": ["infinity", "0", "1", "a", "1+a", "a^2", "1+a^2", "a+a^2", "1+a+a^2"],
+    "matrix_normalization": "scan (a,b,c,d), divide by the first nonzero entry, retain one representative of each PGL class",
+    "frobenius": "infinity fixed and z maps to z^2",
+    "semilinear_normal_form": "normalized PGL permutation followed, in GAP right-action product convention, by Frobenius exponent e in {0,1,2}",
+    "canonical_element_key": "zero-based image tuple on the frozen projective-point order",
+    "word_convention": "paper AB corresponds to GAP B*A; permutation multiplication p*q means first p then q"
+  },
+  "frozen_marking_selection": {
+    "candidate_order": "lexicographic by (S image tuple, T image tuple)",
+    "eligibility": [
+      "ord(S)=2 and ord(T)=3",
+      "W=S*T^-1 has order 9 or 18",
+      "X=W^2 has order 9",
+      "Y=S^-1*X*S equals T^-1*X*T",
+      "Z=T^-2*X*T^2 and Z*Y*X=1",
+      "w2=T^-1*S and w2^2=Y",
+      "<S,T>=E and <X,Y>=E",
+      "theta=conjugation by S sends (X,Y) to (Y,X)",
+      "tau=conjugation by T sends (X,Y) to (Y,Z)"
+    ],
+    "selection": "lexicographically first eligible pair; no relaxation and no orbit sampling"
+  },
+  "strictness_and_core_gate": {
+    "expected_E_order": 1512,
+    "expected_derived_order": 504,
+    "expected_quotient": "E/PSL(2,8) = C3, measured by Frobenius exponent",
+    "B3_stability_test": "theta and tau must be automorphisms of the full marked E; the displayed inner witnesses must pass on generators",
+    "expected_core": "Core_B3(N_E)=N_E",
+    "fail_closed_rule": "If marking or B3 stability fails, do not use any preregistered cost. Stop after reporting the exact generated image/core datum; every strictness and cost must be recomputed in a later version.",
+    "independent_joint_image_rule": "Prove the target quotient and E have no nontrivial common quotient, then use the direct product. Do not infer this from their names."
+  },
+  "frozen_universes": {
+    "target_F2_quotient_order": 1469664,
+    "expected_strictness_ratio_M_over_K_in_F2": 1512,
+    "expected_source_F2_quotient_order": 2222131968,
+    "exact_order_parameter": 18,
+    "expected_raw_cartesian_cardinality": 39998375424,
+    "component_charming_set_mod_9": [0, 2, 3, 5, 6, 8],
+    "component_candidate_count": 3024,
+    "target_GT_rows": 972,
+    "target_rows_per_m_mod_9": 162,
+    "joined_candidate_count": 489888,
+    "joined_count_identity": "972*504 = (972/6)*3024"
+  },
+  "frozen_predicate": {
+    "component": "For every f in E' and every charming m, evaluate reduced hexagons (3.10),(3.11) and exact generation <X^(2m+1), f*Y^(2m+1)*f^-1>=E in exclusive order H10,H11,GEN.",
+    "joined": "Pair every one of the 972 accepted GT(M) rows with every f in E' having the same m mod 9. By direct-product/no-common-quotient, a pair passes exactly when its E component passes H10,H11,GEN.",
+    "filters_forbidden": ["settled-only", "arithmetic-subset", "random sampling", "word-length cap", "early stop"]
+  },
+  "CLAIM-COVER-1": {
+    "required_component_candidates": 3024,
+    "required_joined_candidates": 489888,
+    "required_target_rows": 972,
+    "required_raw_members_accounted_by_exact_factorization": 39998375424,
+    "required_materialization": [
+      "all 1512 E elements and all 504 derived elements",
+      "all 3024 component candidate stages",
+      "all 972 target rows",
+      "all 489888 joined candidate stages or an equivalent canonical full-stream digest",
+      "per-target fibre vector and its digest"
+    ]
+  },
+  "controls_and_mutants": {
+    "positive_controls": [
+      "field closure/inverses and a^3=a+1",
+      "PGL order 504, PGammaL order 1512, Frobenius order 3",
+      "derived subgroup equals the Frobenius-exponent-zero subgroup of order 504",
+      "all six charming residues and all 972 target rows are covered"
+    ],
+    "must_reject": [
+      "pretend quotient PGammaL->PSL",
+      "reverse-composition convention mutant",
+      "omit one Frobenius coset",
+      "replace full E generation by projection generation",
+      "settled-only filtering",
+      "old ratio/cost after a B3-core failure"
+    ]
+  },
+  "terminal_tokens": {
+    "marking_absent": "PGL28_MARKING_NOT_FOUND",
+    "core_or_strictness_changed": "PGL28_CORE_OR_STRICTNESS_CHANGED_STOP",
+    "full_census_survives": "PGL28_INDEPENDENT_WINDOW_SURVIVES",
+    "full_census_dies": "PGL28_INDEPENDENT_WINDOW_DIES",
+    "infrastructure_or_input_stop": "PGL28_INDEPENDENT_WINDOW_UNKNOWN"
+  },
+  "scope": "One finite PGammaL(2,8) independent-intersection window only. No arithmetic prediction, no Ihara image claim, no B4/genuine claim, no second-window [16,6,1] execution, and no Lean verification.",
+  "input_pins": [
+    {"path": "ops/inbox_codex/sol_task_159i_idx3_unblock_psl_select.txt", "bytes": 3592, "sha256": "4ca94abaa37a4c4d73236445b1974f0f9ecb78b2a9a5f94e485d77628d89d49b"},
+    {"path": "search/week3-psl-common.g", "bytes": 22184, "sha256": "e48e50d55562983415b5691d07e3d893182620b1f73b8fe35ea77815ad9695c4"},
+    {"path": "search/week3-battery-common.g", "bytes": 35094, "sha256": "aadf1afa5e1a171d10d0aa1f9657e823cad669b960e08da7b9e7618f2ea4f998"},
+    {"path": "search/week3-psl-S4.g", "bytes": 1361, "sha256": "72cc07454d35d1d371d095f5fa6b0c7044bdd8b509d4bfeceaaa482b6479a9f7"},
+    {"path": "certificates/K9.v1.json", "bytes": 173224, "sha256": "ceac37e0039454d41254e549569aecef415ef4e3e53e484b0fc33ef6bffb8e5e"},
+    {"path": "certificates/S4.v2.json", "bytes": 287984, "sha256": "c878673aa96dc22e0039e2e2b7868d68984d684ffed622de713af4ad566e0f4d"},
+    {"path": "search/certs/s4_settled54_v2_20260812.json", "bytes": 9674, "sha256": "6975c6863fda385f7f95e873094d85613c1a36047a069485078eee5011c7df38"},
+    {"path": "search/certs/b3_gentle_source_census_preflight_v1_20260823.json", "bytes": 887124, "sha256": "c30077133305c07ca0e58c9eaa700d42a512a6bbbce96c9c27d161e921e1aaf2"},
+    {"path": "crosscheck/verdicts/b3_gentle_source_census_v1_20260823.json", "bytes": 4931, "sha256": "e308a71323dc429d771d7fb86f507b3c17936716505dd6ca3ee3fbfdeecf7f4e"}
+  ],
+  "cross_checked": false,
+  "verified": false
+}

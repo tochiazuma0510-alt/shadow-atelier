@@ -1,0 +1,60 @@
+--- ord_P0 : consistency of the whole chain ---
+ord_P0(X4/X1) = 3 (from '3 P_0 + 3 R')  =>  ord_P0(phi) = 3*3 - ord_P0(B/X1^3) = 9 - 0 = 9
+cert ord_P0_phi = 9
+
+=========== A6.  p = 19 : third implementation ===========
+cubes in F_19 : [1, 7, 8, 11, 12, 18]
+2 is a cube mod 19 : False   2^6 mod 19 = 7
+4 is a cube mod 19 : False   4^6 mod 19 = 11
+order-9 elements  : [4, 5, 6, 9, 16, 17]
+m(Frob_19) = (19-1)/2 mod 18 = 9
+  p=37 : m=0, chi=p mod 9=1
+  p=73 : m=0, chi=p mod 9=1
+
+CONN1 model keys : ['-1', '1/5', '2', '3', '4', '5', '7']
+
+--- t0 = -1 --- keys: ['coord', 'disc_factorisation', 'disc_is_perfect_square', 'disc_primes', 'disc_primes_congruent_1_mod_3', 'factor_degrees', 'irreducible_over_Q', 'monic_coeffs_desc', 'primitive_coeffs_desc', 'scaling_c', 't0']
+  disc_primes : [2, 3, 5, 17, 31, 233, 307, 829] 
+  19 in disc_primes : False   lead coeff mod 19 : 18
+
+--- t0 = 1/5 --- keys: ['coord', 'disc_factorisation', 'disc_is_perfect_square', 'disc_primes', 'disc_primes_congruent_1_mod_3', 'factor_degrees', 'irreducible_over_Q', 'monic_coeffs_desc', 'primitive_coeffs_desc', 'scaling_c', 't0']
+  disc_primes : [2, 3, 5, 31, 15384767, 13691579617] 
+  19 in disc_primes : False   lead coeff mod 19 : 11
+  example_primes_psl_only : [19, 37, 73, 89, 107, 109, 181, 233, 251, 271, 307, 359, 379, 397, 431]
+  example_primes_outside_only : [13, 23, 29, 31, 43, 67, 79, 83, 97, 101, 103, 113, 131, 149, 157]
+  other keys : ['prime_bound', 'good_primes', 'observed_patterns', 'all_observed_lie_in_PGammaL', 'n_alien', 'alien_primes', 'n_psl_only', 'n_outside_only', 'n_ambiguous', 'patterns_outside_PSL_observed', 'patterns_in_PSL_not_observed', 'CONN2_unambiguous_primes', 'CONN2_consistent', 'CONN2_violations', 'CONN2_violation_examples', 'CONN2_rule', 'CONN2_rival_conductors_match_rate']
+
+--- t0 = 2 --- keys: ['coord', 'degree_9_shape_position', 't0']
+  NO disc_primes key ; degenerate/excluded model?  note = None
+
+--- t0 = 3 --- keys: ['coord', 'disc_factorisation', 'disc_is_perfect_square', 'disc_primes', 'disc_primes_congruent_1_mod_3', 'factor_degrees', 'irreducible_over_Q', 'monic_coeffs_desc', 'primitive_coeffs_desc', 'scaling_c', 't0']
+  disc_primes : [2, 3, 5, 2473, 9833, 1026536100911] 
+  19 in disc_primes : False   lead coeff mod 19 : 18
+  example_primes_psl_only : [17, 53, 73, 109, 127, 163, 181, 197, 199, 251, 307, 379, 397, 449, 467]
+  example_primes_outside_only : [13, 29, 31, 43, 47, 59, 67, 79, 103, 131, 137, 139, 149, 151, 173]
+  other keys : ['prime_bound', 'good_primes', 'observed_patterns', 'all_observed_lie_in_PGammaL', 'n_alien', 'alien_primes', 'n_psl_only', 'n_outside_only', 'n_ambiguous', 'patterns_outside_PSL_observed', 'patterns_in_PSL_not_observed', 'CONN2_unambiguous_primes', 'CONN2_consistent', 'CONN2_violations', 'CONN2_violation_examples', 'CONN2_rule', 'CONN2_rival_conductors_match_rate']
+
+--- t0 = 4 --- keys: ['coord', 'disc_factorisation', 'disc_is_perfect_square', 'disc_primes', 'disc_primes_congruent_1_mod_3', 'factor_degrees', 'irreducible_over_Q', 'monic_coeffs_desc', 'primitive_coeffs_desc', 'scaling_c', 't0']
+  disc_primes : [2, 3, 5, 61, 1093, 5411863] 
+  19 in disc_primes : False   lead coeff mod 19 : 18
+
+--- t0 = 5 --- keys: ['coord', 'disc_factorisation', 'disc_is_perfect_square', 'disc_primes', 'disc_primes_congruent_1_mod_3', 'factor_degrees', 'irreducible_over_Q', 'monic_coeffs_desc', 'primitive_coeffs_desc', 'scaling_c', 't0']
+  disc_primes : [2, 3, 5, 13, 43, 383, 14692096248421] 
+  19 in disc_primes : False   lead coeff mod 19 : 14
+  example_primes_psl_only : [37, 73, 89, 107, 109, 181, 233, 251, 271, 307, 359, 379, 397, 431, 433]
+  example_primes_outside_only : [13, 23, 29, 31, 43, 67, 79, 83, 97, 101, 103, 113, 131, 149, 157]
+  other keys : ['prime_bound', 'good_primes', 'observed_patterns', 'all_observed_lie_in_PGammaL', 'n_alien', 'alien_primes', 'n_psl_only', 'n_outside_only', 'n_ambiguous', 'patterns_outside_PSL_observed', 'patterns_in_PSL_not_observed', 'CONN2_unambiguous_primes', 'CONN2_consistent', 'CONN2_violations', 'CONN2_violation_examples', 'CONN2_rule', 'CONN2_rival_conductors_match_rate']
+
+--- t0 = 7 --- keys: ['coord', 'disc_factorisation', 'disc_is_perfect_square', 'disc_primes', 'disc_primes_congruent_1_mod_3', 'factor_degrees', 'irreducible_over_Q', 'monic_coeffs_desc', 'primitive_coeffs_desc', 'scaling_c', 't0']
+  disc_primes : [2, 3, 5, 7, 2592406253, 519349695983791] 
+  19 in disc_primes : False   lead coeff mod 19 : 18
+  example_primes_psl_only : [37, 53, 71, 89, 107, 109, 127, 163, 179, 181, 233, 251, 271, 359, 431]
+  example_primes_outside_only : [13, 23, 29, 31, 41, 43, 59, 97, 103, 113, 137, 139, 151, 157, 167]
+  other keys : ['prime_bound', 'good_primes', 'observed_patterns', 'all_observed_lie_in_PGammaL', 'n_alien', 'alien_primes', 'n_psl_only', 'n_outside_only', 'n_ambiguous', 'patterns_outside_PSL_observed', 'patterns_in_PSL_not_observed', 'CONN2_unambiguous_primes', 'CONN2_consistent', 'CONN2_violations', 'CONN2_violation_examples', 'CONN2_rule', 'CONN2_rival_conductors_match_rate']
+
+--- degree patterns mod 19, third implementation (Sylvester + Berlekamp + brute-force roots) ---
+  t0=3    squarefree(Res(f,f')!=0):True   #irred factors r=1  roots in F_19:0 F_361:0 F_6859:0
+  t0=4    squarefree(Res(f,f')!=0):True   #irred factors r=3  roots in F_19:2 F_361:4 F_6859:8
+  t0=5    squarefree(Res(f,f')!=0):True   #irred factors r=3  roots in F_19:2 F_361:4 F_6859:8
+  t0=7    squarefree(Res(f,f')!=0):True   #irred factors r=1  roots in F_19:0 F_361:0 F_6859:0
+  t0=1/5  squarefree(Res(f,f')!=0):True   #irred factors r=3  roots in F_19:2 F_361:4 F_6859:8

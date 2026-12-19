@@ -1,0 +1,16 @@
+{
+  "B4_kernel_index": 24,
+  "psimpl_gen_count": 6,
+  "psimpl_rel_count": 12,
+  "psimpl_abelian_invariants": [ 0, 0, 0, 0, 0, 0 ],
+  "P4side_low_index_le6_count": 44298,
+  "P4side_rank_histogram": {
+    "10": 485,
+    "11": 3120,
+    "6": 22653,
+    "7": 11775,
+    "8": 5705,
+    "9": 560
+  },
+  "P4side_torsion_subgroup_count": 50
+}

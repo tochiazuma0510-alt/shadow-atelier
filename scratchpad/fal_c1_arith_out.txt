@@ -1,0 +1,59 @@
+=========== A3.  c0 from the ben5 exact values ===========
+phi form      : phi = k * X_4^3 / B
+k             : -3456
+B_printed     : +256*X1X1X1 +1152*X1X2X2 +432*X1X2X4 +540*X1X4X4 +432*X2X2X3 -648*X2X3X4 +108*X3X3X3 +1539*X3X4X4 -1728*X4X4X4
+B_monomials   : ['X1X1X1', 'X1X1X2', 'X1X1X3', 'X1X1X4', 'X1X2X2', 'X1X2X3', 'X1X2X4', 'X1X3X3', 'X1X3X4', 'X1X4X4', 'X2X2X2', 'X2X2X3', 'X2X2X4', 'X2X3X3', 'X2X3X4', 'X2X4X4', 'X3X3X3', 'X3X3X4', 'X3X4X4', 'X4X4X4']
+B_coeffs      : [256, 0, 0, 0, 1152, 0, 432, 0, 0, 540, 0, 432, 0, 0, -648, 0, 108, 0, 1539, -1728]
+points        : {'P_0': ['1', '0', '0', '0'], 'P_1': ['3', '6', '-12', '8'], 'P_inf': ['3', '-6', '-12', '-8']}
+divisors      : {'div_phi': '9 P_0 - 9 P_inf', 'div_phi_minus_1': '9 P_1 - 9 P_inf'}
+X4 section    : 3 P_0 + 3 R with R = (3:0:-4:0)   R = ['3', '0', '-4', '0']  ord_R X4 = 3
+gates_exact   : {"ord_P0_phi": 9, "ord_P1_phi_minus_1": 9, "ord_Pinf_one_over_phi": 9, "sparse_in_t9": true, "phi_o_A_equals_1_over_1_minus_phi": true, "phi_o_A_equals_1_minus_1_over_phi": false, "phi_o_iota_equals_phi_over_phi_minus_1": true, "B_plus_B_o_iota_is_multiple_of_X4cubed": true}
+A matrix      : [['-1/8', '9/16', '27/32', '81/64'], ['-1/4', '5/8', '3/16', '-27/32'], ['1/2', '-1/4', '5/8', '-9/16'], ['-1/3', '-1/2', '1/4', '-1/8']]
+A^3 = I       : True
+
+monomial encoding sample: ['X1X1X1', 'X1X1X2', 'X1X1X3'] str
+P_0 = ['1', '0', '0', '0']    B(P_0) = 256    (spec claims 256)
+X1(P_0) = 1   => (B/X1^3)(P_0) = 256
+k / (B/X1^3)(P_0) = -27/2   (spec: -3456/256 = -27/2)
+class of  k/(B/X1^3)(P_0)  in Q*/(Q*)^3 : ({2: 2}, -1)  (sign is a cube, irrelevant)
+  -> c0 = lead * gamma3^3, gamma3 in Q*, so [c0]_3 = the above
+  [2^2] = ({2: 2}, 1)    [1/2] = ({2: 2}, 1)
+  MATCH [c0]_3 == [2]^2 : True
+
+u0 = uS4 = -1423828125/256  = -3^6*5^9/2^8 : True
+  [u0]_3 = ({2: 1}, -1)   [2] = ({2: 1}, 1)
+u_dih = 2^-7 : [u_dih]_3 = ({2: 2}, 1)  == [2^2] : True
+u_dih = -2^-7: [.]_3      = ({2: 2}, -1)
+
+--- ord_P0 : consistency of the whole chain ---
+ord_P0(X4/X1) = 3 (from '3 P_0 + 3 R')  =>  ord_P0(phi) = 3*3 - ord_P0(B/X1^3) = 9 - 0 = 9
+cert ord_P0_phi = 9
+
+=========== A6.  p = 19 : third implementation ===========
+cubes in F_19 : [1, 7, 8, 11, 12, 18]
+2 is a cube mod 19 : False   2^6 mod 19 = 7
+4 is a cube mod 19 : False   4^6 mod 19 = 11
+order-9 elements  : [4, 5, 6, 9, 16, 17]
+m(Frob_19) = (19-1)/2 mod 18 = 9
+  p=37 : m=0, chi=p mod 9=1
+  p=73 : m=0, chi=p mod 9=1
+
+CONN1 model keys : ['-1', '1/5', '2', '3', '4', '5', '7']
+
+--- t0 = -1 ---
+  disc_primes : [2, 3, 5, 17, 31, 233, 307, 829] 
+  19 in disc_primes : False   lead coeff mod 19 : 18
+
+--- t0 = 1/5 ---
+  disc_primes : [2, 3, 5, 31, 15384767, 13691579617] 
+  19 in disc_primes : False   lead coeff mod 19 : 11
+  example_primes_psl_only : [19, 37, 73, 89, 107, 109, 181, 233, 251, 271, 307, 359, 379, 397, 431]
+  example_primes_outside_only : [13, 23, 29, 31, 43, 67, 79, 83, 97, 101, 103, 113, 131, 149, 157]
+  other keys : ['prime_bound', 'good_primes', 'observed_patterns', 'all_observed_lie_in_PGammaL', 'n_alien', 'alien_primes', 'n_psl_only', 'n_outside_only', 'n_ambiguous', 'patterns_outside_PSL_observed', 'patterns_in_PSL_not_observed', 'CONN2_unambiguous_primes', 'CONN2_consistent', 'CONN2_violations', 'CONN2_violation_examples', 'CONN2_rule', 'CONN2_rival_conductors_match_rate']
+
+--- t0 = 2 ---
+Traceback (most recent call last):
+  File "C:\Users\81905\Desktop\shadow-atelier\scratchpad\fal_c1_arith.py", line 105, in <module>
+    print("  disc_primes :", m['disc_primes'][:25], "..." if len(m['disc_primes']) > 25 else "")
+                             ~^^^^^^^^^^^^^^^
+KeyError: 'disc_primes'

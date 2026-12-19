@@ -1,0 +1,186 @@
+{
+  "schema": "shadow-atelier/koubou158-witness-membership/v1",
+  "generated_by": "search/koubou158_witness_membership_v1.py",
+  "generated_at_unix": 1787336766.2037706,
+  "witness_word": [
+    1,
+    6,
+    6,
+    -4,
+    6,
+    6
+  ],
+  "witness_word_source": "search/certs/koubou158_sat_newcoord_v1_20260822.json (L=6 stage)",
+  "test": "pi_B(nabla_b) in F3[Ebar_B].pi_B(nabla_w) + im(D2bar_B), per block, NO prediction",
+  "blocks": {
+    "0": {
+      "start": 0,
+      "size_Ebar": 504,
+      "n_w_translate_columns": 504,
+      "n_relator_translate_columns": 5544,
+      "r_before": 2516,
+      "r_after": 2517,
+      "MEMBER": false,
+      "wall_seconds": 10.065753698348999,
+      "separator_canonical": {
+        "NOT_FOUND": {
+          "support": null,
+          "zero_column_count": 0,
+          "n_support2_candidates": 0,
+          "note": "no support-1 or support-2 separator found -- target may still be non-member with higher support, or this search's restriction to components {4,6} missed it (not exhaustive beyond support 2)."
+        }
+      },
+      "fallback_separator_backsub": {
+        "terms": {
+          "5,070300020806010405": 1,
+          "5,050407060100030208": 2,
+          "5,050401080206000307": 2,
+          "4,010604030007050208": 2,
+          "5,000602050307080104": 1,
+          "6,050407060100030208": 2,
+          "4,080205000307040601": 1,
+          "4,080201070504060300": 1,
+          "4,050407060100030208": 2,
+          "6,020504010003070806": 1
+        },
+        "note": "back-substitution separator (this implementation's own general method, not minimal-support) -- provided since the canonical support<=2 search found nothing at this block."
+      }
+    },
+    "36": {
+      "start": 36,
+      "size_Ebar": 18,
+      "n_w_translate_columns": 18,
+      "n_relator_translate_columns": 198,
+      "r_before": 86,
+      "r_after": 87,
+      "MEMBER": false,
+      "wall_seconds": 0.006175041198730469,
+      "separator_canonical": {
+        "NOT_FOUND": {
+          "support": null,
+          "zero_column_count": 0,
+          "n_support2_candidates": 0,
+          "note": "no support-1 or support-2 separator found -- target may still be non-member with higher support, or this search's restriction to components {4,6} missed it (not exhaustive beyond support 2)."
+        }
+      },
+      "fallback_separator_backsub": {
+        "terms": {
+          "6,010203040506070800": 1,
+          "5,020304050607080001": 2,
+          "5,010203040506070800": 2,
+          "5,010008070605040302": 1,
+          "5,000807060504030201": 2,
+          "4,010203040506070800": 1,
+          "4,000102030405060708": 1,
+          "4,000807060504030201": 1,
+          "4,080706050403020100": 1
+        },
+        "note": "back-substitution separator (this implementation's own general method, not minimal-support) -- provided since the canonical support<=2 search found nothing at this block."
+      }
+    },
+    "45": {
+      "start": 45,
+      "size_Ebar": 18,
+      "n_w_translate_columns": 18,
+      "n_relator_translate_columns": 198,
+      "r_before": 86,
+      "r_after": 87,
+      "MEMBER": false,
+      "wall_seconds": 0.0046710968017578125,
+      "separator_canonical": {
+        "NOT_FOUND": {
+          "support": null,
+          "zero_column_count": 0,
+          "n_support2_candidates": 0,
+          "note": "no support-1 or support-2 separator found -- target may still be non-member with higher support, or this search's restriction to components {4,6} missed it (not exhaustive beyond support 2)."
+        }
+      },
+      "fallback_separator_backsub": {
+        "terms": {
+          "5,050607080001020304": 1,
+          "5,060708000102030405": 2,
+          "5,060504030201000807": 1,
+          "5,070605040302010008": 2,
+          "5,050403020100080706": 1,
+          "5,040506070800010203": 1,
+          "4,050607080001020304": 2,
+          "4,060708000102030405": 2,
+          "4,010203040506070800": 2,
+          "4,070800010203040506": 2,
+          "4,000102030405060708": 2,
+          "4,080001020304050607": 2,
+          "4,020100080706050403": 2,
+          "6,030405060708000102": 1,
+          "4,010008070605040302": 2,
+          "4,060504030201000807": 2,
+          "4,000807060504030201": 2,
+          "4,080706050403020100": 2,
+          "4,070605040302010008": 2,
+          "4,030405060708000102": 1,
+          "4,040302010008070605": 1,
+          "6,040302010008070605": 1,
+          "1,080706050403020100": 2,
+          "1,080001020304050607": 2,
+          "1,070800010203040506": 2,
+          "1,070605040302010008": 2,
+          "1,060708000102030405": 2,
+          "1,060504030201000807": 2,
+          "1,050607080001020304": 2,
+          "1,050403020100080706": 2,
+          "1,040506070800010203": 2,
+          "1,040302010008070605": 2,
+          "1,030405060708000102": 2,
+          "1,030201000807060504": 2,
+          "1,020304050607080001": 2,
+          "1,020100080706050403": 2,
+          "1,010203040506070800": 2,
+          "1,010008070605040302": 2,
+          "1,000807060504030201": 2,
+          "1,000102030405060708": 2
+        },
+        "note": "back-substitution separator (this implementation's own general method, not minimal-support) -- provided since the canonical support<=2 search found nothing at this block."
+      }
+    },
+    "54": {
+      "start": 54,
+      "size_Ebar": 18,
+      "n_w_translate_columns": 18,
+      "n_relator_translate_columns": 198,
+      "r_before": 86,
+      "r_after": 87,
+      "MEMBER": false,
+      "wall_seconds": 0.0037980079650878906,
+      "separator_canonical": {
+        "NOT_FOUND": {
+          "support": null,
+          "zero_column_count": 0,
+          "n_support2_candidates": 0,
+          "note": "no support-1 or support-2 separator found -- target may still be non-member with higher support, or this search's restriction to components {4,6} missed it (not exhaustive beyond support 2)."
+        }
+      },
+      "fallback_separator_backsub": {
+        "terms": {
+          "4,040302010008070605": 1,
+          "5,050607080001020304": 2,
+          "5,050403020100080706": 2,
+          "5,040506070800010203": 1,
+          "5,040302010008070605": 2,
+          "4,040506070800010203": 1,
+          "6,050607080001020304": 1,
+          "4,050403020100080706": 1,
+          "4,050607080001020304": 1
+        },
+        "note": "back-substitution separator (this implementation's own general method, not minimal-support) -- provided since the canonical support<=2 search found nothing at this block."
+      }
+    }
+  },
+  "legality_note": "final legality adjudication of w as a member of the legal seed module is being decided by the mathematician in parallel -- this script only performs the rank/membership measurement, per commander instruction.",
+  "summary": {
+    "n_blocks": 4,
+    "n_MEMBER": 0,
+    "n_NON_MEMBER": 4,
+    "ALL_MEMBER": false
+  },
+  "interpretation": "w's Ebar_B-orbit does NOT reach pi_B(nabla b)+im(D2bar_B) at block(s) ['0', '36', '45', '54'] -- the 4-block inner-product screen (koubou158_sat_newcoord_v1) is confirmed to be only a necessary, not sufficient, condition: the remaining coker dimension at that block still blocks w's seed family. Both outcomes (per-block MEMBER or NON-MEMBER) are reported as definite information, per commander instruction (no prediction was made).",
+  "wall_seconds": 30.214557886123657
+}

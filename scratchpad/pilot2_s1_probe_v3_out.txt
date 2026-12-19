@@ -1,0 +1,28 @@
+﻿
+SCHEMA pilot2-s1-probe/v3
+
+===== CALIBRATION B: KMSV Example 5.27, (7,7,7), PSL(2,7) =====
+B_REL_s0s1si false  B_REL_sis1s0 true
+B_G_ORDER 168  TRANSITIVE true  PRIMITIVE true
+B_RH_2g_minus_2 4
+B_AUT_DESSIN_centralizer 1
+B_N_CLASSES_ORDER7 2
+B_N_GENERATING_TRIPLES 336
+B_REFINED_PASSPORTS [ [ 1, 1, 1 ], [ 2, 2, 2 ] ]
+B_COUNTS [ 168, 168 ]
+B_RIGIDITY_ALL_ONE true
+B_N_S7_OF_G_ORDER 168  OUTER_REALISED_IN_S7 false
+B_N_DESSINS 2
+B_PARTITION_by_normaliser [ [ [ 1, 1, 1 ] ], [ [ 2, 2, 2 ] ] ]
+B_POWERMAP n=1 on classes [ 1, 2 ]
+B_POWERMAP n=2 on classes [ 1, 2 ]
+B_POWERMAP n=3 on classes [ 2, 1 ]
+B_POWERMAP n=4 on classes [ 1, 2 ]
+B_POWERMAP n=5 on classes [ 2, 1 ]
+B_POWERMAP n=6 on classes [ 2, 1 ]
+B_PARTITION_by_powermap [ [ [ 1, 1, 1 ], [ 2, 2, 2 ] ] ]
+B_PARTITIONS_EQUAL false
+B_PREDICTED_FIELD_DEGREE_of_each_dessin [ 2, 2 ]
+B_KMSV_PUBLISHED_FIELD Q(omega), omega=(-1+sqrt(-7))/2, degree 2
+
+DONE

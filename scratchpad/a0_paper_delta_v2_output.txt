@@ -1,0 +1,21 @@
+gamma_class_sizes_in_Delta=[ 1, 1, 3, 3, 3 ]
+gamma_i_central_in_Delta=[ true, true, false, false, false 
+ ] Centre_Delta_order=27
+E3 coord 0: pi(gamma1) = z3 ? false  = z3^2 ? false  central_in_e3 ? true
+           pi(gamma2) trivial ? true
+E3 coord 1: pi(gamma1) = z3 ? false  = z3^2 ? false  central_in_e3 ? true
+           pi(gamma2) trivial ? true
+E3 coord 2: pi(gamma1) = z3 ? false  = z3^2 ? false  central_in_e3 ? true
+           pi(gamma2) trivial ? true
+E3 coord 3: pi(gamma1) = z3 ? false  = z3^2 ? false  central_in_e3 ? true
+           pi(gamma2) trivial ? true
+E3 coord 4: pi(gamma1) = z3 ? false  = z3^2 ? false  central_in_e3 ? true
+           pi(gamma2) trivial ? true
+E4 coord 5: pi(gamma1) = z4^k ? false  central_in_e4 ? false order=3
+E4 coord 6: pi(gamma1) = z4^k ? false  central_in_e4 ? false order=3
+E4 coord 7: pi(gamma1) = z4^k ? false  central_in_e4 ? false order=3
+E4 coord 8: pi(gamma1) = z4^k ? false  central_in_e4 ? false order=3
+E4 coord 9: pi(gamma1) = z4^k ? false  central_in_e4 ? true order=3
+Delta/<gamma1> order=119042784
+Sylow3_Delta_order=1594323 Gamma_exponent=9 Gamma_class=2
+A0P_DELTA2_DONE

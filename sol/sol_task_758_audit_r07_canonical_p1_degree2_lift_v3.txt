@@ -1,0 +1,100 @@
+# Sol(max) Task 758 — hostile audit of canonical P1-DAG degree-two lift v3
+
+You are Sol(max), mathematical/code auditor only.  Do not edit implementation,
+run real parents, build the 292 MB cache, use GHA, or perform git operations.
+Read this FULL mail, sections 1 through 8.  Write only
+`sol/sol_reply_758_audit_r07_canonical_p1_degree2_lift_v3.md`.
+
+## 1. Scope and sources
+
+Audit the exact current bytes of:
+
+- `search/d972_r07_canonical_p1_dag_degree2_lift_v3.py`
+- its source v2;
+- `sol/luna_task_755_r07_canonical_p1_degree2_lift_v3.md` and reply;
+- `sol/sol_reply_752_audit_r07_canonical_p1_degree2_lift_v2.md`;
+- proofs v483, v486, v491, v494 and v496;
+- the pinned semantic-v5, checker-v4, grade1-v4, grade2-prebuild and structural
+  sources actually imported or consumed by v3.
+
+Record exact byte/LF/SHA boundaries.
+
+## 2. Close every Task752 blocker
+
+Trace each Task752 blocker through the production call path, not only fixtures:
+
+1. exact checker-result outer/nested schemas, fixed ranks/counts/attempts,
+   equality/projector values, digest typing/linkage, six receipt hashes and
+   semantic-family recomputation;
+2. old seed defect at `CHARACTERS[origin["lower_character"]]`, with the new
+   target character used only by `compile_packet_v486`;
+3. no receipt-only second decode/pack/hash of reduction or actor parents;
+4. one ordered reduction field, streaming instruction verification, exact
+   predecessor/ancestry recurrence, row position/hash, final head/LF/count and
+   stream digest.
+
+Try bounded hostile mutations against production validators.  Distinguish a
+fixture weakness from a production defect.
+
+## 3. Recurrence and mathematical equality
+
+Audit all four origin kinds and all four actor letters.  Check lower-first
+triangular action, scale-before-reduction order, strict prior-only parent
+indices, complete P1 truncation equality, P0/aux zero gates, nonzero packet-P1
+projector and exact 8,059-row order.  Check separately the old-defect literal
+digest and the packet-projection literal digest.  A successful build must still
+mean exactly the v483+v486 canonical degree-two lift candidate and nothing
+stronger.
+
+## 4. Actual checker-v5 handoff warning
+
+The only forthcoming accepted P1 result will be emitted by checker-v5, because
+checker-v4 actual run stopped at its copied body-schema constant.  V3 currently
+pins/imports checker-v4 and its launch schema names `checker_v4`.  Decide
+explicitly whether v3 can honestly consume a checker-v5 result and workflow
+receipt.  Do not wave this away merely because the result JSON schema/marker is
+unchanged.  If the actual executable provenance is not bound, identify the
+smallest versioned amendment needed after checker-v5 freezes.  This is a
+release/provenance question, not a reason to redo arithmetic.
+
+## 5. Resource and avoidable work audit
+
+Check the hot path for dense/global matrices, duplicate decoded rows, whole-file
+instruction reads, duplicate reduction lists, unnecessary copies, accidental
+quadratic work, and hidden resume requirements.  Give an honest peak-resident
+upper-bound decomposition and distinguish disk bytes from RAM.  Do not demand
+new infrastructure unless a real production defect requires it.
+
+## 6. Bounded execution
+
+Run only compile/selftest and small mutation probes outside the repository.
+Confirm fixture reachability of the production helpers, including the
+mu != lambda seed regression, a real nonempty prior reduction with scale 2,
+letter-sensitive actor behavior, checker forgery rejection, and instruction
+ancestry mutations.  Do not create pycache in the repository.
+
+## 7. Claim boundary
+
+No actual 8,059-row replay, connection EOF, grade-two MEMBER/NONMEMBER, A0,
+COMMON, compatible cofinal lift, fake or Ihara witness may be inferred.  Use
+`verified=false` unless Lean actually proves the claim.
+
+## 8. Verdict
+
+Return one exact terminal pair:
+
+```text
+VERDICT=PASS_LIFT_V3_SAFE_FOR_NEXT_RELEASE
+SAFE_TO_BUILD_GHA_WORKFLOW=yes
+```
+
+or
+
+```text
+VERDICT=FAIL_WITH_FINITE_BLOCKERS
+SAFE_TO_BUILD_GHA_WORKFLOW=no
+```
+
+If the only remaining blocker is checker-v5 executable provenance, say so
+precisely and give the minimal v4 amendment; still return NO for dispatching v3
+unchanged.  Enumerate every blocker—no open-ended polish list.

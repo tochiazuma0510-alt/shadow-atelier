@@ -1,0 +1,100 @@
+{
+  "schema": "lins-index48-two-gate3g-preregistration/v1",
+  "authority": "ops/inbox_codex/sol_task_159j_frobenius_lins_next.txt section 2 / ruling 1627",
+  "frozen_before_execution": true,
+  "named_source_path": "search/certs/lins_index48_two_named_sources_v1_20260823.json",
+  "campaign": {
+    "FRAME": "B3_GENTLE",
+    "TARGET_OBJECT": "M=K^(9) intersection N_S4",
+    "SOURCE_OBJECTS": [
+      "K_L48A=M intersection Core_B3(L_43FE)",
+      "K_L48B=M intersection Core_B3(L_A30E)"
+    ],
+    "PREDICATE": "full Def.3.1 / Prop.3.4 / Prop.3.6 / Def.3.7 on every source GT row; charming is an internal predicate stage",
+    "FIBRE_DEFINITION": "formula (3.60), direct m mod 18 and marked quotient projection to all 972 GT(M) targets",
+    "TERMINAL_SCOPE": "each of the two fixed named finite sources separately; no B3-witness, genuine, B4, all-refinement, arithmetic, IDX3, or 648 claim"
+  },
+  "structural_universe_per_source": {
+    "K_ord_gate": "lcm of marked x and y orders in the exact joint quotient; expected 36 but must be recomputed",
+    "joint_component": "J_L=<((G9)x,q_L(x)),((G9)y,q_L(y))> inside G9 x q_L(F2)",
+    "joint_component_expected_order_from_pinned_export": 5832,
+    "PSL2_8_order": 504,
+    "full_F2_quotient_expected_order": 2939328,
+    "raw_cartesian_expected_cardinality": 105815808,
+    "raw_definition": "all Z/36Z x (J_L x PSL(2,8)) members, accounted by exact finite factorization",
+    "component_charming_candidate_expected_cardinality": 34992,
+    "full_charming_candidate_expected_cardinality": 17635968,
+    "component_candidate_definition": "all charming m in Z/36 and all f in [J_L,J_L]",
+    "PSL_candidate_definition": "all 3024 generation_detail rows of certificates/S4.v2.json, never settled-only",
+    "target_definition": "fresh full-predicate 972-row GT(M) roster",
+    "no_word_cap": true,
+    "no_early_stop": true,
+    "no_settled_filter": true,
+    "no_charming_post_filter": true
+  },
+  "claim_cover": {
+    "claim_id": "CLAIM-COVER-LINS48-2",
+    "required_named_sources": 2,
+    "required_component_candidate_evaluations_per_source": 34992,
+    "required_PSL_candidate_records_per_source": 3024,
+    "required_target_rows": 972,
+    "required_outputs": [
+      "complete joint-component predicate trace and stage histogram",
+      "complete GT(J_L) roster",
+      "complete GT(K_L48*) source roster",
+      "all direct reductions",
+      "complete 972-entry fibre vector including zeroes",
+      "raw/source/target/reduction/fibre digests"
+    ],
+    "completion_rule": "both sources complete every required count or STATE_STOP; a survivor, empty fibre, or first source result never terminates the second source"
+  },
+  "outcome_preregistration": {
+    "K_L48A": "UNSET_AT_STRUCTURAL_PREREGISTRATION",
+    "K_L48B": "UNSET_AT_STRUCTURAL_PREREGISTRATION",
+    "forbidden_imports": ["Q8 survival sign", "K36 survival sign", "Heisenberg survival sign", "dihedral prediction", "arithmetic image or IDX3 sign"]
+  },
+  "fail_close_gates": [
+    "all pinned files match bytes and SHA256",
+    "the recovered export contains exactly the two selected node ids and each row byte-semantically equals the named-source copy",
+    "B3 quotient orders, braid relation, x=sigma1^2, y=sigma2^2, c=(sigma1 sigma2 sigma1)^2, and LINS source digests replay",
+    "Core_B3(L)=L and the complete canonical generator-word lists remain pinned",
+    "each marked pure image has order 8 and the registered Q8 relations, including its distinct c image, hold",
+    "the joint marked subgroup has order 5832, both component projections are onto, and the strict kernel ratio to G9 is exactly 2",
+    "the derived subgroup is reconstructed as a normal closure and all charming candidates are evaluated",
+    "K_ord, split roof with PSL(2,8), raw cardinality, and predicate factorization are exact",
+    "all 3024 PSL candidate records are replayed and exactly the full-predicate pass roster is used",
+    "every GT source row is materialized and reduced by formula (3.60), with no omission, duplicate, or early stop",
+    "all 972 targets are present and the fibre-entry sum equals the source-row count",
+    "the index-8 95cf80 control is skipped as a K_Q duplicate only if marked PB3 equivalence is established; otherwise the non-equivalence is recorded"
+  ],
+  "destructive_controls_and_mutants": [
+    "sigma1/sigma2 decoder swap against the registered anchors",
+    "inverse convention and word multiplication reversal",
+    "paper-m/artifact-exponent shift",
+    "direct product in place of the exact generated joint subgroup",
+    "delete the Q8 central element",
+    "replace the registered c image by 1 or x^2 as the opposite-source twist",
+    "drop charming unit or charming commutator",
+    "confuse onto with charming",
+    "settled-only PSL membership",
+    "source omission, source duplicate, target-key flip, reduction-key flip",
+    "representative changes m->m+36 and f->f*x^4"
+  ],
+  "producer_checker_firewall": {
+    "producer_must_not_open_or_import_checker_source": true,
+    "checker_receives_only": [
+      "search/certs/lins_index48_two_gate3g_receipt_v1_20260823.json",
+      "search/certs/lins_index48_two_gate3g_execution_manifest_v1_20260823.json"
+    ],
+    "cross_checked_requires_independent_checker": true
+  },
+  "execution": {
+    "preferred": "local exact finite computation",
+    "GHA_only_if_local_infeasible": true,
+    "workflow_changes_authorized": false,
+    "git_commit_push_dispatch_owner": "parent Sol session only"
+  },
+  "status": "PREREGISTERED_NOT_EXECUTED",
+  "cross_checked": false,
+  "verified": false
+}

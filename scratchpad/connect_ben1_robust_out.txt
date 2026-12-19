@@ -1,0 +1,22 @@
+== [G-C2] robustness probe ==
+target: m(gamma_0) = SH = [2, 3, 4, 5, 6, 7, 8, 9, 1] , m(gamma_1) = Y_geom = [4, 8, 9, 6, 7, 2, 1, 3, 5]
+
+  t_start = 1e-12   margin ratio 4.16e+05      m(g0) = [2, 3, 4, 5, 6, 7, 8, 9, 1]  m(g1) = [4, 8, 9, 6, 7, 2, 1, 3, 5]  [OK]
+  t_start = 1e-18   margin ratio 1.93e+08      m(g0) = [2, 3, 4, 5, 6, 7, 8, 9, 1]  m(g1) = [4, 8, 9, 6, 7, 2, 1, 3, 5]  [OK]
+  t_start = 1e-24   margin ratio 8.97e+10      m(g0) = [2, 3, 4, 5, 6, 7, 8, 9, 1]  m(g1) = [4, 8, 9, 6, 7, 2, 1, 3, 5]  [OK]
+
+-- stricter no-swap margin (4 -> 10) --
+  m(g0) = [2, 3, 4, 5, 6, 7, 8, 9, 1]  m(g1) = [4, 8, 9, 6, 7, 2, 1, 3, 5]  [OK]
+
+-- non-circular gamma_1 : a SQUARE contour around 1 (corners 1+-0.25+-0.25i) --
+  contour: t* -> 0.75 -> 0.75-0.25i -> 1.25-0.25i -> 1.25+0.25i -> 0.75+0.25i -> 0.75 -> t*
+  (counter-clockwise, and it does NOT enclose 0 or the chart-escape t = 2)
+  m(gamma_1, square) = [4, 8, 9, 6, 7, 2, 1, 3, 5]  [OK]
+
+-- group-theoretic fingerprint of the MEASURED triple --
+  |<m(g0), m(g1)>| = 504   (PSL(2,8) has order 504)
+  cycle types: m(g0) (9,)  m(g1) (9,)  m(ginf) (9,)   (passport [9],[9],[9])
+  transitive on 9 points : True
+  fingerprint OK : True
+
+ROBUSTNESS VERDICT = PASS

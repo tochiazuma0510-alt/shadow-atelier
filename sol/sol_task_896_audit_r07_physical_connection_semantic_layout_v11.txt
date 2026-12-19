@@ -1,0 +1,39 @@
+Sol Task896 -- narrow release audit of physical-connection v11 semantic layout repair
+
+Role: independent Sol(max) code/authority auditor.  Read AGENTS.md, Luna
+Task/Reply895, Sol Reply892, workflows v10/v11 and the failed-run log fact for
+`33875933747/1`, job `101032793346`.  Write only
+`sol/sol_reply_896_audit_r07_physical_connection_semantic_layout_v11.md`.
+Do not implement, commit, push, fire GHA, download large artifacts, or request
+generic hardening.
+
+Audit only:
+
+1. v11 preserves the accepted v10 workflow except version/marker/upload
+   labels and the eight semantic CLI paths.
+2. The six receipts point exactly under `task729-six-receipts/`; the checker
+   result and workflow receipt point exactly under
+   `task757-checker-only-output/`.  No basename search, wildcard, fallback,
+   caller-selected root, or artifact reshaping is introduced.
+3. The producer receives all eight existing files in the correct option
+   order, while every old flat path is absent.  Test this with a bounded
+   external temporary layout matching the pinned artifact roster.
+4. All v10 authority conclusions, exact artifact/source/executable pins,
+   repository-id guards, v6/v7 commands, O(B) state, resume/publication
+   boundary, 330/360-minute caps and final checker condition are unchanged.
+5. Safely parse YAML, extract and `bash -n` all run blocks/heredocs, compile
+   both Python heredocs and execute the already bounded v6/v7 selftests.
+   Confirm exactly one fresh marker `[task895-physical-connection-v11]`.
+
+Report receipts and a compact gate table.  PASS permits root to commit/push
+v11 and fire that marker exactly once.  End exactly:
+
+```text
+VERDICT=PASS or FAIL
+IMPLEMENTATION_ACCEPTED=yes or no
+SAFE_TO_PUSH_TRIGGER_GHA=yes or no
+PHYSICAL_CONNECTION=false
+GRADE2_MEMBER/NONMEMBER=NOT_DECIDED
+A0/COMMON/COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false
+```

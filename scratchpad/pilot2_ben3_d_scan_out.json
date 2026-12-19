@@ -1,0 +1,144 @@
+{
+    "dimension_scan": [
+        {
+            "dim_D2_largestgap": 3,
+            "pivots": [
+                0,
+                1,
+                2
+            ],
+            "dim_D1_threshold": 3,
+            "gap_ratio": 1.8437808412673924e7,
+            "N": 180,
+            "ntriv": 16,
+            "predicted": 3,
+            "k": 2,
+            "seconds": 12.293999910354614,
+            "runner_up": 1.878416222647258,
+            "match_D1": true,
+            "rows": 212,
+            "match_D2": true
+        },
+        {
+            "dim_D2_largestgap": 6,
+            "pivots": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+            ],
+            "dim_D1_threshold": 6,
+            "gap_ratio": 1.3092756067692335e8,
+            "N": 220,
+            "ntriv": 15,
+            "predicted": 6,
+            "k": 4,
+            "seconds": 18.518999814987183,
+            "runner_up": 2.8359080354746347,
+            "match_D1": true,
+            "rows": 264,
+            "match_D2": true
+        },
+        {
+            "dim_D2_largestgap": 10,
+            "pivots": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                10
+            ],
+            "dim_D1_threshold": 10,
+            "gap_ratio": 3.662018432637816e9,
+            "N": 280,
+            "ntriv": 20,
+            "predicted": 10,
+            "k": 6,
+            "seconds": 38.676000118255615,
+            "runner_up": 1.772121558416492,
+            "match_D1": true,
+            "rows": 334,
+            "match_D2": true
+        },
+        {
+            "dim_D2_largestgap": 14,
+            "pivots": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+            ],
+            "dim_D1_threshold": 25,
+            "gap_ratio": 6.0222543336770584e10,
+            "N": 340,
+            "ntriv": 20,
+            "predicted": 14,
+            "k": 8,
+            "seconds": 67.60500001907349,
+            "runner_up": 2.6441167102729435,
+            "match_D1": false,
+            "rows": 409,
+            "match_D2": true
+        }
+    ],
+    "k6_lacunary": [
+        5,
+        4,
+        1.0808644137568716e-11,
+        3.179361997648564
+    ],
+    "band ratio inradius/rho": 0.9144701517014953,
+    "k=6 most lacunary basis vector (idx,res,off/on)": [
+        5,
+        4,
+        1.0808644137568716e-11,
+        3.179361997648564
+    ],
+    "k2_scan_echelon_pivots": [
+        0,
+        1,
+        2
+    ],
+    "predicted dim M_k(Delta), k=2,4,6,8,10": [
+        0,
+        0,
+        1,
+        2,
+        3
+    ],
+    "  (D1 threshold detector, reported only)": false,
+    "band (FD inradius, rho]": [
+        0.8189169489109098,
+        0.8955097630985596
+    ],
+    "[CAL-a] all weights match (D2 largest-gap)": true,
+    "fit radii (fractions of rho)": [
+        0.998,
+        0.988,
+        0.96
+    ],
+    "held-out radius fraction": 0.9995,
+    "predicted dim S_k, k=2,4,6,8": [
+        3,
+        6,
+        10,
+        14
+    ]
+}

@@ -1,0 +1,205 @@
+{
+  "beta_decomposition": {
+    "statement": "im(D2^full) = W = W+ (+) W- with e_+ = 2(1+iota_col), e_- = 2(1-iota_col) exact orthogonal idempotents in char 3 (2^-1 = 2); beta in W iff beta+ in W+ and beta- in W-",
+    "status": "PASS by theorem (Corollary C2/C3, docs/notes/iota_column_action_v1.md section 2.2); no execution performed per commander instruction 2026-08-21 (\"旧 step 3b の述語は走らせるまでもなく成立\")"
+  },
+  "canaries": {
+    "X1_d1_zero_all_image_columns": true,
+    "X1_detail_by_relator": {
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true,
+      "10": true,
+      "11": true
+    },
+    "X2_detail": {
+      "relators_matching": 11,
+      "relators_total": 11
+    },
+    "X2_iota_col_squared_is_identity_byte_exact": true,
+    "X3_section_word_collisions_agree_after_iota": true,
+    "all_canaries_pass": true
+  },
+  "frz_i0c_gate": {
+    "overall_verdict_iota_descends_to_E4": true,
+    "pi4_factor_pass": true,
+    "q4_factor_pass": true,
+    "size_Gamma_Pi": "59049",
+    "size_Gamma_Q": "583152628325845597028352",
+    "size_Pi4": "59049",
+    "size_Q4": "583152628325845597028352",
+    "source": "ci/out/koubou157f_iota_i0c_v1.json (GAP, produced separately)"
+  },
+  "generated_at_utc": "2026-08-21T12:08:32.596010+00:00",
+  "grade": "candidate; canonicalization NOT falsifier-reviewed. I0-c is a machine-checked GAP fact (group-order equality); the column-action chain rule (section 2.2) and Corollary C2/C3 are the mathematician's proofs, reproduced here only as numeric canaries in the concrete quotient E4, not re-derived abstractly.",
+  "input_provenance": {
+    "gap_i0c_output": {
+      "bytes": 1297,
+      "path": "ci/out/koubou157f_iota_i0c_v1.json",
+      "sha256": "0e24b0968a88e5e940f685697ffce1293d537194e71885b62db5fe6128201bf2"
+    },
+    "gap_iota_rewrite_output": {
+      "bytes": 2057,
+      "path": "ci/out/koubou157f_iota_rewrite_v1.json",
+      "sha256": "651291a073a33632301e17965a7212bca9f00c86bbc66ad5e9a61536c92ef48f"
+    },
+    "lexfirst_block_target6_v2": {
+      "bytes": 1314365,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json",
+      "sha256": "746ca938a962f4d918c07ee270d4e03c3e4f75e40689f3a0507c8daff9d57053"
+    },
+    "q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "j_matrix": {
+    "entry_count": 14,
+    "h_values_hex": {
+      "h1": "000102030405060708090a0b0c0d0e0f101116171518141a1913121f201e211d23221c1b2425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f50515253545556575859625a5b5c5d5e5f6061636b6a6968676665646c74737271706f6e6d7d75767778797a7b7c7e868584838281807f878f8e8d8c8b8a898802000000000000000000",
+      "h4": "040503060208070100090a0b0c0d0e0f101112131415161718191a1e1b2322201d1c1f212c2425262728292a2b2d3534333231302f2e363e3d3c3b3a3938373f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737476757d7c7b7a797877867e7f80818283848588878f8e8d8c8b8a8900000002000000000000",
+      "h42": "0405030602080701000d0e0c0f0b11100a0912131415161718191a23221f1d1b1c1e21202c2425262728292a2b2d3534333231302f2e363e3d3c3b3a393837473f4041424344454648504f4e4d4c4b4a495159585756555453525a5b5c5d5e5f606162636465666768696a6b6c6d6e6f7071727374767778797a7b7c7d757e868584838281807f878f8e8d8c8b8a898800020002000002000000",
+      "h6": "0300080705020104060c0911100e0b0a0d0f12131415161718191a1b1c1d1e1f2021222325242c2b2a29282726352d2e2f303132333437363e3d3c3b3a3938403f474645444342415048494a4b4c4d4e4f5251595857565554535a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000000000200000000",
+      "h65": "0807040200010306050c0911100e0b0a0d0f15121a1917141316181b1c1d1e1f2021222325262728292a2b2c242d3534333231302f2e363e3d3c3b3a393837403f474645444342415048494a4b4c4d4e4f5251595857565554535b5a6261605f5e5d5c6b636465666768696a6d6c74737271706f6e75767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000000020200000002",
+      "h653": "08070402000103060511100d0b090a0c0f0e1a19161412131518171b1c1d1e1f2021222325262728292a2b2c242d3534333231302f2e363e3d3c3b3a39383740414243444546473f48504f4e4d4c4b4a495159585756555453525b5c5d5e5f6061625a636b6a6968676665646c74737271706f6e6d75767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000200020200020202",
+      "h6535": "03000807050201040611100d0b090a0c0f0e141519171318121a161b1c1d1e1f2021222325242c2b2a29282726352d2e2f303132333437363e3d3c3b3a393840414243444546473f48504f4e4d4c4b4a495159585756555453525a6261605f5e5d5c5b64636b6a69686766656d6e6f70717273746c75767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000200000200020200"
+    },
+    "identity_detail_by_ij": {
+      "1,1": true,
+      "1,2": true,
+      "1,3": true,
+      "1,4": true,
+      "1,5": true,
+      "1,6": true,
+      "2,1": true,
+      "2,2": true,
+      "2,3": true,
+      "2,4": true,
+      "2,5": true,
+      "2,6": true,
+      "3,1": true,
+      "3,2": true,
+      "3,3": true,
+      "3,4": true,
+      "3,5": true,
+      "3,6": true,
+      "4,1": true,
+      "4,2": true,
+      "4,3": true,
+      "4,4": true,
+      "4,5": true,
+      "4,6": true,
+      "5,1": true,
+      "5,2": true,
+      "5,3": true,
+      "5,4": true,
+      "5,5": true,
+      "5,6": true,
+      "6,1": true,
+      "6,2": true,
+      "6,3": true,
+      "6,4": true,
+      "6,5": true,
+      "6,6": true
+    },
+    "iota_h_values_hex": {
+      "h1": "000102030405060708090a0b0c0d0e0f10111a191614121315181723221f1d1b1c1e21202425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595b5c5d5e5f6061625a636b6a6968676665646c74737271706f6e6d767778797a7b7c7d757e868584838281807f878f8e8d8c8b8a898801000000000000000000",
+      "h4": "080704020001030605090a0b0c0d0e0f101112131415161718191a1c21201b221f231e1d25262728292a2b2c242d3534333231302f2e363e3d3c3b3a3938373f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737476757d7c7b7a7978777f808182838485867e88878f8e8d8c8b8a8900000001000000000000",
+      "h42": "08070402000103060511100d0b090a0c0f0e12131415161718191a1f201e211d23221c1b25262728292a2b2c242d3534333231302f2e363e3d3c3b3a39383740414243444546473f48504f4e4d4c4b4a495159585756555453525a5b5c5d5e5f606162636465666768696a6b6c6d6e6f70717273747d75767778797a7b7c7e868584838281807f878f8e8d8c8b8a898800010001000000000000",
+      "h6": "0106050007040803020a0f0e09100d110c0b12131415161718191a1b1c1d1e1f2021222325242c2b2a292827262e2f3031323334352d37363e3d3c3b3a3938403f47464544434241494a4b4c4d4e4f50485251595857565554535a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000000000100000000",
+      "h65": "0405030602080701000a0f0e09100d110c0b1318171219161a15141b1c1d1e1f202122232c2425262728292a2b2d3534333231302f2e363e3d3c3b3a393837403f47464544434241494a4b4c4d4e4f50485251595857565554535b5a6261605f5e5d5c6465666768696a6b636d6c74737271706f6e75767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000000010100000000",
+      "h653": "0405030602080701000d0e0c0f0b11100a0916171518141a1913121b1c1d1e1f202122232c2425262728292a2b2d3534333231302f2e363e3d3c3b3a393837473f4041424344454648504f4e4d4c4b4a49515958575655545352625a5b5c5d5e5f6061636b6a6968676665646c74737271706f6e6d75767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000100010100000000",
+      "h6535": "0106050007040803020d0e0c0f0b11100a09171419131a181612151b1c1d1e1f2021222325242c2b2a292827262e2f3031323334352d37363e3d3c3b3a3938473f4041424344454648504f4e4d4c4b4a495159585756555453525c5b5a6261605f5e5d6b6a696867666564636d6e6f70717273746c75767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000100000100000000"
+    },
+    "iota_star_J_times_J_equals_I6_numeric_in_F3E4": true,
+    "note": "this is a concrete F3[E4] instantiation of the mathematician's abstract ZF-level identity (docs/notes/iota_column_action_v1.md section 2.2/8); both are recorded, not conflated",
+    "table_source": "docs/notes/iota_column_action_v1.md section 2.3"
+  },
+  "lane": "koubou157f-iota-v2",
+  "preregistered": {
+    "FRZ-I1prime": {
+      "I1prime-1_X1": {
+        "predicted": "TRUE (theorem)",
+        "result": true
+      },
+      "I1prime-2_X2": {
+        "predicted": "TRUE (theorem + descent)",
+        "result": true
+      },
+      "I1prime-3_X3": {
+        "predicted": "TRUE",
+        "result": true
+      },
+      "I1prime-4_I0c": {
+        "predicted": "UNKNOWN (the only true fork)",
+        "result": true
+      },
+      "I1prime-5_membership": {
+        "predicted": "TRUE (theorem, measurement optional)",
+        "result": "not measured (theorem per Corollary C2)"
+      }
+    },
+    "wall7_verdict": "FIRES (2x, multiplicative with walls 1/2/6 per screening spec section 6.1) -- I0-c PASSED and all canaries PASSED"
+  },
+  "route_d_38_elements": {
+    "collision_count": 4,
+    "distinct_blobs": 38,
+    "distinct_section_words": 46,
+    "x3_collisions_agree_after_iota": true,
+    "x3_detail": [
+      {
+        "blob": "00010203040506070811100d0b090a0c0f0e12131415161718191a201d221c23211f1b1e2425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e40414243444546473f48504f4e4d4c4b4a495159585756555453525a5b5c5d5e5f606162636465666768696a6b6c6d6e6f70717273747776757d7c7b7a7978868584838281807f7e88898a8b8c8d8e8f8700010000000000000000",
+        "iota_images_agree": true,
+        "word_count": 2
+      },
+      {
+        "blob": "0001020304050607080e0b100a110f0d090c171419131a181612151b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e41403f474645444342504f4e4d4c4b4a49485253545556575859515c5b5a6261605f5e5d6b6a696867666564636d6e6f70717273746c75767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000100000000000000",
+        "iota_images_agree": true,
+        "word_count": 5
+      },
+      {
+        "blob": "0106050007040803020f09110e0a0d0b0c1012131415161718191a1b1c1d1e1f2021222325242c2b2a292827262e2f3031323334352d37363e3d3c3b3a39384241403f47464544435048494a4b4c4d4e4f5958575655545352515a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000000000100000100",
+        "iota_images_agree": true,
+        "word_count": 2
+      },
+      {
+        "blob": "050207010806040003090a0b0c0d0e0f10111318171219161a15141b1c1d1e1f202122232625242c2b2a2928273534333231302f2e2d3738393a3b3c3d3e363f404142434445464748494a4b4c4d4e4f505152535455565758595b5a6261605f5e5d5c6465666768696a6b636d6c74737271706f6e75767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f00000000010000000000",
+        "iota_images_agree": true,
+        "word_count": 3
+      }
+    ]
+  },
+  "s0_evaluation_route_check": {
+    "all_76_pass": true
+  },
+  "s3_emission": {
+    "image_column_nonzero_term_counts": {
+      "1": 12,
+      "2": 8,
+      "3": 16,
+      "4": 12,
+      "5": 4,
+      "6": 24,
+      "7": 28,
+      "8": 16,
+      "9": 12,
+      "10": 12,
+      "11": 8
+    },
+    "pre_collection_term_count": 196
+  },
+  "schema": "koubou157f-iota-v2/v1",
+  "spec_source": "docs/notes/iota_column_action_v1.md sections 2-5"
+}

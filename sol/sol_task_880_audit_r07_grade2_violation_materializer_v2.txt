@@ -1,0 +1,65 @@
+Sol Task 880 -- narrow hostile release audit of grade-two violation materializer v2
+
+Role: independent Sol(max) code/authority auditor.  Obey AGENTS.md.  Read
+completely:
+
+1. `sol/sol_reply_869_audit_r07_grade2_violation_materializer_v1.md`;
+2. `sol/luna_task_879_r07_grade2_violation_materializer_v2.md`;
+3. `sol/luna_reply_879_r07_grade2_violation_materializer_v2.md`;
+4. producer/checker v1 and v2;
+5. the accepted Task877/v15 scalar owner and Task878 audit; and
+6. `sol/proof_r07_actual_grade2_cegar_join_to_literal_member_v535.md` plus
+   `sol/proof_r07_targeted_grade2_direct_relative_literal_compiler_v518.md`.
+
+Write only
+`sol/sol_reply_880_audit_r07_grade2_violation_materializer_v2.md`.  Do not
+implement, commit, push, dispatch GHA, open large production artifacts, or ask
+for generic hardening.  Use source inspection, independent small fixtures,
+external-pycache compilation and bounded ordinary public CLI paths only.
+
+Audit exactly Task869's four blockers and retained gates:
+
+1. Lower/projector reality.  Neither executable may allocate a semantic zero
+   substitute.  It must authenticate Task554/P1 origins, reconstruct and
+   compare both 96,776-coordinate lower sides before projection, execute all
+   four projectors, and check the complete 145,152-trit resolution for every
+   supported character.  A coherently resealed nonselected projector/lower
+   mutation must reach and fail the semantic gate.
+2. Actor direction.  Stored tuples stay nonreversed while callable primal
+   maps execute in reverse traversal order.  Independently reproduce the
+   authentic `(1,2)` control: correct row SHA-256
+   `63a8f0c01693088050ba4751f1898da6bd83663e42e4383dfb907a110f4d8bad`,
+   wrong-order SHA-256
+   `42275d9aff5f3c678f6a07a02e13a4da81f8883fe22573bc9686eec6937e26e6`,
+   and 1,501 differing coordinates.  Reject the wrong row even under a scalar
+   collision.
+3. Scalar-parent join.  Require the exact accepted v15
+   Violation/raw-chain/DualPivot envelope, recompute its prefix through the
+   named origin, and reject independently resealed zeroed/reordered prefix,
+   chain, child and pivot mutations.  A private miniature scalar dialect is
+   not an accepted parent.
+4. Current-S authority.  Replay a general file-backed ordered pivot
+   transcript with unique normalized leads, rank/generation/head and both raw
+   and scaled lambda equations; byte-compare the committed prefix to the
+   authenticated parent.  Reject duplicate lead, forged rank/head, changed
+   prefix, and interrupted publication.  Publication must expose only one
+   atomically switched HEAD after durable payloads.
+5. Retain Task869's positive gates: independent producer/checker helpers,
+   selected Task712 tables/transposes, exact raw-q bytes, correct forward B,
+   both nonzero pairings and reopening of the packed 36,288/48,384-trit rows.
+   Confirm no fixture-only shortcut can reach an accepted public terminal.
+
+Report exact source receipts, commands and a compact gate table.  PASS accepts
+only the one-violation J2 materialization/pivot primitive.  It does not assert
+that a production Violation exists or decide grade two.  End exactly:
+
+```text
+VERDICT=PASS or FAIL
+IMPLEMENTATION_ACCEPTED=yes or no
+J2_MATERIALIZATION/PIVOT_PRIMITIVE_ACCEPTED=yes or no
+ACTUAL_VIOLATION_MATERIALIZED=false
+ACTUAL_PHYSICAL_PIVOT_INSERTED=false
+GRADE2_MEMBER/NONMEMBER=NOT_DECIDED
+A0/COMMON/COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false
+```

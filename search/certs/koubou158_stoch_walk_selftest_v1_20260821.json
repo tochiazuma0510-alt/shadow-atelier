@@ -1,0 +1,61 @@
+{
+  "all_self_tests_pass": true,
+  "branch_parameterization_note": "target, seed_gradients, pool, and pool_ids are all function arguments to run_campaign_walk/state_score; nothing in this module is hardcoded to any specific branch's beta'.",
+  "generated_at_utc": "2026-08-21T14:05:42.193111+00:00",
+  "grade": "candidate; walk-body infrastructure only, not run against any real branch, not falsifier-reviewed",
+  "lane": "koubou158-stoch-v0",
+  "schema": "koubou158-stoch-walk-selftest/v1",
+  "score_module": "search/koubou158_stoch_score_v1.py (official design section 3.2 score: residual support count after F3 linear reduction, NOT the earlier fraction-based placeholder in search/koubou158_stoch_eval_v1.py)",
+  "self_tests": {
+    "hit_branch": {
+      "executed_steps": 65,
+      "final_score": 0,
+      "hit_needs_exact_verification": true,
+      "hit_state": {
+        "G": [
+          3,
+          2,
+          9,
+          1,
+          6,
+          5,
+          4,
+          0,
+          7,
+          8
+        ],
+        "x": {
+          "0": 1,
+          "2": 2
+        }
+      },
+      "pass": true,
+      "planted_g_ids": [
+        3,
+        7
+      ],
+      "planted_x": {
+        "0": 1,
+        "2": 2
+      },
+      "replay_all_steps_reproduced": true,
+      "replay_mismatches": [],
+      "requested_steps": 400,
+      "stop_step": 65,
+      "verdict": "WITNESS_FOUND_PROVISIONAL"
+    },
+    "miss_branch": {
+      "executed_steps": 60,
+      "final_score": 1,
+      "note": "unreachable target key ensures score can never hit 0; UNKNOWN reported, no non-membership claim made (design section 0 claim boundary)",
+      "pass": true,
+      "replay_all_steps_reproduced": true,
+      "replay_mismatches": [],
+      "requested_steps": 60,
+      "verdict": "BUDGET_EXHAUSTED_UNKNOWN"
+    }
+  },
+  "spec_source": "docs/notes/stochastic_witness_search_design_v1.md section 4 (move set M1-M4, acceptance rule, temperature, stopping conditions S-hit/S-budget/S-moot)",
+  "status_note": "WALK BODY ONLY, SYNTHETIC DATA ONLY. Per commander instruction 2026-08-21 the live campaign against the 157en target6 branch is PAUSED (L1 flagged it a likely-dead non-member candidate; wait for the mathematician's branch-sweep result). This module and cert do not read or reference that receipt at all -- both self-test branches below are hand-constructed F3 vectors with no group-theoretic content.",
+  "t_cheap_status": "not implemented (ladder Ebar data not landed); inner loop and stopping check both use the same T-exact-equivalent reduction -- see module and score-module docstrings"
+}

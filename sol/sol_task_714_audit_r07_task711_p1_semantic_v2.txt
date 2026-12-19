@@ -1,0 +1,46 @@
+Sol(max) Task714 — Task711 P1 componentwise semantic replay v2 release audit
+
+Role: adversarial mathematical/code auditor only.  Do not edit implementation,
+run real Task554 artifacts, run GHA, or perform git operations.
+
+Read in full:
+- sol/proof_r07_grade2_p1_componentwise_semantic_replay_v482.md
+- sol/sol_reply_706_audit_r07_v482_componentwise_semantics.md
+- sol/sol_reply_710_audit_r07_task709_p1_semantic_producer.md
+- sol/luna_task_711_r07_p1_componentwise_semantic_finite_repair_v2.md
+- sol/luna_reply_711_r07_p1_componentwise_semantic_finite_repair_v2.md
+- search/d972_r07_grade2_p1_componentwise_semantic_replay_v2.py
+
+Audited producer receipt:
+- bytes 37,952; LF 362; final LF yes
+- SHA-256 4f1236d9127f3ce3a92f15e0ec8e594b673ec827201bf80e1a3190f3b6e2404a
+
+Audit only release-critical finite matters; do not request generic hardening or
+design expansion.
+
+1. Recheck every Task710 blocker against v2: safe root before reads and actual
+   lstat types; packet ranges [0,2064),[2064,4120),[4120,6176),[6176,8232),
+   correct negative reductions and four packet order; three-value envelope and
+   safe root reuse; four actor slots/FIFO; complete Q1 endpoint/parity plus Walsh
+   [1,0,0,0]; exact 65,340 arithmetic; strict nested receipts and bool rejection;
+   genuinely production-called bounded fixtures.
+2. Check the added hot-path repair: context_for_state is constructed once per
+   block, not once per actor; no other obvious repeated full packet/context/basis
+   reconstruction or dense family retention makes the promised phase-separated
+   GHA run vacuous.  Do not turn this into a general optimization review.
+3. Execute only py_compile and the bounded selftest.  Confirm the fixture enters
+   actual shared packet-segment, block insertion/FIFO, projector, safe-root and
+   exact join kernels; helper-only counters are insufficient.
+4. Check CLI mutual exclusion, exact output schemas, fixed source ancestry,
+   atomic/canonical receipt behavior, and claim boundary.  The producer must
+   retain independent_checker=false, precision2/A0/COMMON/lift/fake/Ihara/
+   verified=false.
+5. Look for any deterministic exception on perfect inputs and any mutation
+   accepted without a hash collision.  Report only concrete finite blockers.
+
+Reply only to sol/sol_reply_714_audit_r07_task711_p1_semantic_v2.md with:
+- exact verdict PASS_P1_SEMANTIC_V2_SAFE_FOR_GHA or FAIL_P1_SEMANTIC_V2;
+- SAFE_TO_DISPATCH_GHA=yes/no;
+- finding-by-finding evidence and bounded commands/results;
+- exact reply bytes/LF/final-LF/SHA-256;
+- verified=false.

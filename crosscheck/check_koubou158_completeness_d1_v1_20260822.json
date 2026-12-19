@@ -1,0 +1,539 @@
+{
+  "all_pass": true,
+  "checker": "crosscheck/check_koubou158_completeness_d1_v1.py",
+  "falsifier_lesson_applied": "per commander instruction (round-3 falsifier lesson): intermediate rewrite-sequence / internal representation byte-identity is NOT required or checked here -- only the mathematical CLAIM (true/false: does this word reduce to empty) is cross-checked against the producer's verdicts.",
+  "generated_at_utc": "2026-08-21T16:02:32.493561+00:00",
+  "grade": "cross-checked (independent second system); not 'verified' (Lean-reserved term per project convention).",
+  "independence_note": "this checker does NOT import search/koubou158_completeness_d1_python_v1.py or search/d972_b345_seedspan_triple4_v1.py -- free reduction, substitution, and the PC-1 rewrite search are fresh implementations in this file, using a DIFFERENT search strategy (greedy shortening-first + bounded-width BFS fallback, vs. the producer's priority-queue best-first search). Input data (theta', Pfp relators, Phat relators, REV catalogue) is treated as a shared frozen receipt, independently reproduced byte-for-byte in search/koubou158_completeness_d1_reproduce_v1.g (see search/certs/koubou158_completeness_d1_reproduce_v1_raw.json).",
+  "producer_cert_under_check": "search/certs/koubou158_completeness_d1_v3_20260822.json",
+  "producer_verdicts_agreement": {
+    "checker_step_a_all_6_match": true,
+    "checker_step_b_all_6_established": true,
+    "checker_step_c_all_11_established": true,
+    "checker_step_d_bidirectional_pass": true,
+    "producer_canary_6_established": true,
+    "producer_core_11_established": true,
+    "producer_selftest_bidirectional_pass": true,
+    "producer_step1_all_verified": true,
+    "step_a_agrees": true,
+    "step_b_agrees": true,
+    "step_c_agrees": true,
+    "step_d_agrees": true
+  },
+  "schema": "koubou158-completeness-d1-checker/v1",
+  "step_a_w_then_v": {
+    "all_6_match": true,
+    "per_k": {
+      "1": {
+        "expected": [
+          1
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          1
+        ],
+        "v_k": [
+          -1
+        ]
+      },
+      "2": {
+        "expected": [
+          2
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          2
+        ],
+        "v_k": [
+          -4
+        ]
+      },
+      "3": {
+        "expected": [
+          3
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          3
+        ],
+        "v_k": [
+          -6
+        ]
+      },
+      "4": {
+        "expected": [
+          4
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          4
+        ],
+        "v_k": [
+          4,
+          1,
+          -2,
+          -1,
+          -4
+        ]
+      },
+      "5": {
+        "expected": [
+          5
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          5
+        ],
+        "v_k": [
+          6,
+          4,
+          -5,
+          -4,
+          -6
+        ]
+      },
+      "6": {
+        "expected": [
+          6
+        ],
+        "match": true,
+        "theta_prime_of_v_k": [
+          6
+        ],
+        "v_k": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6
+        ]
+      }
+    }
+  },
+  "step_b_canary_closure_words": {
+    "all_6_established": true,
+    "per_word": {
+      "canary_1": {
+        "empty": true,
+        "word": []
+      },
+      "canary_2": {
+        "empty": true,
+        "word": []
+      },
+      "canary_3": {
+        "empty": true,
+        "word": []
+      },
+      "canary_4": {
+        "empty": true,
+        "word": []
+      },
+      "canary_5": {
+        "empty": true,
+        "word": []
+      },
+      "canary_6": {
+        "empty": true,
+        "word": []
+      }
+    },
+    "residue": {}
+  },
+  "step_c_core_words": {
+    "all_11_established": true,
+    "per_word": {
+      "core_1": {
+        "empty": false,
+        "word": [
+          -6,
+          -1,
+          6,
+          1
+        ]
+      },
+      "core_10": {
+        "empty": false,
+        "word": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          4,
+          1,
+          -2,
+          -1,
+          -4,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          1,
+          2,
+          -1,
+          -4,
+          -6
+        ]
+      },
+      "core_11": {
+        "empty": false,
+        "word": [
+          4,
+          6,
+          4,
+          5,
+          -4,
+          -6,
+          1,
+          -2,
+          -1,
+          6,
+          4,
+          -5,
+          -4,
+          -6,
+          1,
+          2,
+          -1,
+          -4
+        ]
+      },
+      "core_2": {
+        "empty": false,
+        "word": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          4,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          -4
+        ]
+      },
+      "core_3": {
+        "empty": false,
+        "word": [
+          4,
+          1,
+          -2,
+          -1,
+          -4,
+          -1,
+          4,
+          1,
+          2,
+          -4
+        ]
+      },
+      "core_4": {
+        "empty": false,
+        "word": [
+          6,
+          4,
+          -5,
+          -4,
+          -6,
+          5
+        ]
+      },
+      "core_5": {
+        "empty": false,
+        "word": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          4,
+          1,
+          -2,
+          -1,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          1,
+          2,
+          -1,
+          -4
+        ]
+      },
+      "core_6": {
+        "empty": false,
+        "word": [
+          6,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          -1,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          -6,
+          1
+        ]
+      },
+      "core_7": {
+        "empty": false,
+        "word": [
+          1,
+          -2,
+          4,
+          1,
+          2,
+          -1,
+          -4,
+          -1
+        ]
+      },
+      "core_8": {
+        "empty": false,
+        "word": [
+          4,
+          -5,
+          -4,
+          -6,
+          -4,
+          6,
+          4,
+          5
+        ]
+      },
+      "core_9": {
+        "empty": false,
+        "word": [
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          -3,
+          -2,
+          -1,
+          4,
+          -5,
+          -4,
+          -6,
+          -1,
+          6,
+          4,
+          5,
+          -4,
+          -6,
+          1,
+          6,
+          4,
+          5,
+          -4,
+          1,
+          2,
+          3,
+          -2,
+          -1,
+          4,
+          -5,
+          -5,
+          -4,
+          -6
+        ]
+      }
+    },
+    "residue": {
+      "core_1": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      "core_10": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 5,
+        "via": "bfs_fallback"
+      },
+      "core_11": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 3,
+        "via": "bfs_fallback"
+      },
+      "core_2": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 4,
+        "via": "bfs_fallback"
+      },
+      "core_3": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 2
+      },
+      "core_4": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      "core_5": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 4,
+        "via": "bfs_fallback"
+      },
+      "core_6": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 6,
+        "via": "bfs_fallback"
+      },
+      "core_7": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      "core_8": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 2
+      },
+      "core_9": {
+        "final_word": [],
+        "reduced_to_empty": true,
+        "rounds": 4,
+        "via": "bfs_fallback"
+      }
+    }
+  },
+  "step_d_bidirectional_selftest": {
+    "a12_survives": true,
+    "all_11_relators_reduce_to_empty": true,
+    "bidirectional_pass": true,
+    "per_relator": [
+      {
+        "index": 1,
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      {
+        "index": 2,
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      {
+        "index": 3,
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      {
+        "index": 4,
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      {
+        "index": 5,
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      {
+        "index": 6,
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      {
+        "index": 7,
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      {
+        "index": 8,
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      {
+        "index": 9,
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      {
+        "index": 10,
+        "reduced_to_empty": true,
+        "rounds": 1
+      },
+      {
+        "index": 11,
+        "reduced_to_empty": true,
+        "rounds": 1
+      }
+    ]
+  },
+  "verdict": "PASS (D1 independently cross-checked)"
+}

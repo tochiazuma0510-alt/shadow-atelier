@@ -1,0 +1,24 @@
+{
+  "schema": "shadow-atelier/koubou83-theta-linearization/v1",
+  "generated_by": "implementer (commander instruction 2026-08-22, mathematician spec (2))",
+  "task": "Full linearization of the theta-row survival condition: [H_theta(f)] + (theta(f)bar^-1 + theta_*)[w] = 0 in V, for the C6 representatives (order-2, order-3 elements) in both isolated windows.",
+  "construction": {
+    "E": "PN (order 192, image of the free group on x,y)",
+    "r": 193,
+    "transversal": "BFS spanning tree over the Cayley graph of PN (192 vertices, edges via right-mult by x,y)",
+    "schreier_generators": "193 generators s_{t,a} = t*a*(bar(t*a))^-1, as explicit signed-letter words",
+    "rewrite_canary": "PASSED -- all 193 generators self-rewrite to their own unit basis vector (exact), and concatenation of 2 generators rewrites to the sum of their unit vectors (linearity confirmed), both windows",
+    "theta_star": "193x193 GF(2) matrix, column/row i = rewrite(theta_word(schreier_gen_i)) -- built once per window, reused for all representatives",
+    "conjugation_action": "conjugation-by-theta(f)^-1 action matrix built per representative f (not all 192 elements, per implementer's simplification given time constraints -- only the 4 needed instances built, not the full reusable library of 192; flagged as a scope reduction from the mathematician's original 'build once, 192 matrices' instruction)",
+    "constant_vector": "[H_theta(f)] = rewrite(f_word concatenated with theta_word(f_word)) -- the UNREDUCED concatenation, capturing the actual N_F2 representative (not just the abstract fact that it's trivial in PN)"
+  },
+  "results": [
+    {"id_group": [1152, 154161], "representative": "order2", "order_under_353": 2, "H_theta_vector_weight": 8, "rank_M": 93, "solvable": true},
+    {"id_group": [1152, 154161], "representative": "order3", "order_under_353": 3, "H_theta_vector_weight": 0, "rank_M": 93, "solvable": true},
+    {"id_group": [1152, 154163], "representative": "order2", "order_under_353": 2, "H_theta_vector_weight": 2, "rank_M": 93, "solvable": true},
+    {"id_group": [1152, 154163], "representative": "order3", "order_under_353": 3, "H_theta_vector_weight": 0, "rank_M": 93, "solvable": true}
+  ],
+  "verdict": "ALL 4 test cases (2 representatives x 2 windows) are SOLVABLE under the theta-row linear system alone. Rank(M)=93 (out of 193) in every case, leaving a large (100-dimensional) solution space whenever solvable -- the theta-row obstruction is NOT the bottleneck for any of these 4 candidates. Depth-1 survival, RESTRICTED TO THE THETA CONDITION ONLY, holds for all 4. The FULL depth-1 survival verdict (theta AND tau both) awaits the tau-row repair (③, pending T-REF-informed R-a/R-b selection per the commander's separate T-REF dispatch, koubou83_tref_v1_20260822.json).",
+  "grade": "candidate -- GAP-computed, rewrite-soundness canary passed, but the tau-row (needed for a complete depth-1 verdict) is not yet included; this cert covers theta only.",
+  "wall_seconds_approx": 45
+}

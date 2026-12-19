@@ -1,0 +1,164 @@
+{
+  "schema": "split-affine-1661-preregistration/v1",
+  "date": "2026-08-23",
+  "campaign": "sol-task-159i-second-window-after-cross-checked-pgl28",
+  "status": "FROZEN_BEFORE_EXECUTION",
+  "FRAME": "B3_GENTLE",
+  "DIR": "SURVIVAL_TEST_IN_STRICT_PSL_LIFT_REFINEMENT",
+  "ordering_gate": {
+    "required_first_window": "PGammaL(2,8) independent-intersection",
+    "required_terminal": "PGL28_INDEPENDENT_WINDOW_SURVIVES",
+    "required_cross_checked": true,
+    "observed_before_this_freeze": true
+  },
+  "object": {
+    "source": "K_1661 = M intersection N_E = K^(9) intersection N_E",
+    "target": "M = K^(9) intersection N_PSL(2,8)",
+    "E": "PerfectGroup(32256,1), GAP family [16,6,1], label L2(8) 2^6",
+    "extension": "1 -> V=C2^6 -> E -> PSL(2,8) -> 1, split",
+    "construction_type": "shared-PSL lift refinement",
+    "type_warning": "The exact joint quotient is G9 x E with reduction (g,e)->(g,q(e)); it is not (G9 x PSL(2,8)) x E.",
+    "historical_control_warning": "PerfectGroup(32256,2), GAP family [16,6,2], is nonsplit and is forbidden as a substitute.",
+    "arithmetic_prediction": "No unconditional prediction and no full-972 prediction. Conditional only: if isolation, typed naturality, and every premise P1-P5 of ruling 970 are closed, every typed arithmetic row is predicted to survive this refinement."
+  },
+  "frozen_library_construction": {
+    "library_file": "GAP-4.16.0/grp/perf5.grp",
+    "library_bytes": 31099,
+    "library_sha256": "bf415262a82b5e9a84faa71bb0f58974e8e8f172f2ffbf5c105b53cd2f7a9d15",
+    "record_comment": "32256.1",
+    "record_line": 43,
+    "family_key": [16, 6, 1],
+    "label": "L2(8) 2^6",
+    "generator_names": "abcuvwxyz",
+    "fp_source": "the complete first PERFGRP[72] presentation is transcribed literally in the producer",
+    "permutation_action": "right coset action on the stored subgroup <a,b>, using the stored subgroup word list [[a,b]]; expected degree 64",
+    "multiplication": "right-action permutations: p*q means apply p and then q",
+    "module": "V=<u,v,w,x,y,z>",
+    "complement": "H=<a,b>",
+    "split_tests": [
+      "|E|=32256, |V|=64, |H|=504",
+      "V is elementary abelian and normal in E",
+      "H intersection V is trivial and HV=E",
+      "the quotient E/V has order 504 and is marked-isomorphic to canonical PSL(2,8)"
+    ]
+  },
+  "frozen_marking_selection": {
+    "canonical_quotient_field": "F2[a]/(a^3+a+1), integer bit encoding b0+2*b1+4*b2",
+    "canonical_projective_point_order": ["0", "1", "a", "1+a", "a^2", "1+a^2", "a+a^2", "1+a+a^2", "infinity"],
+    "base_lift_words": {
+      "S0": "accbxbccb",
+      "T0": "cacaccwb"
+    },
+    "base_lift_reason": "Their quotient words are the already pinned canonical PSL marking; this run nevertheless rebuilds and checks the total quotient homomorphism rather than trusting the name.",
+    "raw_lift_universe": "all 64 values v*S0 and all 64 values v*T0 for v in V; all 4096 ordered pairs are accounted",
+    "candidate_filter": "retain every S lift of order 2 and every T lift of order 3",
+    "candidate_order": "lexicographic by zero-based permutation image tuple (S,T)",
+    "eligibility": [
+      "W=S*T^-1 has order 9 or 18",
+      "X=W^2 and Y=S^-1*X*S both have order 9",
+      "Y=T^-1*X*T",
+      "Z=T^-2*X*T^2 and Z*Y*X=1",
+      "w2=T^-1*S and w2^2=Y",
+      "<S,T>=E and <X,Y>=E, both exact order 32256",
+      "theta=conjugation by S sends (X,Y) to (Y,X)",
+      "tau=conjugation by T sends (X,Y) to (Y,Z)"
+    ],
+    "selection": "lexicographically first eligible pair after an exhaustive raw-lift and filtered-pair scan; no relaxation, orbit sampling, random seed, or early stop in accounting",
+    "quotient_binding": "build the total homomorphism q:E->canonical PSL by X->pX,Y->pY; require 32256 domain rows, 504 images, kernel exactly V, q(S)=pS, q(T)=pT"
+  },
+  "marked_stability_core_and_strictness_gate": {
+    "B3_stability_test": "theta and tau must be automorphisms of the full marked E, witnessed by conjugation by S and T on every element via the generated Cayley graph",
+    "expected_core": "Core_B3(N_E)=N_E",
+    "expected_extension_kernel_order": 64,
+    "expected_strictness_ratio_M_over_K_in_F2": 64,
+    "fail_closed_rule": "If the family, splitness, marking, total quotient map, B3 stability, or core gate fails, stop. Do not use any expected strictness, cost, reduction, survival token, or ruling-970 prediction."
+  },
+  "frozen_universes": {
+    "E_order": 32256,
+    "E_derived_order": 32256,
+    "E_order_parameter": 9,
+    "component_charming_set_mod_9": [0, 2, 3, 5, 6, 8],
+    "component_candidate_count": 193536,
+    "K9_order": 2916,
+    "K9_derived_order": 729,
+    "K9_GT_rows": 108,
+    "target_F2_quotient": "G9 x PSL(2,8)",
+    "target_F2_quotient_order": 1469664,
+    "source_F2_quotient": "G9 x E",
+    "source_F2_quotient_order": 94058496,
+    "strictness_ratio_M_over_K_in_F2": 64,
+    "exact_order_parameter": 18,
+    "raw_cartesian_cardinality": 1693052928,
+    "raw_charming_candidate_cardinality": 282175488,
+    "target_GT_rows": 972,
+    "joined_candidate_count": 3483648,
+    "joined_count_identity": "108 accepted K9 rows * 32256 E-derived elements = 18 * (6*32256)",
+    "expected_values_are_fail_closed": true
+  },
+  "frozen_predicate": {
+    "paper_formulas": "2405.11725 printed p.9 equations (1.22),(1.23), printed p.11 Definition 2.1 and Proposition 2.2 equations (2.1)-(2.4), printed p.12 Definition 2.3 and equation (2.5); all checked on page images",
+    "component": "For every f in E'=E and every charming m mod 9, evaluate f*theta(f)=1, tau^2(Y^m*f)*tau(Y^m*f)*(Y^m*f)=1, and exact generation <X^(2m+1),f^-1*Y^(2m+1)*f>=E in exclusive order H10,H11,GEN.",
+    "joined": "For every one of the 108 accepted K9 GT rows, pair it with all 32256 E-derived f having the same m mod 9. The G9 x E row passes exactly when its E component passes H10,H11,GEN; hash the full 3483648-row stream.",
+    "reduction": "Reduce every passing source row by (g,f_E)->(g,q(f_E)); identify the result in the independently accepted 972-row target roster without using that roster as a source filter.",
+    "filters_forbidden": ["settled-only", "arithmetic-subset", "historical nonsplit roster", "random sampling", "word-length cap", "projection-only generation", "early stop"]
+  },
+  "CLAIM-COVER-1": {
+    "required_raw_lift_pairs": 4096,
+    "required_component_candidates": 193536,
+    "required_joined_candidates": 3483648,
+    "required_target_rows": 972,
+    "required_raw_members_accounted_by_exact_factorization": 1693052928,
+    "required_materialization": [
+      "all 32256 E elements, all 64 V elements, all 504 complement elements",
+      "all lift counts, eligible-pair prefix and selected arrays",
+      "all 193536 component candidate stages or canonical full-stream digest",
+      "all 3483648 joined candidate stages or canonical full-stream digest",
+      "every passing source GT row and its exact reduction target",
+      "all 972 target rows and the complete fibre vector"
+    ]
+  },
+  "controls_and_mutants": {
+    "positive_controls": [
+      "perf5.grp byte/hash and literal family key [16,6,1]",
+      "split complement H and regular elementary kernel V",
+      "canonical PSL quotient order 504 and marked quotient map",
+      "all six charming residues, 108 K9 rows, and 972 target rows covered"
+    ],
+    "must_reject": [
+      "substitute family [16,6,2] or its historical 432/7776/972 receipt",
+      "use complement-only <S,T> or quotient generation instead of full E generation",
+      "replace G9 x E by target x E",
+      "reverse the right-action composition convention",
+      "omit one V lift or one E element",
+      "settled-only or arithmetic filtering",
+      "keep old ratio/cost after a marking, core, or quotient-binding failure",
+      "promote a ruling-970 conditional to an unconditional arithmetic or full-972 prediction"
+    ]
+  },
+  "terminal_tokens": {
+    "marking_absent": "SPLIT_AFFINE_1661_MARKING_NOT_FOUND",
+    "core_or_strictness_changed": "SPLIT_AFFINE_1661_CORE_OR_STRICTNESS_CHANGED_STOP",
+    "full_census_survives": "SPLIT_AFFINE_1661_SURVIVES",
+    "full_census_dies": "SPLIT_AFFINE_1661_DIES",
+    "infrastructure_or_input_stop": "SPLIT_AFFINE_1661_UNKNOWN"
+  },
+  "scope": "One finite split affine family [16,6,1] only, executed second after the cross-checked PGL28 window. Producer-only candidate census. No unconditional arithmetic prediction, no full-972 prediction, no Ihara-image proof, no B4/genuine claim, no other PSL shortlist family, and no Lean verification.",
+  "input_pins": [
+    {"path": "ops/inbox_codex/sol_task_159i_idx3_unblock_psl_select.txt", "bytes": 3592, "sha256": "4ca94abaa37a4c4d73236445b1974f0f9ecb78b2a9a5f94e485d77628d89d49b"},
+    {"path": "search/certs/pgl28_independent_window_preregistration_v1_20260823.json", "bytes": 6913, "sha256": "b9e6d0b7d1ad69618c7874ed24b09f1a2477c89d006dd1cc7aa45a16030b04ef"},
+    {"path": "search/certs/pgl28_independent_window_receipt_v1_20260823.json", "bytes": 64765, "sha256": "04c1232ebc89bb027fa72c0bc1db036e6c13dfbd6712fa761c9520a7849ccdb4"},
+    {"path": "crosscheck/verdicts/pgl28_independent_window_v1_20260823.json", "bytes": 4834, "sha256": "6f577a8249865eb9ba61a06da5b695f50f2def1635aa587d46caa9cab241118b"},
+    {"path": "search/certs/campaign138_perfect_metadata_v1_20260815.json", "bytes": 8193, "sha256": "c984c65acbc211b3340aef9c019d22180831bbe5e95a51bccbf83d004424cb84"},
+    {"path": "crosscheck/verdicts/campaign138_perfect_metadata_v1_20260815.json", "bytes": 401, "sha256": "d53258f49e72c53eba48d37ddf8c573d548c6fa8fabb5b8a5965ea38f05b0372"},
+    {"path": "GAP-4.16.0/grp/perf5.grp", "bytes": 31099, "sha256": "bf415262a82b5e9a84faa71bb0f58974e8e8f172f2ffbf5c105b53cd2f7a9d15"},
+    {"path": "papers/2405.11725-nonabelian-quotients-gt-elementary.pdf", "bytes": 710490, "sha256": "dafa86c0f9e475800067a27dfeaaf7ef38abfdc66a5686579af6c5b9e3a1bcf3"},
+    {"path": "certificates/K9.v1.json", "bytes": 173224, "sha256": "ceac37e0039454d41254e549569aecef415ef4e3e53e484b0fc33ef6bffb8e5e"},
+    {"path": "crosscheck/verdicts/K9.v1.verdict.json", "bytes": 20991, "sha256": "9c299baba6cd3c49296621ecfe5efbc260d7971fa874f44465fa5e968cc065f9"},
+    {"path": "search/certs/s4_settled54_v2_20260812.json", "bytes": 9674, "sha256": "6975c6863fda385f7f95e873094d85613c1a36047a069485078eee5011c7df38"},
+    {"path": "crosscheck/verdicts/S4.psl.verdict.json", "bytes": 470, "sha256": "8d9d98965e270c2130b56fd6240c3b7460fe906ef5523f5e90396280dd043b28"},
+    {"path": "search/certs/b3_gentle_source_census_preflight_v1_20260823.json", "bytes": 887124, "sha256": "c30077133305c07ca0e58c9eaa700d42a512a6bbbce96c9c27d161e921e1aaf2"},
+    {"path": "crosscheck/verdicts/b3_gentle_source_census_v1_20260823.json", "bytes": 4931, "sha256": "e308a71323dc429d771d7fb86f507b3c17936716505dd6ca3ee3fbfdeecf7f4e"}
+  ],
+  "cross_checked": false,
+  "verified": false
+}

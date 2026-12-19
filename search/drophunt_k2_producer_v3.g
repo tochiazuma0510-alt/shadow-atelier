@@ -164,7 +164,7 @@ DK3Coset := List(DK3Hlist, h -> DK3JFseed * h);;
 Print("DK3_COSET_SIZE=", Length(DK3Coset), "\n");;
 
 DK3MCands := List([0..(DK3K_ord/18)-1], t -> 0 + 18*t);;
-DK3ValidCount := 0;;
+DK3ValidCount := 0;; DK3RowsCollected := [];;
 for DK3m in DK3MCands do
   for DK3p in DK3Coset do
     DK3u := 2*DK3m+1;;
@@ -172,7 +172,7 @@ for DK3m in DK3MCands do
     DK3okCf := DK3p in DK3D;;
     DK3charming := DK3okCm and DK3okCf;;
     DK3stage := "charming_fail";;
-    DK3hex310 := false;; DK3hex311 := false;; DK3onto := false;; DK3redOk := false;;
+    DK3hex310 := fail;; DK3hex311 := fail;; DK3onto := fail;; DK3redOk := fail;;
     if DK3charming then
       DK3hex310 := (DK3p * Image(DK3ThetaHom, DK3p) = Identity(DK3A));;
       if DK3hex310 then
@@ -191,12 +191,27 @@ for DK3m in DK3MCands do
         else DK3stage := "hex311_fail"; fi;;
       else DK3stage := "hex310_fail"; fi;;
     fi;;
-    DK3verdict := DK3charming and DK3hex310 and DK3hex311 and DK3onto and DK3redOk;;
+    DK3verdict := DK3charming and DK3hex310=true and DK3hex311=true and DK3onto=true and DK3redOk=true;;
     if DK3verdict then DK3ValidCount := DK3ValidCount + 1; fi;;
+    Add(DK3RowsCollected, rec(m:=DK3m, perm:=DK3p, charming:=DK3charming,
+      hex310:=DK3hex310, hex311:=DK3hex311, onto:=DK3onto,
+      reduction_match:=DK3redOk, verdict:=DK3verdict, stage:=DK3stage));;
     Print("DK3_ROW m=", DK3m, " stage=", DK3stage, " verdict=", DK3verdict, "\n");;
   od;;
 od;;
 Print("DK3_VALID_COUNT=", DK3ValidCount, "  <- should be 2\n");;
+
+## Emit a v3 receipt for K2 via the shared DCP3EmitReceipt (item 5.3 round-trip)
+DK3QrecForEmit := rec(G:=DK3G, A:=DK3A, JX:=DK3JX, JY:=DK3JY, JC:=DK3JC,
+  degL:=DK3JointDegree - DCP3MDegree, K_ord:=DK3K_ord, M_ord:=18,
+  F2:=DK3F2, F3:=DK3F3, c_in_K:=DK3CinK2);;
+DK3EvalResultForEmit := rec(evaluated_count:=Length(DK3RowsCollected),
+  expected_count:=DK3F3, valid_count:=DK3ValidCount, rows:=DK3RowsCollected);;
+DK3NodeIdForEmit := "K2:=K1(K^36 cap N_S4) cap L3(16437e56512d99ab...)";;
+DK3ReceiptEmit := DCP3EmitReceipt("search/certs/drophunt_checker_v3_receipt_K2_row36_20260829.json",
+  DK3NodeIdForEmit, -1, DK3QrecForEmit, DCP3Seeds[1].name, DCP3Seeds[1].codes,
+  DK3EvalResultForEmit, GAPLIB_WallElapsedMs()-DK3T0);;
+Print("DK3_RECEIPT_EMITTED path=", DK3ReceiptEmit.path, " sha256=", DK3ReceiptEmit.sha256, "\n");;
 
 DK3TotalElapsed := GAPLIB_WallElapsedMs() - DK3T0;;
 Print("DK3_TOTAL_ELAPSED_MS=", DK3TotalElapsed, "\n");;

@@ -1,0 +1,49 @@
+# Sol Task 837 — narrow independent audit of rho2-v9 fixture repair v8
+
+Role: Sol(max), adversarial code auditor.  This is a deliberately narrow
+follow-up to `sol/sol_reply_832_audit_r07_targeted_grade2_rho2_v9_adapter_v7.md`.
+Do not broaden the contract or request unrelated hardening.
+
+Read, in order:
+
+1. `sol/luna_reply_834_r07_targeted_grade2_rho2_v9_fixture_repair_v8.md`
+2. `sol/sol_reply_832_audit_r07_targeted_grade2_rho2_v9_adapter_v7.md`
+3. the three new v8/v2 files named below, comparing their v7/v1 predecessors
+   only where needed.
+
+Audit targets:
+
+1. Confirm the stager selftest really reaches the production
+   `stage_flat -> validate_input/small_json -> copy_stream -> os.rename` path
+   on a fresh destination, and that success labels cannot be printed if that
+   path was not reached.
+2. Confirm one-byte manifest/verdict/payload mutations are rejected by those
+   same production functions, not by an unused helper; confirm an existing
+   destination causes no copy/promotion.
+3. Confirm both independent validators exercise their complete positive v9
+   `rho2_parent` validation path under a bounded dependency-injected fixture,
+   while production CLI constants/gates remain literal and unchanged in
+   meaning.
+4. Confirm the fixture-only injection is unreachable through production CLI,
+   and that the three selftests are bounded and actually pass.
+5. Check that Task832's sole blocking false-positive evidence defect is fixed.
+   Do not audit physical occurrence aggregation/column generation: these are
+   intentionally still hard `NOT_READY` gates and are outside this adapter
+   audit.
+
+Files:
+
+- `search/d972_r07_targeted_grade2_owner_generated_join_v8.py`
+- `search/check_d972_r07_targeted_grade2_owner_generated_join_v8.py`
+- `search/stage_d972_r07_targeted_grade2_rho2_v9_flat_v2.py`
+
+Run only bounded local selftests/static inspection; no GHA, git commit, or
+production payload.  Treat tool output as candidate.  Write the full audit to
+`sol/sol_reply_837_audit_r07_targeted_grade2_rho2_v9_fixture_repair_v8.md`
+with one of:
+
+- `PASS` and `SAFE_TO_USE_AS_ADAPTER_ONLY=yes`; or
+- `FAIL` and the smallest exact blocker.
+
+State explicitly that a PASS does not establish physical aggregation,
+physical columns, a grade-two terminal, a lift, fake, or Ihara.

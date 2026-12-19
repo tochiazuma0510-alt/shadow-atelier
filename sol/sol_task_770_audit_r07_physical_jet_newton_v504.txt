@@ -1,0 +1,48 @@
+# Sol Task770 - hostile audit of physical-jet Newton theorem v504
+
+Read in full, first line to last:
+
+1. `sol/sol_reply_765_reaudit_r07_filtered_source_fox_newton_v503.md`
+2. `sol/proof_r07_physical_jet_instruction_newton_lift_v504.md`
+3. `sol/proof_r07_commutator_fox_connection_survivor_v393.md`
+4. `sol/proof_r07_instruction_tree_relative_layer_lift_v395.md`
+5. `sol/proof_r07_commutator_subtraction_connection_lift_v398.md`
+6. `sol/proof_r07_full_actor_tagged_derivative_and_actual_square_v392.md`
+
+You are Sol(max), hostile mathematical auditor.  Write only
+`sol/sol_reply_770_audit_r07_physical_jet_newton_v504.md`.
+
+Audit the following, with exact formulas rather than charitable intent:
+
+1. Does v504 (3.2)--(3.5) retain the physical same-depth actor connection
+   and give the stated one-deeper remainder with correct indices?
+2. Are fixed conjugation, exponent-three, products, coefficient two/inverse,
+   moving prefixes, and the complete outer grammar covered without using
+   v356 to erase an unproved whole term?
+3. Is `PHYSICAL-JET-SATURATION` fixed independently of the target, finite at
+   each registered owner, and strictly weaker than assuming the desired
+   Newton conclusion?  Identify any circular clause precisely.
+4. Are the universal module, eleven occurrence projections, reductions,
+   topology, continuity, common finite source quotient and compact cylinder
+   argument sufficient to produce one common tagged ancestry?
+5. Does (5.1), including the telescoping requirement, really imply the
+   Neumann transport (5.2)--(5.4) with correct composition/order/types?
+6. Conditional on the explicitly open actual A0 and A4/P1 gates, does the
+   Newton induction prove only the stated relative pro-3 conclusion?
+
+Do not demand implementation, Lean, GHA, mixed-prime closure, settlement, or
+the actual initial member in order to accept a correctly conditional paper
+theorem.  Conversely, do not promote the actual gates.  Distinguish a false
+theorem, a finite textual/type repair, and an honest open physical ABI.
+
+End with explicit machine-readable lines, choosing PASS or FAIL honestly:
+
+```text
+VERDICT=PASS_PHYSICAL_JET_NEWTON_V504
+SAFE_TO_RECORD_CONDITIONAL_THEOREM_IN_V220=yes
+ACTUAL_PHYSICAL_JET_SATURATION=OPEN
+ACTUAL_INITIAL_MEMBER=OPEN
+COMPATIBLE_R07_LIFT=NOT_CLAIMED
+FAKE_IHARA=NOT_CLAIMED
+verified=false
+```

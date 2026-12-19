@@ -1,0 +1,323 @@
+{
+  "pins": {
+    "u0inv": "-1423828125/256",
+    "u0inv_source": "search/certs/ds4_receipt_v1_20260812.json field input_u0_inverse",
+    "u_dih": "1/128",
+    "u_dih_source": "scratchpad/local3_udih_anchor_and_s9_conventions_v1.md sec.A.2 (u_dih = 2^-7, sign irrelevant mod cubes)",
+    "anchor_source": "u_dih",
+    "beta_status": "NOT USED for c' (D-2 correction); retained ONLY for DC-7 comparison against the v1 (noncompliant) implementation",
+    "D5_status": "UNDECLARED -- both u_S4 candidates (u0 and u0^-1) computed and reported per instruction point 4",
+    "D6_status": "UNDECLARED -- census label mapping (c'=+1 -> NN-09 or NN-12) not resolved this run"
+  },
+  "prime_scan_under_anchor": [
+    {
+      "p": 19,
+      "status": "OK",
+      "Su": 7,
+      "Sanc": 11
+    },
+    {
+      "p": 37,
+      "status": "OK",
+      "Su": 26,
+      "Sanc": 10
+    },
+    {
+      "p": 73,
+      "status": "OK",
+      "Su": 64,
+      "Sanc": 8
+    },
+    {
+      "p": 109,
+      "status": "STOP_S5_FAIL_NONDISCRIMINATING",
+      "Su": 1,
+      "Sanc": 1
+    },
+    {
+      "p": 127,
+      "status": "STOP_S5_FAIL_NONDISCRIMINATING",
+      "Su": 1,
+      "Sanc": 1
+    },
+    {
+      "p": 163,
+      "status": "OK",
+      "Su": 104,
+      "Sanc": 58
+    },
+    {
+      "p": 181,
+      "status": "OK",
+      "Su": 48,
+      "Sanc": 132
+    },
+    {
+      "p": 199,
+      "status": "OK",
+      "Su": 106,
+      "Sanc": 92
+    },
+    {
+      "p": 271,
+      "status": "OK",
+      "Su": 242,
+      "Sanc": 28
+    },
+    {
+      "p": 307,
+      "status": "STOP_S5_FAIL_NONDISCRIMINATING",
+      "Su": 1,
+      "Sanc": 1
+    },
+    {
+      "p": 379,
+      "status": "OK",
+      "Su": 327,
+      "Sanc": 51
+    },
+    {
+      "p": 397,
+      "status": "STOP_S5_FAIL_NONDISCRIMINATING",
+      "Su": 1,
+      "Sanc": 1
+    }
+  ],
+  "chosen_primes": [
+    19,
+    37,
+    73
+  ],
+  "branch_uS4_eq_u0inv_stored": {
+    "primes": [
+      19,
+      37,
+      73
+    ],
+    "results": [
+      {
+        "p": 19,
+        "sgn": 1,
+        "label": "main",
+        "anchor_source": "u_dih",
+        "S1": true,
+        "S2": true,
+        "Su": 7,
+        "Sanc": 11,
+        "S5": true,
+        "cprime_code": 2,
+        "cprime": -1,
+        "omega_base_generator": 7,
+        "omega_used": 7,
+        "k3_anchor": 2,
+        "psi": 1,
+        "S9_SELECT": "PENDING_D5_AND_D6_NOT_PINNED",
+        "S9_psi_eq_k3": false,
+        "status": "OK"
+      },
+      {
+        "p": 37,
+        "sgn": 1,
+        "label": "main",
+        "anchor_source": "u_dih",
+        "S1": true,
+        "S2": true,
+        "Su": 26,
+        "Sanc": 10,
+        "S5": true,
+        "cprime_code": 2,
+        "cprime": -1,
+        "omega_base_generator": 26,
+        "omega_used": 26,
+        "k3_anchor": 2,
+        "psi": 1,
+        "S9_SELECT": "PENDING_D5_AND_D6_NOT_PINNED",
+        "S9_psi_eq_k3": false,
+        "status": "OK"
+      },
+      {
+        "p": 73,
+        "sgn": 1,
+        "label": "main",
+        "anchor_source": "u_dih",
+        "S1": true,
+        "S2": true,
+        "Su": 64,
+        "Sanc": 8,
+        "S5": true,
+        "cprime_code": 2,
+        "cprime": -1,
+        "omega_base_generator": 64,
+        "omega_used": 64,
+        "k3_anchor": 2,
+        "psi": 1,
+        "S9_SELECT": "PENDING_D5_AND_D6_NOT_PINNED",
+        "S9_psi_eq_k3": false,
+        "status": "OK"
+      }
+    ],
+    "cprimes": [
+      -1,
+      -1,
+      -1
+    ],
+    "agree": true
+  },
+  "branch_uS4_eq_u0_recip_of_stored": {
+    "primes": [
+      19,
+      37,
+      73
+    ],
+    "results": [
+      {
+        "p": 19,
+        "sgn": -1,
+        "label": "main",
+        "anchor_source": "u_dih",
+        "S1": true,
+        "S2": true,
+        "Su": 11,
+        "Sanc": 11,
+        "S5": true,
+        "cprime_code": 1,
+        "cprime": 1,
+        "omega_base_generator": 7,
+        "omega_used": 7,
+        "k3_anchor": 2,
+        "psi": 2,
+        "S9_SELECT": "PENDING_D5_AND_D6_NOT_PINNED",
+        "S9_psi_eq_k3": true,
+        "status": "OK"
+      },
+      {
+        "p": 37,
+        "sgn": -1,
+        "label": "main",
+        "anchor_source": "u_dih",
+        "S1": true,
+        "S2": true,
+        "Su": 10,
+        "Sanc": 10,
+        "S5": true,
+        "cprime_code": 1,
+        "cprime": 1,
+        "omega_base_generator": 26,
+        "omega_used": 26,
+        "k3_anchor": 2,
+        "psi": 2,
+        "S9_SELECT": "PENDING_D5_AND_D6_NOT_PINNED",
+        "S9_psi_eq_k3": true,
+        "status": "OK"
+      },
+      {
+        "p": 73,
+        "sgn": -1,
+        "label": "main",
+        "anchor_source": "u_dih",
+        "S1": true,
+        "S2": true,
+        "Su": 8,
+        "Sanc": 8,
+        "S5": true,
+        "cprime_code": 1,
+        "cprime": 1,
+        "omega_base_generator": 64,
+        "omega_used": 64,
+        "k3_anchor": 2,
+        "psi": 2,
+        "S9_SELECT": "PENDING_D5_AND_D6_NOT_PINNED",
+        "S9_psi_eq_k3": true,
+        "status": "OK"
+      }
+    ],
+    "cprimes": [
+      1,
+      1,
+      1
+    ],
+    "agree": true
+  },
+  "canary_432key": {
+    "symdiff_size": 432,
+    "bad_rows": [],
+    "pass": true
+  },
+  "DC1_orientation_flip": {
+    "branch_u0inv_orig_vs_flipped": [
+      -1,
+      1
+    ],
+    "branch_u0inv_flip_pass": true,
+    "branch_u0_orig_vs_flipped": [
+      1,
+      -1
+    ],
+    "branch_u0_flip_pass": true
+  },
+  "DC2_embedding_flip": {
+    "prime": 19,
+    "orig_cprime": -1,
+    "flipped_cprime": -1,
+    "orig_k3_psi": [
+      2,
+      1
+    ],
+    "flipped_k3_psi": [
+      1,
+      2
+    ],
+    "pass": true
+  },
+  "DC3_cube_injection": {
+    "prime": 19,
+    "orig_Su": 7,
+    "injected_Su": 7,
+    "pass": true
+  },
+  "DC4_negative_control": {
+    "prime": 109,
+    "status": "STOP_S5_FAIL_NONDISCRIMINATING",
+    "pass": true
+  },
+  "DC5_three_prime_agreement": {
+    "branch_u0inv_agree": true,
+    "branch_u0inv_cprimes": [
+      -1,
+      -1,
+      -1
+    ],
+    "branch_u0_agree": true,
+    "branch_u0_cprimes": [
+      1,
+      1,
+      1
+    ],
+    "caveat": "Agreement across 3 primes does not guarantee convention D's correctness (D-1/D-5 remain independent of this stability check)."
+  },
+  "DC6_anchor_flip_NEW": {
+    "prime": 19,
+    "orig_u_dih": "1/128",
+    "orig_cprime": -1,
+    "flipped_u_dih": "128",
+    "flipped_cprime": 1,
+    "pass_cprime_flipped": true
+  },
+  "DC7_vs_old_beta_v1_NEW": {
+    "branch_u0inv": {
+      "old_beta_cprime": 1,
+      "new_anchor_cprime": -1,
+      "opposite_as_required": true
+    },
+    "branch_u0": {
+      "old_beta_cprime": -1,
+      "new_anchor_cprime": 1,
+      "opposite_as_required": true
+    },
+    "v1_cert_reference": "search/certs/d972_local3_cprime_v1_20260829.json (main branch there used sgn=+1, cprime=+1, matching old_u0inv_cprime here)",
+    "STOP_IF_NOT_OPPOSITE": false
+  },
+  "conclusion_pending_u0_orientation": true,
+  "conclusion_pending_D6_census_label": true,
+  "conclusion_note": "Both D-5 branches computed with full DC-1..DC-7 passing (anchor-corrected). D-5 (which of u0/u0^-1 is u_S4) and D-6 (census label mapping) remain UNDECLARED per instruction; SELECT and a final single c' are NOT reported. Falsifier is reading the ds4 producer code for D-5."
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "d972-b4-typed-promotion-hardening-contract/v1",
+  "version": 1,
+  "receipt_schema": "d972-b4-typed-promotion/v1",
+  "rho_schema": "d972-b4-marked-rho-derivation/v1",
+  "rho_meaning_version": "marked-F2-M-rho-v1",
+  "m_type": "PB3_NFI_M_NO_B4_STABILITY",
+  "b4_refinement_type": "PB4_B4_REFINEMENT_FROM_COFASES",
+  "required_markers": [
+    "F2",
+    "M",
+    "rho",
+    "cofaces",
+    "S4_core",
+    "fiber972",
+    "settled",
+    "onto",
+    "actual_Dtilde"
+  ],
+  "rho_words": [[-6, -5, -3], [3], [5], [-3, -2, -1], [-5, -4, -1], [1]],
+  "rho_words_sha256": "23db316e11e6486e0475b8425ff8ea6666941b5bff0943bf872e39761d0398ed",
+  "relator_sha256": "12fc1146dce5179c2b5fc44a3ceed6356a6b2c4835a564b55e9a9cd679fccd2e",
+  "canonical_binding": {
+    "input_sha256": "c61b2b77131127aca83a8d7c56b7fdadd2d519b040ea4d91093622c813c2b4a9",
+    "roof_sha256": "3015b4e00a02ca2a9d6183dad4cb7ddabfd21ef03828837198aa96b2dc3461f8",
+    "norm_sha256": "ecf0cc8425bc24bdf6a8a352c223398221c4b179e09ee9a0bfe3dc888861683e",
+    "target_key_digest": "9c77e6768feb7ffe7143abf18f753af70e81b8e9cc792910c30ae0075d3b1d62",
+    "word_canonical_sha256": "283bf9cc728ced084a3b276e4496fbbc69026589813a2f31caa0dcb7a3682930",
+    "generator_count": 6,
+    "relator_count": 158,
+    "roof_count": 972,
+    "unique_norm_count": 486
+  },
+  "gate_codes": [
+    "UNKNOWN_NO_CANONICAL_F6_158_972",
+    "UNKNOWN_NO_TYPED_FINITE_IMAGE",
+    "UNKNOWN_NO_PB4_SEMANTIC_MAP",
+    "UNKNOWN_NO_FIVE_COFASE_BINDING",
+    "UNKNOWN_NO_M_BINDING",
+    "UNKNOWN_NO_KERNEL_CORE_ISOLATED",
+    "UNKNOWN_FACE_CORE_VACUOUS",
+    "UNKNOWN_NO_FULL_FIBER_COMPLETENESS",
+    "UNKNOWN_NO_PENTAGON_D_TILDE",
+    "UNKNOWN_NO_B4_GT_PAIR"
+  ],
+  "entries": {
+    "canonical": {"schema": "d972-b4-evidence/canonical/v1", "row_count": 972},
+    "finite_image": {"schema": "d972-b4-evidence/finite-image/v1", "row_count": 158},
+    "pb4": {"schema": "d972-b4-evidence/pb4/v1", "row_count": 158},
+    "cofaces": {"schema": "d972-b4-evidence/cofaces/v1", "row_count": 5},
+    "m_pb3": {"schema": "d972-b4-evidence/m-pb3/v1", "row_count": 5},
+    "kernel_core": {"schema": "d972-b4-evidence/kernel-core/v1", "row_count": 1},
+    "face_core": {"schema": "d972-b4-evidence/face-core/v1", "row_count": 1},
+    "fibers": {"schema": "d972-b4-evidence/fibers/v1", "row_count": 972},
+    "pentagon": {"schema": "d972-b4-evidence/pentagon/v1", "row_count": 1},
+    "gt_pair": {"schema": "d972-b4-evidence/gt-pair/v1", "row_count": 5},
+    "b4_refinement": {"schema": "d972-b4-evidence/b4-refinement/v1", "row_count": 5}
+  }
+}

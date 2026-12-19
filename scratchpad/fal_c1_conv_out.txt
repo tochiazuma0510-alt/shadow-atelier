@@ -1,0 +1,79 @@
+L (1-based) = (2, 5, 9, 6, 7, 4, 1, 8, 3)    RMIR (1-based) = (6, 2, 5, 7, 3, 1, 4, 9, 8)
+Y_geom = Ybar in branch labels (1-based) : (4, 8, 9, 6, 7, 2, 1, 3, 5)
+
+== A5-1. RMIR pairing of the four readings (exact symmetry argument, machine-checked) ==
+  m= 0 chi=1 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m= 2 chi=5 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m= 3 chi=7 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m= 5 chi=2 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m= 6 chi=4 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m= 8 chi=8 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m= 9 chi=1 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m=11 chi=5 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m=12 chi=7 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m=14 chi=2 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m=15 chi=4 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+  m=17 chi=8 : |V|=9  V-set RMIR-stable:True   pi_m RMIR-stable:True 
+
+== A5-2. FULL hit table: for every layer and EVERY possible e0, all 4 readings ==
+  rows: b = -e0 used inside rho = L^-1 (j -> chi*j + b) L
+  cell: (#hits reading pi=F , #hits reading pi=F^-1)
+  m  chi | b=0       b=1       b=2       b=3       b=4       b=5       b=6       b=7       b=8      
+   0   1  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+   2   5  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+   3   7  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+   5   2  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+   6   4  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+   8   8  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+   9   1  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+  11   5  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+  12   7  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+  14   2  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+  15   4  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+  17   8  | (1,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     (0,1)     
+
+== A5-3. the decisive consequence: are readings (+e0) and (-e0) ever distinguishable? ==
+layers/e0 where the +e0 and -e0 readings give DIFFERENT hit counts : 0
+  (0 means the sign of e0 is provably invisible to [CONN-CONV])
+
+== A5-4. does the F vs F^-1 bit at least separate? ==
+  m= 0 chi=1 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m= 2 chi=5 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m= 3 chi=7 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m= 5 chi=2 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m= 6 chi=4 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m= 8 chi=8 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m= 9 chi=1 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m=11 chi=5 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m=12 chi=7 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m=14 chi=2 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m=15 chi=4 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+  m=17 chi=8 : reading F  unique/zero over the 9 e0 = 1/8 ;  reading F^-1 unique/zero = 9/0
+
+== A5-5. are the 9 candidates even inside PSL(2,8)? (arithmetic monodromy check) ==
+  m= 0 chi=1 : rho in <X,Y>=PSL(2,8) : True  ; candidates F inside PSL : 9/9
+  m= 2 chi=5 : rho in <X,Y>=PSL(2,8) : False ; candidates F inside PSL : 9/9
+  m= 3 chi=7 : rho in <X,Y>=PSL(2,8) : False ; candidates F inside PSL : 9/9
+  m= 5 chi=2 : rho in <X,Y>=PSL(2,8) : False ; candidates F inside PSL : 9/9
+  m= 6 chi=4 : rho in <X,Y>=PSL(2,8) : False ; candidates F inside PSL : 9/9
+  m= 8 chi=8 : rho in <X,Y>=PSL(2,8) : True  ; candidates F inside PSL : 9/9
+  m= 9 chi=1 : rho in <X,Y>=PSL(2,8) : True  ; candidates F inside PSL : 9/9
+  m=11 chi=5 : rho in <X,Y>=PSL(2,8) : False ; candidates F inside PSL : 9/9
+  m=12 chi=7 : rho in <X,Y>=PSL(2,8) : False ; candidates F inside PSL : 9/9
+  m=14 chi=2 : rho in <X,Y>=PSL(2,8) : False ; candidates F inside PSL : 9/9
+  m=15 chi=4 : rho in <X,Y>=PSL(2,8) : False ; candidates F inside PSL : 9/9
+  m=17 chi=8 : rho in <X,Y>=PSL(2,8) : True  ; candidates F inside PSL : 9/9
+
+== A5-6. DC-16 control: relabelling L by a shift ==
+  m= 0 chi=1 : rho changes under some L-shift : False (0 of 8 shifts)
+  m= 2 chi=5 : rho changes under some L-shift : True (8 of 8 shifts)
+  m= 3 chi=7 : rho changes under some L-shift : True (6 of 8 shifts)
+  m= 5 chi=2 : rho changes under some L-shift : True (8 of 8 shifts)
+  m= 6 chi=4 : rho changes under some L-shift : True (6 of 8 shifts)
+  m= 8 chi=8 : rho changes under some L-shift : True (8 of 8 shifts)
+  m= 9 chi=1 : rho changes under some L-shift : False (0 of 8 shifts)
+  m=11 chi=5 : rho changes under some L-shift : True (8 of 8 shifts)
+  m=12 chi=7 : rho changes under some L-shift : True (6 of 8 shifts)
+  m=14 chi=2 : rho changes under some L-shift : True (8 of 8 shifts)
+  m=15 chi=4 : rho changes under some L-shift : True (6 of 8 shifts)
+  m=17 chi=8 : rho changes under some L-shift : True (8 of 8 shifts)

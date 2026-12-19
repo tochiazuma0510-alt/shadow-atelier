@@ -1,0 +1,21 @@
+== S1. Phi : pi -> pi^RMIR , delta unchanged  (one-sided orientation flip on the Belyi block) ==
+  Phi maps the 972 rows into the 972 rows : True
+  Phi is a bijection of the row set : True  involution : True
+  Phi(NN-09) == NN-12 : True
+  Phi(NN-12) == NN-09 : True
+  Phi(cap)   == cap   : True
+
+== S2. Psi : delta -> delta^-1 (k -> -k), pi unchanged  (one-sided flip on the dihedral block) ==
+  Psi maps rows into rows : False
+
+== S3. Phi o Psi (both sides flipped simultaneously = CONT-7) ==
+  => SELECT depends ONLY on the relative sign eps_B*eps_D; each one-sided flip swaps the answer.
+
+== S4. ben6 ledger forensics (UC-6) ==
+  pi(20000) = 2262
+  t0=5    scaling_c=11529215046068469760  lead=2560  lead mod19=14  Res(f,f') mod 19 = 13  disc_primes<=20000=[2, 3, 5, 13, 43, 383]  count=6
+        cert good_primes=2256 ;  pi(20000)-|disc_primes<=20000| = 2256 ;  difference = 0
+        19 in cert's psl_only example list : False
+  t0=1/5  scaling_c=6917529027641081856  lead=13824  lead mod19=11  Res(f,f') mod 19 = 4  disc_primes<=20000=[2, 3, 5, 31]  count=4
+        cert good_primes=2257 ;  pi(20000)-|disc_primes<=20000| = 2258 ;  difference = -1
+        19 in cert's psl_only example list : True

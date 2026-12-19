@@ -1,0 +1,43 @@
+{
+    "all_destroyed": true,
+    "mutations": [
+        {
+            "dim_MU_A": 11,
+            "dim_MU_B": 0,
+            "gap_MU_A": 1.249139712772879,
+            "MU_B_destroys": true,
+            "N": 160,
+            "gap_baseline": 3114.434268340596,
+            "gap_MU_B": -1,
+            "dim_baseline": 4,
+            "k": 2,
+            "MU_A_destroys": true,
+            "baseline_matches": true,
+            "dim_predicted": 4
+        },
+        {
+            "dim_MU_A": 33,
+            "dim_MU_B": 1,
+            "gap_MU_A": 1.7982718159746087,
+            "MU_B_destroys": true,
+            "N": 160,
+            "gap_baseline": 33.13943031384416,
+            "gap_MU_B": 40.46723820111,
+            "dim_baseline": 15,
+            "k": 6,
+            "MU_A_destroys": true,
+            "baseline_matches": true,
+            "dim_predicted": 15
+        }
+    ],
+    "N": 160,
+    "delta_a_in_Gamma_prime": false,
+    "schema": "pilot2-ben2-controls/v1",
+    "MU4": {
+        "dim_dirty": 4,
+        "dim_clean": 4,
+        "heldout_defect_clean": 0.007412516755842182,
+        "heldout_defect_dirty": 0.0009419626670635083,
+        "collapse_ratio": 0.1270773069512591
+    }
+}

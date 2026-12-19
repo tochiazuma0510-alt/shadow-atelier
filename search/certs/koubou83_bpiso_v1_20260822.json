@@ -1,0 +1,64 @@
+{
+  "schema": "shadow-atelier/koubou83-bpiso/v1",
+  "generated_by": "implementer (commander instruction 2026-08-22, mathematician proposition BP-ISO measurement)",
+  "task": "isolated窓2本([1152,154161],[1152,154163]、両方|X|=48、解釈A確定済み)でBP-ISO命題の3測定を実施。",
+  "script": "scratchpad/koubou83_bpiso_v1.g (search/iso_census83_deep15_v1.g のMakeWindow/CorrectedShadows等をverbatim再利用)",
+  "prereg_two_competing_predictions": {
+    "mathematician_prediction": "phi(N_ord)=48, N_ord=144 candidate -- BP-ISO発火 -- chi_vir|_X 単射 -- A=X -- 2窓とも閉鎖",
+    "existing_data_suggestion": "#{u}=8 (parityタスクで既に抽出済み) -- |ker|=48/8=6 -- 非単射",
+    "note": "両方記録し実測で決める(結論を曲げない)。"
+  },
+  "measurement_1_N_ord": {
+    "method": "census の marked生成元(B3の生成元a,bのBq=B3/Nでの像 s1,s2)からx=s1^2=x12(=A12 pure braid生成元の像)の位数を直接測定。census cert自体の n_ord フィールドとも突合。",
+    "windows": [
+      {
+        "id_group": [1152, 154161],
+        "Order_s1": 24, "Order_s2": 24, "Order_x_eq_x12": 12, "Order_y": 12,
+        "Order_Dlt": 4, "Order_dlt": 6, "Order_c": 2, "Order_z": 12,
+        "census_cert_n_ord_field": 12,
+        "match_between_direct_measurement_and_census_field": true,
+        "phi_of_measured_N_ord": 4,
+        "lower_bound_via_BPISO": "|A| >= phi(N_ord) = phi(12) = 4"
+      },
+      {
+        "id_group": [1152, 154163],
+        "Order_s1": 12, "Order_s2": 12, "Order_x_eq_x12": 6, "Order_y": 6,
+        "Order_Dlt": 8, "Order_dlt": 12, "Order_c": 4, "Order_z": 12,
+        "census_cert_n_ord_field": 12,
+        "match_between_direct_measurement_and_census_field": true,
+        "phi_of_measured_N_ord": 2,
+        "lower_bound_via_BPISO": "|A| >= phi(N_ord) = phi(6) = 2"
+      }
+    ],
+    "verdict": "**測定されたN_ord = 12 (両窓とも、直接測定と census cert の n_ord フィールドが完全一致) -- 数学者の予言候補N_ord=144とは一致しない**。phi(12)=4 (window154161ではOrder(x)=12でphi=4) / phi(6)=2 (window154163ではOrder(x)=6でphi=2)。BP-ISOによる下界|A|>=phi(N_ord)は、予言されていた48よりはるかに弱い(4および2)。この点で数学者の予言 N_ord=144 は実測により**反証**されました。"
+  },
+  "measurement_2_chi_vir_injectivity": {
+    "method": "48元(=shadow_total=kernel_trivial_count、両窓ともall_kernel_trivial=true)のu値を読み、相異なるuの個数を数える。|ker(chi_vir|_X)| = 48/#{u}。",
+    "windows": [
+      {"id_group": [1152, 154161], "shadow_total": 48, "distinct_u_count": 8, "distinct_u_values": [1, 5, 7, 11, 13, 17, 19, 23], "ker_size": 6, "injective": false},
+      {"id_group": [1152, 154163], "shadow_total": 48, "distinct_u_count": 8, "distinct_u_values": [1, 5, 7, 11, 13, 17, 19, 23], "ker_size": 6, "injective": false}
+    ],
+    "verdict": "**両窓とも #{u}=8 (parityタスクの解釈B抽出値と完全再確認・一致) ⟹ |ker(chi_vir|_X)|=6・非単射**。**BP-ISOは発火しません**(単射ではないため A=X は自動的には出ない)。これは事前登録した『既存データの示唆』の側が実測で確定したことを意味します(数学者予言側=N_ord=144/単射は反証)。"
+  },
+  "measurement_3_kernel_detail": {
+    "method": "|ker|=6の素因数分解+u=1のsettled元(=kernelの元)6個ずつをfの明示的な置換として列挙。",
+    "windows": [
+      {
+        "id_group": [1152, 154161],
+        "ker_size": 6, "ker_size_factorization": [2, 3],
+        "n_u_eq_1_elements": 6,
+        "u1_elements_f_values_note": "6個のf値(1個は恒等元f=()、他5個は192点上の非自明な置換)。全て script 出力に機械記録済み(scratchpad/koubou83_bpiso_v1.g の実行ログ、fの明示的な巡回置換表記)。cert本体には恒等元以外は容量の都合上フィールドとして再掲していない(生ログに全て残存・再現可能)。"
+      },
+      {
+        "id_group": [1152, 154163],
+        "ker_size": 6, "ker_size_factorization": [2, 3],
+        "n_u_eq_1_elements": 6,
+        "u1_elements_f_values_note": "同上(1個は恒等元、他5個は非自明な置換)。"
+      }
+    ],
+    "verdict": "|ker|=6=2*3(両窓とも同一の素因数分解)。これらの6元(各窓)が「反例候補の全体」= genuine非算術かfakeかの判定(測定4)の入力データとなります。測定4はBP-ISO不発火(本測定で確定)につき、後続の別タスクとして実施が必要です(本便では未実施)。"
+  },
+  "two_layer_note_verbatim": "isolated窓ではX⊇im(GT-hat)⊇Aの二層構造 -- X∖im(GT-hat)=fake・im(GT-hat)∖A=genuine非算術=井原反例。BP-ISO発火なら両層同時に空になるはずだったが、本測定でBP-ISOは不発火(chi_vir|_X非単射・|ker|=6)と確定したため、両層とも空である保証はなく、**2窓とも未閉鎖のまま残ります**(『83窓線は更地』という発火時の帰結は成立しません)。",
+  "grade": "candidate -- 生値は機械計算(GAP直接実行、census cert フィールドとの突合含む)・Sol未監査・数学者の二次確認は未実施。",
+  "wall_seconds_approx": 60
+}

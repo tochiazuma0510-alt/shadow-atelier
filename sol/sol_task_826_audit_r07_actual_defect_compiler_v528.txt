@@ -1,0 +1,40 @@
+Task 826 — Sol(max) hostile audit of R07 actual-defect compiler v528
+
+Role: Sol mathematical auditor only.  Do not implement, run heavy computation,
+use git/GHA/es7ops, or change any file except the reply below.
+
+Read completely, first line to last:
+
+1. sol/proof_r07_actual_defect_compiler_relative_lift_v528.md
+2. sol/sol_reply_825_audit_r07_actual_defect_lane_homotopy_v527.md
+3. sol/proof_r07_actual_defect_lane_relative_homotopy_v527.md
+4. sol/sol_reply_823_audit_r07_relative_kernel_image_cofinal_v526.md
+5. sol/proof_r07_unaggregated_actor_transfer_schema_v524.md
+6. sol/proof_r07_three_exact_endpoints_to_all_pro3_v228.md
+7. sol/proof_r07_physical_jet_instruction_newton_lift_v504.md
+8. sol/proof_r07_recursive_affine_return_source_lift_v519.md
+
+Audit every displayed implication and in particular:
+
+1. The pointed criterion, section independence, and the non-strict
+   `full => lane => point` hierarchy.
+2. The minimal syzygy hypotheses (2.5), equivalence (2.6), and pointed form
+   (2.7); look for a missing image/surjectivity hypothesis.
+3. Whether the preregistered finite symbolic compiler in Section 3 is really
+   noncircular and whether the T/H types and zero laws suffice to preserve the
+   admissible source kernel.
+4. Whether Theorem 4.1 hides an infinite membership search, assumes a target
+   family from one coarse point, or confuses additive vectors with literal
+   words.
+5. The branching inverse-system statement, the owner/depth double square,
+   and the exact bridge to v504/v519.
+6. Whether Section 6 accurately avoids duplicating or strengthening v228.
+7. The smallest actual R07 receipt and every status boundary.  Do not promote
+   a conditional theorem or current endpoint/P1 candidate.
+8. Byte/TeX integrity: final LF, CR/control bytes, malformed equations.
+
+Give one of PASS, PASS_WITH_EXPLICIT_NARROW_REPAIRS, or FAIL, with precise
+counterexamples or replacement wording for every defect.
+
+Reply only to:
+sol/sol_reply_826_audit_r07_actual_defect_compiler_v528.md

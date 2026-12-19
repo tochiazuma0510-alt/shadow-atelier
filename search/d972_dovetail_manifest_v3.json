@@ -1,0 +1,33 @@
+{
+  "schema": "d972-dovetail-orchestration/v3-calibration-repair",
+  "base_manifest": "search/d972_dovetail_manifest_v2.json",
+  "base_manifest_sha256": "e3214710442d7a6755939c001b76993eb3899fa5e727503c6edf304690527455",
+  "base_search_input_set_sha256": "48d2d91ef56f2cc73a75b559aed378f48d5d28d1e04a964ccfd6fb5502713969",
+  "base_dmtcp_contract_sha256": "f4eb427c13561354992ff5dbed2b98d53e6dce318fa586f1afe12b616fe4b741",
+  "calibration_repair": {
+    "schema": "d972-calibration-repair/v3",
+    "exactness_required_before_unlock": true,
+    "deferred_without_witness": true,
+    "giant_tc_forbidden": true,
+    "forbidden_operation": "Size(FQ / relatorsQ) driven Todd-Coxeter calibration",
+    "future_exact_route": "explicit BQ + IsomorphismFpGroupByGenerators(BQ,[bs1,bs2]) + two-way marked presentation binding",
+    "witness_schema": "d972-exact-marked-fp-binding/v1",
+    "terminal_A_requires": [
+      "validated exact marked fp witness",
+      "producer q_relators SHA/count binding",
+      "independent k=1,k=2 scan receipt",
+      "existing v2 DMTCP/checker seals"
+    ],
+    "terminal_A_allowed_without_witness": false,
+    "terminal_B_allowed": false,
+    "current_status": "BLOCKED_EXACT_MARKED_FP_PRESENTATION_WITNESS_ABSENT"
+  },
+  "dispatch": {
+    "current_workflow": ".github/workflows/d972-dovetail-v2.yml",
+    "current_workflow_can_consume_v3": false,
+    "required_existing_inputs_if_bound": {
+      "resume_run_id": "",
+      "slice_minutes": "240"
+    }
+  }
+}

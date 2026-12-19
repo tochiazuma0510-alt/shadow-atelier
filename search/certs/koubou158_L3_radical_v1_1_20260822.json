@@ -1,0 +1,474 @@
+{
+  "condition_ii_discharged": true,
+  "early_stop_soundness_note": "the running combined span M_j (=V+im(D2bar) mod I^j) is such that a NO at level j (target not in M_j) is a SOUND, FINAL answer: M_j is exactly the image of the true (unfiltered) submodule M_true under F3[Pi4[3]]^6 -> Lambda/I^j Lambda by construction, so target NOT IN M_j implies target's true class is NOT IN M_true either (if it were, its image would land in M_j, contradiction) -- NO-DIRECTION ONLY IS SAFE for early stopping. YES at level j proves nothing about M_true; confirming membership requires reaching j=N (full nilpotency index) with YES at every level, which this lane does not attempt (J_MAX cap, honestly reported as inconclusive if exhausted without a NO).",
+  "fc37_jennings_degree": 3,
+  "fc37_off_by_one_fix_note": "v1's cert incorrectly set fc37_measured = j_star (=4). CORRECTED per mathematician instruction 2026-08-22: 'FC-37 = Jennings 次数 3 (測定 j*=4)' -- the obstruction lives in gr^3 = I^3*Lambda / I^4*Lambda (Jennings-graded degree 3), NOT at 'j=4' itself. FC-37 is recorded here as fc37_jennings_degree = j_star - 1 = 3. v1's fc37_measured=4 field is a KNOWN ERROR, left in place in v1's own (unmodified) cert per the no-rename policy, superseded by this field.",
+  "generated_at_utc": "2026-08-21T18:57:15.419625+00:00",
+  "grade": "candidate, single-system producer measurement (own IndependentPc/E4, own Jennings/radical-filtration code in search/koubou158_L3_core_v1_1.py); theoretical cross-check of dim(Lambda/I^j) via the mathematician's independent Jennings generating-function derivation (exact match); no independent SECOND-SYSTEM COMPUTATIONAL cross-check of the rank/membership results has been run yet",
+  "input_provenance": {
+    "q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    }
+  },
+  "j_progression": [
+    {
+      "depth_requirement_j_minus_1": 1,
+      "depth_requirement_satisfied": true,
+      "dim_Lambda_over_Ij": 42,
+      "dim_monomials": 7,
+      "j": 2,
+      "min_depth_reached_across_relators": 1,
+      "n_Delta": 27,
+      "n_schreier_generators": 28,
+      "non_member": false,
+      "per_relator_closure_receipts": [
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10
+          },
+          "max_depth_reached": 1,
+          "max_depth_with_new_pivot": 0,
+          "new_pivots": 1
+        }
+      ],
+      "rank_V": 0,
+      "rank_V_plus_D2bar_combined": 11,
+      "separator": null,
+      "theoretical_ceiling_note": "worst-case (fully unpruned) ceiling at depth<=j-1=1: 11 per relator * 11 relators = 121 -- actual counts are the per-relator explored_count_by_depth entries above (pruned by rank-saturation, typically far below the ceiling)",
+      "total_vectors_explored": 121,
+      "wall_seconds": 0.08731920004356652
+    },
+    {
+      "depth_requirement_j_minus_1": 2,
+      "depth_requirement_satisfied": true,
+      "dim_Lambda_over_Ij": 192,
+      "dim_monomials": 32,
+      "j": 3,
+      "min_depth_reached_across_relators": 2,
+      "n_Delta": 27,
+      "n_schreier_generators": 28,
+      "non_member": false,
+      "per_relator_closure_receipts": [
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 60
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 7
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 60
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 7
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 60
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 7
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 60
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 7
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 60
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 7
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 60
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 7
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 60
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 7
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 60
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 7
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 60
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 7
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 30
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 4
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 30
+          },
+          "max_depth_reached": 2,
+          "max_depth_with_new_pivot": 1,
+          "new_pivots": 4
+        }
+      ],
+      "rank_V": 2,
+      "rank_V_plus_D2bar_combined": 73,
+      "separator": null,
+      "theoretical_ceiling_note": "worst-case (fully unpruned) ceiling at depth<=j-1=2: 111 per relator * 11 relators = 1221 -- actual counts are the per-relator explored_count_by_depth entries above (pruned by rank-saturation, typically far below the ceiling)",
+      "total_vectors_explored": 721,
+      "wall_seconds": 0.7568868999951519
+    },
+    {
+      "depth_requirement_j_minus_1": 3,
+      "depth_requirement_satisfied": true,
+      "dim_Lambda_over_Ij": 636,
+      "dim_monomials": 106,
+      "j": 4,
+      "min_depth_reached_across_relators": 3,
+      "n_Delta": 27,
+      "n_schreier_generators": 28,
+      "non_member": true,
+      "per_relator_closure_receipts": [
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 100,
+            "3": 204
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 32
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 100,
+            "3": 204
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 32
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 100,
+            "3": 204
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 32
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 100,
+            "3": 204
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 32
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 100,
+            "3": 204
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 32
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 100,
+            "3": 204
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 32
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 100,
+            "3": 204
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 32
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 100,
+            "3": 204
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 32
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 100,
+            "3": 204
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 32
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 40,
+            "3": 57
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 11
+        },
+        {
+          "explored_count_by_depth": {
+            "0": 1,
+            "1": 10,
+            "2": 40,
+            "3": 57
+          },
+          "max_depth_reached": 3,
+          "max_depth_with_new_pivot": 2,
+          "new_pivots": 11
+        }
+      ],
+      "rank_V": 4,
+      "rank_V_plus_D2bar_combined": 314,
+      "separator": {
+        "phi_nabla_b": 2,
+        "support": 19,
+        "terms": {
+          "4,(0, 0, 0, 0, 0, 0, 0, 0, 0, 1)": 2,
+          "4,(0, 0, 0, 0, 0, 2, 0, 0, 0, 0)": 2,
+          "4,(0, 0, 0, 0, 1, 0, 0, 0, 0, 0)": 1,
+          "4,(0, 0, 0, 0, 1, 0, 0, 0, 0, 1)": 1,
+          "4,(0, 0, 0, 0, 1, 1, 0, 0, 0, 0)": 2,
+          "4,(0, 0, 0, 0, 1, 2, 0, 0, 0, 0)": 2,
+          "4,(0, 0, 0, 1, 0, 0, 0, 0, 0, 1)": 1,
+          "4,(0, 0, 0, 1, 0, 1, 0, 0, 0, 0)": 2,
+          "4,(0, 0, 0, 1, 0, 2, 0, 0, 0, 0)": 2,
+          "4,(0, 0, 0, 1, 1, 0, 0, 0, 0, 0)": 1,
+          "4,(0, 0, 0, 1, 2, 0, 0, 0, 0, 0)": 2,
+          "5,(0, 0, 0, 0, 0, 0, 0, 0, 0, 1)": 2,
+          "5,(0, 0, 0, 0, 1, 0, 0, 0, 0, 1)": 1,
+          "5,(0, 0, 0, 0, 1, 2, 0, 0, 0, 0)": 1,
+          "5,(0, 0, 0, 1, 0, 0, 0, 0, 0, 1)": 1,
+          "5,(0, 0, 0, 1, 0, 2, 0, 0, 0, 0)": 1,
+          "5,(0, 0, 0, 1, 2, 0, 0, 0, 0, 0)": 2,
+          "6,(0, 0, 0, 0, 1, 2, 0, 0, 0, 0)": 2,
+          "6,(0, 0, 0, 1, 0, 2, 0, 0, 0, 0)": 1
+        }
+      },
+      "theoretical_ceiling_note": "worst-case (fully unpruned) ceiling at depth<=j-1=3: 1111 per relator * 11 relators = 12221 -- actual counts are the per-relator explored_count_by_depth entries above (pruned by rank-saturation, typically far below the ceiling)",
+      "total_vectors_explored": 3051,
+      "wall_seconds": 5.405802299967036
+    }
+  ],
+  "j_star": 4,
+  "k3_overapproximation_caveat": "V is built from the FULL kernel K=ker(F2->Delta), not further restricted by the exponent-sum-mod-3 pre-filter the true legal-correction definition also requires -- NO is sound/stronger; YES-at-every-j-tried is inconclusive for the true, smaller span",
+  "mathematician_claim_note": "verbatim assertion as relayed by the commander 2026-08-22: 'nabla b NOT IN Sigma(K^(31)_E4) + im D2^full'. Preconditions: quotient_direction_certified (Theorem D', independently certified elsewhere in this repo -- see search/certs/koubou158_completeness_v3_20260822.json, same premise L1/D18 already cite); conditions (i), (iii), (iv) of T-56 remain UNRESOLVED by this measurement -- the mathematician's instruction is to co-list this fact on the SAME line as the claim (not a separate, easy-to-miss caveat), matching this cert's own condition_ii_discharged / obs_star_claimed=False fields.",
+  "mathematician_claim_verbatim": "∇b ∉ Σ(K⁽³¹⁾_E4) + im D₂^full",
+  "mathematician_theoretical_confirmation": {
+    "coefficients_c_d_for_d_0_1_2_3": [
+      1,
+      6,
+      25,
+      74
+    ],
+    "generating_function": "(1+t+t^2)^6 * (1+t^2+t^4)^4",
+    "independent_theoretical_verification": true,
+    "measured_dim_Lambda_over_Ij_for_j_1_2_3_4_note": "j starts at 2 in this lane's own progression (j=1 trivial, Lambda/I^1=F3^6, not separately run); measured j=2,3,4 dims 42,192,636 -- EXACT match to the predicted values",
+    "predicted_dim_Lambda_over_Ij_for_j_1_2_3_4": [
+      6,
+      42,
+      192,
+      636
+    ]
+  },
+  "obs_star_claimed": false,
+  "obs_star_note": "(i)/(iii)/(iv) of T-56 remain unaddressed by this measurement -- explicitly NOT claiming OBS* even though condition (ii) discharges here (same line as the verbatim claim above, per mathematician instruction to co-list rather than caveat separately)",
+  "operator_set_note": "only the 10 POSITIVE (x_i-1)-multiply operators (i=1..10, one per pc-generator) are used in the submodule closure -- x_i^{-1} is NOT a separate operator because Pi4[3] has exponent 3: x_i^{-1}=x_i^2, and (x_i^2-1)=(x_i-1)^2+2(x_i-1) exactly, so (x_i^{-1}-1) is already reachable by applying the SAME operator twice (plus a scalar multiple of applying it once) -- no separate inverse operator needed.",
+  "predecessor_cert": "search/certs/koubou158_L3_radical_v1_20260822.json (kept unchanged, no-rename policy)",
+  "rank_V_quantitative_note": "rank_V=4 at j=4 -- the mathematician's own framing: this small rank (vs rank_V_plus_D2bar_combined) is the QUANTITATIVE measure of 'the correction is structurally thin' -- V (the legal-correction-span contribution alone, before adding im(D2bar)) occupies a small fraction of the ambient dimension even at the level where the target first escapes the combined span.",
+  "schema": "koubou158-L3-radical/v1.1",
+  "separator_support_no_structural_reading_note": "the separator's support size (see j_progression[-1].separator.support) is NOT interpreted as carrying structural meaning -- it is an artifact of this specific echelon's pivot-insertion order (rref-based extraction), not a canonical or provably-minimal quantity. No claim is made about what the support number 'means' beyond the direct linear-algebra fact (phi annihilates all rows, phi(target)!=0).",
+  "settled_no": true,
+  "spec_source": "koubou158_L3_radical_v1.json regenerated per mathematician ruling 2026-08-22 (BFS-closure == submodule-closure independently confirmed; Jennings generating function (1+t+t^2)^6(1+t^2+t^4)^4 -> c_d=1,6,25,74 -> dim 6/42/192/636 matches v1's measurement exactly)",
+  "wall_clock_seconds": 6.261950400017668,
+  "weight_structure": {
+    "verified_from_conjugate_relations": true,
+    "weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2
+    ]
+  }
+}

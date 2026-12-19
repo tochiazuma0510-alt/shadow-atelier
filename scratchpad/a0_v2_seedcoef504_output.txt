@@ -1,0 +1,28 @@
+[   6.3s] seed  1 done: rank 0 (columns so far 504, zero columns 504); T_G remainder nnz 310
+[  18.3s] seed  2 done: rank 0 (columns so far 1008, zero columns 1008); T_G remainder nnz 310
+[  29.9s] seed  3 done: rank 394 (columns so far 1512, zero columns 1008); T_G remainder nnz 1081
+[  43.5s] seed  4 done: rank 394 (columns so far 2016, zero columns 1008); T_G remainder nnz 1081
+[  52.1s] seed  5 done: rank 394 (columns so far 2520, zero columns 1512); T_G remainder nnz 1081
+[  61.9s] seed  6 done: rank 394 (columns so far 3024, zero columns 2016); T_G remainder nnz 1081
+[  68.5s] seed  7 done: rank 394 (columns so far 3528, zero columns 2520); T_G remainder nnz 1081
+[  78.1s] seed  8 done: rank 394 (columns so far 4032, zero columns 3024); T_G remainder nnz 1081
+[  86.0s] seed  9 done: rank 394 (columns so far 4536, zero columns 3528); T_G remainder nnz 1081
+[  96.2s] seed 10 done: rank 394 (columns so far 5040, zero columns 4032); T_G remainder nnz 1081
+[ 103.8s] seed 11 done: rank 394 (columns so far 5544, zero columns 4536); T_G remainder nnz 1081
+[ 110.8s] seed 12 done: rank 394 (columns so far 6048, zero columns 5040); T_G remainder nnz 1081
+[ 119.3s] seed 13 done: rank 394 (columns so far 6552, zero columns 5544); T_G remainder nnz 1081
+[ 130.0s] seed 14 done: rank 394 (columns so far 7056, zero columns 5544); T_G remainder nnz 1081
+[ 144.9s] seed 15 done: rank 394 (columns so far 7560, zero columns 6048); T_G remainder nnz 1081
+[ 154.9s] seed 16 done: rank 394 (columns so far 8064, zero columns 6048); T_G remainder nnz 1081
+[ 164.9s] seed 17 done: rank 394 (columns so far 8568, zero columns 6048); T_G remainder nnz 1081
+[ 178.7s] seed 18 done: rank 394 (columns so far 9072, zero columns 6048); T_G remainder nnz 1081
+[ 192.4s] seed 19 done: rank 394 (columns so far 9576, zero columns 6048); T_G remainder nnz 1081
+[ 213.4s] seed 20 done: rank 405 (columns so far 10080, zero columns 6048); T_G remainder nnz 0
+[ 213.4s] EARLY STOP: T_G already in the span after seed 20 (rank 405 = dim A_g^G(K_G) of the chord route; later seeds cannot raise it)
+SEED-COEFFICIENT SOLUTION at rung 1: 262 terms (c in {1,2}), seeds used [3, 20]
+  canonical sha256 of [[seed, g_index, g_one_line, tree_word, coef]] : 5b2ead5cff1c0ea79e4827a5c8a12a1f1bffb1dcfaafdea358748477ad8be70f
+  first terms: [[3, 0, [1, 2, 3, 4, 5, 6, 7, 8, 9], [], 2], [3, 1, [9, 8, 5, 3, 1, 2, 4, 7, 6], [1], 1], [3, 2, [2, 7, 6, 1, 8, 5, 9, 4, 3], [2], 2], [3, 3, [5, 6, 4, 7, 3, 9, 8, 2, 1], [-1], 1], [3, 4, [4, 1, 9, 8, 6, 3, 2, 5, 7], [-2], 1], [3, 6, [3, 4, 8, 6, 2, 7, 1, 9, 5], [1, 2], 2]]
+  nu of the literal correction word = [0, 2] ; cancel by r_1^m1 r_2^m2 : m1*(1,0)+m2*(2,2) = -nu
+  Q0-level canonical lift z_0 (same words over Q0): A_g(z_0) nnz 44806 ; T_res = pi_H(T) - A_g(z_0): nnz 45110 ; rho_*(T_res) == 0: True
+  T_res canonical sha256: ee87518c2d89154deb7b9ee6bfe80e3d1fea8cb461ab6735b6e080456d7f0510 ; support by (block,label): {"(1, 'b')": 10884, "(1, 'c')": 12643, "(2, 'b')": 12579, "(2, 'c')": 9004}
+[ 227.0s] A0V2_SEEDCOEF504_DONE

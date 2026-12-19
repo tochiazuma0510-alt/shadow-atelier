@@ -1,0 +1,38 @@
+You are Sol(max), an adversarial final release auditor. Read this mail and all
+commissioned inputs completely. Do not implement, use git/GHA/credentials,
+open production artifacts, or change any file except the specified reply.
+
+Read in order:
+
+1. sol/luna_reply_875_r07_actual_p1_physical_connection_v6.md
+2. sol/sol_reply_874_audit_r07_actual_p1_physical_connection_v5.md
+3. sol/luna_task_875_r07_actual_p1_physical_connection_v6.md
+4. unchanged v5 producer, complete v6 checker and v6 workflow
+
+Audit only Task874's two blockers and regression of its already-passing gates.
+
+1. Execute the ordinary bounded production-shaped chain
+   `PhysicalSourceAdapter.__init__ -> validate_complete_task712_maps ->
+   occurrence_records`; prove the local checker coordinate index exists,
+   agrees with the independent occurrence formula across the complete
+   bounded map, and has no producer import.
+2. Parse the exact v6 YAML, extract every embedded Python heredoc after block
+   indentation, and compile it. Execute the launch-builder heredoc with
+   bounded injected metadata far enough to prove the corrected line is on the
+   ordinary path. Also run all shell `bash -n` checks.
+3. Recompute final byte/LF/SHA receipts and require immutable-source preflight
+   success for unchanged v5 producer plus v6 checker/workflow.
+4. Regress the genuine Task712 roster/directions/dimensions, full 145,152-
+   column structural comparison, resealed table mutation, true-rank-one
+   duplicate fixture, forged P1/Task712 identities, O(B) positioned I/O,
+   resume/head/RSS/publication and honest caps. Do not demand new general
+   hardening.
+
+Write only:
+
+sol/sol_reply_876_audit_r07_actual_p1_physical_connection_v6.md
+
+Conclude PASS with SAFE_TO_DISPATCH_GHA=yes, or FAIL with the smallest exact
+blocker. A PASS authorizes one v6 GHA run against fixed P1 artifact
+`9931437113`; it establishes no connection result, grade2, A0, COMMON,
+cofinal lift, fake, Ihara, cross_checked or verified result.

@@ -1,0 +1,61 @@
+R0  rows = 972  |NN-09| = 324  |NN-12| = 324  |cap| = 108  |symdiff| = 432  index range = 0 .. 971
+R1  X_18 = [0, 2, 3, 5, 6, 8, 9, 11, 12, 14, 15, 17]
+R1  D-13 canary: kappa(m) even for every m in X_18 : True {0: 0, 2: -2, 3: 4, 5: 6, 6: -6, 8: -8, 9: 10, 11: 12, 12: -12, 14: -14, 15: 16, 17: 18}
+R1  Thm 4.3 shape on all 972 rows (r^{2k}, r^{-2k}, r^{kappa(m)}) : {'all_rotations': True, 'second_is_minus_first': True, 'third_is_kappa': True}
+R1  complete product per layer (9 pi x 9 d00 = 81) : True
+R1  monomial layers (pi_m = {Xbar^a Ybar^-a}) : [0, 8, 9, 17]
+R2  (a mod 3, k mod 3) -> roster membership, over the 4 monomial layers:
+      a=0 k=0 : ['both']
+      a=0 k=1 : ['neither']
+      a=0 k=2 : ['neither']
+      a=1 k=0 : ['neither']
+      a=1 k=1 : ['NN-12']
+      a=1 k=2 : ['NN-09']
+      a=2 k=0 : ['neither']
+      a=2 k=1 : ['NN-09']
+      a=2 k=2 : ['NN-12']
+R2  spec sec.1.2 rule  (NN-12 <=> a = k != 0 ; NN-09 <=> a = -k != 0 ; otherwise no discrimination) reproduced : True
+R2      rows covered by the table = 324
+R2  RAW form (no k normalisation): (a mod 3, d_00 mod 3) -> roster
+      a=0 d00=0 : ['both']
+      a=0 d00=1 : ['neither']
+      a=0 d00=2 : ['neither']
+      a=1 d00=0 : ['neither']
+      a=1 d00=1 : ['NN-09']
+      a=1 d00=2 : ['NN-12']
+      a=2 d00=0 : ['neither']
+      a=2 d00=1 : ['NN-12']
+      a=2 d00=2 : ['NN-09']
+R2  RAW rule:  NN-09 <=> d_00 = +a != 0 ;  NN-12 <=> d_00 = -a != 0   : True
+
+R3  three-prime run   (eps_B = +1 ; d_00 = e_dih ; k = 5 d_00 ; a = e_0)
+     p   m  zeta9  e0  edih   a  d00   k   a%3 k%3  rowidx  symdiff  SELECT
+     19   9     4    2     2    2    2   1     2   1     512     True  NN-09
+     19   9     5    7     7    7    7   8     1   2     552     True  NN-09
+     19   9     6    8     8    8    8   4     2   1     564     True  NN-09
+     19   9     9    5     5    5    5   7     2   1     533     True  NN-09
+     19   9    16    1     1    1    1   5     1   2     500     True  NN-09
+     19   9    17    4     4    4    4   2     1   2     523     True  NN-09
+     37   0     7    4     7    4    7   8     1   2      64     True  NN-09
+     37   0     9    8     5    8    5   7     2   1      51     True  NN-09
+     37   0    12    2     8    2    8   4     2   1      80     True  NN-09
+     37   0    16    5     2    5    2   1     2   1      20     True  NN-09
+     37   0    33    1     4    1    4   2     1   2      41     True  NN-09
+     37   0    34    7     1    7    1   5     1   2      12     True  NN-09
+     73   0     2    1     7    1    7   8     1   2      68     True  NN-09
+     73   0     4    5     8    5    8   4     2   1      74     True  NN-09
+     73   0    16    7     4    7    4   2     1   2      39     True  NN-09
+     73   0    32    2     5    2    5   7     2   1      53     True  NN-09
+     73   0    37    8     2    8    2   1     2   1      24     True  NN-09
+     73   0    55    4     1    4    1   5     1   2      10     True  NN-09
+R3  [P-CONN-B] e0 = e_dih mod 3 in every cell : True  ; equal mod 9 too : False
+R3  c_dih sign variant (-2^-7) gives the same e_dih : True
+R3  [G-C6] discriminating (a,k both != 0 mod 3) : True
+R3  DC-9 every row lands in the 432-key symmetric difference : True
+R4  SELECT values seen over 3 primes x 6 zeta_9bar = ['NN-09']
+R4  eps_D (spec C6 sense, k = eps_D e_dih) = 5 mod 9 = -1 mod 3
+R4  eps_D (raw form, d_00 = eps * e_dih) = +1 -- SAME raw sign as the Belyi side,
+R4     the mod-3 reversal comes entirely from Thm 4.3's r^{2k} (k = 2^-1 d_00).
+R4  raw measurement d_00 = a (mod 3) in every cell : True
+
+wrote connect_ben2_run_out.json

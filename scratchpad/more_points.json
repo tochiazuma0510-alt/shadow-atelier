@@ -1,0 +1,96 @@
+{
+  "extraction_rule": "first-in-file-order entries of stage1_pass_details whose a^2 div p^2 (sympy exact) gives a monic degree-6 quotient and a nonzero constant remainder, scanned sequentially from index 0",
+  "results": [
+    {
+      "candidate": {
+        "a": [
+          "0",
+          "0",
+          "2",
+          "2",
+          "-2",
+          "1"
+        ],
+        "cHatMu": "-16",
+        "f6": [
+          "4",
+          "8",
+          "8",
+          "4",
+          "0",
+          "0",
+          "1"
+        ],
+        "p": [
+          "-2",
+          "2",
+          "-1"
+        ]
+      },
+      "raw": {
+        "a0": 0,
+        "a1": 0,
+        "a2": 2,
+        "a3": 2,
+        "a4": -2,
+        "a5": 1,
+        "p0": -2,
+        "p1": 2,
+        "p2": -1,
+        "stage2": {
+          "k": 4,
+          "ok": false,
+          "reason": "R(v) not even (no +-s symmetry)"
+        }
+      },
+      "source_index_in_stage1_pass_details": 0
+    },
+    {
+      "candidate": {
+        "a": [
+          "0",
+          "0",
+          "2",
+          "2",
+          "-2",
+          "1"
+        ],
+        "cHatMu": "-16",
+        "f6": [
+          "4",
+          "8",
+          "8",
+          "4",
+          "0",
+          "0",
+          "1"
+        ],
+        "p": [
+          "2",
+          "-2",
+          "1"
+        ]
+      },
+      "raw": {
+        "a0": 0,
+        "a1": 0,
+        "a2": 2,
+        "a3": 2,
+        "a4": -2,
+        "a5": 1,
+        "p0": 2,
+        "p1": -2,
+        "p2": 1,
+        "stage2": {
+          "k": 4,
+          "ok": false,
+          "reason": "R(v) not even (no +-s symmetry)"
+        }
+      },
+      "source_index_in_stage1_pass_details": 1
+    }
+  ],
+  "role": "independent extraction of 2 more machine-picked stage1-pass candidates (own Pell-division re-derivation, no import of mb-ninfty-branch-search.mjs)",
+  "source_cert_path": "certificates/mb/ninfty-branch-search-bound3.json",
+  "source_cert_sha256": "b90e2bf0072197f0f6e2e70edca25f122323a9b8976b636d8d3c69b29b8b4440"
+}

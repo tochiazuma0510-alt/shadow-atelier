@@ -1,0 +1,371 @@
+{
+  "checker": "crosscheck/check_b3_q8_source_census_v1.py",
+  "cross_checked": true,
+  "first_missing_datum": "NONE_FOR_GATED_NAMED_K_Q_FULL_FIBRE",
+  "manifest": {
+    "bytes": 9028,
+    "path": "search/certs/b3_gentle_q8_execution_manifest_v1_20260823.json",
+    "producer_path_not_opened": "search/b3_gentle_q8_source_producer_v1.py",
+    "sha256": "8ebcd08cfb5c1bbf15c90410de19728d850b04e75a92009440ca24a12a506c71"
+  },
+  "receipt": {
+    "bytes": 1146639,
+    "path": "search/certs/b3_gentle_q8_joint_preflight_v1_20260823.json",
+    "sha256": "f138aba3e768e314f5f347df7fea9e0980d37878528228848d86b93f7efe0f02"
+  },
+  "replay": {
+    "CLAIM-COVER-1": {
+      "evaluated_reductions": 1944,
+      "fibre_histogram": {
+        "2": 972
+      },
+      "fibre_vector_canon_v1_sha256": "e71166d5e6ec6db2455bd48f3de4260a2159c5ad97842d095dabce95779a3e73",
+      "independent_checker_closed": true,
+      "raw_universe": 105815808,
+      "reduction_pairs_canon_v1_sha256": "edde74d578bb3ef34ae1fb795e412abebf617029b8ea08e68f0933e4397cc7bd",
+      "source_roster_canon_v1_sha256": "8488d54cb5bcac672095ec2a360745b0d251f3465bcafc3dd833a8f395e9f2dd",
+      "source_rows": 1944,
+      "target_roster_canon_v1_sha256": "f7e572e54a104cc2c27970084b413638130551dd2cd6697be6ef451a089fcfd3",
+      "target_rows": 972
+    },
+    "FRAME": "B3_GENTLE",
+    "IDX3_promotion": "NOT_EVALUATED_HERE_AND_NOT_NEEDED_FOR_POSITIVE_SURVIVAL",
+    "SOURCE_OBJECT": "K_Q=M intersection N_Q",
+    "TARGET_OBJECT": "M=K^(9) intersection N_S4",
+    "author_separation": {
+      "input_boundary": "immutable receipt/manifest plus frozen public inputs only",
+      "producer_helper_shared": false,
+      "producer_source_opened_or_imported": false,
+      "search_helper_opened_or_imported": false
+    },
+    "component_replays": {
+      "J_Q": {
+        "GT_rows": 216,
+        "K_ord": 36,
+        "candidate_total": 34992,
+        "charming_m_count": 24,
+        "coordinate_universe_order": 5832,
+        "derived_normal_closure_order": 1458,
+        "m_plus_36_stage_mismatches": 0,
+        "marked_generated_order": 5832,
+        "marked_x_order": 36,
+        "marked_y_order": 36,
+        "normal_generator_orbit_size": 4,
+        "onto_order_histogram": {
+          "5832": 216
+        },
+        "q8_x4_representative_invariant": true,
+        "stage_counts": {
+          "h10_fail": 31104,
+          "h11_fail": 3672,
+          "pass": 216
+        }
+      },
+      "K9": {
+        "G9_abelianization_order": 4,
+        "G9_derived_order": 729,
+        "G9_order": 2916,
+        "GT_rows": 108,
+        "candidate_total": 8748,
+        "charming_set": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          8,
+          9,
+          11,
+          12,
+          14,
+          15,
+          17
+        ],
+        "stage_counts": {
+          "h10_fail": 7776,
+          "h11_fail": 864,
+          "pass": 108
+        }
+      },
+      "Q8": {
+        "GT_rows": 24,
+        "calibration_stage_counts": {
+          "h11_fail": 4,
+          "pass": 4
+        },
+        "candidate_total_over_Q8_derived": 48,
+        "charming_set": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          8,
+          9,
+          11,
+          12,
+          14,
+          15,
+          17,
+          18,
+          20,
+          21,
+          23,
+          24,
+          26,
+          27,
+          29,
+          30,
+          32,
+          33,
+          35
+        ],
+        "f_by_m": {
+          "0": "1",
+          "2": "-1",
+          "3": "1",
+          "5": "-1",
+          "6": "-1",
+          "8": "1",
+          "9": "-1",
+          "11": "1",
+          "12": "1",
+          "14": "-1",
+          "15": "1",
+          "17": "-1",
+          "18": "-1",
+          "20": "1",
+          "21": "-1",
+          "23": "1",
+          "24": "1",
+          "26": "-1",
+          "27": "1",
+          "29": "-1",
+          "30": "-1",
+          "32": "1",
+          "33": "-1",
+          "35": "1"
+        },
+        "m_plus_18_sign_changes": 24,
+        "old_week3_MQ_GT_order": 24,
+        "old_week3_NQ_GT_order": 4,
+        "onto_but_hexagon_fail_rows": 4,
+        "stage_counts": {
+          "h11_fail": 24,
+          "pass": 24
+        }
+      },
+      "S4": {
+        "GT_rows": 54,
+        "PSL2_8_order": 504,
+        "PSL2_8_perfect": true,
+        "candidate_total": 3024,
+        "charming_set": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          8
+        ],
+        "inverse_convention_mutant_mismatches": 96,
+        "sigma_swap_mutant_mismatches": 96,
+        "stage_counts": {
+          "h10_fail": 2640,
+          "h11_fail": 330,
+          "pass": 54
+        },
+        "word_order_mutant_mismatches": 96
+      }
+    },
+    "controls": {
+      "all_pass": true,
+      "coverage_mutants": {
+        "paper_m_shift_rejected": true,
+        "q8_central_sign_flip_rejected": true,
+        "reduction_target_flip_rejected": true,
+        "source_duplicate_rejected": true,
+        "source_omission_rejected": true,
+        "target_key_flip_rejected": true
+      },
+      "finite_nonidentity_positive_lift": {
+        "arithmetic_typing": "UNKNOWN_SEPARATE_IDX3_PIN",
+        "source_id": "S0019",
+        "target_id": "T0010"
+      },
+      "full_contract_mutants": {
+        "direct_product_for_fibre_product_rejected": true,
+        "drop_charming_commutator_rejected": true,
+        "drop_charming_unit_rejected": true,
+        "inverse_convention_rejected": true,
+        "m_plus_36_representative_invariant": true,
+        "onto_is_not_full_predicate_fixture_count": 4,
+        "paper_m_shift_rejected": true,
+        "q8_f_times_x4_representative_invariant": true,
+        "settled_only_source_filter_rejected": true,
+        "sigma1_sigma2_swap_rejected": true,
+        "word_multiplication_reversal_rejected": true
+      },
+      "identity_positive_lift": {
+        "source_id": "S0001",
+        "target_id": "T0001"
+      },
+      "orientation_canaries": {
+        "Q8_m_plus_18_sign_changes": 24,
+        "S4_inverse_decode_stage_mismatches": 96,
+        "S4_reversed_word_stage_mismatches": 96,
+        "S4_sigma1_sigma2_decode_swap_stage_mismatches": 96
+      },
+      "quotient_mutant": {
+        "correct_fibre_product_order": 5832,
+        "rejected": true,
+        "wrong_direct_product_order": 23328
+      },
+      "terminal_separation": {
+        "bulk_648_forbidden_without_IDX3": true,
+        "fixed_negative": "B3_FAKE_FIXED_TARGET",
+        "positive": "B3_SURVIVES_IN_NAMED_K",
+        "untyped_fake_forbidden": true
+      }
+    },
+    "cross_checked": true,
+    "frozen_input_pins": {
+      "all_match": true,
+      "count": 17,
+      "pins": [
+        {
+          "bytes": 3151,
+          "path": "ops/inbox_codex/sol_task_159g_ladder_priorities.txt",
+          "sha256": "f22a74332ca592c60af8c55468442986a0b17c275a1178457559e6aa6e2a968d"
+        },
+        {
+          "bytes": 26498,
+          "path": "docs/week1-定義ノート.md",
+          "sha256": "24db1372fd191659f1f0149cb669870dff470db1f779d3e5f83dba4171501c6c"
+        },
+        {
+          "bytes": 34793,
+          "path": "docs/notes/p1_corpus_index_v1.md",
+          "sha256": "bafa2be0f91d19ae8840a8d19d59eca9e0dd51a8d80ef07d0a907e6c9dca0710"
+        },
+        {
+          "bytes": 2450,
+          "path": "docs/notes/用語改定_fake型証人型_20260823.md",
+          "sha256": "97d89b81585a66cad24b7685d056b7b126ff41149785bd87aa4f3360210fd56a"
+        },
+        {
+          "bytes": 500548,
+          "path": "papers/2401.06870-gt-shadows-gentle-version.pdf",
+          "sha256": "4e0a29e19825810eb9db24ebda120a6805c42fee4eb51679d409c5437e0943ab"
+        },
+        {
+          "bytes": 710490,
+          "path": "papers/2405.11725-nonabelian-quotients-gt-elementary.pdf",
+          "sha256": "dafa86c0f9e475800067a27dfeaaf7ef38abfdc66a5686579af6c5b9e3a1bcf3"
+        },
+        {
+          "bytes": 32550,
+          "path": "docs/week3-manifest_v1.md",
+          "sha256": "4862d1b823ea346e0a459b24d3a76a6174704fc07f73ef17e4bd4331932035b1"
+        },
+        {
+          "bytes": 33196,
+          "path": "docs/week3-manifest_v2_psl.md",
+          "sha256": "aa578ed15fcd0de4cdc7415ea53de8e0e0ef3f5ac2b9867ca6400132e9a1ccd8"
+        },
+        {
+          "bytes": 21039,
+          "path": "docs/week3-比較写像_guillot_v2.md",
+          "sha256": "0eceb7d5ea8c80863b0b4eaab2c1ac0d1150152c5d0b3d5965276eba48656b1e"
+        },
+        {
+          "bytes": 11358,
+          "path": "search/certs/derived_census_v2_20260729.json",
+          "sha256": "d30ac11505eb4d46230d4f8b195ddc4888fd3e2bbabe96f265aaeeed9167e983"
+        },
+        {
+          "bytes": 3296,
+          "path": "certificates/1a.v2.json",
+          "sha256": "64ab61e30df4c73827a2259452283df247c00261cd89022b203caae621b3d475"
+        },
+        {
+          "bytes": 173224,
+          "path": "certificates/K9.v1.json",
+          "sha256": "ceac37e0039454d41254e549569aecef415ef4e3e53e484b0fc33ef6bffb8e5e"
+        },
+        {
+          "bytes": 20991,
+          "path": "crosscheck/verdicts/K9.v1.verdict.json",
+          "sha256": "9c299baba6cd3c49296621ecfe5efbc260d7971fa874f44465fa5e968cc065f9"
+        },
+        {
+          "bytes": 287984,
+          "path": "certificates/S4.v2.json",
+          "sha256": "c878673aa96dc22e0039e2e2b7868d68984d684ffed622de713af4ad566e0f4d"
+        },
+        {
+          "bytes": 470,
+          "path": "crosscheck/verdicts/S4.psl.verdict.json",
+          "sha256": "8d9d98965e270c2130b56fd6240c3b7460fe906ef5523f5e90396280dd043b28"
+        },
+        {
+          "bytes": 887124,
+          "path": "search/certs/b3_gentle_source_census_preflight_v1_20260823.json",
+          "sha256": "c30077133305c07ca0e58c9eaa700d42a512a6bbbce96c9c27d161e921e1aaf2"
+        },
+        {
+          "bytes": 4931,
+          "path": "crosscheck/verdicts/b3_gentle_source_census_v1_20260823.json",
+          "sha256": "e308a71323dc429d771d7fb86f507b3c17936716505dd6ca3ee3fbfdeecf7f4e"
+        }
+      ]
+    },
+    "joint_marked_quotient": {
+      "F2_quotient_order": 2939328,
+      "G9_Q8_fibre_product_order": 5832,
+      "G9_abelianization": "C2^2",
+      "G9_derived_order": 729,
+      "G9_order": 2916,
+      "K_ord": 36,
+      "M_F2_quotient_order": 1469664,
+      "PSL2_8_order": 504,
+      "Q8_derived_order": 2,
+      "Q8_order": 8,
+      "charming_candidate_cardinality": 17635968,
+      "derived_order": 734832,
+      "goursat_G9_Q8": "any common quotient is a 2-group; G9' has order 3^6 and is killed, so it factors through G9/G9'=C2^2; the marked shared C2^2 is already a quotient",
+      "goursat_PSL": "G9 x_(C2^2) Q8 is solvable, while nontrivial PSL(2,8) is simple/non-solvable",
+      "marked_F2_quotient": "(G9 x_(C2^2) Q8) x PSL(2,8)",
+      "raw_cartesian_cardinality": 105815808,
+      "shared_quotient": "C2^2",
+      "strict_F2_ratio": 2
+    },
+    "negative_or_fake_token_emitted": false,
+    "observation": "B3_SURVIVES_IN_NAMED_K",
+    "paper_contract": {
+      "dihedral_component": "2405 (3.6), Prop.3.6, Thm.4.3",
+      "early_stop_used": false,
+      "full_predicate": "2401 Def.3.1 + Prop.3.6 + Def.3.7",
+      "reduction": "2401 Prop.3.12, equation (3.60)",
+      "settled_filter_used": false
+    },
+    "positive_survival_only": true,
+    "producer_canonical_digests": {
+      "fibre_vector_sha256": "014db6aaa370572ee86fee68bb3ead1e4d2b33ab5f023f934f4877ee6f1cf7eb",
+      "full_predicate_accounting_sha256": "3c4ca246eecf5ad1cb4bb1e36f812451936aa216a5db95ac883f3bc8b8b2df93",
+      "joint_GT_roster_sha256": "66f75db6fc8f6848baf20c79aaffbc128d5223b6f97e75a3e6cbee327bad5ecb",
+      "marked_joint_certificate_sha256": "14238f57ee5601765c0d4657707ffa3bdeef0ad92c402cdae8722a7ff0936b05",
+      "reduction_pairs_sha256": "d755a8def2dc4ab63750f8733e4149f0adfe0b3c221b93686be79fb7df398f26",
+      "source_roster_sha256": "8b938371b7beaf070bbc7dc0c4acce538de3ab4c1ae7dd4b083b5d243a905816",
+      "source_universe_sha256": "2996c62f9c82ab83de34c47f79b3206c75ba7c4783670919108dfd99419cc6cd",
+      "split_roof_proof_sha256": "bda6df6d90727d58407655030bb6d040b4b9b0a6c5609cc2be6703293dbc39ec",
+      "target_roster_sha256": "6dfac1f00a9d82150d018bf273f6dad47700b283ef0d51dbce2b6de9213d0962",
+      "target_split_roof_proof_sha256": "2eac0474992de5a2fa05bc91d6ab0cf194175262b5df254e169140b7d1faea25"
+    },
+    "verified": false
+  },
+  "schema": "b3-q8-source-census-independent-check/v1",
+  "status": "PASS",
+  "terminal_token": "B3_SURVIVES_IN_NAMED_K",
+  "verified": false
+}

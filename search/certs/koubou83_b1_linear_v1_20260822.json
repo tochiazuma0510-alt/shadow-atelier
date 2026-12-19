@@ -1,0 +1,108 @@
+{
+  "both_witnesses_NO": true,
+  "c_touched": false,
+  "claim_boundary_same_line_as_verdict": "Scope: this result concerns ONLY whether [-1,1] is realized arithmetically within GT^settled of the tested witness's window (settled part only, per 裁定1076's established scope) -- the non-settled torsor part (#C(N) multiple) remains out of scope regardless of this result. A 'live candidate' here means the settled-layer linear obstruction to arithmeticity is absent, NOT yet a fully-certified non-arithmetic element (further conditions from Prop BP's converse direction / additional structure would need checking before a formal counterexample claim).",
+  "generated_at_utc": "2026-08-22T02:32:09.175250+00:00",
+  "grade": "candidate, single-system producer measurement (own Python mod-691^2 linear algebra, cross-checked internally by two independent rank computations); no independent second-system cross-check has been run yet",
+  "lemma_IDENT_and_correction_2026_08_22": {
+    "correction": "the contradiction is resolved as a WINDOW MIX-UP, not a computation error: witness A (trace 353) and witness B (trace 283) tested in this cert are NOT the 1076-series witness that established |GT^settled(N')|=2 and GS-GAP-1=CLOSED ([-1,1] genuine shadow) -- that witness has trace 231 mod 691 (see search/certs/koubou83_b1_linear_v2_20260822.json). The FAIL results in this cert are UNCHANGED and remain a correct finding for THOSE two windows specifically.",
+    "lemma_IDENT": "settled <=> T_{-1,1}-stable <=> (under f_c=1, pinned by docs/文献ゲート_05_complex_conjugation_fc.md) exactly the B1 mirror-innerness question this cert tests",
+    "reading_retracted": "the '[-1,1] stands as a LIVE non-arithmetic settled-shadow candidate' language in overall_reading above is RETRACTED for witness A and witness B: correct reading is '[-1,1] is not settled for these two windows, hence not even an element of X' there' -- this cert's own claim_boundary field remains accurate and is not affected.",
+    "successor_cert": "search/certs/koubou83_b1_linear_v2_20260822.json (S1 window identification + S2 rerun on the TRUE 1076 witness, trace 231, which returns PASS matching the mathematician prediction)"
+  },
+  "literature_pin": {
+    "claim": "f_c=1 (Ihara ICM 1990 §2.3, verbatim, convention-checked)",
+    "doc": "docs/文献ゲート_05_complex_conjugation_fc.md",
+    "sha256": "e0abca0df3ff4c47421c24c260d6051ee01aa2161b5638bc9a37936a7cb27198"
+  },
+  "method": "8 linear equations (from the 2 matrix equations) in g's 4 entries over the local ring Z/691^2; solved via unit-pivot-preferring Gaussian elimination, cross-checked by an independent rank computation over the residue field Z/691 (full column rank mod 691 forces v=0 as the unique solution mod 691^2 too).",
+  "overall_reading": "BOTH witnesses give NO (rank 4 = full rank over Z/691 already, nullspace = {0} confirmed by two independent methods for each): the mirror automorphism is NOT inner for either window, even with f_c=1 now pinned by literature. Per the mathematician's own stated reading this turn: NO => |A'|=1 for each window => [-1,1] stands as a LIVE non-arithmetic settled-shadow candidate in BOTH the trace-353 (original N') and trace-283 (N'') windows.",
+  "question": "does g in GL(2,Z/691^2) exist with g*X=X^-1*g and g*Y=Y^-1*g (mirror map X->X^-1,Y->Y^-1 realized as conjugation by g)?",
+  "result_witness_A": {
+    "X": [
+      [
+        386,
+        326
+      ],
+      [
+        476,
+        658
+      ]
+    ],
+    "Y": [
+      [
+        175,
+        337
+      ],
+      [
+        156,
+        178
+      ]
+    ],
+    "free_cols": [],
+    "g": null,
+    "g_exists_invertible": false,
+    "label": "witness_A_trace353",
+    "nullspace_free_dimension": 0,
+    "pivot_cols": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "rank_matches_nullspace_computation": true,
+    "rank_over_residue_field_mod_691": 4,
+    "verdict": "NO -- mirror map NOT inner even with f_c=1 pinned => |A'|=1 => [-1,1] stands as a live non-arithmetic settled-shadow candidate for this window",
+    "verify": null
+  },
+  "result_witness_B": {
+    "X": [
+      [
+        658,
+        159
+      ],
+      [
+        595,
+        316
+      ]
+    ],
+    "Y": [
+      [
+        399,
+        232
+      ],
+      [
+        423,
+        575
+      ]
+    ],
+    "free_cols": [],
+    "g": null,
+    "g_exists_invertible": false,
+    "label": "witness_B_trace283",
+    "nullspace_free_dimension": 0,
+    "pivot_cols": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "rank_matches_nullspace_computation": true,
+    "rank_over_residue_field_mod_691": 4,
+    "verdict": "NO -- mirror map NOT inner even with f_c=1 pinned => |A'|=1 => [-1,1] stands as a live non-arithmetic settled-shadow candidate for this window",
+    "verify": null
+  },
+  "schema": "koubou83-b1-linear/v1",
+  "spec_source": "commander instruction 2026-08-22 (interrupt task, mathematician's linear-algebra form of B1, post f_c=1 literature pin)",
+  "surjection_witness_id_A": {
+    "label": "witness_A",
+    "source": "docs/notes/F_stage2_completion_v1.md / 裁定1058",
+    "trace_mod_691": 353
+  },
+  "surjection_witness_id_B": {
+    "label": "witness_B",
+    "source": "search/certs/w691_gen23_braid_backconv_v1_20260812.json label H_2",
+    "trace_mod_691": 283
+  },
+  "u_touched": false
+}

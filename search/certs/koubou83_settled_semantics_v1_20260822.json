@@ -1,0 +1,45 @@
+{
+  "schema": "shadow-atelier/koubou83-settled-semantics/v1",
+  "generated_by": "implementer (commander instruction 2026-08-22, ④ continuation: 3 tasks)",
+  "task": "1) f重複の決定打(1行の像テスト+SETTLED-GRP合成則(3.53)による群閉性の補助判定) 2) parity撤回の記帳 3) D9『残り2』の同定",
+  "task1_f_duplication_decisive_test": {
+    "method": "8窓それぞれで、同一m(=同一u)を共有する(m,f1),(m,f2)の全ペア(悉皆・サンプルでなく全数)について、w:=f1*f2^-1 を計算し、wがy^u(=x0のy成分に相当)を中心化するか(w*y^u*w^-1=y^u か)を検定。中心化=trivial image=解釈B(重複記録)、非中心化=nontrivial image=解釈A(真に別shadow)。交差検算として psi_{m,f1}(y)=psi_{m,f2}(y) の直接比較も実施(centralizer検定と一致するはず)。補助: SETTLED-GRPの合成則(3.53) [m1,f1]∘[m2,f2]:=[2m1m2+m1+m2, f1*E_{m1,f1}(f2)] (E_{m,f}(y)=f^-1 y^u f, 正典2401.06870 (3.53)) をraw settled集合(解釈A)上に構成し、群として閉じるか(合成結果が常にsettled集合内に戻るか)を全ペアで検定。",
+    "script": "scratchpad/koubou83_fdup_decisive_v1.g (search/iso_census83_deep15_v1.g の MakeWindow/TT/TH/RtOf/CorrectedShadows/BuildWindowFromWords を verbatim 再利用)",
+    "results_per_window": [
+      {"id_group": [1008, 521], "n_settledA": 24, "fdup_pairs_tested": 60, "fdup_trivial_image": 0, "fdup_nontrivial_image": 60, "same_map_count": 0, "diff_map_count": 60, "closure_pairs_tested": 576, "closure_ok": 576, "closure_fail": 0},
+      {"id_group": [1008, 683], "n_settledA": 36, "fdup_pairs_tested": 306, "fdup_trivial_image": 0, "fdup_nontrivial_image": 306, "same_map_count": 0, "diff_map_count": 306, "closure_pairs_tested": 1296, "closure_ok": 1296, "closure_fail": 0},
+      {"id_group": [1134, 55], "n_settledA": 6, "fdup_pairs_tested": 15, "fdup_trivial_image": 0, "fdup_nontrivial_image": 15, "same_map_count": 0, "diff_map_count": 15, "closure_pairs_tested": 36, "closure_ok": 36, "closure_fail": 0},
+      {"id_group": [1134, 53], "n_settledA": 18, "fdup_pairs_tested": 45, "fdup_trivial_image": 0, "fdup_nontrivial_image": 45, "same_map_count": 0, "diff_map_count": 45, "closure_pairs_tested": 324, "closure_ok": 324, "closure_fail": 0},
+      {"id_group": [1152, 154161], "n_settledA": 48, "fdup_pairs_tested": 120, "fdup_trivial_image": 0, "fdup_nontrivial_image": 120, "same_map_count": 0, "diff_map_count": 120, "closure_pairs_tested": 2304, "closure_ok": 2304, "closure_fail": 0},
+      {"id_group": [1152, 154163], "n_settledA": 48, "fdup_pairs_tested": 120, "fdup_trivial_image": 0, "fdup_nontrivial_image": 120, "same_map_count": 0, "diff_map_count": 120, "closure_pairs_tested": 2304, "closure_ok": 2304, "closure_fail": 0},
+      {"id_group": [1872, 568], "n_settledA": 48, "fdup_pairs_tested": 264, "fdup_trivial_image": 0, "fdup_nontrivial_image": 264, "same_map_count": 0, "diff_map_count": 264, "closure_pairs_tested": 2304, "closure_ok": 2304, "closure_fail": 0},
+      {"id_group": [1872, 780], "n_settledA": 72, "fdup_pairs_tested": 1260, "fdup_trivial_image": 0, "fdup_nontrivial_image": 1260, "same_map_count": 0, "diff_map_count": 1260, "closure_pairs_tested": 5184, "closure_ok": 5184, "closure_fail": 0}
+    ],
+    "totals": {
+      "total_fdup_pairs_tested_all_windows": 2190,
+      "total_trivial_image": 0,
+      "total_nontrivial_image": 2190,
+      "total_closure_pairs_tested_all_windows": 14328,
+      "total_closure_ok": 14328,
+      "total_closure_fail": 0
+    },
+    "verdict": "**解釈A確定(悉皆・8/8窓・全ペアで一致)**。同一mを共有する任意の相異なる(m,f1)≠(m,f2)ペアについて、f1*f2^-1は例外なく非自明(y^uを中心化しない)= psi_{m,f1}≠psi_{m,f2}として常に別写像を誘導する。したがって census enumeration の重複はスプリアスな二重記録ではなく、真に相異なるGT-shadow元である。さらに、SETTLED-GRPの正典合成則(3.53)を raw settled集合(解釈A)に適用したところ、全14,328ペア(8窓合計)で例外なく群として閉じている(closure_fail=0)。これは解釈Aが正しい|GT^settled(N)|の定義であることの独立した強い裏付け(合成則そのものによる閉性確認)。⟹ **|GT^settled(N)| = kernel_trivial_count(census cert のフィールドそのまま)が正しい値であり、前task(koubou83_settled_parity_v1)の解釈Aの数値(全8窓EVEN: 24,36,6,18,48,48,48,72)が確定値。解釈Bは棄却。**"
+  },
+  "task2_parity_prediction_withdrawal_note": {
+    "mathematician_ruling": "測定(前task cert koubou83_settled_parity_v1_20260822.json)は正しい。予言(法則成立6窓=奇/例外2窓=偶)は数学者が「不変量の取り違え」として撤回する。偶位数群でも像が指数2部分群U1に入るのは普通のことであり、奇位数であることをχ_vir(GT^settled(N))⊆1+3Zの十分条件として使うのは弱すぎた。",
+    "status": "予言撤回・データは有効(前task cert の生値は無効化されない、機械抽出も正しい)・機構の正しい標的はM-CHIEF(chief factor位置とu^k作用の測定、後日実施、本task1の解釈A確定後に着手可能)。",
+    "cross_reference": "search/certs/koubou83_settled_parity_v1_20260822.json (前task cert、8窓の|GT^settled(N)| 2-part生値そのまま有効。今回の task1 で解釈A確定につき、そこに記載の interpretation_A の値が確定的な|GT^settled(N)|であり、interpretation_B は不採用と読み替える。)"
+  },
+  "task3_D9_remaining_2_windows_identification": {
+    "method": "search/certs/iso_census83_deep15_v1_20260812.json の deep15_windows フィールドから all_kernel_trivial=true のレコードを機械抽出。",
+    "record_level_count": {"total_records": 15, "isolated_true_records": 3, "non_isolated_false_records": 12, "note": "13/15非isolatedという裁定988/999の記述と一致(12 False + 3 True = 15)。"},
+    "distinct_group_level": {
+      "isolated_distinct_id_groups": [[1152, 154161], [1152, 154163]],
+      "note": "[1152,154163] はレコードレベルで2回出現(z_cert=4の重複記録・多重度)し両方ともall_kernel_trivial=trueのため、distinct group数としては2窓ちょうど。"
+    },
+    "verdict": "**D9の『残り2窓』= [1152,154161] と [1152,154163] で確定**(census cert の all_kernel_trivial フィールドから直接機械抽出・地図.md L48『扉は実質2窓』の記述と一致)。該当字段(all_kernel_trivial)は在庫内に存在したため、census の isolated 判定の再走は不要。"
+  },
+  "stock_availability": "全3タスクとも在庫cert(iso_census83_deep15_v1_20260812.json)+新規GAP計算(task1のみ、scratchpad/koubou83_fdup_decisive_v1.g、8窓完走・エラーなし)で完結。",
+  "grade": "task1=candidate(機械的悉皆検定・decisive・Sol未監査)、task2=記帳のみ(数学者裁定の反映)、task3=candidate(census cert フィールド直読・機械抽出)。",
+  "wall_seconds_approx": 120
+}

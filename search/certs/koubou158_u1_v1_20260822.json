@@ -1,0 +1,99 @@
+{
+  "blocks": [
+    {
+      "I2_build_seconds": 0.03454989998135716,
+      "block_label": "D18a",
+      "dimension": 108,
+      "n_I2Lambda_generators_built": 1734,
+      "n_relator_translate_rows_D2bar": 198,
+      "rank_D2bar_plus_I2Lambda_combined": 102,
+      "rank_I2Lambda_alone": 102,
+      "rank_imD2bar_alone": 68,
+      "separator": null,
+      "size_Ebar": 18,
+      "start": 36,
+      "target_in_imD2bar_alone": false,
+      "u1_non_member": false,
+      "verdict": "(U0)-only at this block: pi(nabla_b) IS in I^2*Lambda_Ebar + im(D2bar) -- NOT a contradiction of L1/D18's own NON-MEMBER results (those used the larger row system D2bar + 108 registered seeds, a different span)",
+      "wall_seconds": 0.061924500041641295
+    },
+    {
+      "I2_build_seconds": 0.03652689995942637,
+      "block_label": "D18b",
+      "dimension": 108,
+      "n_I2Lambda_generators_built": 1734,
+      "n_relator_translate_rows_D2bar": 198,
+      "rank_D2bar_plus_I2Lambda_combined": 102,
+      "rank_I2Lambda_alone": 102,
+      "rank_imD2bar_alone": 68,
+      "separator": null,
+      "size_Ebar": 18,
+      "start": 45,
+      "target_in_imD2bar_alone": false,
+      "u1_non_member": false,
+      "verdict": "(U0)-only at this block: pi(nabla_b) IS in I^2*Lambda_Ebar + im(D2bar) -- NOT a contradiction of L1/D18's own NON-MEMBER results (those used the larger row system D2bar + 108 registered seeds, a different span)",
+      "wall_seconds": 0.05962970003020018
+    },
+    {
+      "I2_build_seconds": 0.03782850003335625,
+      "block_label": "D18c",
+      "dimension": 108,
+      "n_I2Lambda_generators_built": 1734,
+      "n_relator_translate_rows_D2bar": 198,
+      "rank_D2bar_plus_I2Lambda_combined": 102,
+      "rank_I2Lambda_alone": 102,
+      "rank_imD2bar_alone": 68,
+      "separator": null,
+      "size_Ebar": 18,
+      "start": 54,
+      "target_in_imD2bar_alone": false,
+      "u1_non_member": false,
+      "verdict": "(U0)-only at this block: pi(nabla_b) IS in I^2*Lambda_Ebar + im(D2bar) -- NOT a contradiction of L1/D18's own NON-MEMBER results (those used the larger row system D2bar + 108 registered seeds, a different span)",
+      "wall_seconds": 0.061646100017242134
+    },
+    {
+      "I2_build_seconds": 230.4307034999947,
+      "block_label": "L1",
+      "dimension": 3024,
+      "n_I2Lambda_generators_built": 1518054,
+      "n_relator_translate_rows_D2bar": 5544,
+      "rank_D2bar_plus_I2Lambda_combined": 3018,
+      "rank_I2Lambda_alone": null,
+      "rank_imD2bar_alone": 2012,
+      "separator": null,
+      "size_Ebar": 504,
+      "start": 0,
+      "target_in_imD2bar_alone": false,
+      "u1_non_member": false,
+      "verdict": "(U0)-only at this block: pi(nabla_b) IS in I^2*Lambda_Ebar + im(D2bar) -- NOT a contradiction of L1/D18's own NON-MEMBER results (those used the larger row system D2bar + 108 registered seeds, a different span)",
+      "wall_seconds": 230.83105499995872
+    }
+  ],
+  "generated_at_utc": "2026-08-21T18:25:49.981764+00:00",
+  "grade": "candidate, single-system measurement (this script is producer-side reuse of the L1/D18 ladder's own construction pattern, not a checker -- no independent second-system re-verification has been run for this specific I^2*Lambda+D2bar combined-span question yet)",
+  "input_provenance": {
+    "157en_q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "157en_target6_dual_colgen_v2_receipt": {
+      "bytes": 14603356,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json",
+      "sha256": "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "lane": "koubou158-ladder-v1",
+  "n_blocks_u0_only": 4,
+  "n_blocks_u1_confirmed": 0,
+  "no_prediction_note": "per mathematician instruction, no prediction was made before running; both outcomes are reported as first-class, not smoothed over",
+  "question": "pi(nabla_b) NOT IN I^2*Lambda_Ebar + im(D2bar) ?  (im(D2bar) here EXCLUDES the 108 registered seed rows -- see module docstring for why)",
+  "schema": "koubou158-u1/v1",
+  "spec_source": "commander instruction 2026-08-22 (queued as U1, then re-prioritized ahead of the P5 independent re-verification task per researcher ruling): rank-based (U1) test at L1[0:9] and the three D18-family |Ebar|=18 blocks",
+  "wall_clock_seconds": 231.1609784999746
+}

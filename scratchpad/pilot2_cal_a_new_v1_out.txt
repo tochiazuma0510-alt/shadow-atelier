@@ -1,0 +1,9 @@
+refined passports (ordered class triples, all generating): 12
+power-map orbit sizes: [4, 4, 4]
+dessins (mere covers, = orbits under N/G fusion) = 3  [DB records Size = 3]
+naive G-cover prediction = orbit length = 4  => field of degree 4 = Q(zeta_5)   <-- WRONG
+true answer: base field Q for all three, via y^5 = x^a (x-1)^b, phi = x,
+             representatives (a,b) = [(1, 1), (1, 2), (1, 3)]
+discrepancy factor = 4 = |N_{S_5}(C_5)/C_5|
+
+PILOT-2 analogue: discrepancy factor 3 = |N_{S_9}(PSL(2,8))/PSL(2,8)| = 1512/504

@@ -1,0 +1,27 @@
+{
+    "G3c_equivariant": true,
+    "reduction_ms_per_point": 3.357499837875366,
+    "n_sample_points": 400,
+    "G3d_edge_pairs_found": 27,
+    "rho_measured_rows": {
+        "0.900000": 0.9,
+        "0.920000": 0.92,
+        "0.933067": 0.9295427470581555
+    },
+    "rho_measured_random": "0.9363461874714607311061245941640221516573567563148241651705922190888253983914765",
+    "G3a_idempotent": true,
+    "G3g_automorphy": true,
+    "orbit_err": 1.5229931606437879e-74,
+    "G3d_all_nontrivial": true,
+    "N30": 1075,
+    "schema": "pilot2-ben1-L4/v1",
+    "G3f_termination": true,
+    "delta_stage_in_kite_fraction": 1,
+    "N25": 896,
+    "rho_fd_vertices": "0.9377554273752921170603763306836099648351503943957203827542286212412530428524939",
+    "prec_bits": 256,
+    "G3b_exact_membership": true,
+    "N15": 538,
+    "pool_size": 240,
+    "N20": 717
+}

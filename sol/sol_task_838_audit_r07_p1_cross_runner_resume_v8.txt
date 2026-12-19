@@ -1,0 +1,47 @@
+# Sol Task 838 — narrow re-audit of canonical P1 resume release v8
+
+Role: Sol(max), independent adversarial code auditor.  This is the exact
+follow-up to `sol/sol_reply_831_audit_r07_p1_checkpoint_resume_v7.md`.
+Do not broaden the contract and do not request unrelated hardening.
+
+Read, first to last:
+
+1. `sol/luna_reply_835_r07_p1_cross_runner_resume_repair_v8.md`
+2. `sol/sol_reply_831_audit_r07_p1_checkpoint_resume_v7.md`
+3. the new producer/workflow and, only as comparison baselines, their v8/v7
+   predecessors.
+
+Audit exactly these four former blockers:
+
+1. The workflow checkpoint-staging heredoc and enclosing `if` are valid on
+   every execution path; checkpoint upload remains independent of candidate
+   upload.
+2. Honest cross-runner resume ignores only runner-local wrapper identity,
+   while a canonical path-independent identity of every immutable input and
+   executable still rejects altered source/input bytes.
+3. The workflow authenticates producer-v9 against literal fixed SHA-256,
+   byte and LF constants; measured values cannot self-authorize themselves.
+4. Permanent bounded fixtures actually reach cursor zero, all interval
+   boundaries, a mid-new cursor, orphan rollback/nonpromotion, prior mutation
+   classes, final semantic equality, and changed-wrapper/changed-immutable
+   cross-runner cases.
+
+Also confirm by static comparison that the mathematical `build` body and
+terminal claim boundary were not changed.  Run only bounded selftests,
+`py_compile`, YAML parsing, and extracted-shell `bash -n`; no actual 8,059-row
+run, GHA, git commit, or push.
+
+Files:
+
+- `search/d972_r07_canonical_p1_dag_degree2_lift_v9.py`
+- `.github/workflows/d972-r07-canonical-p1-dag-degree2-lift-v8.yml`
+
+Write the full result only to
+`sol/sol_reply_838_audit_r07_p1_cross_runner_resume_v8.md`.  End with either:
+
+- `PASS` and `SAFE_TO_DISPATCH_GHA=yes`; or
+- `FAIL` and the smallest exact remaining blocker.
+
+A PASS authorizes only the P1 producer release run.  It does not cross-check
+the actual P1 cache, decide grade two/A0, or prove COMMON, cofinal lift, fake,
+Ihara, or `verified`.

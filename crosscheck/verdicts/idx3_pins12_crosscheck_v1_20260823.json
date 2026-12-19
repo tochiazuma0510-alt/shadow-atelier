@@ -1,0 +1,157 @@
+{
+  "claim": "IDX3 pin 2 is closed on finite data; pin 1 has a dedicated complete evidence bundle ready for Sol acceptance.",
+  "generated_by": {
+    "producer_or_prior_checker_imported": false,
+    "python": "3.13",
+    "script": "crosscheck/check_idx3_pins12_v1.py",
+    "script_sha256": "8c9eab4476c902bafd112f1a44612c1325217125d8011340312dbaaa265ee7b8"
+  },
+  "input_pins": [
+    {
+      "bytes": 500548,
+      "expected_match": true,
+      "path": "papers/2401.06870-gt-shadows-gentle-version.pdf",
+      "sha256": "4e0a29e19825810eb9db24ebda120a6805c42fee4eb51679d409c5437e0943ab"
+    },
+    {
+      "bytes": 14700,
+      "expected_match": true,
+      "path": "docs/notes/d972_h1_adjudication_v1.md",
+      "sha256": "42cc54b38dab0f035e064e8fa74def91be68d67fbe501b8f49350245bbe1dc0d"
+    },
+    {
+      "bytes": 5920,
+      "expected_match": true,
+      "path": "search/certs/d972_h1_ns4_v1_20260813.json",
+      "sha256": "a100893d151b4f4885bab8d950d09fc9d7b875d5651481ae9496f6edc93c8292"
+    },
+    {
+      "bytes": 9674,
+      "expected_match": true,
+      "path": "search/certs/s4_settled54_v2_20260812.json",
+      "sha256": "6975c6863fda385f7f95e873094d85613c1a36047a069485078eee5011c7df38"
+    },
+    {
+      "bytes": 470,
+      "expected_match": true,
+      "path": "crosscheck/verdicts/S4.psl.verdict.json",
+      "sha256": "8d9d98965e270c2130b56fd6240c3b7460fe906ef5523f5e90396280dd043b28"
+    },
+    {
+      "bytes": 173224,
+      "expected_match": true,
+      "path": "certificates/K9.v1.json",
+      "sha256": "ceac37e0039454d41254e549569aecef415ef4e3e53e484b0fc33ef6bffb8e5e"
+    },
+    {
+      "bytes": 20991,
+      "expected_match": true,
+      "path": "crosscheck/verdicts/K9.v1.verdict.json",
+      "sha256": "9c299baba6cd3c49296621ecfe5efbc260d7971fa874f44465fa5e968cc065f9"
+    },
+    {
+      "bytes": 176474,
+      "expected_match": true,
+      "path": "search/certs/d972_b4_word_key_artifact_v1_20260816.json",
+      "sha256": "564a921be8114bdeb963f679c121e8d9aa90e148c65e95e393874fcba843e9f9"
+    },
+    {
+      "bytes": 12836,
+      "expected_match": true,
+      "path": "search/check_d972_b4_word_key_artifact_v1.py",
+      "sha256": "24c379d6fc5fa99695676bdcaf0d1a4e5c9fb39d5b6348b6ca13625a367ad2fd"
+    },
+    {
+      "bytes": 887124,
+      "expected_match": true,
+      "path": "search/certs/b3_gentle_source_census_preflight_v1_20260823.json",
+      "sha256": "c30077133305c07ca0e58c9eaa700d42a512a6bbbce96c9c27d161e921e1aaf2"
+    },
+    {
+      "bytes": 4931,
+      "expected_match": true,
+      "path": "crosscheck/verdicts/b3_gentle_source_census_v1_20260823.json",
+      "sha256": "e308a71323dc429d771d7fb86f507b3c17936716505dd6ca3ee3fbfdeecf7f4e"
+    }
+  ],
+  "nonimplications": [
+    "no complete 324-element A_ar list",
+    "no typed a_M=PR_M composed with Ih",
+    "no arithmetic row membership",
+    "no 648 promotion",
+    "no genuine/fake conclusion"
+  ],
+  "pin_status": {
+    "IDX3-1-M-ISOLATION": {
+      "K9": {
+        "GT_rows": 108,
+        "PB3_index": 2916,
+        "finite_certificate_cross_checked": true,
+        "isolated_dependency": "2401 Thm. 4.3"
+      },
+      "N_S4": {
+        "B3_candidate_count": 3024,
+        "PB3_quotient_order": 504,
+        "literal_window_identity": true,
+        "settled_count": 54,
+        "shadow_count": 54
+      },
+      "claim_boundary": "dedicated evidence bundle only; Sol adjudicates the paper/elementary intersection step; not Lean verified",
+      "dedicated_bundle_complete": true,
+      "finite_input_grade": "cross-checked component data",
+      "first_missing_datum": "NONE_AFTER_SOL_ACCEPTS_PINNED_INTERSECTION_STEP",
+      "intersection_step": {
+        "machine_claim": false,
+        "sources": [
+          "2401 Prop. 3.15",
+          "docs/notes/d972_h1_adjudication_v1.md section 2 independent proof"
+        ],
+        "statement": "isolated K^(9) and isolated N_S4 imply isolated M=K^(9) intersection N_S4"
+      },
+      "status": "READY_FOR_SOL_ACCEPTANCE"
+    },
+    "IDX3-2-972-BASE": {
+      "arithmetic_typing": "NOT_CLAIMED_AND_NOT_NEEDED_FOR_PIN_2",
+      "bijection_complete": true,
+      "falsifiers": {
+        "natural_instead_of_historical_prepend_orientation": {
+          "correct_matches": 108,
+          "mismatches": 864,
+          "rejected": true
+        },
+        "tampered_identity_word_append_x": {
+          "rejected": true
+        }
+      },
+      "first_missing_datum": "NONE_FOR_FINITE_972_BASE_AND_OLD_CACHE_BIJECTION",
+      "new_product_key_set_sha256": "32e78ca5b97cd8a6fa59a150dac77719c1b8cb527f0467570c4d284600465a91",
+      "new_split_roof_rows": 972,
+      "old_cache_key_set_sha256": "32e78ca5b97cd8a6fa59a150dac77719c1b8cb527f0467570c4d284600465a91",
+      "old_cache_rows": 972,
+      "representative_independence": {
+        "all_archived_words_replayed": 972,
+        "definition": "canonical key is computed from the evaluated compact group element",
+        "free_cancel_x_xinv_unchanged": 972,
+        "quotient_relator_x18_unchanged": 972
+      },
+      "status": "CLOSED_CROSS_CHECKED",
+      "target_to_archived_row_bijection_sha256": "1170445841bcb65ce566844d079411afba5f34fa8f382de45edf40a9ecd820dc",
+      "unique_component_pairs": 972
+    },
+    "IDX3-3-ARITHMETIC-324": {
+      "claim": "not inferred from the 972 finite bijection",
+      "status": "OUT_OF_SCOPE_OPEN"
+    },
+    "IDX3-4-INDEX-3": {
+      "claim": "not inferred from 972/3",
+      "status": "OUT_OF_SCOPE_CONDITIONAL"
+    },
+    "IDX3-5-TYPED-ARITHMETIC-MAP": {
+      "claim": "no Galois/arithmetic row typing is introduced",
+      "status": "OUT_OF_SCOPE_OPEN"
+    }
+  },
+  "schema": "idx3-pins12-independent-crosscheck/v1",
+  "status": "PASS",
+  "verified": false
+}

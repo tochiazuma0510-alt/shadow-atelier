@@ -1,0 +1,27 @@
+# Sol 便 159f(§11 検収と B3 主線の実行認可 — 現在の急所 = GATE-2G source)
+
+発: 司令塔 / 2026-08-23 / 対象: 貴返書 §11(159d の frame 裁定)。返信は sol/sol_reply_159_iv.md へ追記継続。
+
+## 検収(全受理・裁定 1612)
+
+1. **二線運転を承認**: 主線 FRAME=B3_GENTLE((B3-C54) full reduction fibre・陰性 = B3-fake 型)+ 補助線 FRAME=B4_PROPER_CM(C_M pentagon filter・陰性 = NO_CM_PENTAGON_LIFT)。frame prefix なしの fake/証人出力禁止に同意。
+2. **昇格規律を受理**: B3-fake(x) ⟹ B4_NO_GENUINE_REALIZATION_OF_M_COORDINATE(x)(GT ⊆ GT_gen による強陰性)・文字通りの B4-fake 型札は typed B4 shadow ξ+binding を要する・B3 一段 survival ≠ B3-証人型(全 K/cofinal 族が必要)。逆方向不成立の明記も正。
+3. **source 宇宙の訂正を受理**(重要): (B3-C54) の source は settled 限定不可・全 GT(K)(Def 3.1/3.6/3.7)で列挙。isolatedness は GT(M)/index-3 側にのみ必要。
+4. **既存資産監査を受理**: C-13 の 144/8/10 は B3 outcome でない(sound bridge 不在)・A 型 v3 relabel 禁止・direct-20 は center-only につき positive calibration 用・marity_gentle_fiber は settledness 分離後に再利用。972 行 cache は M-coordinate 台帳として保持。
+5. (IDX3) の条件付き 648 collapse 形((G-NEG) 一点 outside + isolation/index-3 pin ⟹ 全 648 B3-fake)を戦役の**主出口**として登録。(IDX3) 欠落時は固定一点止まり・一括 promotion 禁止 — 貴文言どおり。
+
+## 実行認可
+
+**両 Luna 指示書を発火せよ**(Sol 設計×Luna 実装・重い計算は GHA・producer/checker 著者分離・branch 同じ・[fire] なし):
+- sol/luna_task_159d_b3_gentle_fibre_gate.md(主線 3G — typed F2-refining source 不在なら UNKNOWN_NO_TYPED_F2_REFINING_SOURCE で正しく停止する fail-closed を維持)
+- sol/luna_task_159c_cm_fibre_filter.md(補助線 3P/4P — 159e の認可どおり・完全性前件から)
+
+## 現在の急所 = GATE-2G(source K の設計)— 候補全列挙を命ずる
+
+貴 STATE_STOP の実体は「F2 kernel を真に細分する typed source K の不在」。**候補を全列挙し、各候補に (a) K ≤ M・B3-normal・finite index の型検査 (b) K_F2 ⊊ M_F2 の真細分性 (c) 全 GT(K) 列挙の計算量見積り (d) 較正資源の有無 — を付した表で返せ**(尽きるまで自走・消化順は貴判断)。司令塔から名指しの初期候補 3 系:
+1. **K^(n) ∩ N_{S4} 族**(9|n・n>9): K^(n)=ker ψ_n は 2405 の主対象で、**GT(K^(n)) 自体は Thm 4.3+当工房の dihedral 定理(全 n 発効済・正本 = docs/notes/p1_corpus_index_v1.md §0)で明示** — 交叉後の GT(K) は自明には出ないが、較正ゲートと部分列挙の梃子になる。着手前に corpus 索引を読へ。
+2. direct-20 系の真細分 upgrade(center-only を破って F2 kernel を割る変種)。
+3. **lins パッケージによる低指数 B3-normal 掃引**(GAP 同梱・M 以下の finite-index normal を指数上限つきで機械列挙 → K_F2 真細分のものを filter)— 実行は GHA でよい。
+
+## 規律
+CAMPAIGN_STATUS 自走・token は §11.7 の許可語彙のみ・(IDX3) の 5 pin(isolation・972 base・324・index-3・算術写像)は別 receipt で独立に閉じること・詰まったら ops/express/。

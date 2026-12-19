@@ -1,0 +1,58 @@
+CTRL baseline (unperturbed) : ['NN-09']
+
+CTRL destructive controls (spec sec.5.4' + ruling 1814 dispatch):
+   DC-10' eps_B -> -eps_B             -> NN-12                    PASS   SELECT must swap (a is live in the implementation)
+   eps_D -> -eps_D                    -> NN-12                    PASS   SELECT must swap (k is live)
+   both signs flipped                 -> NN-09                    PASS   SELECT must be INVARIANT (sec.4.3: only the relative sign matters)
+   DC-11' zeta^2 both sides           -> NN-09                    PASS   CONT-1: invariant
+   DC-11' zeta^4 both sides           -> NN-09                    PASS   CONT-1: invariant
+   DC-11' zeta^5 both sides           -> NN-09                    PASS   CONT-1: invariant
+   DC-11' zeta^7 both sides           -> NN-09                    PASS   CONT-1: invariant
+   DC-11' zeta^8 both sides           -> NN-09                    PASS   CONT-1: invariant
+   DC-11" zeta^2 Belyi only           -> NN-12                    PASS   flips iff u = 2 mod 3 (u^-1 mod 3)
+   DC-11" zeta^4 Belyi only           -> NN-09                    PASS   flips iff u = 2 mod 3 (u^-1 mod 3)
+   DC-11" zeta^5 Belyi only           -> NN-12                    PASS   flips iff u = 2 mod 3 (u^-1 mod 3)
+   DC-11" zeta^7 Belyi only           -> NN-09                    PASS   flips iff u = 2 mod 3 (u^-1 mod 3)
+   DC-11" zeta^8 Belyi only           -> NN-12                    PASS   flips iff u = 2 mod 3 (u^-1 mod 3)
+   u_dih 2^-7 -> 2^-8                 -> NN-12                    PASS   the recorded local3 sensitivity: [2^-8]_3 = [2] != [2]^2
+   u_dih 2^-7 -> 2^-4                 -> NN-09                    PASS   same cube class -> no-op (guards against a spurious 'any change flips')
+   u_dih -> -2^-7                     -> NN-09                    PASS   sign is a 9th power -> invariant
+   DC-17 c0 -> -27 (a cube)           -> UNDECIDABLE(neither)     PASS   a = 0 mod 3 -> undecidable, as pre-registered
+   DC-17 c0 -> -27*2 = [2]^1          -> NN-12                    PASS   inverse cube class -> SELECT flips
+   DC-20 c0 -> u0 (spec sec.2.2)      -> NN-12                    PASS   the frozen spec sec.2.2 value of 'u0'
+
+CTRL DC-12  m coordinate alone: identical per-layer counts in both rosters : True  (each layer: [(27, 27)] )
+CTRL DC-13  sigma = complex conjugation (m=17, a=0, k=0) -> row 891 : UNDECIDABLE(both)  in cap : True
+
+CTRL DC-14' chi != +-1 control prime p=7 (chi=7, m=3), field F_7^9  min poly (asc) [3, 0, 0, 0, 0, 0, 0, 0, 0, 1]  irreducible : True
+     c0 = c_dih = 4 mod 7 ; gamma = X with gamma^9 = c0 : True and = c_dih : True
+     zeta_9bar = gamma^3 : True   reading zeta_9bar^e = gamma^(p-1)  ->  e0 = 2   e_dih = 2
+     |PSL| = 504  (star) solutions = 9  census hits = 1  pi = [5, 8, 4, 6, 9, 3, 2, 7, 1]
+CTRL DC-14' FULL PIPELINE p=7 : m=3, e0=2, e_dih=2, d_00=2, row=185 -> NN-09  in symdiff : True
+CTRL L-shift sensitivity at p=7 (chi=7): over the 81 (L_dih, L_Belyi) shift pairs,
+     NN-09 in 81/81, NN-12 in 0/81, other in 0/81 ; pinned pair (SH^5, L) gives NN-09
+     REASON (not luck): L -> L o SH^b moves the Kummer index by b(1-chi) mod 9;
+     chi = 7 gives 1-chi = -6 = 3 mod 9, so the shift is always a multiple of 3 and is
+     INVISIBLE mod 3. The same holds at chi = 1. All four primes used (7,19,37,73) have
+     chi = 1 mod 3, so the label pin T-2/L is NOT load-bearing for SELECT here.
+     per-layer set of achievable shifts of e mod 3 : {0: [0], 2: [0, 1, 2], 3: [0], 5: [0, 1, 2], 6: [0], 8: [0, 1, 2], 9: [0], 11: [0, 1, 2], 12: [0], 14: [0, 1, 2], 15: [0], 17: [0, 1, 2]}
+
+CTRL T-1/T-3 existence argument: census hits per e_0 in the measurement layers
+     m0_A_dir1      [1, 0, 0, 0, 0, 0, 0, 0, 0]
+     m0_A_dir2      [1, 0, 0, 0, 0, 0, 0, 0, 0]
+     m0_B_dir1      [1, 1, 1, 1, 1, 1, 1, 1, 1]
+     m0_B_dir2      [1, 1, 1, 1, 1, 1, 1, 1, 1]
+     m9_A_dir1      [1, 0, 0, 0, 0, 0, 0, 0, 0]
+     m9_A_dir2      [1, 0, 0, 0, 0, 0, 0, 0, 0]
+     m9_B_dir1      [1, 1, 1, 1, 1, 1, 1, 1, 1]
+     m9_B_dir2      [1, 1, 1, 1, 1, 1, 1, 1, 1]
+     => reading A yields NO row for e_0 != 0 under EITHER direction; reading B yields exactly one. PASS : True
+     The arithmetic shadow of Frob_p IS a census row and e_0 != 0 was measured,
+     so reading A (equivalently a global f <-> f^-1 flip = T-3) is REFUTED without
+     appealing to the producer-code archaeology of spec sec.3.8.
+
+CC-14  ds4 cert field `input_u0_inverse` = -1423828125/256  = -3^6*5^9/2^8  (the value spec sec.2.2 records as 'u0')
+CC-14  hence u0 = 1/that = -256/1423828125   and c0/u0 = 38443359375/512  = ( 15/2 )^9 : True
+CC-14  => [c0]_9 == [u0]_9 EXACTLY; spec sec.4.4's '[c0]_3 = [u0]_3^-1' is inverted.
+
+wrote connect_ben2_ctrl_out.json

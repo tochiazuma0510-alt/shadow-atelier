@@ -1,0 +1,44 @@
+{
+  "schema": "d972-c3-cohomology-manifest/v1",
+  "lane_id": "d972-k3-c3-lhs-compressed-v1",
+  "base": {
+    "M": "K^(9) intersection N_S4",
+    "q0": "PB3/M = G9 x PSL(2,8)",
+    "q0_order": 1469664,
+    "qbar": "B3/M",
+    "qbar_order": 8817984,
+    "qbar_over_q0": "S3"
+  },
+  "frozen_bindings": {
+    "worker": "search/d972_dovetail_worker_v1.g",
+    "worker_sha256": "f9ad3f8f71dc5af3d20dbef66dc6a25c79a50393be55767c0fb9f077d46994e8",
+    "target_count": 972,
+    "target_key_digest": "9c77e6768feb7ffe7143abf18f753af70e81b8e9cc792910c30ae0075d3b1d62"
+  },
+  "cohomology_certificate": {
+    "coefficient": "F3",
+    "actions": ["trivial", "parity"],
+    "action_count": 2,
+    "h2_dimensions": {"trivial": 0, "parity": 1},
+    "h2_class_counts": {"trivial": 1, "parity": 3},
+    "marked_generating_orbits": 1,
+    "marked_action": "trivial",
+    "marked_lift": "exponent_mod3",
+    "proof_route": [
+      "B3 abelianization gives Hom(Qbar,C2) = {trivial, parity}",
+      "H1/H2(G9,F3)=0 by V4 invariant calculation",
+      "PSL(2,8) perfect with trivial Schur multiplier",
+      "LHS inflation from Q0 to S3",
+      "H2(S3,F3)=0 and H2(S3,F3_sign)=F3",
+      "S3 permutation module on PB3 abelianization has one invariant line"
+    ]
+  },
+  "producer": "search/d972_c3_cohomology_v1.g",
+  "independent_checker": "search/check_d972_c3_cohomology_v1.py",
+  "terminal_policy": {
+    "zero_fiber_may_certify_A": true,
+    "allpass_is_terminal": false,
+    "outside_label_required": true,
+    "lean_verified": false
+  }
+}

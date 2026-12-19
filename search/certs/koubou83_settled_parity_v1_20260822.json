@@ -1,0 +1,55 @@
+{
+  "schema": "shadow-atelier/koubou83-settled-parity/v1",
+  "generated_by": "implementer (commander instruction 2026-08-22, ④ mechanism-naming measurement)",
+  "task": "|GT^settled(N)| の2-partを10窓(census8窓+④の残り深窓2)で測り、機構予言(法則成立6窓=奇/例外2窓[1152,*]=偶/③のN'=2=偶)と照合する。",
+  "CRITICAL_INTERPRETATION_AMBIGUITY_FLAGGED_NOT_RESOLVED": {
+    "issue": "census cert (iso_census83_deep15_v1_20260812.json) の各窓で、'kernel_trivial_count' フィールドは (m,f) ペア単位の settled 数を数えているが、同一 u 値に対して f が複数回(窓ごとに一様な倍率: 6,18,6,6,6,6,12,36)繰り返し記録されている(kernel_detail の生値で直接確認)。この繰り返しが (a) f が真に相異なる shadow 元(=T_{m,f} は f ごとに別の集合写像)を表すのか、それとも (b) f が同じ剰余類/代表元の重複記録(列挙器の冗長性)なのかは、census cert 自体からは判別できない。この判別は数学者の判断を要する(census の実装コードでの f の走査方式を読む必要がある)。",
+    "consequence": "この判別次第で |GT^settled(N)| の値が変わり、2-part(偶奇)も変わる。以下、両解釈を機械抽出のまま並記する(結論を曲げず両方報告)。"
+  },
+  "interpretation_A_raw_kernel_trivial_count": {
+    "definition": "|GT^settled(N)| := kernel_trivial_count (census cert のフィールドをそのまま群位数として使う。f の重複を全て別要素として数える解釈)",
+    "windows": [
+      {"id_group": [1008, 521], "GT_settled_order": 24, "two_part_exponent": 3, "odd_part": 3, "parity": "EVEN"},
+      {"id_group": [1008, 683], "GT_settled_order": 36, "two_part_exponent": 2, "odd_part": 9, "parity": "EVEN"},
+      {"id_group": [1134, 55],  "GT_settled_order": 6,  "two_part_exponent": 1, "odd_part": 3, "parity": "EVEN"},
+      {"id_group": [1134, 53],  "GT_settled_order": 18, "two_part_exponent": 1, "odd_part": 9, "parity": "EVEN"},
+      {"id_group": [1152, 154161], "GT_settled_order": 48, "two_part_exponent": 4, "odd_part": 3, "parity": "EVEN"},
+      {"id_group": [1152, 154163], "GT_settled_order": 48, "two_part_exponent": 4, "odd_part": 3, "parity": "EVEN"},
+      {"id_group": [1872, 568], "GT_settled_order": 48, "two_part_exponent": 4, "odd_part": 3, "parity": "EVEN"},
+      {"id_group": [1872, 780], "GT_settled_order": 72, "two_part_exponent": 3, "odd_part": 9, "parity": "EVEN"}
+    ],
+    "prediction_match": "8/8 windows EVEN under this interpretation. Prediction said 6 windows should be ODD (law-consistent) and 2 ([1152,*]) EVEN (exception) -- **this interpretation FALSIFIES the prediction outright (0/6 of the 'should be odd' windows are odd)**."
+  },
+  "interpretation_B_distinct_settled_u_class_count": {
+    "definition": "|GT^settled(N)| := 個数の settled な u-クラス(distinct settled u values)。census の f-重複を「同一元の重複記録」とみなし、u だけが真の group element を分類する解釈(SETTLED-GRP の Ψ:[m,f]↦Ē が Aut(Q) への準同型であることから、settled 部分群の像は u で分類されるという読みに基づく)。",
+    "windows": [
+      {"id_group": [1008, 521], "n_distinct_settled_u": 4, "parity": "EVEN"},
+      {"id_group": [1008, 683], "n_distinct_settled_u": 2, "parity": "EVEN"},
+      {"id_group": [1134, 55],  "n_distinct_settled_u": 1, "parity": "ODD"},
+      {"id_group": [1134, 53],  "n_distinct_settled_u": 3, "parity": "ODD"},
+      {"id_group": [1152, 154161], "n_distinct_settled_u": 8, "parity": "EVEN"},
+      {"id_group": [1152, 154163], "n_distinct_settled_u": 8, "parity": "EVEN"},
+      {"id_group": [1872, 568], "n_distinct_settled_u": 4, "parity": "EVEN"},
+      {"id_group": [1872, 780], "n_distinct_settled_u": 2, "parity": "EVEN"}
+    ],
+    "prediction_match": "2/8 windows ODD ([1134,55] and [1134,53] only), 6/8 EVEN (including the 2 [1152,*] windows that should be EVEN per prediction, but also 4 OTHER windows that were predicted ODD). **This interpretation does NOT match the prediction either** -- it is closer to an INVERTED pattern for the [1008,*]/[1872,*] windows (predicted odd, found even) while [1134,*] alone comes out odd as predicted."
+  },
+  "step3_determination": {
+    "verdict": "予言は両解釈のいずれの下でも整合しない -- 全窓一致の(3)『機構がほぼ確定』シナリオは支持されない。ただし、これは kernel_trivial_count フィールドが本当に群位数を表しているかの解釈問題が未解決であることが主因であり、法則(settled⇔u≡1 mod3)自体を否定するものではない(前タスクcert koubou83_u1_tension_v1参照 -- settled⇔u≡1mod3自体は8/8窓で無矛盾)。",
+    "honest_reporting": "予言は照合対象であり、結論を曲げていない: 解釈Aでは8/8窓が偶(6窓が奇であるべきという予言との相違)、解釈Bでは2/8窓のみ奇(かつ奇となった窓は[1134,55]/[1134,53]で、予言が『奇であるべき』とした6窓のうちの2つに過ぎず、他の4窓[1008,521]/[1008,683]/[1872,568]/[1872,780]は予言に反し偶)。",
+    "recommended_next_step": "数学者に (a) census 実装(search/iso_census83_deep15_v1.g)の f 列挙方式を読んでもらい、f の重複が真の distinct group element かどうかを確定してもらう必要がある。この1点が解決すれば interpretation A/B のどちらが正しい|GT^settled(N)|かが確定し、機構予言の真の照合ができる。"
+  },
+  "step4_remaining_2_deep_windows_campaign4": {
+    "requested": "④ の残り深窓2(census8窓に含まれない、campaign④の追加窓)",
+    "search_performed": "provenance/LEDGER.md・docs/地図.md・docs/状態.md・docs/notes/win83_audit_and_unram3_v1.md を grep したが、census の8窓(15レコード)以外に campaign④ 固有の「残り深窓2」という別集合を指す記述は発見できなかった。地図.md L48 の『扉は実質2窓』は[1152,154161]/[1152,154163](既に上記8窓に含まれる)を指しており、これが追加の2窓ではない可能性が高い。",
+    "honest_status": "要新規計算/対象未特定 -- どの2窓を指すか特定できなかったため、新規計算は行っていない。司令塔に対象窓のIDを確認いただきたい(推測でGAP走行はしない)。"
+  },
+  "step5_known_third_example_N_prime": {
+    "reference": "裁定1076: |GT^settled(N')| = 2 (C2, {id, [-1,1]}) -- ③線の全く別のcensus(B3算術実現可能性キャンペーン、本83窓censusとは無関係な対象)。この値は既知cert(該当便のcert)から引用のみで、本タスクでは再計算していない。",
+    "parity": "EVEN (2 = 2^1 * 1)",
+    "note": "N' はここで扱う census83 の8窓のいずれとも異なる対象(別の N)であり、直接比較する場合は「census83の枠組み内の相関」という前タスクのclaim boundary注意が同様に適用される。"
+  },
+  "stock_availability": "在庫確認済み: iso_census83_deep15_v1_20260812.json(裁定988)。④の残り深窓2は在庫内に該当物を特定できず(上記step4参照)。",
+  "grade": "candidate -- 生値抽出は機械的だが、|GT^settled(N)|の定義自体に未解決の解釈問題がある(f重複の意味論)。この解釈問題が解決するまで本測定は確定的な機構検証にならない。Sol未監査・数学者の二次確認は未実施。",
+  "wall_seconds_approx": 90
+}

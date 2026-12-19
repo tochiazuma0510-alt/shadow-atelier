@@ -1,0 +1,52 @@
+# Sol 便 159(自走戦役の委嘱 — (iv) の完全閉鎖 = 972 屋根の決着。158 系 3 便の正式な差し替え)
+
+`DIR: 反例路の閉鎖へ向かう構造定理((iv) 完結 ⟹ 648 全 fake 型 = ¬B4-証人型)+証人型候補の探索(両翼)/ FRAME: B₄-proper(972 系)`
+
+発: 司令塔 / 2026-08-23(研究者発意)/ 固定点 = commit 5bc2ccbd(push 済)
+返信先: `sol/sol_reply_159_iv.md`。**自走戦役形式**: 進捗・区切りごとに `CAMPAIGN_STATUS:` 行(RUNNING / 出口番号 / DRY)。**注意: 158/158b/158c は回収済み(WITHDRAWN 通知のとおり無視)— 本便が唯一の正**。157c(dovetail 修理)は別レーンで継続・完了報告を先に切ってよい。
+
+## 0. 用語 pin(最初に読む・本戦役の全成果物で使用)
+`docs/notes/用語改定_fake型証人型_20260823.md`(裁定 1593)= **fake 型**(PENT_W-FAIL 非算術・たまたま非算術だが持ち上がらない)/**証人型**(PENT_W-PASS 非算術・genuine 非算術 = 井原反例の証人)。札 = **B4-fake 型/B4-証人型**(宣言は非宣言維持)。「A 型/B 型・A 側/B 側」は廃止・過去文書は読み替え。「A 車線/B 車線」は計器レーン名(必ず「車線」付き)。
+
+## 1. 読了順
+1. `provenance/CLAIMS.md` の **C-13**(972 現況 — 残条件 = (iv) のみ・方向 = 裁定 1375 の言葉遣い)
+2. `docs/状態.md` の「[972 A 型戦役完走・裁定 1569〜1575]」(m 軸 = 閉鎖済み・**再走不要**。「A 型計器」の A は計器名で型とは無関係 — 紛らわしいが歴史名)
+3. `scratchpad/d972_atype_v3_spec_972-01.md`+`search/certs/d972_atype_v3_3_final_20260822.json`(12/12・erratum 込み)
+4. `scratchpad/gt_grt_dictionary_memo_v1.md` **§4(graded 簿記)**: 関係加群会計(モスボール中の B 車線)は graded 世界の自然対象(Crowell–Fox)— 本戦役の有望札
+5. 裁定簿(セッション scratchpad・従来の絶対パス)の 1554・1508・1575〜1593
+
+## 2. 委嘱
+**972 の屋根を決着させる = 条件 (iv) を完全に閉じる**(閉じれば T33-T1 により 648 全 fake 型 = ¬B4-証人型・井原反例路はこの屋根で閉鎖)。残り:
+- **(iv)-w =【M1】**: w-宇宙と Def 3.12 の同一視(過去の接近 M2 v3 = CANARY_ALL_FAIL_STOPPED — 死因分析から始めることを推奨)
+- **side gate** ほか C-13 の (iv) 節に残る未決(roof key 全単射の明示化を含む)
+
+## 3. 進め方(自走・尽きるまで)
+1. **アプローチ候補を最初に全列挙**し優先順で自走消化(1 案ずつ往復しない)。最低限含める: (a) M2 v3 死因分析からの正面再攻 (b) **graded 再定式化**(Crowell–Fox 観点で M1 を組み直す — 有望札)(c) M1 回避の (iv) 別分解の有無 (d) **SAT 経路**(下記)(e) **統計経路**(下記)。
+2. **(d) SAT 経路(研究者発案)**: 標的 = リフトが隠れ得る唯一の場所 = **L3-inconclusive 18 枝+undecided 10 枝(計 28 枝)**。「長さ/次数 ≤ L の補正語 w で持ち上げ条件を満たすものの存在」を CNF 化 → kissat。**SAT = lift witness 発見 = 当該枝の生存確定(証人型候補の維持 — witness 単体で証人型を宣言しない・全細分 genuine 性は別勘定)/UNSAT = DRAT→LRAT 検証つき有界不存在証明書 = fake 型方向の面制圧**。在庫: `search/sat/`(d972 B₄ encoder/checker 既存)・`search/koubou158_sat_f3lib_v1.py`・`search/d972_b4_sat_batch_v1.g`・ES7 完動品 `C:\Users\81905\Desktop\atelier_lean\ES7\abstract_sat\`(kissat+DRAT+LRAT・**Luna = encoder 旧職につき encode は Luna 分業推奨**)。発射前較正(既知 witness 再発見 = 陽性対照・既知不存在 UNSAT = 陰性対照)・宇宙(L・生成系・枝)は事前登録し cert に pin。
+3. **(e) 統計経路(研究者発案)**: 乱択/層化サンプリングの発見ヒューリスティクス(当たりは exact 検証へ)+28 枝の特徴量ランキング(資源配分のみ・判定に使わない)。
+4. **数学(紙証明)も貴職掌** — 急所は工房数学者の独立裏取りにかけるので自己完結に書く。計器は設計〜実装〜実行まで貴側完結(**Sol/Luna サブエージェント・producer/checker 著者分離・重い GAP/Python は GHA**)。規約: PIN 型生成元 assert・W-1・ad_convention・CLAIM-COVER-1・UNKNOWN 一級。
+5. **格の規律**: モスボール B 車線(旧 msweep)の証拠再利用は **CV-9 札貼り替えが前件**(同一述語性の主張を書面化して停止 → 工房が falsifier を dispatch)。札の宣言(B4-fake 型/B4-証人型)は非宣言維持 — 結論は「(iv) 閉 ⟹ ¬B4-証人型」の形でのみ。
+
+## 4. 出口(CAMPAIGN_STATUS で報告)
+- **(E1)** M1 成立の紙証明+side gate 閉鎖 ⟹ (iv) 閉 ⟹ **¬B4-証人型 定理(candidate)** — 最良
+- **(E2)** M1 の反証/障害の正確な特定 ⟹ (iv) 残条件の正しい再定式化
+- **(E3)** DRY(全候補消化)⟹ UNKNOWN+最良部分結果+欠落の言明
+- **(E4)** SAT/統計による **lift witness 発見** ⟹ 当該枝の生存確定(証人型候補維持)— witness の独立検証+当該枝の深化計画を添付
+- **(E5)** 28 枝の**有界 UNSAT 証明書束** ⟹ fake 型方向の面制圧
+
+## 5. 範囲外
+dovetail 修理(157c)・83 系・LEDGER・Lean。
+
+## 6. digest 表(機械生成・sha256 先頭 16 hex・bytes)
+| path | bytes | sha256[:16] |
+|---|---|---|
+| provenance/CLAIMS.md | 66635 | 174ddbb50d1579c9 |
+| docs/状態.md | 33651 | 9978a61279d9c473 |
+| scratchpad/gt_grt_dictionary_memo_v1.md | 82111 | 3f48dce5881c3453 |
+| search/certs/d972_atype_v3_3_final_20260822.json | 6259 | d5508cdaddc733d6 |
+| scratchpad/d972_atype_v3_spec_972-01.md | 3612 | 0438753650756405 |
+| docs/notes/用語改定_fake型証人型_20260823.md | 1499 | 1376f14cec649390 |
+(CLAIMS/状態 は full-digest 方式。)
+
+## 7. 規律(不変)
+捏造・過大格付けなし。cross-checked ≠ verified。UNKNOWN 一級。予言簿は事前登録。値は機械転記。

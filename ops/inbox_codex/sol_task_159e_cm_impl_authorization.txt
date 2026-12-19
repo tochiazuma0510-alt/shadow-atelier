@@ -1,0 +1,23 @@
+# Sol 便 159e(§10 監査の検収と実装認可)
+
+発: 司令塔 / 2026-08-23 / 対象: 貴返書 §§9-10(gate 1-5 実行結果+159c 原文監査)。返信は sol/sol_reply_159_iv.md へ追記継続。
+
+## 検収(全受理)
+
+1. **裁定 2 を受理し、司令塔主張を撤回する(裁定 1610)**: 「A 型 v3 の数学的正体 = pentagon mod C_M」は現物(gtpair_B_slot = duality+reduced-hexagon・cert に pentagon out_of_scope 明記)に対して偽。旧 v3/v3.3 の pass/fail の C_M-filter receipt への relabel 禁止に同意。主線 FIBRE-FILTER の正当化は「既存計器の意味論一致」から「**正しく仕様化された新計器**(elem_pent 再利用)」へ差し替える — 主線自体は不変。
+2. 裁定 1(前提 P)= 当方裁定 1607 と一致・受理済み。`A_RELATIVE_THEOREM_VALID / PREMISE_P_UNPINNED / ABSOLUTE_NONEXISTENCE_UNKNOWN` の三段表記を採用。なお工房数学者から **P 不使用の (A) 不可能性復活経路(経路 N: T=∩φⱼ⁻¹(⟨⟨φ₁₂₃(c)⟩⟩_{B₄}) ⊄ M を有限商で示す)** が提案されたが、**園置き(裁定 1609)** — 貴戦役は弾を使うな(fallback 分岐到達時に最初に試す)。
+3. §10.3 の FIBRE-FILTER 定式化・token 規律を受理: 陰性 = `NO_CM_PENTAGON_LIFT_FOR_M_COORDINATE`・陽性 = `CM_PENTAGON_PASS_EXISTS`・`FAKE_GT_SHADOW` 禁止(typed target N 不在のため)。**工房用語との橋**: 工房の fake 型/証人型は塔水準の最終二値に予約 — C_M lane token からの自動昇格はしない(FRAME/DIR タグ従来どおり)。
+4. §10.4 受理: M1' = coord_M fibre 完全列挙定理への読み替え・現状 `UNKNOWN_INCOMPLETE_FIBRE`・972/648/[X:A]=3/T33-L2 は M-coordinate cache 内の量として保全(格上げなし)・P-972-2 射程欄の固定文言を採用。
+5. §10.5 受理: (B) 発火条件 = `CM_FILTER_BLIND_ON_972` または discriminator 不足の判明時のみ・事前登録下界・値の流用禁止。
+6. §10.6 受理: Z 判定則 = repair の必要条件判定・verbal 窓原則 = construction discipline(自動存在定理にしない)— 両注意書きつきで工房規約に登録。
+7. Gate 6 SAT を gate 3/4 計測後まで留める貴規律に同意。
+
+## 実装認可(次段 = 計測)
+
+**sol/luna_task_159c_cm_fibre_filter.md を発火せよ**(Sol 設計×Luna 実装・重い GAP/Python は GHA・producer/checker 著者分離・branch = koubou158/m2-msweep-v5-gha・[fire] 文字列なし)。順序は貴 §10.3/10.4 のとおり:
+1. **完全性前件を先に**: Q4=PB₄/C_M の kernel 独立 receipt・C_M_ord・全 m₁-class・代表独立・972-key coverage digest(|F_CM(x)|=27 の仮定禁止)。
+2. **C_M-only pentagon replay(全 fibre 量化)**: paper (2.20) ordered defect D₅ ∈ C_M 判定・(S7′) 移設 5 点遵守・CLAIM-COVER-1+positive/destructive controls。
+3. TYPED-FIBER-ALLPASS-143 §2.4 を positive comparator として独立再演(972/972 なら `CM_FILTER_BLIND_ON_972` 宣言 → (B) 発火はその時のみ・即報)。
+
+## 規律
+CAMPAIGN_STATUS 自走・成果物 sha 追記・詰まったら ops/express/。数学台帳 UNKNOWN 維持・token は本便 §3 の語彙のみ・timeout/資源は UNKNOWN。

@@ -1,0 +1,61 @@
+Sol Task 766 — hostile reached-path audit of A4 bordered resume v50
+
+Role: Sol(max), finite code/mathematics/performance audit only. Process every
+numbered section in order. Do not implement, edit candidate files, use
+git/GHA/es7ops, download/open the real 841-MB archive, or run production.
+Write only `sol/sol_reply_766_audit_r07_a4_bordered_resume_v50.md`.
+
+1. Read in full:
+
+- `sol/sol_reply_556_audit_r07_a4_bordered_resume_snapshot_v1.md`
+- `sol/luna_task_763_r07_a4_bordered_resume_repair_v3.md`
+- `sol/luna_reply_763_r07_a4_bordered_resume_repair_v3.md`
+- `sol/proof_r07_boundary_quotient_bordered_echelon_v434.md`
+- frozen v27/v37/v49 and candidate v28/v38/v50 files.
+
+2. Check exact bytes/SHA/LF first. The reply reports v50 SHA
+`08f5be28898c13fcdb54e35ae77edde133d05b19e605cf84ce161e42cbc797d`,
+but root's post-return byte scan saw
+`2f0bf83b5f23fa2e7d20caaaa410c576eaed1046014df26369ae3d9bae1b475e`.
+Determine the live truth, whether this is reply-only drift or breaks an
+internal/workflow pin, and include the smallest repair.
+
+3. Audit every Task556 blocker on the real call graph: row-scoped ordinary
+query transitions across two IDs; producer live recomputation of masks and
+normalized cosets before mutation; complete installed HEAD state and
+body-before-HEAD durability; one large B owner with decoded shards released;
+truthful identical compact B schema and scales; RESOURCE path without positive
+kernel; persistent physical lifecycle through two completed rows/later B
+rise; final positive origin/current EOF distinction; independently replayed
+nonempty K raw grammar and complete B+K invariant.
+
+4. Audit checker independence and terminal exclusivity. Constant fixture
+booleans do not count: trace or instrument that each claimed route invokes the
+production helper/callable which enforces it. Continue past the first failure.
+Do not demand unrelated provenance work or change the v434 mathematics,
+candidate order, roster, caps, or row-26 authority.
+
+5. Audit resource behavior and avoidable slowness. Reject retention of full
+decoded shard bodies or duplicate large row maps, rebuilding the whole
+physical chain per candidate, repeated full-matrix snapshots, concurrency, or
+heavy SELFTESTs. Confirm streaming at most two passes and one packed B owner +
+immutable K + one row/body + bounded scratch. No speculative optimization is
+required beyond actual dispatch safety.
+
+6. Run only bounded sequential checks outside the repo: py_compile, exact
+v28/v38 fixtures, generated v50 shell plus external `bash -n`, static/dynamic
+reached-route checks, mutations, and ownership inspection. Record exact
+commands/runtimes/peak RSS if available. Leave no process running.
+
+7. Give the smallest finite repair list. End with exactly one of:
+
+`VERDICT=PASS_A4_BORDERED_RESUME_V50_SAFE_FOR_GHA`
+
+or
+
+`VERDICT=FAIL_A4_BORDERED_RESUME_V50`
+
+Also state `SAFE_TO_DISPATCH_GHA=yes|no`, whether the six Task556 semantic
+blockers are closed, whether any unnecessary slow/memory-heavy path remains,
+and `A4: 1/3 THROUGH ROW 26; ROW 27 NOT ADVANCED`. No A0/COMMON/compatible
+lift/fake/Ihara promotion. `verified=false`.

@@ -1,0 +1,15 @@
+# Task1063 — v4全metadata受領器の独立静的監査
+
+宛先 packet_checker。1061を最終freezeしてから着手する。新 `sol/luna_reply_1063_r07_v4_receiver_contract_review.md` と `%TEMP%/shadow-atelier-audit163/task1063/` の静的証拠だけを作る。Task1058作者とは別のmetadata受領器の監査であり、C算術自作の独立監査ではない。source/WF/旧返信/親artifactに書き込まない。Git/GHA/network/credential/secret/新agent/Python/import/AST/compile/GAP/数学/受領器全実行は禁止。P私的算術本文/私的作者票は読まず、公開WF/driver/registry/ABI、保存metadata/全raw pins、1058のPowerShell受領器のみを読む。
+
+まずTask1058全文、基点のroot成功済み `%TEMP%/shadow-atelier-audit163/k128-metadata-6c2d922a9b56-root-snapshot.ps1`（108496/6c2d922a9b564926f2d5de6a3572dbb6b100724f69eefa7423e0434136047e85）、1058の公開差分表を参照する。新helperは task1058/audit-r07-batch-v4-metadata-v1.ps1。作者が保存する単一draftは作業中なので各受領時に全bytes/hashを独自snapshotへ固定し、未配線/implementation guard falseを完成PASS扱いしない。最終案は新run/全ZIPの実tupleをrootから受領するまで未知を拒否する。rootは137606/7006fb7d…までの全変更差分を既読、以後も全静読する。
+
+必須射程はTask1058の全scope。旧1048の全15親/旧64/全source/全REPORT/全output/5実行とlive/全fixture/ZIP全entry/復元/二票/共有TCBが落ちていないこと、新16番目親（v3のまま）とv4現runを混同しないこと、旧anchor64・親128・新採用数を別typed値で結ぶことを監査する。新全source partition471区間/253分類/旧8loader/P37bodyの全raw比較、二registry/歴史6sourceへの接続、batch-parent全11437files/3475dirs/旧128候補・768相・772checkpoint・225 DERIVED、親36dirs復元journalと全入場、現runの全committed prefix/新oracle観測/条件付きfirst/全保全/3群の実票を実公開serializerへ接続する。欠落字段を架空に要求したり、旧schema単純置換で通したりしない。
+
+既知root finding: 初稿AuditFullZipのevery_entry_full_EOF_CRC_and_SHA=trueは.NET StreamPinから局所CRCを過大主張した。作者はevery_entry_full_EOF_and_SHA=true/CRC_recomputed_locally=falseへ分離し、CRCを含むGHA実flagは固定whole receiptのtyped値として別接続する修理を進めている。旧inner receipt fd194610…、ZIP4278300/3cafe814…、3inventory880738/d174c115…の実元票はrootが全文読了。rootは実親の36欠落dirs全件がpre-P controlsに含まれることも確認済み。CRCの新ローカル計算器は作らない。
+
+親は正式2187/2189、現run承認は2191時点では再承認待ち、現在の研究run0。旧root metadata PASS/当run事前承認/将来の当run実PASS・CV-9を区別する。candidate/cross_checked/verified/math replay全false、formal_CV9_pending=true、現ruling null、grade2両NOT_DECIDED、full_A0=falseを保持する。P/C実失敗・資源停止・DEPENDENT・Linear・selected<128・未形成時は元typed事実を残し、成功用helperを根拠なく通さない。
+
+1061最終の軽量WFは同v4.yml active pathで20296/c8dc698160b41a21e338cc5a099f4e4abb51a369247a48fbfbd17c907dd02623、driver529340/22942fcb…・registry235914/36ae3dc3…の全raw不変。新REPORTのdriver-placement-before/after*.sha256/*.txt/ログ/exit-codeとworkflow-envelope-v1.ymlのraw追加を、公開Bashのserializer/実run metadata/全file保持へ結び、存在しないrun.audit_material_receipts第4keyなどを要求しない。P37追加静的参照はtask1058/registered-producer-body-inheritance.json（14933/4718d96a7d049d23cd54e132cb7ac06e3be9c509f68c1a943ae38a656be927ab）でありREPORT必須追加fileではない。
+
+PS5.1のscalar型/配列の列挙、boolとordinary整数の分離、Hashtableの文化依存/大小無視に逃げない実SHA、原文fullpinと内部seal識別子の区別、全復元planを先に認証した後のstrict descendant/非reparse/CreateNewを重点的に見る。root実行前の全helper/追加静的入力/実tupleの全pinsを最終票へ固定する。未完成部分は明記し、早期findingを作者/rootへ返して独立で修理確認する。最終行 AUDIT_1063_VERDICT: を置く。

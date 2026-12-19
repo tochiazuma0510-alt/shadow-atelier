@@ -1,0 +1,45 @@
+Sol(max) Task 830 -- hostile audit of A4 bordered-resume repair v6
+
+Read every numbered section first to last.  Reply only to
+sol/sol_reply_830_audit_r07_a4_bordered_resume_v6.md.  Audit only; do not edit
+implementation, run production/GHA, use git/es7ops, or delegate.
+
+1. Inputs
+Read in full:
+- sol/luna_task_819_r07_a4_bordered_resume_repair_v6.md
+- sol/luna_reply_819_r07_a4_bordered_resume_repair_v6.md
+- sol/sol_reply_812_audit_r07_a4_bordered_resume_repair_v5.md
+- sol/sol_reply_793_audit_r07_a4_bordered_resume_repair_v4.md
+- sol/proof_r07_boundary_quotient_bordered_echelon_v434.md
+- old v30/v40/v52 and new v31/v41/v53 producer/checker/driver files named by
+  Task819, plus their directly imported frozen owners.
+
+2. Six exact gates
+Adversarially decide each Task819/Task793 gate separately: authenticated
+row-27 origin chronology and arbitrary row-28 continuation; complete terminal
+and normalization binding including a live 2/1 insertion; one-owner bounded
+serialization; exact RESOURCE relation without constructing K; genuine
+sequential EOF; independent nonempty K recurrence and full closure comparison.
+Fixtures must reach production functions and not monkeypatch the semantic
+functions under test.
+
+3. RESOURCE ruling
+For a certified last-complete physical checkpoint, ordinary-final and
+physical-final must describe the same completed record/event/dual prefix,
+including counts and digests.  A stop inside an open query is allowed, but a
+physical lag behind ordinary requires an explicit pending-suffix ABI which is
+not commissioned.  Confirm v41 enforces this exact no-progress interpretation
+rather than accepting a self-sealed relation.
+
+4. Performance and driver
+Check there is one large packed B owner, bounded current bodies/snapshots, no
+second full stream, no repeated segment read/hash, no duplicate full roster or
+quadratic cumulative scan on the reached path.  Check v53 pins exact bytes and
+generates valid shell without production.  Do not demand unrelated hardening.
+
+5. Verdict
+Run only Task819's bounded commands if needed.  Return PASS,
+PASS_WITH_EXPLICIT_NARROW_REPAIRS, or FAIL with the first concrete reached
+blocker.  State whether SAFE_TO_DISPATCH_GHA is yes/no, whether A4 advances
+(it must not advance merely from fixtures), exact byte/SHA/control receipts,
+and verified=false.

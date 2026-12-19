@@ -1,0 +1,125 @@
+{
+ "A1_belyi_assignments": {
+  "m(g0)=Xbar,m(g1)=Ybar": {
+   "mirror_pin_solutions": 1,
+   "L_double_pin_solutions": 1,
+   "SELECT": [
+    "NN-09"
+   ]
+  },
+  "m(g0)=Xbar,m(g1)=z_cen": {
+   "mirror_pin_solutions": 1,
+   "L_double_pin_solutions": 1,
+   "SELECT": [
+    "NN-12",
+    "hits=0"
+   ]
+  },
+  "m(g0)=Ybar,m(g1)=Xbar": {
+   "mirror_pin_solutions": 1,
+   "L_double_pin_solutions": 1,
+   "SELECT": [
+    "hits=0"
+   ]
+  },
+  "m(g0)=Ybar,m(g1)=z_cen": {
+   "mirror_pin_solutions": 1,
+   "L_double_pin_solutions": 1,
+   "SELECT": [
+    "NN-12",
+    "UNDECIDABLE(neither)",
+    "hits=0"
+   ]
+  },
+  "m(g0)=z_cen,m(g1)=Xbar": {
+   "mirror_pin_solutions": 1,
+   "L_double_pin_solutions": 1,
+   "SELECT": [
+    "NN-09",
+    "NN-12",
+    "hits=0"
+   ]
+  },
+  "m(g0)=z_cen,m(g1)=Ybar": {
+   "mirror_pin_solutions": 1,
+   "L_double_pin_solutions": 1,
+   "SELECT": [
+    "NN-12",
+    "hits=0"
+   ]
+  }
+ },
+ "A2_dihedral_assignments": {
+  "Xd,Yd": {
+   "is_9cycle": true,
+   "mirror": 1,
+   "Lpins": 1
+  },
+  "Xd,zd": {
+   "is_9cycle": true,
+   "mirror": 1,
+   "Lpins": 1
+  },
+  "Yd,Xd": {
+   "is_9cycle": false,
+   "mirror": 1,
+   "Lpins": 0
+  },
+  "Yd,zd": {
+   "is_9cycle": false,
+   "mirror": 1,
+   "Lpins": 0
+  },
+  "zd,Xd": {
+   "is_9cycle": false,
+   "mirror": 1,
+   "Lpins": 0
+  },
+  "zd,Yd": {
+   "is_9cycle": false,
+   "mirror": 1,
+   "Lpins": 0
+  }
+ },
+ "A3_one_sided": {
+  "baseline": [
+   "NN-09"
+  ],
+  "dir2 on BELYI only": [
+   "NN-12"
+  ],
+  "dir2 on DIHEDRAL only": [
+   "NN-12"
+  ],
+  "dir2 on BOTH": [
+   "NN-09"
+  ],
+  "reading A on BELYI only": [
+   "hits=0"
+  ],
+  "reading A on DIHEDRAL only": [
+   "NN-12"
+  ],
+  "reading A on BOTH": [
+   "hits=0"
+  ],
+  "L_dih -> SH^0": [
+   "NN-09"
+  ],
+  "L_dih -> SH^3": [
+   "NN-09"
+  ],
+  "L_belyi -> SH^4 o L": [
+   "NN-09"
+  ],
+  "c_dih reciprocal (u-frame, one-sided)": [
+   "NN-12"
+  ],
+  "c0 reciprocal (u-frame, one-sided)": [
+   "NN-12"
+  ],
+  "BOTH reciprocal (u-frame on both)": [
+   "NN-09"
+  ]
+ }
+}

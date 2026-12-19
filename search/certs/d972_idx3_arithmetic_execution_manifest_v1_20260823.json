@@ -1,0 +1,25 @@
+{
+  "checker_or_checker_output_read": false,
+  "commands": [
+    "python -B search/d972_idx3_arithmetic_producer_v1.py --selftest-only",
+    "python -B search/d972_idx3_arithmetic_producer_v1.py"
+  ],
+  "gha_required": false,
+  "git_or_network_used": false,
+  "heavy_computation_required": false,
+  "producer": {
+    "bytes": 20319,
+    "path": "search/d972_idx3_arithmetic_producer_v1.py",
+    "sha256": "cb931857f765b9cd117dc277ef0d1e7d04b7054528f1d90f8925f5ac8d05d3b6"
+  },
+  "receipt": {
+    "bytes": 10559,
+    "path": "search/certs/d972_idx3_arithmetic_receipt_v1_20260823.json",
+    "schema": "d972-idx3-arithmetic-receipt/v1",
+    "sha256": "94b2fef1aa7027d39d999333e3ec6f548bc7c318e9ebf44c54629befd4212f9d",
+    "status": "BLOCKED_UNKNOWN"
+  },
+  "result": "first missing datum localized; no untyped 324-row artifact emitted",
+  "schema": "d972-idx3-arithmetic-execution-manifest/v1",
+  "status": "COMPLETED_BLOCKED_UNKNOWN"
+}

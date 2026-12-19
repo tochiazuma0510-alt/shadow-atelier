@@ -1,0 +1,27 @@
+# Sol Task 847 — narrow re-audit of the Task846 ABI repair
+
+Act as Sol(max), independent mathematics auditor.  Read completely:
+
+1. `sol/sol_reply_846_audit_r07_grade2_dual_scalar_compiler_v533.md`;
+2. `sol/proof_r07_grade2_joined_scalar_violation_receipts_v534.md`;
+3. v533, v531, v474 and v518 only where needed to test the join.
+
+Audit only whether v534 closes Task846 Section 5:
+
+- raw word-bearing dual and normalized pivot remain distinct and tied to the
+  same separator generation;
+- the scalar violation identifies the exact 32,280-origin record and global
+  relation stream;
+- materialization carries every lower-zero/projector/P1-DAG/forward-T/forward-B
+  datum needed to prove `<q,d>=<lambda,G>` and later expand the literal;
+- the separate physical-pivot receipt proves strict rank rise and binds all
+  current-S reductions/scales without incorrectly demanding an unscaled
+  pairing; and
+- the independent checker list is sufficient and changes no v533 formula or
+  NONMEMBER EOF.
+
+Do not edit the candidate, implement code, run production/GHA, or request
+unrelated hardening.  Write only
+`sol/sol_reply_847_reaudit_r07_joined_scalar_receipts_v534.md` and end with
+`PASS / IMPLEMENTATION_AUTHORIZED=yes` or the smallest exact remaining
+blocker.  All downstream claims and `verified` remain false.

@@ -1,0 +1,16 @@
+{
+ "ihara_II_is_conjugate_of_dol_313": true,
+ "opposite_order_is_rotation": false,
+ "W1_gives_reading_B": true,
+ "readings_differ": true,
+ "ihara_212_equals_dir1": true,
+ "dir1_eq_dir2_by_chi": {
+  "1": true,
+  "2": false,
+  "4": false,
+  "5": false,
+  "7": false,
+  "8": true
+ },
+ "census_relator_ok": true
+}

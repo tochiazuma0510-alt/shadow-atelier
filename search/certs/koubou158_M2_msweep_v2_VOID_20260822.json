@@ -1,0 +1,58 @@
+{
+  "schema": "koubou158-M2-msweep-VOID/v1",
+  "generated_at_utc": "2026-08-22T00:00:00+00:00",
+  "voids": "search/certs/koubou158_M2_msweep_v2_20260822.json",
+  "void_reason": "SHA-level gradient canary (mathematician-specified, requested after the coordinator flagged the value-equality canary as an unconfirmed interpretive call pending mathematician sign-off) FAILS for this cert's underlying nabla_b(m1) family -- even at the m1=0 baseline. The v2 cert's top_verdict=ALL_NO_M_DIRECTION_CLOSED is WITHDRAWN pending a corrected construction (v3, awaiting a sigma-free closed-form PB3 word from the mathematician).",
+  "top_level_status": "VOID -- superseded, do not cite as evidence toward condition (iv) closure",
+  "evidence": {
+    "frozen_reference": {
+      "description": "target6's canonical hexagon_1_coface_0 gradient binding, established independently of this M2 lane",
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json",
+      "referenced_via": "search/certs/koubou158_ladder_L1_v1_20260821.json (canary1_target_gradient.receipt_base_gradient_sha256)",
+      "entry_count": 72,
+      "base_gradient_sha256": "788fd8712f76a3ca254bb2179b5498fed3ca00e649ba0321ef297d2d985cc71e",
+      "canonical_serialization": "search/d972_b345_relfrat3_wordexpr_memo_v9.py: raw_gradient_binding() -- sorted (component,element) rows, blob=perm_bytes+pc_bytes, sha256 over (component:1B LE, len(blob):2B LE, blob, coefficient:1B LE) per row, then outer sha_obj (json.dumps sort_keys, no-space separators) over the resulting {name,kind,entry_count,quotient_value_hex,canonical_gradient_sha256,canonical_order,digest_is_binding_only_not_element_equality} dict"
+    },
+    "l3_core_native_construction_MATCHES": {
+      "description": "koubou158_L3_radical_v1_1.py's own nabla_b construction (h1_word = reduce(C_word + inv(B_word) + A_word), A/B/C = substitute2(FIXED_WORD, X0,Y0)/(X0,Z0)/(Y0,Z0)) -- this is the ALREADY-TRUSTED C-12/C-13 basis, unaffected by this VOID",
+      "word_length": 72,
+      "gradient_entry_count": 72,
+      "value_equals_e4_identity": true,
+      "computed_sha256": "788fd8712f76a3ca254bb2179b5498fed3ca00e649ba0321ef297d2d985cc71e",
+      "matches_frozen": true
+    },
+    "v2_gap_reidemeister_schreier_construction_MISMATCHES": {
+      "description": "search/koubou158_m2_hexagon_gen_v1.g's hexagon_1_coface_0(m1=0): H1(0,f) built at B3 level (s1,s2 Artin generators, x12=s1^2 etc, f=FIXED_WORD embedded via letter1->x12,letter2->x23), rewritten into [x12,x13,x23] via GAP's IsomorphismFpGroupByGenerators (Reidemeister-Schreier), pushed through coface slot 0",
+      "word_length": 62,
+      "gradient_entry_count": 54,
+      "value_equals_e4_identity": true,
+      "value_equality_canary_v2_result": "PASSED (all 5 cofaces x hexagon_1/hexagon_2 at m=0) -- this is exactly the interpretive gap: value equality does not imply gradient/cohomology-class equality",
+      "computed_sha256": "5884a740421f7ca18f037e1f10bb86a2ac7cbe545ea514e3a964814526baa5e3",
+      "matches_frozen": false
+    },
+    "stage_ii_coboundary_check": {
+      "description": "difference word (my_h1 * frozen_h1^-1) tested for membership in im(D2bar) ALONE (the 11 PB4-relator BFS closure span, V excluded) at increasing j -- a coboundary would mean the two constructions are cohomologous even though not identical words, rescuing the v2 measurement's validity",
+      "difference_word_length": 98,
+      "difference_value_equals_e4_identity": true,
+      "difference_pi_projected_nonzero_terms": 46,
+      "membership_by_j": [
+        {"j": 2, "dim_Lambda_over_Ij": 42, "rank_D2bar_alone": 11, "member": true},
+        {"j": 3, "dim_Lambda_over_Ij": 192, "rank_D2bar_alone": 71, "member": false},
+        {"j": 4, "dim_Lambda_over_Ij": 636, "rank_D2bar_alone": 310, "member": false},
+        {"j": 5, "dim_Lambda_over_Ij": 1740, "rank_D2bar_alone": 974, "member": false},
+        {"j": 6, "dim_Lambda_over_Ij": 4056, "rank_D2bar_alone": 2508, "member": false},
+        {"j": 7, "dim_Lambda_over_Ij": 8418, "rank_D2bar_alone": 5554, "member": false}
+      ],
+      "verdict": "NOT a coboundary at the levels that matter (j=4, where v2's m1=2,6,8 settled, and j=7, where v2's m1=3,5 settled, both show member=false) -- the two constructions are genuinely non-cohomologous within the tested filtration range, so v2's NO verdicts cannot be defended on coboundary-equivalence grounds either"
+    },
+    "diagnosis": "GAP's IsomorphismFpGroupByGenerators performs Reidemeister-Schreier rewriting that is VALUE-preserving but NOT canonical: even though f is constructible purely from x12,x23 tokens (no x13 needed) by design, GAP's own coset-tree-based rewriting of the FULL combined H1(m,f) expression (which mixes f with raw s1,s2 and x_ij^m terms) has no reason to preserve that simple internal structure, and can return a different-but-equal-value word that also uses x13 -- breaking gradient/cohomology-class agreement while preserving group-element-value agreement. A convention-space brute-force search (16 combinations: f-embed direction, s1/s2 mirror, power-bracket order, outer A*B^-1 vs B^-1*A order -- see search/koubou158_m2_hexagon_gen_v2.g, NOT executed, paused per commander instruction 2026-08-22) was judged unlikely to fix this, since the root cause is GAP's rewriting non-canonicity itself, not a left/right or bracket-order misreading of the formula. Path forward: awaiting a mathematician-supplied closed-form PB3 word for the m-generalized hexagon expressed directly in x_ij tokens (sigma-free), verified by the mathematician to degenerate to the frozen m=0 form -- this removes the GAP Reidemeister-Schreier step entirely, per commander instruction 2026-08-22 (v3 plan)."
+  },
+  "affected_downstream": {
+    "koubou158_M2_msweep_v2_1_py_and_completebfs_core": "search/koubou158_M2_msweep_v2_1.py was WRITTEN but NEVER EXECUTED (no compute spent) once this VOID was discovered mid-preparation -- its nabla_b(m1) construction depends on the same GAP-RS pipeline and is equally affected. search/koubou158_L3_core_completebfs_v1.py (the depth-fix engine itself) is NOT affected -- it is a general-purpose complete-BFS closure algorithm, independently validated by selftest (see companion note) to exactly reproduce the m1=0 trusted result (j_star=4, rank_V=4, rank_V_plus_D2bar_combined=314, depth_requirement_satisfied=True at j=4, matching search/certs/koubou158_L3_radical_v1_1_20260822.json byte-for-byte on these fields) -- it will be reused unchanged for v3 once a corrected nabla_b(m1) construction is available."
+  },
+  "m1_equals_0_unaffected_reference": {
+    "cert": "search/certs/koubou158_L3_radical_v1_1_20260822.json",
+    "status": "UNCHANGED, trustworthy -- built from the L3-core-native construction, which matches the frozen SHA exactly (see l3_core_native_construction_MATCHES above)"
+  },
+  "next_step": "awaiting mathematician's sigma-free closed-form PB3 hexagon word (m-generalized, verified to degenerate to the frozen m=0 form at the derivation level) -- see commander instruction 2026-08-22. Once received, implement directly (no GAP Reidemeister-Schreier), re-verify the SHA canary at m=0 (must match by construction), then re-run the m1 in {2,3,5,6,8} sweep as v3 using the already-validated complete-BFS core (search/koubou158_L3_core_completebfs_v1.py) with depth-requirement-satisfied enforced throughout."
+}

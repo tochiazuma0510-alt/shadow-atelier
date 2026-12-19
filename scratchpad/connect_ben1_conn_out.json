@@ -1,0 +1,274 @@
+{
+ "verdict": "PASS",
+ "precision_dps": 60,
+ "path_convention": {
+  "orientation": "counter-clockwise (positive), zeta_9 = exp(2*pi*i/9)",
+  "base_point_t_star": "1/5",
+  "labelling_point_t_start": "1.0e-18",
+  "gamma_0": "t* --real--> 0.05 ; |t|=0.05 arg 0->2pi ; back",
+  "gamma_1": "t* --real--> 1-0.1 ; |t-1|=0.1 arg pi->3pi ; back",
+  "label_rule": "s_j = zeta_9^j c0^{-1/9} t^{1/9} + O(t^{2/9}) , s = X2/X1 , c0^{1/9} = real root",
+  "chart": "X_4 = 1 ; (a,v,b) = (X1,X2,X3)/X4",
+  "chart_escape_avoided": "t = phi(R) = 2"
+ },
+ "labelling_unambiguous": true,
+ "labelling_min_margin_ratio": "1.9331395e+8",
+ "homotopy_control_radii": {
+  "r0": 0.12,
+  "r1": 0.3,
+  "same_permutations": true,
+  "m_gamma_0": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   1
+  ],
+  "m_gamma_1": [
+   4,
+   8,
+   9,
+   6,
+   7,
+   2,
+   1,
+   3,
+   5
+  ]
+ },
+ "m_gamma_0_1based": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  1
+ ],
+ "m_gamma_1_1based": [
+  4,
+  8,
+  9,
+  6,
+  7,
+  2,
+  1,
+  3,
+  5
+ ],
+ "SH_1based": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  1
+ ],
+ "Y_geom_1based": [
+  4,
+  8,
+  9,
+  6,
+  7,
+  2,
+  1,
+  3,
+  5
+ ],
+ "gamma_0_equals_SH": true,
+ "gamma_1_equals_Y_geom": true,
+ "Xbar_recovered": true,
+ "Ybar_recovered": true,
+ "relator_(m1*m0)^-1_equals_Z_geom": true,
+ "relator_(m0*m1)^-1_equals_Z_geom": false,
+ "composite_is_left_to_right_product": true,
+ "complex_conjugation_test": {
+  "measured_1based": [
+   1,
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2
+  ],
+  "predicted_INV_1based": [
+   1,
+   9,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2
+  ],
+  "BR3_confirmed": true,
+  "pullback_equals_rho_mir": true
+ },
+ "gamma_inf_direct_both_tails": {
+  "upper_tail_m_gamma_inf_1based": [
+   6,
+   5,
+   7,
+   9,
+   8,
+   3,
+   4,
+   1,
+   2
+  ],
+  "lower_tail_m_gamma_inf_1based": [
+   3,
+   7,
+   6,
+   8,
+   1,
+   9,
+   4,
+   5,
+   2
+  ],
+  "upper_tail_realises_ben1_relator": true,
+  "lower_tail_realises_census_relator": true,
+  "tails_differ": true,
+  "reading": "CC-8 made concrete: the two mirror relator conventions are the two lasso tails; geometry alone cannot select between them. The (star) pipeline never uses z, so the sign of a is unaffected."
+ },
+ "K13_from_geometry": {
+  "g0,g1": {
+   "n_analytic_pin": 1,
+   "n_analytic_plus_mirror": 1,
+   "L": [
+    2,
+    5,
+    9,
+    6,
+    7,
+    4,
+    1,
+    8,
+    3
+   ]
+  },
+  "g0,ginf": {
+   "n_analytic_pin": 1,
+   "n_analytic_plus_mirror": 0,
+   "L": null
+  },
+  "g1,g0": {
+   "n_analytic_pin": 1,
+   "n_analytic_plus_mirror": 1,
+   "L": [
+    2,
+    6,
+    4,
+    5,
+    8,
+    9,
+    3,
+    7,
+    1
+   ]
+  },
+  "g1,ginf": {
+   "n_analytic_pin": 1,
+   "n_analytic_plus_mirror": 0,
+   "L": null
+  },
+  "ginf,g0": {
+   "n_analytic_pin": 1,
+   "n_analytic_plus_mirror": 0,
+   "L": null
+  },
+  "ginf,g1": {
+   "n_analytic_pin": 1,
+   "n_analytic_plus_mirror": 0,
+   "L": null
+  }
+ },
+ "K13_frozen_assignment_survives": true,
+ "ben6_fibre_poly_crosscheck_t_1over5": {
+  "max_rel_residual": "1.90625e-58",
+  "pass": true
+ },
+ "fibre_v_values_at_t_star": [
+  "(1.32415271890165353489748 + 0.0j)",
+  "(-0.405900769449518443185609 - 2.10457264046400342343711j)",
+  "(-5.45481737258081017514931 + 1.16002032403269073437213j)",
+  "(-2.26769384111714806639476 + 0.944537563337911684688162j)",
+  "(0.84133562369664991728094 + 1.56476351036291278067022j)",
+  "(0.84133562369664991728094 - 1.56476351036291278067022j)",
+  "(-2.26769384111714806639476 - 0.944537563337911684688162j)",
+  "(-5.45481737258081017514931 - 1.16002032403269073437213j)",
+  "(-0.405900769449518443185609 + 2.10457264046400342343711j)"
+ ],
+ "tracking_log": [
+  {
+   "path": "t_start -> t* (geometric, in (0,1))",
+   "steps": 1905,
+   "h_min": "2.441e-04",
+   "worst_swap_ratio": "0.9993",
+   "min_sep_end": "3.713962e+00"
+  },
+  {
+   "path": "gamma_0 (r0=0.050,r1=0.100)",
+   "steps": 39,
+   "h_min": "3.906e-03",
+   "worst_swap_ratio": "0.7127",
+   "min_sep_end": "3.713962e+00"
+  },
+  {
+   "path": "gamma_1 (r0=0.050,r1=0.100)",
+   "steps": 92,
+   "h_min": "3.906e-03",
+   "worst_swap_ratio": "0.7906",
+   "min_sep_end": "3.713962e+00"
+  },
+  {
+   "path": "gamma_0 (r0=0.120,r1=0.300)",
+   "steps": 34,
+   "h_min": "3.906e-03",
+   "worst_swap_ratio": "0.6693",
+   "min_sep_end": "3.713962e+00"
+  },
+  {
+   "path": "gamma_1 (r0=0.120,r1=0.300)",
+   "steps": 100,
+   "h_min": "3.906e-03",
+   "worst_swap_ratio": "0.8999",
+   "min_sep_end": "3.713962e+00"
+  },
+  {
+   "path": "big loop, tail upper (t* -> 0.5+0.7i)",
+   "steps": 159,
+   "h_min": "9.766e-04",
+   "worst_swap_ratio": "0.9516",
+   "min_sep_end": "3.713962e+00"
+  },
+  {
+   "path": "big loop, tail lower (t* -> 0.5-0.7i)",
+   "steps": 181,
+   "h_min": "9.766e-04",
+   "worst_swap_ratio": "0.9874",
+   "min_sep_end": "3.713962e+00"
+  },
+  {
+   "path": "gamma_0*gamma_1",
+   "steps": 115,
+   "h_min": "3.906e-03",
+   "worst_swap_ratio": "0.9690",
+   "min_sep_end": "3.713962e+00"
+  }
+ ]
+}

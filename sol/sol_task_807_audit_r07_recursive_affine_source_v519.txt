@@ -1,0 +1,57 @@
+Sol(max) Task807: hostile audit of recursive affine-return source lift v519
+
+Role: independent mathematical auditor only. Process every numbered section
+below, first to last. Do not edit the proof, implement code, run GHA, commit,
+push, or delegate. Write the complete ruling only to
+`sol/sol_reply_807_audit_r07_recursive_affine_source_v519.md`.
+
+1. Read in full:
+
+- `sol/proof_r07_recursive_affine_return_source_lift_v519.md`
+- `sol/sol_reply_805_audit_r07_affine_return_newton_v517.md`
+- `sol/proof_r07_affine_return_whole_point_newton_v517.md`
+- `sol/proof_r07_physical_jet_instruction_newton_lift_v504.md`
+- `sol/sol_reply_770_audit_r07_physical_jet_newton_v504.md`
+- `sol/proof_r07_normal_closure_reached_dag_relative_owner_v511.md`
+- `sol/proof_r07_return_closed_normal_kernel_symmetrizer_v514.md`
+
+2. Check every noncommutative identity and exact order in v519. In
+particular verify `P_r`, `E_r`, and
+`widetilde D_(r+1)=E_r^-1 Theta_W(E_r) D_r^Delta`, and confirm or refute
+that its literal value is exactly `(w_r e_r)^-1 return(w_r e_r)`.
+
+3. Check the active F3 affine calculation. Decide whether the class of
+`E_r=c_r^-1 A_w(c_r)^-1` is the fixed affine midpoint and whether this alone
+proves that the explicit next-discrepancy tree has zero correction-source
+grade. Reject any exchange of source grade with physical-image equality.
+
+4. Hostile source-typing audit. Decide whether v519 genuinely repairs
+Task805 by starting with one typed `Delta_0` and thereafter using only
+already typed return/conjugation/product/inverse trees plus a separately
+stated source-grade-zero retyping. Determine whether `RetypeZero` is an
+honest finite ABI premise or repeats v505's forbidden formal-value
+adjunction. Require that it changes no word/physical value and that its
+source filtration is exact enough for zero grade to mean depth r+1. Check
+side, normalized, boundary, localization and reduction tags.
+
+5. Audit the base Schreier rewrite. Check inverse letters, telescoping,
+literal equality, finite direct-kernel ancestry, and the exact limitation:
+it does not automatically supply preferred-formation or the remaining side
+receipts. Decide whether one base record plus the recursion really removes
+later kernel/source inverse choices, or whether another depthwise
+normal-relator decomposition is still hidden.
+
+6. Check compatibility, Cauchy convergence and use of v504. Ensure v519 does
+not invoke `PHYSICAL-JET-SATURATION` to create a source record, and does not
+claim ordinary corrections, initial A0, actual saturation, a compatible R07
+lift, fake, or Ihara. State the smallest finite repair if anything fails.
+
+7. Give exactly one terminal:
+
+- `VERDICT=PASS_RECURSIVE_AFFINE_SOURCE_V519` if v519 is a valid conditional
+  paper theorem with its actual ABI gates honestly open; or
+- `VERDICT=FAIL_RECURSIVE_AFFINE_SOURCE_V519`, naming the smallest
+  load-bearing defect.
+
+Also state `INITIAL_A0/PHYSICAL_JET_SATURATION/COMPATIBLE_LIFT/FAKE/IHARA=NOT_CLAIMED`
+and `verified=false`.

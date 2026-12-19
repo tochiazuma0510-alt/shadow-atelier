@@ -1,0 +1,44 @@
+Sol(max) Task721 - Task720 P1 semantic producer v4 narrow release audit
+
+Role: adversarial mathematical/code auditor only. Do not edit implementation,
+run real Task554 artifacts, run GHA, or perform git operations.
+
+Read in full:
+- sol/sol_reply_714_audit_r07_task711_p1_semantic_v2.md
+- sol/luna_task_715_r07_p1_semantic_exact_pin_repair_v3.md
+- sol/luna_reply_715_r07_p1_semantic_exact_pin_repair_v3.md
+- sol/luna_task_720_r07_p1_semantic_equality_digest_repair_v4.md
+- sol/luna_reply_720_r07_p1_semantic_equality_digest_repair_v4.md
+- search/d972_r07_grade2_p1_componentwise_semantic_replay_v3.py
+- search/d972_r07_grade2_p1_componentwise_semantic_replay_v4.py
+
+Parent-remeasured v4 receipt:
+- 41,259 bytes / 381 LF / final LF yes
+- SHA-256 ff50d0ad50e080a15075bb52365987d9e389bf59e5e39666002b710947287a17
+
+Audit only the Task714 three blockers plus Task720's digest correction. Do not
+request generic hardening, redesign arithmetic, or expand scope.
+
+1. Recheck exact four equality record/lower/lifted pins and confirm that the
+   actual canonical-list SHA-256 under this source's `canonical()` is exactly
+   `99da0c4a42a0c747cde28cd91797d7c655d797c27f8f78a7423142bf56bc5dbf`.
+   Production prepare and join must recompute it, not trust a free literal.
+2. Recheck the four exact block DAG pins and that production block replay and
+   join both bind their indexed exact digest.
+3. Recheck exact CLI phase exclusion and --index iff block replay, before work.
+4. Diff v4 against v2/v3. Confirm all Task711 repairs and complete 65,340
+   semantics remain intact and the only v4 semantic change is the corrected
+   equality aggregate plus live validation/fixtures. Find any deterministic
+   exception on perfect input or mutation accepted without a hash collision.
+5. Execute only py_compile and bounded selftest/CLI fixtures. Confirm live
+   production validators are reached and both coordinated record mutation and
+   wrong aggregate with exact records are rejected.
+6. Preserve claims: independent_checker=false and precision2/A0/COMMON/
+   compatible lift/fake/Ihara/verified=false. Actual replay remains GHA-only.
+
+Reply only to sol/sol_reply_721_audit_r07_task720_p1_semantic_v4.md with:
+- exact verdict PASS_P1_SEMANTIC_V4_SAFE_FOR_GHA or FAIL_P1_SEMANTIC_V4;
+- SAFE_TO_DISPATCH_GHA=yes/no;
+- finite evidence and bounded command results;
+- exact reply bytes/LF/final-LF/SHA-256;
+- verified=false.

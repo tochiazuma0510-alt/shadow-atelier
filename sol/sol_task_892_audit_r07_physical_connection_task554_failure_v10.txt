@@ -1,0 +1,65 @@
+Sol Task 892 -- narrow release audit of physical-connection v10 Task554 conclusion repair
+
+Role: independent Sol(max) code/authority auditor. Read AGENTS.md and then
+read completely:
+
+1. `sol/sol_reply_889_audit_r07_physical_connection_artifact_repository_v9.md`;
+2. `sol/luna_reply_891_r07_physical_connection_task554_failure_v10.md`;
+3. physical-connection producer v5/v6 and checker v6/v7 (checker v6 is the
+   already bounded production-path repair embedded as source in v9; checker
+   v7 must retain it while adding the Task554-conclusion repair);
+4. v9/v10 physical-connection workflows; and
+5. the failed-run fact for GHA `33873651024/1`, job `101025325091`:
+   steps 1--16 passed and ordinary production immediately returned
+   `launch_task554:identity`.
+
+Write only
+`sol/sol_reply_892_audit_r07_physical_connection_task554_failure_v10.md`.
+Do not implement, commit, push, dispatch GHA, download production artifacts,
+or rerun any large path.  Use only source inspection, extracted workflow
+preflight/heredoc checks, compilation, bounded public selftests and mutations.
+Request no generic hardening.
+
+Audit exactly these gates:
+
+1. Both public executables require the five fixed Task554 artifacts to carry
+   the exact authority tuple already frozen in v9 together with
+   `run_status=completed` and `run_conclusion=failure`.  They must reject a
+   coherently resealed flip to `success`, `cancelled`, or an omitted/renamed
+   conclusion.  No `ANY`, arbitrary failure parent, or caller-selected
+   conclusion is allowed.
+2. Semantic checker, Task712 and canonical P1 must still require their exact
+   pinned `completed/success` authorities.  Resume may remain any-completed
+   only under the already audited exact resume artifact tuple.
+3. Diff producer v5->v6 and checker v6->v7 semantically.  Checker v6's bounded
+   production-path fixes are the frozen baseline, not new v10 scope.  Apart
+   from versioned schemas/hashes/selftest conclusion-mutation plumbing, the
+   only new v10 production change must be the Task554 expected conclusion.
+   In particular retain v9's repository ID check, exact artifact identities,
+   source pins, O(B) positioned-I/O arithmetic, resume/publication boundary
+   and measured cap.
+4. Diff workflow v9->v10.  It must execute only the new paired files, pin
+   their exact bytes/LF/SHA, preserve the actual source-run query as
+   `failure`, and use one new exact branch marker.  Extract/compile the launch
+   builder and run both bounded executable selftests plus the commissioned
+   conclusion mutations.
+5. Confirm the authority interpretation is not circular: source run
+   `33677346616/1` has overall conclusion failure, but its prepare and four
+   character-block artifact-producing jobs concluded success; only its later
+   joint-fibre job failed.  The present acceptance remains based on exact
+   immutable artifact pins and the separately successful semantic checker,
+   not merely the word `failure`.
+
+Give exact receipts and a compact gate table.  A PASS authorizes root to
+commit/push the workflow and fire exactly one v10 marker.  It is not a
+physical connection result or grade-two decision.  End exactly:
+
+```text
+VERDICT=PASS or FAIL
+IMPLEMENTATION_ACCEPTED=yes or no
+SAFE_TO_PUSH_TRIGGER_GHA=yes or no
+PHYSICAL_CONNECTION=false
+GRADE2_MEMBER/NONMEMBER=NOT_DECIDED
+A0/COMMON/COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false
+```

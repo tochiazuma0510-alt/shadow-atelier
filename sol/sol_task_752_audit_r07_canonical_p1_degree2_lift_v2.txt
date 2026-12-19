@@ -1,0 +1,57 @@
+Sol(max) Task752 -- hostile code audit of canonical P1 degree-two lift v2
+
+Role: Sol(max), implementation release auditor.  Audit whether Luna Task746's
+producer faithfully realizes the already paper-closed v483+v486 recurrence
+and finite v491+v494 release form.  Do not rerun large parents, construct the
+292 MB cache, use GHA/git, audit row-36 arithmetic, or demand unrelated
+framework hardening.
+
+Read completely:
+
+- sol/proof_r07_canonical_p1_dag_degree2_lift_v483.md
+- sol/proof_r07_canonical_p1_dag_degree2_lift_text_repair_v486.md
+- sol/sol_reply_738_audit_r07_canonical_p1_degree2_lift_v1.md
+- sol/proof_r07_canonical_lift_finite_release_normal_form_v491.md
+- sol/proof_r07_canonical_lift_checker_v4_input_amendment_v494.md
+- sol/luna_task_746_r07_canonical_p1_degree2_lift_v2.md
+- sol/luna_reply_746_r07_canonical_p1_degree2_lift_v2.md
+- search/d972_r07_canonical_p1_dag_degree2_lift_v2.py
+- search/d972_r07_grade2_p1_componentwise_semantic_replay_v5.py
+- crosscheck/check_d972_r07_grade2_p1_componentwise_semantics_v4.py
+
+Audit at least:
+
+1. exact source bytes/LF/SHA and full v1-to-v2 executable/call-graph change;
+2. producer-v5 plus checker-v4 source/result/six-receipt/launch-manifest
+   authentication, exact source run/head/ranks/counts/false flags, and no
+   invented sixth receipt schema;
+3. stable-byte imports and transitive grade1 binding without path reopen;
+4. actor order `(1,-1,2,-2)` and all four transition selections;
+5. v486 packet rule: complete old defect, lower/P0/aux conditions, generally
+   nonzero P1, full filtered projector, exact packet bytes, then reduction;
+6. prior-only recurrence, scale/reduction signs, exact P1 truncation after all
+   8,059 old/new rows, coupled six-monomial P2 packing and 292,444,992-byte
+   terminal cache;
+7. no `assemble_b1_relations`, Task565 builder, global row matrix, retained
+   44/176 decoded seed arrays, coefficient forest, avoidable dense copy or
+   other production work that would materially slow the GHA run;
+8. checkpoint/fsync/RSS/exception/promotion semantics and complete literal
+   instruction/manifest ancestry;
+9. whether bounded selftest actually reaches production validators for all
+   requested positive and mutation cases, with no toy-only substitute;
+10. an honest estimate of the actual hot path and any precise finite blocker.
+
+Run only bounded `py_compile`, `--selftest`, AST/static probes and tiny
+dependency-injected checks.  Reply only to:
+
+sol/sol_reply_752_audit_r07_canonical_p1_degree2_lift_v2.md
+
+If safe for a bounded GHA producer build, end with:
+
+VERDICT=PASS_CANONICAL_P1_DEGREE2_LIFT_V2_SAFE_FOR_GHA
+SAFE_TO_BUILD_GHA_WORKFLOW=yes
+
+Otherwise give `FAIL_WITH_FINITE_BLOCKERS` and the exact minimal repairs.
+Always state that producer alone is not cross-checked or verified and that
+connection/grade2/A0/COMMON/cofinal/fake/Ihara do not follow.
+

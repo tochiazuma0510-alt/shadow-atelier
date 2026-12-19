@@ -1,0 +1,17 @@
+{
+    "rho_emp_400pts": 0.5182802288767877,
+    "t_diff_vs_ben3": 2.0989588249820888e-44,
+    "rho_vertices_36": 0.5515993185507675,
+    "precision_bits": 256,
+    "trace_diff_vs_ben1_arb": 4.846398864840856e-60,
+    "trace_err_vs_2cospi7": 1.727233711018889e-77,
+    "Gamma_p_trivial": true,
+    "trace_delta0": "1.801937735804838252472204639014890102331838324263714300107124846398864840855897",
+    "t_kite": "1.860177173123894474931409749760111281810787579010411750179112852301357204875317",
+    "bad_perm_rows": 0,
+    "equivariance_failures_of_60": 0,
+    "max_recon_err": 5.902996518393634e-76,
+    "pool_size": 36,
+    "p": "i (= z_a, the order-3 vertex of the kite)",
+    "max_im_relation_err": 9.672508781705778e-76
+}

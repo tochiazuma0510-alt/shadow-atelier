@@ -1,0 +1,88 @@
+{
+  "schema": "d972-cm-fibre-execution-manifest/v1",
+  "FRAME": "B4_PROPER_CM",
+  "CAMPAIGN_STATUS": "STATE_STOP",
+  "status": "UNKNOWN",
+  "reason": "UNKNOWN_INCOMPLETE_FIBRE",
+  "first_missing_datum": "CONCRETE_LOSSLESS_F2_WORD_SECTION_FOR_ALL_81_C9_SQUARED_CLASSES",
+  "static_stage": {
+    "producer": {
+      "path": "search/d972_cm_fibre_static_producer_v1.py",
+      "bytes": 19784,
+      "sha256": "3ddd1ce992814b7e0f6f1cafbd347f2f71aed960b7b4a2f926a00ec5479ad05e"
+    },
+    "receipt": {
+      "path": "search/certs/d972_cm_fibre_static_preflight_v1_20260823.json",
+      "bytes": 13386,
+      "sha256": "77b4db9717590c2dcd47da8acca64bd8513d3b5ac5106c0fa2d6019b03ec024b"
+    },
+    "commands": [
+      "python search/d972_cm_fibre_static_producer_v1.py",
+      "python search/d972_cm_fibre_static_producer_v1.py"
+    ],
+    "deterministic_receipt": true,
+    "bounded_results": {
+      "Q4_CM_binding_relative_to_pinned_M": true,
+      "C_M_ord": 18,
+      "M_ord": 18,
+      "source_m1_classes_per_target": 1,
+      "twenty_composites": 20,
+      "identity_rows": 8,
+      "cyclic_or_zero_rows": 12,
+      "abstract_fibre": "C9^2",
+      "abstract_fibre_order": 81,
+      "old_27_is_complete_CM_fibre": false,
+      "abstract_candidate_total": 78732,
+      "CLAIM_COVER_1": false,
+      "pentagon_executed": false
+    }
+  },
+  "gap_stage": {
+    "source": {
+      "path": "search/d972_cm_fibre_completeness_producer_v1.g",
+      "bytes": 16379,
+      "sha256": "dc9831abe4db6acc7364a8b2276e2fa1c63fdc37092a9deb8d9c03798c479090"
+    },
+    "local_command": ".\\gap.ps1 search\\d972_cm_fibre_completeness_producer_v1.g",
+    "local_final_receipt_present": false,
+    "local_run_accepted": false,
+    "local_process_audit": {
+      "stale_pid_reported": 7880,
+      "stale_process_name": "gap",
+      "final_audit": "NO_GAP_PROCESSES"
+    },
+    "do_not_use_stuck_operation_as_proof": "Size(sourceF2)",
+    "candidate_only_light_sympy_observation": {
+      "source_F2_order": 119042784,
+      "target_F2_order": 1469664,
+      "ratio": 81,
+      "C_M_ord": 18,
+      "M_ord": 18,
+      "accepted_as_independent_completeness_receipt": false
+    }
+  },
+  "gha_handoff": {
+    "branch": "koubou158/m2-msweep-v5-gha",
+    "no_workflow_change_authored": true,
+    "preflight_crosscheck_command": "pwsh -NoProfile -File .\\gap.ps1 search\\d972_cm_fibre_completeness_producer_v1.g",
+    "preflight_crosscheck_output": "search/certs/d972_cm_fibre_completeness_producer_v1_20260823.json",
+    "warning": "The current GAP source is only an independent quotient/order preflight and still reaches the locally stuck Size(sourceF2); it is not the full pentagon producer.",
+    "required_full_stage_algorithm": [
+      "Use the static C9^2 theorem instead of assuming 27 or recomputing Size(sourceF2).",
+      "Materialize and digest one lossless F2 word for each of the 81 exponent classes in M_F/K_F.",
+      "For each of the 972 pinned rows evaluate all 81 concrete words under the five pinned cofaces and paper (2.20) ordered product.",
+      "Save candidate and residual digests, execute all positive/destructive controls, and forbid early stop.",
+      "Only then set CLAIM-COVER-1 and emit NO_CM_PENTAGON_LIFT_FOR_M_COORDINATE, CM_PENTAGON_PASS_EXISTS, or CM_FILTER_BLIND_ON_972."
+    ],
+    "required_full_candidate_count": 78732
+  },
+  "tokens": {
+    "emitted": "UNKNOWN",
+    "not_emitted": [
+      "NO_CM_PENTAGON_LIFT_FOR_M_COORDINATE",
+      "CM_PENTAGON_PASS_EXISTS",
+      "CM_FILTER_BLIND_ON_972",
+      "FAKE_GT_SHADOW"
+    ]
+  }
+}

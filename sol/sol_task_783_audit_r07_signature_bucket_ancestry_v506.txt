@@ -1,0 +1,37 @@
+# Sol Task783 — hostile audit of signature-bucket ancestry split v506
+
+Read completely:
+
+1. `sol/proof_r07_signature_bucket_source_ancestry_split_v506.md`
+2. `sol/proof_r07_direct_all_seven_signature_bucket_replay_v500.md`
+3. `sol/proof_r07_endpoint_signature_precision2_consumer_v471.md`
+4. `search/d972_r07_a0_fresh_precision2_endpoint_signature_v8.py`
+5. `search/check_d972_r07_a0_fresh_precision2_endpoint_signature_v6.py`
+6. `sol/sol_reply_778_audit_r07_evaluated_instruction_owner_saturation_v505.md`
+
+Write only
+`sol/sol_reply_783_audit_r07_signature_bucket_ancestry_v506.md`.
+
+Audit adversarially, without running a full producer, GHA, git or network.
+
+1. Check the linear factorization `D = Dbar q`, zero deletion and the actual
+   last-path representative convention against the code.  Detect any claim
+   stronger than v500's full eleven-slot target-row invariance.
+2. Check that v506 correctly refuses to identify literal source words across
+   a bucket and that retaining the original exact vector really prevents
+   compression from destroying ancestry.
+3. Inspect the actual v8/v6 receipts and immutable parent binding.  Rule
+   exactly which part of the two-track certificate is already implemented and
+   which finite source-to-literal compiler/receipt is still missing.  Do not
+   promote a running or future payload.
+4. Check Section 4's prior-only DAG expansion only as a conditional algebraic
+   statement; reject any inference of an actual P1 lift or a unique original
+   vector not justified by pivot normalization and authenticated origins.
+5. State whether v506 closes the A0 bucket-information-loss objection from
+   Task778, and whether it changes the separate same-owner materializability
+   blocker.  It must not be used to replace A4.
+
+End with exact verdict lines, including
+`BUCKET_COMPRESSION_ERASES_SOURCE_ANCESTRY=yes/no/conditional`,
+`FULL_PATH_BEARING_MEMBER=...`, `SAFE_TO_REPLACE_A4=no`, and
+`verified=false`.

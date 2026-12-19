@@ -1,0 +1,18 @@
+a1 := ( 1, 2)( 3, 5)( 4,10)( 6, 9);;
+b1 := ( 2, 9, 5)( 3, 4,10)( 6, 8, 7);;
+JUDGE_S1_IMG := ( 1, 2, 3, 4, 5, 6, 7, 8, 9)(11,12);;
+JUDGE_S2_IMG := ( 1, 5,10, 3, 9, 7, 8, 6, 2)(12,13);;
+n := 10;;
+Sn := SymmetricGroup(n);; S3 := SymmetricGroup(3);;
+Dgrp := DirectProduct(Sn, S3);;
+embA := Embedding(Dgrp,1);; embS := Embedding(Dgrp,2);;
+agen := Image(embA,a1)*Image(embS,(1,3));;
+bgen := Image(embA,b1)*Image(embS,(1,3,2));;
+s1 := bgen^-1*agen;;
+s2 := agen^-1*bgen^2;;
+Print("s1 match? ", s1=JUDGE_S1_IMG, "\n");
+Print("s2 match? ", s2=JUDGE_S2_IMG, "\n");
+Print("|Bq|=", Size(Group(s1,s2)), "  6*|A10|=", 6*Size(AlternatingGroup(10)), "\n");
+PN := Group(s1^2,s2^2);;
+Print("|P|=", Size(PN), "  =A10? ", PN=AlternatingGroup(10), "\n");
+QUIT;

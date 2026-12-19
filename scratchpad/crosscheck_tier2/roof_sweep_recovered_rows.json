@@ -1,0 +1,121 @@
+[
+ {
+  "left": "K(9)",
+  "right": "S4(N_S4)",
+  "status": "COMPLETE",
+  "shadow_total": 972,
+  "size_X": 972,
+  "size_Phi": 9,
+  "size_Xbar": 108,
+  "n_classes": 8,
+  "normal_count": 4,
+  "nonnormal_count": 4,
+  "calibration_ok": true,
+  "elapsed_ms": 71298
+ },
+ {
+  "left": "K(3)",
+  "right": "1152[154161]",
+  "status": "COMPLETE",
+  "shadow_total": 144,
+  "size_X": 144,
+  "size_Phi": 2,
+  "size_Xbar": 72,
+  "n_classes": 11,
+  "normal_count": 7,
+  "nonnormal_count": 4,
+  "calibration_ok": true,
+  "elapsed_ms": 2762
+ },
+ {
+  "left": "K(3)",
+  "right": "1152[154163]",
+  "status": "UNKNOWN_THETA_TAU_NOT_WELL_DEFINED",
+  "shadow_total": 0,
+  "elapsed_ms": 57
+ },
+ {
+  "left": "K(9)",
+  "right": "1152[154161]",
+  "status": "COMPLETE",
+  "shadow_total": 1296,
+  "size_X": 1296,
+  "size_Phi": 6,
+  "size_Xbar": 216,
+  "n_classes": 12,
+  "normal_count": 8,
+  "nonnormal_count": 4,
+  "calibration_ok": true,
+  "elapsed_ms": 139587
+ },
+ {
+  "left": "K(9)",
+  "right": "1152[154163]",
+  "status": "UNKNOWN_THETA_TAU_NOT_WELL_DEFINED",
+  "shadow_total": 0,
+  "elapsed_ms": 58
+ },
+ {
+  "left": "K(15)",
+  "right": "1152[154161]",
+  "status": "COMPLETE",
+  "shadow_total": 2880,
+  "size_X": 2880,
+  "size_Phi": 2,
+  "size_Xbar": 1440,
+  "n_classes": 20,
+  "normal_count": 15,
+  "nonnormal_count": 5,
+  "calibration_ok": true,
+  "elapsed_ms": 1032028
+ },
+ {
+  "left": "K(15)",
+  "right": "1152[154163]",
+  "status": "UNKNOWN_THETA_TAU_NOT_WELL_DEFINED",
+  "shadow_total": 0,
+  "elapsed_ms": 61
+ },
+ {
+  "left": "K(21)",
+  "right": "1152[154161]",
+  "status": "UNKNOWN_CAP_EXCEEDED_AT_SCAN",
+  "shadow_total": 3918,
+  "elapsed_ms": 601992
+ },
+ {
+  "left": "K(21)",
+  "right": "1152[154163]",
+  "status": "UNKNOWN_THETA_TAU_NOT_WELL_DEFINED",
+  "shadow_total": 0,
+  "elapsed_ms": 70
+ },
+ {
+  "left": "K(27)",
+  "right": "1152[154161]",
+  "status": "UNKNOWN_CAP_EXCEEDED_AT_SCAN",
+  "shadow_total": 2658,
+  "elapsed_ms": 604034
+ },
+ {
+  "left": "K(27)",
+  "right": "1152[154163]",
+  "status": "UNKNOWN_THETA_TAU_NOT_WELL_DEFINED",
+  "shadow_total": 0,
+  "elapsed_ms": 94
+ },
+ {
+  "left": "K(33)",
+  "right": "1152[154161]",
+  "status": "UNKNOWN_CAP_EXCEEDED_AT_SCAN",
+  "shadow_total": 1704,
+  "elapsed_ms": 607220
+ },
+ {
+  "left": "K(33)",
+  "right": "1152[154163]",
+  "status": "UNKNOWN_THETA_TAU_NOT_WELL_DEFINED",
+  "shadow_total": 0,
+  "elapsed_ms": 117
+ }
+]

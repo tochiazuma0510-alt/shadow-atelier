@@ -1,0 +1,40 @@
+Sol Task801 — hostile audit of Crowell-cycle literal materializer v516
+
+Process every numbered section, first to last.  Reply only to
+`sol/sol_reply_801_audit_r07_crowell_cycle_materializer_v516.md`.
+
+1. Read in full:
+   - `sol/proof_r07_crowell_cycle_literal_materializer_v516.md`
+   - `sol/sol_reply_778_audit_r07_evaluated_instruction_owner_saturation_v505.md`
+   - `sol/proof_r07_physical_jet_instruction_newton_lift_v504.md`
+   - `sol/proof_r07_normal_closure_reached_dag_relative_owner_v511.md`
+   - `sol/proof_r07_normal_closure_commutator_source_legality_v513.md`
+   - `docs/notes/t33_answer_draft_v1.md`, at least complete T34-J4/J5 and their
+     explicit premises/errata.
+
+2. Audit Theorem 1.1 integrally and mod 3: exact sequence, left/right Fox
+   conventions, Tor use, image of D1, and dimension.  Audit Lemma 2.1's
+   conjugation/product/inverse order and whether a normal generating roster
+   really gives all of M_H.
+
+3. Attack Proposition 3.1: distinguish I*M from an arbitrary zero-augmentation
+   Fox vector, check `(h-1)[u]` against the stated commutator convention, exact
+   integer exponent zero, coefficient two, nested-order, and word legality.
+
+4. Attack naturality.  Decide whether inclusion U'<=U induces the displayed
+   map after Frattini quotient, whether uniqueness of the Fox class is enough
+   for compatible correction values, and whether the compact coefficient
+   assertion silently assumes surjective fibres or compatible relator rosters.
+
+5. Most importantly, audit the boundary against Task778.  Does (5.2), together
+   with a genuinely authenticated same-owner physical map A_n, actually give
+   the missing literal materialization without adjoining a formal preimage?
+   Identify precisely what remains open: existence of one common source z,
+   physical factorization through the standard source cycle, depth/relative
+   kernel typing, and the return-even/full-P0 image test.  Reject any sentence
+   that claims v505/PHYSICAL-JET-SATURATION itself is discharged.
+
+6. State the strongest safe v220 update.  This is math audit only: no code,
+   GHA, git, or large computation.  Record bytes/LF/CR/SHA-256.  Reserve
+   `verified` for Lean and declare no compatible lift, fake or Ihara witness.
+

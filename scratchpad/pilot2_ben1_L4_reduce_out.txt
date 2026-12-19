@@ -1,0 +1,47 @@
+=== PILOT-2 ben1 / L4' (pure BigFloat, 256 bits) ===
+XCHK l   : bigfloat=15.5817187387631792132424448208195184552330 arb=15.5817187387631792132424448208195184552330  agree(1e-60)=true
+XCHK t   : bigfloat=31.1313154812489341182042845407533936891556 arb=31.1313154812489341182042845407533936891556  agree(1e-60)=true
+XCHK x   : bigfloat=5.4834509772295122474876245500366547761959 arb=5.4834509772295122474876245500366547761959  agree(1e-60)=true
+XCHK y   : bigfloat=1.0310581271536737533950070779611359299578 arb=1.0310581271536737533950070779611359299578  agree(1e-60)=true
+XCHK relator delta_c*delta_b*delta_a ~ +-I : true   (max|PR-I|=2.0 max|PR+I|=6.564417502357495e-76)
+RHO(from L1L3 vertices) = 0.9377554273752921170603763306836099648351503943957203827542286212412530428524939
+TRANSVERSAL_PERM_OK = true
+GAMMA_POOL_SIZE = 240  (words of length <= 5, built in 1.2 s)
+GAMMA_POOL_ALL_FIX_COSET1 = true
+N_SAMPLE_POINTS = 400
+REDUCTION_TIME = 1.34 s  (3.4 ms / point)
+
+=== G-3' gates ===
+[G3'-f] termination (all Delta-stages converged) : true
+[G3'-b] EXACT Gamma'-membership (permutation word fixes coset 1), failures = 0 / 400  PASS = true
+        numeric check  max |gamma*z_red - z| = 1.523e-74
+        Delta-stage landed inside the kite : 100.0 % of points
+[G3'-a] idempotency red(red(z)) = red(z) on 80 points : true (max err 6.577e-77)
+[G3'-c] Gamma'-equivariance red(g'z)=red(z), 60 points x 12 pool elements : true (max err 3.757e-75)
+[G3'-g] |j(gamma^-1,z)|^2 Im(z_red) = Im(z) : max rel err 2.936e-76  PASS = true
+[G3'-d] edge test: 54 points just outside the 18 flower edges
+        all reduced by a NONTRIVIAL Gamma' element : true
+        all such elements exact-Gamma' (perm fixes 1) : true
+        number of distinct pairing elements found : 27
+        max |w| of the reduced edge points : 0.7375387479342058
+
+=== [G3'-rho] rho measurement ===
+rho_FD_vertices (exact, L1L3)      = 0.937755427375292117060376330684
+rho_measured_random (400 points)   = 0.936346187471460731106124594164
+  <= rho_FD ?                      = true
+  quantiles |w(z_red)| : min 0.050000  median 0.802496  p90 0.912856  max 0.936346
+  sample circle |w|=0.900000  ->  max |w(z_red)| over 120 rows = 0.900000000000
+  sample circle |w|=0.920000  ->  max |w(z_red)| over 120 rows = 0.920000000000
+  sample circle |w|=0.933067  ->  max |w(z_red)| over 120 rows = 0.929542747058
+rho_measured_all (random + rows)   = 0.936346187471460731106124594164
+rho_REPORTED (max over FD vertices, = sup over the FD) = 0.937755427375292117060376330684
+
+--- N(D) from rho_REPORTED ---
+N(D=15) = 538
+N(D=20) = 717
+N(D=25) = 896
+N(D=30) = 1075
+A1_BAND_N20 = 717  ( <1000 => direct method / [1000,1400] => coordinator ruling / >1400 => A-1 required )
+
+EXPORTED= scratchpad/pilot2_ben1_L4_out.json
+DONE

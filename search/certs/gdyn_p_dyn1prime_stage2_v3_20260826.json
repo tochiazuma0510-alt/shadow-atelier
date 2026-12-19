@@ -1,0 +1,77 @@
+{
+  "schema": "gdyn-p-dyn1prime-stage2/v3",
+  "generated_by": {
+    "tool": "GAP 4.16.0",
+    "script": "scratchpad/gdyn_flip_v1.g",
+    "script_sha16": "0c3ca13c5feadb9e",
+    "task": "FLIP design (spec v1.1 sec.8.6/8.7) -- independent G8 reproduction, run FIRST per instruction, before any measurement step"
+  },
+  "pins": {
+    "math_source": "scratchpad/gdyn_t_measurement_spec_v1_1.md",
+    "math_source_sha16": "fcf8d9a1ab183a81",
+    "math_source_sha256": "fcf8d9a1ab183a817c0851f8710a8e94d306ca2388088cad239956ee88f833a5",
+    "N_f": "N1^sym (order 576, unchanged from prior stage2 cert)",
+    "G": "F2/N_f, realized as the degree-36 permutation group (Xcomb,Ycomb) block-diagonal on A4's regular rep, order 576 (unchanged construction from prior certs)",
+    "a_b_pair": "a=(2,3,4), b=(1,2,3) in AlternatingGroup(4) -- spec's worked example, unchanged from stage2 v2",
+    "infinity_generator_pin": "r = x*y*x^-1 (unchanged, spec-confirmed)",
+    "coset_convention": "RIGHT cosets H_T r_u, g|_u := psi_T(r_u g r_{u pi(g)}^-1) (spec v1.1 sec.3.1, unchanged)"
+  },
+
+  "calibration_reproduction": {
+    "G_size": 576,
+    "IdGroup": [576, 8664],
+    "IdGroup_matches_spec": true,
+    "AbelianInvariants_G": [3, 3],
+    "G3_pin_selfcheck": "PASS (orbit disjointness confirmed, same as prior certs)",
+    "psibar_T_into_G_well_defined": true,
+    "note": "This is a STRONGER check than the prior stage2 cert's CHI (which targeted A4, order 12); here psibar_T targets G directly (order 576) using the same 14-inertia-generator domain, and GAP confirmed well-definedness of this larger target assignment too",
+    "piBar_G_to_A4_well_defined": true,
+    "Hbar_size": 48,
+    "Hbar_matches_spec": "true (576/12=48, matches spec sec.8.8 table exactly)"
+  },
+
+  "S1_schreier_generators": {
+    "method": "BFS over G (order 576) starting at identity, using generators Xcomb,Ycomb, tracking the corresponding F2-word (as an element of the free presentation Fp=F/[]) alongside each group element reached; then for every g in G and letter in {x,y}, formed wordOf[g]*letter*wordOf[g*image(letter)]^-1 and kept the nontrivial (non-identity-in-Fp) ones",
+    "bfs_covered_all_576_elements": true,
+    "raw_nontrivial_generator_count": 577,
+    "matches_Nielsen_Schreier_formula": "576*(2-1)+1 = 577, exact match",
+    "sanity_all_577_map_to_identity_in_G": true
+  },
+
+  "S2_S_construction": {
+    "method": "Applied psibar_T (H_T -> G, built from the 14 inertia generators with targets Xcomb (special iota), Ycomb (special jmath at basepoint), Zcomb=(Xcomb*Ycomb)^-1 (special jmath at r=xyx^-1), Identity(G) (other 11)) to all 577 Schreier generators of N_f",
+    "S_size": 576,
+    "note": "S ALONE (before any S3-orbit union or normal closure) already equals the FULL group G in order -- psibar_T's image of N_f's own generating set already generates all of G"
+  },
+
+  "theta_omega_automorphisms": {
+    "theta": "x->y, y->y^-1*x^-1 (spec sec.3.3/sec.4 formula, verbatim)",
+    "theta_well_defined_and_bijective": true,
+    "omega": "x<->y (swap)",
+    "omega_well_defined_and_bijective": true
+  },
+
+  "S3_Nbar_c_construction": {
+    "method": "Nbar_c := NormalClosure(G, Group(S union theta(S) union theta^2(S) union omega(S) union (theta*omega)(S) union (theta^2*omega)(S))) -- exactly the boxed formula in spec sec.8.7 S3, all 6 S3-images of S unioned before taking the normal closure in G",
+    "Nbar_c_size": 576
+  },
+
+  "G8_INDEPENDENT_REPRODUCTION": {
+    "instruction_compliance": "Computed and reported FIRST, before any further measurement step (S4-S7), per explicit instruction. This implementer's own independent GAP run (script above), not a re-read of the mathematician's own script/values.",
+    "G_size": 576,
+    "S_size_before_symmetrization": 576,
+    "Nbar_c_size": 576,
+    "expected_by_mathematician": "G8 = OK (Nbar_c != G) per the assigning message ('数学者の機械出力にOK:G8とあるが...')",
+    "this_implementer_measured": "G8 FAILS: Nbar_c = G exactly (|Nbar_c|=576=|G|)",
+    "verdict": "DISAGREEMENT with the mathematician's own reported G8=OK. This implementer's independent reproduction finds the pair (N_f, psi_T) VOID for N_f=N1^sym: even BEFORE taking the S3-orbit union, S alone (the psibar_T-image of N_f's 577 Schreier generators) already generates the full group G (order 576 = |G|), so a fortiori the normal closure of the 6-fold S3-union is also all of G.",
+    "action_taken_per_instruction": "STOPPED HERE. Did not proceed to S4 (build Q_c), S5 (enumerate GT(N_c)), S6 (R map), or S7 (DYN lift test), per the explicit instruction that a false G8 blocks all further measurement.",
+    "three_number_report": "NOT PRODUCED -- G8 failure means N_c would be trivial (F2/N_c = G/Nbar_c = G/G = trivial group), making GT(N_c), Im(R), and DYN_T(N_c) all degenerate/meaningless as currently constructed; no values are reported for these to avoid fabricating a placeholder."
+  },
+
+  "headline_one_line": "G8 INDEPENDENT REPRODUCTION: DISAGREES with the mathematician's reported OK. This implementer measures Nbar_c = G exactly (S alone, before even S3-symmetrizing, already has order 576 = |G|) -- the FLIP pair (N_f=N1^sym, psi_T) is VOID. No three-number report (|GT(N_c)|, |Im(R)|, |DYN_T(N_c)|) was produced, per instruction to stop immediately on G8 failure rather than proceed with a degenerate/trivial N_c.",
+  "grade": "candidate, single-system; the disagreement itself (not a measurement) is the deliverable of this cert",
+  "flagged_for_mathematician": [
+    "This implementer's G8 computation disagrees with the mathematician's own reported machine output ('OK:G8'). Possible sources of divergence to check: (a) exact realization of theta/omega as automorphisms of G (this implementer used theta:x->y,y->y^-1*x^-1 and omega:x<->y verbatim from spec sec.3.3/sec.4, but the COMPOSITION ORDER for theta^2, theta*omega, theta^2*omega depends on GAP's f*g='apply f first' convention, which was applied here but should be independently double-checked against whatever the mathematician's own script used); (b) exact construction of psi_T/psibar_T's domain (Group(14 inertia words)) and whether it was built identically; (c) whether N_f in the mathematician's own run is BYTE-IDENTICAL to this implementer's N1^sym (both report |G|=576, IdGroup=[576,8664], Ab=[3,3], Hbar=48 -- all matching -- so the WINDOW itself is verified identical; the divergence must be in the S/Nbar_c construction specifically, not in N_f).",
+    "This implementer's S (before any symmetrization) already has order 576 -- i.e. psibar_T alone (not even needing the S3-union) already surjects N_f's image onto all of G. This is a strong/clean (not marginal) result and was independently reproduced identically across the run captured in this cert; recommend the mathematician re-run their own G8 script and compare the raw |S| value (before union/closure) as the first diagnostic point, since if their own |S| (pre-symmetrization) is also 576, the disagreement must be downstream (S3-union or normal-closure step, or a difference in what 'G' /'Nbar_c' concretely denote), whereas if their |S| is smaller than 576, the divergence is upstream (psibar_T or Schreier-generator construction)."
+  ]
+}

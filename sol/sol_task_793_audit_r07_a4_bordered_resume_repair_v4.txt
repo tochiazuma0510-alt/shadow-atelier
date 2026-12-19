@@ -1,0 +1,59 @@
+Sol Task 793 — hostile audit of A4 bordered-resume repair v4
+
+Role: Sol(max), finite code/mathematics/performance audit only. Process every
+numbered section in order. Do not implement, edit candidate files, use
+git/GHA/es7ops, open the real large archive, or run production. Write only
+`sol/sol_reply_793_audit_r07_a4_bordered_resume_repair_v4.md`.
+
+1. Read in full:
+
+- `sol/sol_task_766_audit_r07_a4_bordered_resume_v50.txt`
+- `sol/sol_reply_766_audit_r07_a4_bordered_resume_v50.md`
+- `sol/luna_task_774_r07_a4_bordered_resume_repair_v4.md`
+- `sol/luna_reply_774_r07_a4_bordered_resume_repair_v4.md`
+- `sol/proof_r07_boundary_quotient_bordered_echelon_v434.md`
+- frozen v28/v36 sources and generated owners named in Task774
+- candidate producer v29, checker v39, and driver v51
+
+2. Check exact bytes/SHA/LF and every inherited pin first. Treat fixture output
+as candidate evidence only. State any drift and its smallest finite repair.
+
+3. Hostile-audit all six Task766 repairs on the installed reached call graph:
+row-derived ordinary IDs and terminal sequencing; true one-envelope plus one
+validate/apply pass with current reducer and complete HEAD comparison; bounded
+ownership with one packed B, immutable K, one current shard/body, and compact
+metadata; checker materialization of ordinary continuation and exact
+no-progress relation without K; genuine sequential physical rows through
+R:28 and true final EOF; independent nonempty-K reconstruction and complete
+B+K comparison without copying producer positive subobjects.
+
+4. Audit route exclusivity and independence. Constant fixture booleans do not
+count. Trace/instrument the production helpers actually used, and run bounded
+mutations including wrong row ID, missing terminal, forged HEAD, scale swap,
+fabricated K, two physical rows, RESOURCE, and positive route. Continue past
+the first failure.
+
+5. Explicitly audit avoidable slowness and memory. Reject a hidden third shard
+pass, retained full decoded shard bodies/4096-entry maps, duplicate large row
+maps, whole-chain rebuild per candidate, repeated full-matrix snapshots,
+concurrency, or heavy SELFTEST. Require at most two streaming passes and one
+packed B owner + immutable K + one body + bounded scratch. Do not demand
+speculative optimization beyond actual GHA safety.
+
+6. Run only bounded sequential checks outside the repo: py_compile, exact v29
+and v39 fixtures, v51 generation plus external bash -n, call-graph/ownership
+harnesses and mutations. Record commands, runtimes, and peak RSS when readily
+available. Leave no process running.
+
+7. Give the smallest finite repair list. End with exactly one of:
+
+`VERDICT=PASS_A4_BORDERED_RESUME_REPAIR_V4_SAFE_FOR_GHA`
+
+or
+
+`VERDICT=FAIL_A4_BORDERED_RESUME_REPAIR_V4`
+
+Also state `SAFE_TO_DISPATCH_GHA=yes|no`, whether all six Task766 semantic
+repairs are closed, whether any unnecessary slow/memory-heavy reached path
+remains, and `A4: 1/3 THROUGH ROW 26; ROW 27 NOT ADVANCED`. Do not promote A0,
+COMMON, compatible lift, fake, or Ihara. `verified=false`.

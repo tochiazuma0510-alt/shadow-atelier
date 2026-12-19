@@ -1,0 +1,52 @@
+== CONNECT ben1 frozen conventions ==
+  base_point               tangential 01vec (from 0 towards 1 along the real axis)
+  generators               x = loop around 0, y = loop around 1, xyz = 1 (paper word order)
+  orientation              zeta_9 = exp(2*pi*i/9) via the fixed complex embedding; loops counter-clockwise
+  GT_action                sigma(x) = x^chi ,  sigma(y) = f^-1 y^chi f
+  word_convention          W-1: paper AB = GAP B*A (anti-hom)
+  equivariance_dir         dir1: m(sigma g) = rho^-1 m(g) rho ; rho: P -> sigma P
+  branch_assignment        Xbar=m(g_0), Ybar=m(g_1), z_census=(Ybar*Xbar)^-1=m(g_inf)
+  word_order               gap_left_to_right
+  kummer_object            c0 = (phi/s^9)(P_0)
+  perm_compose             left_to_right (GAP) ; conjugation a^b = b^-1 a b
+  galois_perm              rho(sigma) : j^rho = label of sigma(s_j)   [Lemma BR]
+  monodromy_equivariance   m(sigma(gamma)) = rho(sigma)^-1 m(gamma) rho(sigma)
+  L                        [2, 5, 9, 6, 7, 4, 1, 8, 3]
+  rho_mir                  [6, 2, 5, 7, 3, 1, 4, 9, 8]
+  Y_geom_predicted         [4, 8, 9, 6, 7, 2, 1, 3, 5]
+  CC-8                     ben1 Zbar=(Xbar*Ybar)^-1 is the MIRROR of census z=(Ybar*Xbar)^-1; never mix
+  CC-9                     supersedes pilot2_ben1 cert conventions.reading_used / target.workshop_xyz
+  CC-10                    d972 artifact `word` column is GAP order (not the paper order of W-3)
+
+-- derived anchors (from GF(8) marking S=[[1,0],[1,1]], T=[[4,3],[1,5]]) --
+  Xbar        = [8, 5, 2, 1, 9, 7, 4, 3, 6]
+  Ybar        = [2, 6, 7, 5, 8, 4, 1, 9, 3]
+  Zbar_ben1   = [6, 4, 5, 9, 7, 3, 8, 2, 1]  (CC-8: (Xbar*Ybar)^-1)
+  z_census    = [6, 9, 5, 3, 1, 8, 2, 7, 4]  (CC-8: (Ybar*Xbar)^-1)
+  SH          = [2, 3, 4, 5, 6, 7, 8, 9, 1]
+  INV         = [1, 9, 8, 7, 6, 5, 4, 3, 2]
+  L           = [2, 5, 9, 6, 7, 4, 1, 8, 3]
+  rho_mir     = [6, 2, 5, 7, 3, 1, 4, 9, 8]
+  X_geom      = [2, 3, 4, 5, 6, 7, 8, 9, 1]
+  Y_geom      = [4, 8, 9, 6, 7, 2, 1, 3, 5]
+  Z_geom      = [3, 7, 6, 8, 1, 9, 4, 5, 2]
+
+-- selftest --
+  orders_9_9_9             True
+  XYZ_ben1_is_id           True
+  zyx_census_is_id         True
+  Zben1_ne_zcensus         True
+  L_pin_i_SH_to_Xbar       True
+  L_pin_ii_INV_to_RMIR     True
+  X_geom_is_SH             True
+  Y_geom_value             True
+  Zgeom_Ygeom_SH_is_id     True
+  ALL_PASS = True
+
+-- input sha16 --
+  search/certs/pilot2_ben1_hyperbolic_v1_20260829.json           0d6d590d5dda602f
+  search/certs/pilot2_ben5_L7_v1_20260829.json                   a54d2f07fd4c8da3
+  search/certs/pilot2_ben6_final_v1_20260829.json                d39deaabdc9f8ebf
+  search/certs/d972_b4_word_key_artifact_v1_20260816.json        564a921be8114bde
+  search/certs/pilot2_ben1_hyperbolic_v1_20260829_ERRATUM_CC9.md 105a2e87234b08fe
+  scratchpad/connect_spec_v1.md                                  78da8fa13469955d

@@ -1,0 +1,13 @@
+Read("search/week3-battery-common.g");;
+a:=(1,2,3);; b:=(1,2);; c:=(2,3,4);;
+Print("AbstractProd([a,b,c])   = ", AbstractProd([a,b,c]), "\n");
+Print("c*b*a                   = ", c*b*a, "\n");
+Print("a*b*c                   = ", a*b*c, "\n");
+Print("EQUAL to c*b*a : ", AbstractProd([a,b,c]) = c*b*a, "\n");
+Print("EQUAL to a*b*c : ", AbstractProd([a,b,c]) = a*b*c, "\n");
+f:=(1,2,3,4,5);; y:=(1,3,5,2,4);; u:=5;;
+Print("AbstractProd([f^-1,y^u,f]) = ", AbstractProd([f^-1,y^u,f]), "\n");
+Print("f*y^u*f^-1                 = ", f*y^u*f^-1, "\n");
+Print("f^-1*y^u*f                 = ", f^-1*y^u*f, "\n");
+Print("MATCH f*y^u*f^-1 : ", AbstractProd([f^-1,y^u,f]) = f*y^u*f^-1, "\n");
+QUIT;

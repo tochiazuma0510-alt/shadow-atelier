@@ -1,0 +1,72 @@
+== (c) UC-3'' : census dihedral block, structure and forcing ==
+
+-- 1. MakeDn(9) re-derivation (independent of GAP) --
+   r (1-based) = [2, 3, 4, 5, 6, 7, 8, 9, 1]  order 9  type (9,)
+   s (1-based) = [1, 9, 8, 7, 6, 5, 4, 3, 2]  order 2  type (2, 2, 2, 2, 1)
+   s*r (GAP)   = [2, 1, 9, 8, 7, 6, 5, 4, 3]  order 2  type (2, 2, 2, 2, 1)
+   D9 relation  s*r*s^-1 == r^-1 : True
+
+-- 2. census 27-block: per-sub-block triples and cycle types --
+   (census relator convention z = (Ybar*Xbar)^-1 , d972_dovetail_core_v2.g L204-209)
+   block 1 : Xbar|=[2, 3, 4, 5, 6, 7, 8, 9, 1] type (9,)   Ybar|=[2, 1, 9, 8, 7, 6, 5, 4, 3] type (2, 2, 2, 2, 1)   z|=[3, 2, 1, 9, 8, 7, 6, 5, 4] type (2, 2, 2, 2, 1)
+   block 2 : Xbar|=[1, 9, 8, 7, 6, 5, 4, 3, 2] type (2, 2, 2, 2, 1)   Ybar|=[2, 3, 4, 5, 6, 7, 8, 9, 1] type (9,)   z|=[9, 8, 7, 6, 5, 4, 3, 2, 1] type (2, 2, 2, 2, 1)
+   block 3 : Xbar|=[1, 9, 8, 7, 6, 5, 4, 3, 2] type (2, 2, 2, 2, 1)   Ybar|=[2, 1, 9, 8, 7, 6, 5, 4, 3] type (2, 2, 2, 2, 1)   z|=[2, 3, 4, 5, 6, 7, 8, 9, 1] type (9,)
+   ==> the 27-block is the DIRECT SUM of the three S_3-placements of the
+       9-fold-ramified point: block1 -> over 0, block2 -> over 1, block3 -> over inf.
+   |<X27,Y27>| check: orbit count = 3
+
+-- 3. does ben2's [CONN-DIH] model equal census block 1 ? --
+   ben2 Xbar_dih (1-based) = [2, 3, 4, 5, 6, 7, 8, 9, 1]    census block1 Xbar| = [2, 3, 4, 5, 6, 7, 8, 9, 1]   equal: True
+   ben2 Ybar_dih (1-based) = [2, 1, 9, 8, 7, 6, 5, 4, 3]    census block1 Ybar| = [2, 1, 9, 8, 7, 6, 5, 4, 3]   equal: True
+
+-- 4. cycle-type forcing INSIDE one block (the commander's argument) --
+   ben2 D6 measured, on the EXPLICIT dihedral Belyi map phi = 2/(1 +- T_9),
+   m(gamma_0) of type (9,) and m(gamma_1) of type (2,2,2,2,1)  [conjugation-invariant].
+   block 1 : assignments (Xbar,Ybar,z)=... compatible with types (9;2^4 1;2^4 1): ['(g0,g1,ginf)']
+   block 2 : assignments (Xbar,Ybar,z)=... compatible with types (9;2^4 1;2^4 1): ['(g1,ginf,g0)']
+   block 3 : assignments (Xbar,Ybar,z)=... compatible with types (9;2^4 1;2^4 1): ['(ginf,g0,g1)']
+   ==> inside block 1 the type test leaves exactly ONE of the 3 cyclic
+       assignments.  BUT each block leaves exactly one, and they DIFFER.
+
+-- 5. is the census tau-symmetric ?  (cyclic relabel (x,y,z) -> (y,z,x)) --
+   Belyi 9-block: #{g : Xbar^g = Ybar and Ybar^g = z_census} = 1   g =[6, 8, 5, 2, 9, 7, 1, 4, 3]
+   dihedral 27-block: block permutations pi with a full solution: [((1, 2, 0), [1, 1, 1])]
+   ==> BOTH blocks admit the cyclic relabel.  The census triple (Xbar,Ybar,z)
+       is conjugate to (Ybar,z,Xbar) in S_9 x S_27.  Hence NO amount of
+       block/cycle-type bookkeeping can pin T-2.  The dihedral asymmetry is
+       spent inside each block and restored by the sum over the 3 blocks.
+   control (theta, x<->y): Belyi #g = 1
+
+-- 6. UC-3''(i) : is 'complex conjugation = rho_mir' an assumption ? --
+   Ihara ICM1990 p.106: 'When sigma is the complex conjugation, chi(sigma) = -1, f_sigma = 1.'
+   With f_c = 1 and chi = -1 the GT action is x -> x^-1 , y -> y^-1 (no conjugator),
+   so by dir1 (Ihara p.103, (2.1.2)) rho_c must INVERT both Xbar and Ybar.
+   #{g in S_9 : Xbar^g = Xbar^-1 and Ybar^g = Ybar^-1} = 1
+   the unique such g (1-based) = [6, 2, 5, 7, 3, 1, 4, 9, 8]    == RMIR : True
+   ==> rho_c = rho_mir is FORCED (not assumed), given f_c=1, chi_c=-1, dir1
+       and the machine fact that the simultaneous inverter is unique.
+   dihedral block 1: #simultaneous inverters = 1   g =[2, 1, 9, 8, 7, 6, 5, 4, 3]   == Ybar_dih : True
+
+-- 7. does T-2 actually move SELECT ?  (alternative assignment Xbar = m(gamma_1)) --
+   L  =  [2, 5, 9, 6, 7, 4, 1, 8, 3]   L^-1 SH L == Xbar : True   L^-1 INV L == RMIR : True
+   L' =  [2, 6, 4, 5, 8, 9, 3, 7, 1]   L'^-1 SH L' == Xbar : False   L'^-1 INV L' == RMIR : True
+   m= 0  a(e0=0..8) with L  : [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   m= 0  a(e0=0..8) with L' : [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   m= 9  a(e0=0..8) with L  : [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   m= 9  a(e0=0..8) with L' : [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   #{L : L^-1 SH L = Xbar} = 9  (= |C(Xbar)| = 9, the SH-shifts)
+   a is L-shift-invariant in chi=1 layers (K-16), so within pin (i) the
+   sign of a is already fixed;  L vs L' differ by the mirror, not a shift:
+   L' * L^-1 (1-based) = [1, 4, 6, 2, 8, 3, 9, 5, 7]    is it a power of SH : False
+
+== summary ==
+   makedn_relation                  True
+   block_types                      [[[9], [2, 2, 2, 2, 1], [2, 2, 2, 2, 1]], [[2, 2, 2, 2, 1], [9], [2, 2, 2, 2, 1]], [[2, 2, 2, 2, 1], [2, 2, 2, 2, 1], [9]]]
+   ben2_is_block1                   True
+   belyi_tau_conjugators            1
+   dih_tau_block_perms              [[1, 2, 0]]
+   belyi_theta_conjugators          1
+   simultaneous_inverter_count      1
+   simultaneous_inverter_is_rmir    True
+   a_with_L_m0                      [[0], [1], [2], [3], [4], [5], [6], [7], [8]]
+   a_with_Lp_m0                     [[0], [0], [0], [0], [0], [0], [0], [0], [0]]

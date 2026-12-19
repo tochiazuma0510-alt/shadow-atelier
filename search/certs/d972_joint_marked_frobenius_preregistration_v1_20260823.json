@@ -1,0 +1,538 @@
+{
+  "schema": "d972_joint_marked_frobenius_preregistration/v1",
+  "version": 1,
+  "date": "2026-08-23",
+  "scope": "159j order 1 only: inventory-first feasibility triage and a frozen preproduction design for joint marked Frobenius rows distinguishing beta=2 from beta=3",
+  "status": "FROZEN_PREPRODUCTION_NOT_RUN",
+  "terminal": "IDX3-JFROB-NOT_RUN_P5_U0_EQ_US4_UNCONFIRMED",
+  "observed_row_count": 0,
+  "observed_rows": [],
+  "cross_checked": false,
+  "verified": false,
+  "grade_note": "This is a design/preregistration, not an arithmetic receipt. Every numerical residue entry below is a prediction under a frozen convention, never an observation.",
+  "source_pins": [
+    {
+      "path": "ops/inbox_codex/sol_task_159j_frobenius_lins_next.txt",
+      "bytes": 2882,
+      "sha256": "0598357052cdbffb549a31cae8905f698023e610473187a83da6ab13688360db"
+    },
+    {
+      "path": "sol/sol_reply_159_iv.md",
+      "bytes": 138446,
+      "sha256": "4ee6e6ff8b99d00444a66a51b3d9d733577f96b19ca89915af85e340cc57be03",
+      "section": "17"
+    },
+    {
+      "path": "scratchpad/d972_idx3_arith_datum_independent_v1.md",
+      "bytes": 25422,
+      "sha256": "67ccbe9fcdf00da01cc185b11b1a6f06be5d04fcdf0f59d891e224dd3a236bb6",
+      "role": "mandatory workshop retyping source; current authority is original v1 text plus section 6"
+    },
+    {
+      "path": "docs/所在と能力.md",
+      "bytes": 5238,
+      "sha256": "d83fae73df8c6de658c8f78f9a4861fc8d474b5e0ee4473a131cdb40ed65cb6c"
+    },
+    {
+      "path": "search/probe/wac_v1/u_meas_uloc_fire2.py",
+      "bytes": 9444,
+      "sha256": "a05b41915415cf124667988a90f1b8d55643e547a7bee376a7525a39b7f40411",
+      "role": "exact degree-9 model implementation"
+    },
+    {
+      "path": "docs/notes/u_meas_m3_caseb_v1_addendum_p7p13.md",
+      "bytes": 38622,
+      "sha256": "3a150f7412a42818afc7ebe96f135be108811a2e4e6d285bc7a2dd01dcc16710",
+      "role": "exact-model and finite-factorization record"
+    },
+    {
+      "path": "search/certs/u_meas_uloc_v2_20260731.json",
+      "bytes": 3848,
+      "sha256": "712361ad3eeef21cb927404a8fbf8d8c8304ce860d0a181c0d72c415284b4f20"
+    },
+    {
+      "path": "docs/notes/c1prime_s4_p5prime_closure_v2.md",
+      "bytes": 8155,
+      "sha256": "3ce5f53923c63c20de95c5f5d36377457918ab5a7aa5ebb277de09a76e764bfc",
+      "role": "C1-prime/P5-prime boundary: generated cyclic subgroups only; representative equality is not claimed"
+    },
+    {
+      "path": "docs/notes/c1p5_v2_diff_review_v1.md",
+      "bytes": 15599,
+      "sha256": "0ab2d1193ff649514cca47b7008f01e95bab80b5dfcf8c83ee9f623fc5c88b9e"
+    },
+    {
+      "path": "search/certs/c1prime_s4_p5prime_v2_20260813.json",
+      "bytes": 4809,
+      "sha256": "4acf635b508abf84c22b072e22f90fd0c530f32ff14798a90345452b22ff9b52"
+    },
+    {
+      "path": "search/certs/ds4_receipt_v1_20260812.json",
+      "bytes": 2575,
+      "sha256": "f4658b2d7f4552694b35ebcf0a2e77fb2f2328bb812000b55449694a74ec21a8",
+      "role": "scalar u0 inverse source; its own P5 identity precondition is not promoted here"
+    },
+    {
+      "path": "search/certs/pgl28_independent_window_receipt_v1_20260823.json",
+      "bytes": 64765,
+      "sha256": "04c1232ebc89bb027fa72c0bc1db036e6c13dfbd6712fa761c9520a7849ccdb4",
+      "role": "finite PGL/PSL window only"
+    },
+    {
+      "path": "crosscheck/verdicts/pgl28_independent_window_v1_20260823.json",
+      "bytes": 4822,
+      "sha256": "401bdbc7a7b34c49e7217e997e72af4ec7dd6db3eccb09bd1ad8f265bc61e91a"
+    },
+    {
+      "path": "search/certs/d972_idx3_arithmetic_receipt_v2_20260823.json",
+      "bytes": 249817,
+      "sha256": "1fca084f396605a8755534d19412a47f60af76406ca01a2ef99bc0c06f00e7d9",
+      "role": "finite candidates and prior predicted residue table; no observed joint row"
+    },
+    {
+      "path": "crosscheck/verdicts/d972_idx3_arithmetic_crosscheck_v2_20260823.json",
+      "bytes": 8804,
+      "sha256": "6fd63e3453854a02f504695876e246f1f9fa388a0b3018db4a15c84ec35db525"
+    }
+  ],
+  "inventory_first_audit": {
+    "performed_before_schema_freeze": true,
+    "authoritative_roots": [
+      "docs",
+      "sol",
+      "provenance",
+      "scratchpad",
+      "ops",
+      "search",
+      "crosscheck",
+      "certificates"
+    ],
+    "search_exclusions": [
+      "paper PDFs and rendered images: formula content was not used in this design",
+      "binary caches and run logs: not authenticated defining sources",
+      "transient permission-denied selftest/mutant directories: d972-v2-receipt-selftest-krla27pj, hard-timeout-test-ynghkv56, .tmp_d972_idx3_mutants_qe0tz9dd"
+    ],
+    "search_evidence": [
+      {
+        "query_family": "exact model coefficients 192375/512, 2278125/512, 170859375/1024, 1423828125/2048",
+        "accessible_matching_files": 4
+      },
+      {
+        "query_family": "S4 arithmetic names PGL/PSL, 9T27, and u0",
+        "accessible_matching_files": 197
+      },
+      {
+        "query_family": "constant-field/cyclic-cubic/PGL-PSL quotient terminology",
+        "accessible_matching_files": 22
+      },
+      {
+        "query_family": "splitting-field/resolvent/defining-polynomial terminology",
+        "accessible_matching_files": 59
+      },
+      {
+        "negative_probe": "authenticated constant cubic resolvent polynomial or marked splitting-field root labelling for the S4/PGL window",
+        "authenticated_hits": 0
+      }
+    ],
+    "authenticated_exact_model_found": {
+      "found": true,
+      "curve": "C: y^2=(x^3-x/5)^2-512/421875",
+      "theta": "theta=y+(x^3-x/5)",
+      "map": "t=3/2+(192375/512)theta+(2278125/512)x^2 theta+(170859375/1024)x theta^2+(1423828125/2048)theta^3",
+      "degree_9_polynomial": "N_T(x)=Norm_{Q(C)/Q(x)}(t-T)=(A(x)-T)^2-B(x)^2*((x^3-x/5)^2-512/421875)",
+      "what_it_supports": "At good (p,t0), exact reduction and factor degrees can produce permutation cycle types in the nine-root action.",
+      "what_it_does_not_supply": "It is not a marked arithmetic number-field splitting-field pin, does not label roots by the frozen GF(8) semilinear model, and does not orient the two nonzero PGL/PSL quotient elements."
+    },
+    "full_marked_coset_pin_found": false,
+    "original_requested_pin_blocker": "IDX3-JFROB-MISSING-MARKED-S4-C3-RESOLVENT-ORIENTATION",
+    "missing_objects": [
+      "an authenticated number-field specialization/splitting field with good-prime set",
+      "root labels identifying its Galois action with the frozen nine-point GF(8) PGL model",
+      "a marked cubic resolvent or equivalent map orienting PGL(2,8)/PSL(2,8)=C3",
+      "an authenticated per-prime map from factorization data to quotient exponent 1 versus 2"
+    ],
+    "partial_even_coset_feasibility": {
+      "possible_from_cycle_type_only": true,
+      "PSL_inner_exclusive_cycle_types": [
+        [1, 1, 1, 1, 1, 1, 1, 1, 1],
+        [2, 2, 2, 2, 1],
+        [3, 3, 3],
+        [7, 1, 1]
+      ],
+      "outer_nonzero_exclusive_cycle_types": [
+        [3, 3, 1, 1, 1],
+        [6, 2, 1]
+      ],
+      "ambiguous_cycle_types": [
+        [9]
+      ],
+      "orientation_limit": "The two nonzero outer cosets have the same cycle-type support, so factor degrees cannot distinguish quotient exponent 1 from 2.",
+      "arithmetic_status": "NOT_OBSERVED"
+    }
+  },
+  "type_ruling_after_workshop_retyping": {
+    "source_section": "scratchpad/d972_idx3_arith_datum_independent_v1.md section 6",
+    "old_even_coordinate": {
+      "name": "Phi_PGL_PSL",
+      "coefficient_type": "trivial C3 over Q",
+      "complex_conjugation": "even",
+      "linkage_role": "FORBIDDEN_AS_LINKAGE; retained only as a non-linkage arithmetic control"
+    },
+    "corrected_odd_coordinate": {
+      "name": "Psi_S4_Kummer",
+      "coefficient_type": "mu3; a C3 coordinate only after restriction to L0=Q(zeta3)",
+      "complex_conjugation": "odd: Psi(c sigma c^-1)=-Psi(sigma)",
+      "field_shape": "Q(zeta3,cuberoot(beta))/Q is S3 for noncubic beta; Q(cuberoot(beta)) is the nonnormal cubic",
+      "required_identity": "res_L0(Psi_S4_Kummer)=c_prime*res_L0(k mod 3), with c_prime in (Z/3)^x"
+    },
+    "hard_type_gate": "No row may equate the global even PGL/PSL quotient with the odd Kummer coordinate."
+  },
+  "p5_boundary": {
+    "p5_prime_available": "< [u0^-1]_9 > = < [uS4^-1]_9 >, allowing a unit exponent; representative equality is explicitly not claimed",
+    "exact_p5_required_by_workshop_retyping": "u0=uS4, or an equally explicit authenticated representative-level/base-change witness adequate to transport the odd marked coordinate",
+    "exact_p5_status": "UNCONFIRMED",
+    "section_6_4_status_here": "CONDITIONAL_ONLY_NOT_CLOSED",
+    "scalar_factorization_prediction_only": "If exact P5 were supplied, u0^-1=-3^6*5^9*2^-8 would reduce to [2] in Q^x/(Q^x)^3. This preregistration does not promote that conditional transfer to an observed S4 row."
+  },
+  "mail_required_five_row_elements": [
+    {
+      "ordinal": 1,
+      "name": "prime_and_zeta9_embedding",
+      "required_fields": [
+        "p",
+        "good_prime_proof",
+        "prime_of_Q_zeta9",
+        "least_primitive_root_g",
+        "zeta9_mod_p=g^((p-1)/9)",
+        "zeta3_mod_p=zeta9_mod_p^3",
+        "arithmetic_Frobenius_convention"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "name": "observed_D972_k",
+      "required_fields": [
+        "observed_raw_Kummer_exponent_e9",
+        "normalization_unit_c_mod9",
+        "observed_k_mod9=(inverse_of_2)*c*e9 mod 9",
+        "canonical_D972_key",
+        "canonical_D972_row_id",
+        "source_and_replay_witness"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "name": "observed_arithmetic_PGL_PSL_coset",
+      "required_fields": [
+        "specialization_t0_or_number_field_pin",
+        "factorization_pattern",
+        "cycle_type",
+        "coset_zero_nonzero_ambiguous",
+        "oriented_exponent_nullable",
+        "marked_resolvent_witness_nullable"
+      ],
+      "role_after_retyping": "NON_LINKAGE_CONTROL_ONLY"
+    },
+    {
+      "ordinal": 4,
+      "name": "total_component_restriction_and_unit_conjugator_convention",
+      "required_fields": [
+        "D972_component_restriction",
+        "S4_odd_component_restriction",
+        "unit_exponent",
+        "conjugator_or_embedding_flip",
+        "candidate_IDX3_NN_09_membership",
+        "candidate_IDX3_NN_12_membership"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "name": "Q_to_Q_zeta3_base_change_and_conjugation_diagram",
+      "required_fields": [
+        "Q_node",
+        "L0_equals_Q_zeta3_node",
+        "common_S3_field_node",
+        "nonnormal_cubic_node",
+        "restriction_arrows",
+        "complex_conjugation_arrows",
+        "zeta3_embedding_flip_check",
+        "commutativity_or_explicit_failure_witness"
+      ]
+    }
+  ],
+  "mandatory_retyping_extension_to_element_3": {
+    "name": "observed_S4_odd_S3_Kummer_coordinate",
+    "required_fields": [
+      "authenticated_P5_or_equivalent_source",
+      "S3_quotient_map_from_the_S4_window",
+      "Q_conjugacy_class_identity_order3_or_transposition",
+      "restricted_exponent_in_Z_mod3_for_p_congruent_1_mod3",
+      "zeta3_embedding_and_sign",
+      "comparison_to_D972_k_mod3"
+    ],
+    "status": "NOT_RUN_MISSING_SOURCE_AND_MARKING"
+  },
+  "frozen_conventions": {
+    "prime_order": "ascending as listed",
+    "Frobenius": "arithmetic Frobenius x -> x^p on residue fields; geometric Frobenius would negate every nonzero exponent and must not be silently substituted",
+    "primitive_root": "least positive primitive root g modulo p",
+    "zeta9_embedding": "zeta9 -> g^((p-1)/9) mod p",
+    "zeta3_embedding": "zeta3 -> zeta9^3 mod p",
+    "raw_residue_exponent": "e_beta is the unique e in {0,...,8} with beta^((p-1)/9)=zeta9^e mod p",
+    "D972_normalization": "k=(inverse of 2 mod 9)*c*e_beta mod 9, where c in (Z/9)^x must be independently authenticated before an observed k is recorded",
+    "embedding_flip": "zeta9 -> zeta9^-1 negates e_beta; it must be logged as a conjugation/embedding change, not absorbed silently",
+    "S4_specialization_scan": "For each registered p, scan t0 in F_p in lexicographic order; reject denominator/bad-reduction/non-squarefree rows; retain all good factor patterns and apply the cycle-type classifier. This scan is not executed by this preregistration.",
+    "prediction_observation_firewall": "Predicted exponents may populate only prediction fields. Observation fields remain null until an authenticated independent arithmetic source and replay are attached."
+  },
+  "preregistered_primes_and_predictions": [
+    {
+      "p": 19,
+      "least_primitive_root": 2,
+      "zeta9_mod_p": 4,
+      "predicted_e_beta2_mod9": 1,
+      "predicted_e_beta2_power7_mod9": 7,
+      "predicted_e_beta3_mod9": 4,
+      "predicted_beta2_mod3": 1,
+      "predicted_beta3_mod3": 1,
+      "mod3_oriented_distinguishes": false,
+      "mod3_zero_nonzero_distinguishes": false
+    },
+    {
+      "p": 37,
+      "least_primitive_root": 2,
+      "zeta9_mod_p": 16,
+      "predicted_e_beta2_mod9": 1,
+      "predicted_e_beta2_power7_mod9": 7,
+      "predicted_e_beta3_mod9": 8,
+      "predicted_beta2_mod3": 1,
+      "predicted_beta3_mod3": 2,
+      "mod3_oriented_distinguishes": true,
+      "mod3_zero_nonzero_distinguishes": false
+    },
+    {
+      "p": 73,
+      "least_primitive_root": 5,
+      "zeta9_mod_p": 2,
+      "predicted_e_beta2_mod9": 8,
+      "predicted_e_beta2_power7_mod9": 2,
+      "predicted_e_beta3_mod9": 6,
+      "predicted_beta2_mod3": 2,
+      "predicted_beta3_mod3": 0,
+      "mod3_oriented_distinguishes": true,
+      "mod3_zero_nonzero_distinguishes": true
+    },
+    {
+      "p": 109,
+      "least_primitive_root": 6,
+      "zeta9_mod_p": 16,
+      "predicted_e_beta2_mod9": 3,
+      "predicted_e_beta2_power7_mod9": 3,
+      "predicted_e_beta3_mod9": 7,
+      "predicted_beta2_mod3": 0,
+      "predicted_beta3_mod3": 1,
+      "mod3_oriented_distinguishes": true,
+      "mod3_zero_nonzero_distinguishes": true
+    },
+    {
+      "p": 127,
+      "least_primitive_root": 3,
+      "zeta9_mod_p": 22,
+      "predicted_e_beta2_mod9": 0,
+      "predicted_e_beta2_power7_mod9": 0,
+      "predicted_e_beta3_mod9": 1,
+      "predicted_beta2_mod3": 0,
+      "predicted_beta3_mod3": 1,
+      "mod3_oriented_distinguishes": true,
+      "mod3_zero_nonzero_distinguishes": true
+    },
+    {
+      "p": 163,
+      "least_primitive_root": 2,
+      "zeta9_mod_p": 40,
+      "predicted_e_beta2_mod9": 1,
+      "predicted_e_beta2_power7_mod9": 7,
+      "predicted_e_beta3_mod9": 2,
+      "predicted_beta2_mod3": 1,
+      "predicted_beta3_mod3": 2,
+      "mod3_oriented_distinguishes": true,
+      "mod3_zero_nonzero_distinguishes": false
+    },
+    {
+      "p": 181,
+      "least_primitive_root": 2,
+      "zeta9_mod_p": 43,
+      "predicted_e_beta2_mod9": 1,
+      "predicted_e_beta2_power7_mod9": 7,
+      "predicted_e_beta3_mod9": 2,
+      "predicted_beta2_mod3": 1,
+      "predicted_beta3_mod3": 2,
+      "mod3_oriented_distinguishes": true,
+      "mod3_zero_nonzero_distinguishes": false
+    },
+    {
+      "p": 199,
+      "least_primitive_root": 3,
+      "zeta9_mod_p": 175,
+      "predicted_e_beta2_mod9": 7,
+      "predicted_e_beta2_power7_mod9": 4,
+      "predicted_e_beta3_mod9": 1,
+      "predicted_beta2_mod3": 1,
+      "predicted_beta3_mod3": 1,
+      "mod3_oriented_distinguishes": false,
+      "mod3_zero_nonzero_distinguishes": false
+    },
+    {
+      "p": 271,
+      "least_primitive_root": 6,
+      "zeta9_mod_p": 258,
+      "predicted_e_beta2_mod9": 1,
+      "predicted_e_beta2_power7_mod9": 7,
+      "predicted_e_beta3_mod9": 0,
+      "predicted_beta2_mod3": 1,
+      "predicted_beta3_mod3": 0,
+      "mod3_oriented_distinguishes": true,
+      "mod3_zero_nonzero_distinguishes": true
+    },
+    {
+      "p": 307,
+      "least_primitive_root": 5,
+      "zeta9_mod_p": 287,
+      "predicted_e_beta2_mod9": 3,
+      "predicted_e_beta2_power7_mod9": 3,
+      "predicted_e_beta3_mod9": 0,
+      "predicted_beta2_mod3": 0,
+      "predicted_beta3_mod3": 0,
+      "mod3_oriented_distinguishes": false,
+      "mod3_zero_nonzero_distinguishes": false
+    },
+    {
+      "p": 379,
+      "least_primitive_root": 2,
+      "zeta9_mod_p": 180,
+      "predicted_e_beta2_mod9": 1,
+      "predicted_e_beta2_power7_mod9": 7,
+      "predicted_e_beta3_mod9": 2,
+      "predicted_beta2_mod3": 1,
+      "predicted_beta3_mod3": 2,
+      "mod3_oriented_distinguishes": true,
+      "mod3_zero_nonzero_distinguishes": false
+    },
+    {
+      "p": 397,
+      "least_primitive_root": 5,
+      "zeta9_mod_p": 79,
+      "predicted_e_beta2_mod9": 0,
+      "predicted_e_beta2_power7_mod9": 0,
+      "predicted_e_beta3_mod9": 2,
+      "predicted_beta2_mod3": 0,
+      "predicted_beta3_mod3": 2,
+      "mod3_oriented_distinguishes": true,
+      "mod3_zero_nonzero_distinguishes": true
+    }
+  ],
+  "prediction_summary": {
+    "full_mod9_beta2_vs_beta3_distinguishing_primes": 12,
+    "oriented_mod3_distinguishing_primes": 9,
+    "orientation_free_zero_nonzero_distinguishing_primes": [
+      73,
+      109,
+      127,
+      271,
+      397
+    ],
+    "beta2_power7_note": "Because 7=1 mod 3, beta2 and beta2^7 have identical mod-3 predictions even though their mod-9 exponents differ."
+  },
+  "row_budget": {
+    "conditional_zero_row_shortcut": {
+      "rows": 0,
+      "status": "UNAVAILABLE_CONDITIONAL",
+      "statement": "If exact P5 transported u0 to the S4 odd Kummer coordinate, its conditional mod-3 class [2] would distinguish the beta=2 subgroup from beta=3 without a new Frobenius row. P5 is unconfirmed here, so this is not an acceptance route."
+    },
+    "minimum_after_all_source_and_marking_gates": {
+      "rows": 1,
+      "allowed_primes_without_sign_orientation": [
+        73,
+        109,
+        127,
+        271,
+        397
+      ],
+      "criterion": "One clean authenticated row whose observed odd S3 coordinate is zero versus nonzero distinguishes the two hypotheses without relying on sign."
+    },
+    "robust_after_all_source_and_marking_gates": {
+      "rows": 3,
+      "preferred_primes": [
+        73,
+        109,
+        127
+      ],
+      "criterion": "Three clean rows, including at least one beta2-nonzero/beta3-zero prediction and at least one beta2-zero/beta3-nonzero prediction; agreement must be exact, with no majority vote and no ignored mismatch."
+    },
+    "canonical_IDX3_NN_09_vs_IDX3_NN_12_selection": {
+      "minimum": "UNKNOWN until the candidate-to-sign/unit/conjugator map is authenticated",
+      "robust_target_after_orientation": "at least two nonzero oriented rows plus one zero canary",
+      "nonimplication": "Distinguishing beta=2 from beta=3 at subgroup level does not by itself select a canonical finite candidate row."
+    }
+  },
+  "acceptance_gates": [
+    {
+      "id": "G0_SOURCE_PIN",
+      "required": "The workshop retyping source hash above and every arithmetic producer/source hash are pinned.",
+      "current": "PASS_FOR_DESIGN_ONLY"
+    },
+    {
+      "id": "G1_P5_EXACT",
+      "required": "Authenticate u0=uS4 or an explicit representative-level equivalent sufficient for the odd S3 coordinate; P5-prime cyclic-subgroup equality alone is not promoted to this gate.",
+      "current": "FAIL_UNCONFIRMED",
+      "stop": "IDX3-JFROB-NOT_RUN_P5_U0_EQ_US4_UNCONFIRMED"
+    },
+    {
+      "id": "G2_EMBEDDING_NORMALIZATION",
+      "required": "Fix zeta9/zeta3 embeddings, arithmetic Frobenius direction, c in (Z/9)^x, and every permitted unit/conjugator conversion.",
+      "current": "NOT_RUN"
+    },
+    {
+      "id": "G3_ODD_S3_QUOTIENT",
+      "required": "Supply and replay an authenticated odd S3/Kummer quotient map on the S4 window and its restriction over Q(zeta3).",
+      "current": "NOT_RUN"
+    },
+    {
+      "id": "G4_D972_CANONICAL_ROW",
+      "required": "Map the same Frobenius to an observed D972 k and canonical row/key, not merely to a scalar residue class.",
+      "current": "NOT_RUN"
+    },
+    {
+      "id": "G5_BASE_CHANGE_DIAGRAM",
+      "required": "Provide the Q/Q(zeta3) restriction and conjugation diagram and check its commutativity under the frozen embeddings.",
+      "current": "NOT_RUN"
+    },
+    {
+      "id": "G6_EVEN_CONTROL_SEPARATION",
+      "required": "Record any PGL/PSL coset only as a non-linkage control; a producer attempting to use it as Psi fails closed.",
+      "current": "PREREGISTERED"
+    },
+    {
+      "id": "G7_OBSERVATION_FIREWALL",
+      "required": "Predictions, prior scalar values, and finite quotient census data cannot populate observed fields.",
+      "current": "PREREGISTERED"
+    },
+    {
+      "id": "G8_EXACT_MATCH",
+      "required": "Every clean row must match one hypothesis exactly; any authenticated mismatch with both hypotheses, mixed even/odd type, or forbidden cycle type stops the campaign.",
+      "current": "NOT_RUN"
+    }
+  ],
+  "execution": {
+    "producer": null,
+    "command": null,
+    "started": false,
+    "completed": false,
+    "receipt": null,
+    "reason": "Primary gate G1 failed at design time; no observed arithmetic row was generated."
+  },
+  "paper_formula_audit": {
+    "external_paper_formulas_used": [],
+    "pdf_page_images_opened_for_formula_use": [],
+    "statement": "No external-paper formula is used in this preregistration. All formulas are definitions or exact models already recorded in the pinned repository sources, so the page-image rule was not triggered."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "schema":"drophunt-row71-calibration/v1",
+  "m_search_class":"direct_M_level_m0_full_shadow_check",
+  "row71_B2_gate":{"verdict":true,"charming":true,"hex310":true,"hex311":true,"onto":true,"stage":"pass"},
+  "row36_B4_control":{"verdict":true,"charming":true,"hex310":true,"hex311":true,"onto":true,"stage":"pass"},
+  "B2_gate_pass":true,
+  "total_elapsed_ms":8
+}

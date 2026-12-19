@@ -1,0 +1,73 @@
+{
+  "schema": "gdyn-p-dyn1prime-stage2/v2",
+  "generated_by": {
+    "tool": "GAP 4.16.0",
+    "scripts": [
+      "scratchpad/gdyn_t_measure_v1.g (single-tower H_T construction, G1/G3/CHI/telescoping gates, level-2 action, |Q2| measurement -- COMPLETE, all gates PASS)",
+      "scratchpad/gdyn_t_measure_v2.g (attempted 3-fold S3-symmetrized level-2 tower -- BLOCKED, see below)"
+    ],
+    "task": "Resume T measurement per mathematician-delivered design, replacing implementer's rejected r'=x pin with the confirmed pin r=xyx^-1"
+  },
+  "pins": {
+    "math_source": "scratchpad/gdyn_t_measurement_spec_v1.md",
+    "math_source_sha16": "a67ede0af140d49a",
+    "math_source_sha256": "a67ede0af140d49a95105d2f5c91b0796d66d886501faa7a60d6b589425fe1d3",
+    "coset_convention_adopted": "RIGHT cosets H_T r_u; g|_u := psi_T(r_u * g * r_{u*pi(g)}^-1); for g in N_1=H_T this simplifies to psi_T(r_u * g * r_u^-1) (spec sec.3.1, the v2-corrected form, r*g*r^-1 not r^-1*g*r)",
+    "infinity_generator_pin_used": "r = x*y*x^-1 (spec's confirmed pin, replacing implementer's earlier rejected r'=x)",
+    "a_b_pair": "a=(2,3,4), b=(1,2,3) in AlternatingGroup(4) -- literally spec sec.4's worked example"
+  },
+
+  "g1_gate": {
+    "rho_a_cycle_type": "4 x 3-cycles",
+    "rho_b_cycle_type": "4 x 3-cycles",
+    "rho_z_cycle_type": "6 x 2-cycles",
+    "rho_a_rho_b_rho_z_is_identity": true,
+    "verdict": "PASS"
+  },
+  "g3_gate_pin_selfcheck": {
+    "method": "u0 := homT(x*y*x^-1); orbit of identity-point under rho_b vs orbit of u0-point under rho_b, must be DISJOINT (u0 belongs to a genuinely different y-orbit = the infinity orbit)",
+    "orbit_of_1_under_rho_b": [1, 5, 7],
+    "orbit_of_u0_under_rho_b": [10, 11, 12],
+    "disjoint": true,
+    "cross_check_against_spec": "EXACT match to spec sec.1.3(ii)'s own reported GAP output ('orbit of sheet 1 under rho_b (= point t=1): [1,5,7]', 'orbit of sheet r0 under rho_b (= point t=inf): [10,11,12] disjoint: true') -- independent re-derivation reproduces spec's own numbers exactly",
+    "verdict": "PASS"
+  },
+  "psi_T_construction": {
+    "method": "Built CHI := pi o psi_T : H_T -> A4 directly (rather than psi_T : H_T -> F2 in full), using the 14 inertia elements as an (over-determined) generating set for a GAP subgroup object, with target images: special iota (orbit of identity under rho_a) -> a; special jmath (orbit of identity under rho_b) -> b; special jmath (orbit of u0 under rho_b, using literal r=xyx^-1) -> c; other 11 -> identity. GroupHomomorphismByImages succeeded (well-defined).",
+    "scope_note": "This is sufficient for the level-2 permutation action (which only ever needs pi(g|_u), not the full F2-valued psi_T(g|_u)), but is NOT identical to spec's G2 gate ('H_T/K is a free group of rank 2') -- that literal check was not performed since it requires the full F2-valued psi_T, which this implementer did not build. Flagged as a scope reduction, not a claimed pass of G2 verbatim.",
+    "well_defined": true
+  },
+  "telescoping_consistency_check": {
+    "method": "Walked the orbit [10,11,12] (special y-orbit, under right-mult by b starting at u0's point) and composed the 3 single-step transY values (each computed via the UNIFORM r_u transversal, never using r0 directly in this computation)",
+    "composed_value": "(1,2)(3,4)",
+    "expected": "c = (1,2)(3,4)",
+    "exact_match": true,
+    "significance": "Confirms the r=xyx^-1-based special generator (used to build CHI) is fully consistent with the independently-computed uniform-transversal single-step transitions used to build the level-2 action -- strong internal-consistency evidence for the pin and the construction, not just a same-order coincidence"
+  },
+
+  "level2_tower_unsymmetrized": {
+    "definition": "N_2 := {g in N_1=H_T : g|_u in N_1 for all u in the 12-point transversal}, built directly as ker(Phi_2) where Phi_2: F2 -> Sym(144) via the explicit (u,v)|->(u*pi(g), v*pi(g|_u)) action formula (spec sec.3.2/sec.4), NOT via GAP's WreathProduct (spec sec.3.2's flagged API trap: WreathProduct(A4,A4) returns the natural degree-12^5 action, wrong for this purpose -- avoided)",
+    "Q2_size": 440301256704,
+    "crude_bound_from_v2": 1.1e14,
+    "note": "This IS the spec-requested, previously-unmeasured quantity (sec.7 point 4: '|Q2| は現在未測定の量... 測ってから語ること'). Measured here for the UNSYMMETRIZED H_T-based tower (index-12 window), NOT yet for the S3-symmetrized N1^sym window (index-576, matching the GT(N1^sym)=8 computed in the prior stage2 cert)."
+  },
+
+  "s3_symmetrization_attempt_BLOCKED": {
+    "goal": "Build Q2^sym analogous to how N1^sym (order 576) was built from H_T via 3-fold cyclic-rotation intersection (hom1=(x,y)->(a,b), hom2=(x,y)->(b,c), hom3=(x,y)->(c,a)), so that the DYN test can be run against the SAME window (N1^sym, order576, GT=8) already measured in the prior stage2 cert -- rather than against the unsymmetrized H_T (order12) which was not the window GT(N1)=8 was computed for.",
+    "attempted_method": "Re-ran the FULL psi_T/CHI construction (BuildTower function) for the 3 cyclic relabelings (a,b), (b,c), (c,a), intending to combine their level-2 (144-pt) actions into a degree-432 combined action, analogous to the successful N1^sym degree-36 construction.",
+    "failure_point": "The (b,c) and (c,a) relabelings FAIL at the CHI (psi_T) well-definedness check: GAP's coset-enumeration-based verification for GroupHomomorphismByImages diverges ('the coset enumeration has defined more than 4096000 cosets').",
+    "root_cause_diagnosed": "This is NOT a GAP performance issue but a genuine STRUCTURAL problem with the naive relabeling: the bare-kernel N1^sym construction (used successfully in the prior stage2 cert, which only needs ker(F2->A4) as a SUBGROUP, order-576 result) is insensitive to which of x,y maps to which of a,b,c. But psi_T's construction (the 14-inertia-element formula, 'x^3 -> x, y^3 -> y, ...') is NOT relabeling-symmetric in this naive sense: it structurally requires BOTH pi(x) and pi(y) to have order 3 (matching the geometric fact that BOTH points 0 and 1 have ramification exponent 3 in T). For the (b,c) relabeling, pi(y)=c has order 2 (not 3), so 'y^3' is not even the correct local-monodromy generator for that point under this naive substitution -- the y^3-based inertia-generator formula silently no longer corresponds to a genuine geometric puncture's local monodromy, and GAP's attempt to verify the (inconsistent) 14-generator assignment as a homomorphism diverges rather than cleanly failing.",
+    "conclusion": "The correct S3-relabeling for the FULL psi_T-level tower construction is NOT simply 'cyclically rotate which A4-element x and y map to' -- it requires re-deriving which POINTS of T(t) play the roles of 0,1,infty under the actual geometric S3-action (post-composition with Aut(P^1,{0,1,infty})), which is a materially different (and harder) construction than the bare-kernel symmetrization that sufficed for N1^sym's ORDER computation alone. This is flagged as a genuine mathematician-level design gap, not guessed around.",
+    "what_this_means_for_the_headline": "The apples-to-apples comparison DYN_T(N1^sym) vs GT(N1^sym)=8 -- the actually-requested headline -- could NOT be completed this session. The 440,301,256,704-element Q2 that WAS measured is for the unsymmetrized H_T window (index 12), a materially different (coarser) object than N1^sym (index 576)."
+  },
+
+  "headline_one_line": "|GT(N1^sym)|=8 (measured in the prior stage2 cert, unaffected by this session's work) is confirmed solid. |Q2|=440,301,256,704 is newly measured for the UNSYMMETRIZED H_T tower (spec-requested deliverable, sec.7 point 4, now answered). G1/G3/psi_T-well-definedness/telescoping-consistency all PASS and reproduce the mathematician's own spec numbers exactly (orbit [1,5,7] vs [10,11,12], telescoped value = c exactly). HOWEVER |DYN_T(N1^sym)| -- whether T actually cuts GT at level 1, the requested headline -- remains UNDETERMINED: the S3-symmetrized level-2 window (Q2^sym) needed for the apples-to-apples test could not be built this session, because naive cyclic relabeling of (a,b,c) -- which worked for the bare-kernel N1^sym order computation -- breaks the psi_T inertia-generator construction (which structurally requires BOTH x,y images to have order 3, true only for the original (a,b) pair, not for (b,c) or (c,a)).",
+  "grade": "candidate, single-system; G1/G3/CHI/telescoping/Q2(unsymmetrized) are solid machine-confirmed sub-results; the requested DYN_T(N1^sym) vs GT(N1^sym) comparison is not yet available",
+  "controls": {
+    "note": "G6 (z^2 calibration, positive) and G7 (destructive: swap psi) from spec sec.6 were already run/passed in the prior stage1 cert (gdyn_p_dyn1prime_stage12_v1_20260826.json) and are not re-run here; this cert covers G1/G3/G5(partial)/telescoping only, matching the scope actually completed this session"
+  },
+  "open_questions_for_mathematician": [
+    "How should the S3-orbit symmetrization be correctly constructed AT THE psi_T (inertia-generator) LEVEL, given that naive relabeling of which A4-element x,y map to breaks the order-3/order-3/order-2 structural requirement for 2 of the 3 cyclic rotations? Is there a genuinely different map T_2, T_3 (geometric post-compositions with S3 elements) that should be independently branch-analyzed (each with its own signature/pin derivation, analogous to sec.1-2's work for T itself), rather than reusing the same (a,b,c) triple with permuted roles?",
+    "Given |Q2|=440,301,256,704 (unsymmetrized) is already large, is full enumeration of GT(N2) (even if Q2^sym could be built) computationally realistic, or does the DYN lift test need a TARGETED existence check (test the 8 specific natural-candidate lifts directly via GroupHomomorphismByImages/Kernel on the permutation group, without a full EnumerateReducedHexagon-style BFS search) -- this implementer believes the latter is necessary and tractable (BSGS-based Size()/Kernel() computations do not require full group enumeration) but did not reach the point of testing it given the upstream Q2^sym blocker."
+  ]
+}

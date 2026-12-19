@@ -1,0 +1,96 @@
+{
+  "generated_at_utc": "2026-08-21T20:23:00.235899+00:00",
+  "grade": "partial measurement -- step 1 (L_ord) and the outside_residues_complete_mod9 spot-check are DIRECTLY COMPUTED and settled; steps 2-3 (the roofkey(m1, FIXED_WORD) sweep and its L3-radical membership follow-through) are NOT EXECUTED -- blocked on a genuine convention ambiguity in the receipt, reported below rather than guessed (per task instruction).",
+  "input_provenance": {
+    "l3_core": {
+      "path": "search/koubou158_L3_core_v1_1.py"
+    },
+    "q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    }
+  },
+  "outside_residues_complete_mod9_crosscheck": {
+    "actual_generating_rule_found_in_producer": "search/d972_b345_q3_chief_v1.g line ~954: outside:=all{[1,2,4,5,7,8]} -- i.e. {e in 1..8 : e mod 3 != 0} (exponents of the order-9 GT-compose orbit that are NOT divisible by 3), a literal constant list, not derived from a gcd(2m+1,9) formula anywhere in the source",
+    "actual_generating_rule_value_{e_in_1..8:_e_mod_3!=0}": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+    ],
+    "matches_actual_generating_rule": true,
+    "matches_task_proposed_formula": false,
+    "receipt_value": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+    ],
+    "task_proposed_formula_value_{m_mod_9:_gcd(2m+1,9)=1}_for_m=0..8": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      8
+    ],
+    "verdict": "The task's proposed working-hypothesis formula {m mod 9 : gcd(2m+1,9)=1} = {0,2,3,5,6,8} does NOT match the receipt's outside_residues_complete_mod9=[1,2,4,5,7,8]. The receipt's set instead matches the much simpler literal reading 'exponents 1..8 not divisible by 3' (i.e. NOT the identity/order-9-wraparound points 0,3,6 of the order-9 orbit). This is a documentary fact about the producer's own constant, not a re-derivation of why M_ord=9 -- flagging the mismatch as instructed rather than silently accepting or silently correcting the task's working hypothesis."
+  },
+  "schema": "koubou158-M2-msweep/v1",
+  "step1_L_ord": {
+    "L_ord": 18,
+    "component_orders_for_reference": {
+      "note": "L_ord = lcm(perm_order, pc_order) as expected for componentwise multiplication in the E4=Q4 x Pi4[3] direct-product structure; L_ord=18 is NOT the same object as canonical_roof_powers' order-9 orbit -- that orbit powers a DIFFERENT base word (frozen row19 of the 972-row word-key artifact, itself a composite word, not literally a12), confirmed by direct inspection of search/d972_b345_q3_chief_v1.g's D972Q3CanonicalPowers function (base:=wordsObj.rows[19].word, not the raw generator a12).",
+      "pc_component_order_in_Pi4[3]_alone": 3,
+      "perm_component_order_in_Q4_alone": 18
+    },
+    "definition": "order of a12 = e4.gen(1) (PB4 marked_generators label 'a12', formulas.presentations.PB4.labels[0]) computed directly in E4 = Q4 x Pi4[3] by repeated e4.mul until identity is reached"
+  },
+  "steps2_3_roofkey_sweep": {
+    "concrete_question_for_the_designer": "What word, as a function of m1 and FIXED_WORD, is 'roofkey(m1, FIXED_WORD)' supposed to be evaluated on -- e.g. (i) a12^m1 * FIXED_WORD (left-multiply), (ii) FIXED_WORD * a12^m1 (right-multiply), (iii) a12^m1 * FIXED_WORD * a12^-m1 (conjugate), or (iv) something else entirely -- and is the resulting 'roofkey' the SAME coarse [P,G9]-level key format as canonical_roof_powers.rows[*].key (which would require replaying D972Q3EvalGroupWord+D972Can9/D972Can4 in GAP), or a new key defined directly on the L3 core's E4=Q4 x Pi4[3] representation?",
+    "roof_row37_target": {
+      "marking_m_in_selected_solution": 0,
+      "roof_key": [
+        0,
+        [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      ],
+      "roof_row_index": 37
+    },
+    "status": "NOT EXECUTED -- blocked, reported rather than guessed",
+    "why_blocked": [
+      "canonical_roof_powers computes 'roof_key' as a ONE-argument function of a WORD: pow.key := row[2] from the frozen 972-row word-key artifact, looked up by exact coarse-key match on [0, EvalGroupWord(word,[px,py]), EvalGroupWord(word,[gx,gy])] (search/d972_b345_q3_chief_v1.g D972Q3CanonicalPowers, lines ~858-973). It never takes a second free word argument. There is no 'roofkey(m1, w)' two-argument function defined anywhere in the receipt or its producer scripts.",
+      "the 'exponent' field in canonical_roof_powers/direct_word_scan (0..9, roof_key of row37 = exponent 2) is NOT a power of a12 -- it indexes GT-compose iterates of a DIFFERENT base word (frozen row19, a 24-letter composite pure-braid word), built via D972Q3GTComposeM0, not by literal group-power of a single marked generator. So 'roofkey(m1,...)' cannot simply mean 'apply canonical_roof_powers.rows[m1].key' once m1 ranges over 0..17 (L_ord=18) -- the roof orbit only has 10 defined points (exponent 0..9, period 9), not 18.",
+      "the task's FIXED_WORD (from search/koubou158_L3_core_v1_1.py) was checked and found to be BYTE-IDENTICAL to canonical_roof_powers.rows[exponent=2].word (=row37's word, =selected_solution.typed_source_word, since selected_solution.correction_word=[] i.e. the identity correction was chosen). So FIXED_WORD is not an independent probe word -- it already IS the row37 roof-power word. This makes 'roofkey(m1, FIXED_WORD)' read most naturally as 'recompute roofkey at marking m1 instead of the frozen marking_m=0', generalizing the selected_solution.marking_m field -- but marking_m:=0 is a LITERAL HARDCODED CONSTANT in the producer (search/d972_b345_q3_chief_v1.g line ~1192, 'marking_m:=0'), not the output of any m-dependent computation. No m-parametrized construction of 'marking_m' exists anywhere in the codebase to generalize.",
+      "tracing the underlying 'key' format itself ([stage, pair-encoded-P-image, pair-encoded-G9-image]) back to its origin (search/d972_b4_word_key_artifact_v1.g line 70: B4WKkey:=[B4WKSh.m, D972Can9(B4WKfirst), D972Can4(B4WKsecond)]) shows the encoding functions D972Can9/D972Can4 and the base scan D972BuildBase/D972ScanCalibrationBase live in yet another, older layer (search/d972_dovetail_worker_v1.g, loaded via a source-prefix trick), from the earlier 972-shadow campaign -- a prior session (search/certs/koubou158_M1M2_findex_v1_20260822.json, a DIFFERENT M1/M2 task about a subgroup M, not this m1) explicitly found that layer's defining homomorphism/subgroup data NOT reconstructible without guessing and stopped for the same reason."
+    ]
+  }
+}

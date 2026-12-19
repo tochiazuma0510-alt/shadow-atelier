@@ -1,0 +1,23 @@
+{
+  "schema": "pilot2-ben1-g1/v1",
+  "source_sha16": "26bc39a21b1936b5",
+  "perm_compose": "left_to_right",
+  "stored_relator": "lam3*lam2*lam1=id",
+  "member": 2,
+  "sigma_a": [ 8, 3, 7, 1, 6, 2, 4, 9, 5 ],
+  "sigma_b": [ 3, 4, 8, 9, 2, 1, 5, 7, 6 ],
+  "sigma_c": [ 2, 9, 5, 8, 4, 7, 1, 6, 3 ],
+  "workshop_x": [ 2, 9, 5, 8, 4, 7, 1, 6, 3 ],
+  "workshop_y": [ 3, 4, 8, 9, 2, 1, 5, 7, 6 ],
+  "workshop_z": [ 8, 3, 7, 1, 6, 2, 4, 9, 5 ],
+  "census_X4": [ 8, 5, 2, 1, 9, 7, 4, 3, 6 ],
+  "census_Y4": [ 2, 6, 7, 5, 8, 4, 1, 9, 3 ],
+  "census_Z4": [ 6, 4, 5, 9, 7, 3, 8, 2, 1 ],
+  "conjugator_c": [ 1, 8, 2, 9, 5, 7, 4, 6, 3 ],
+  "g_order3": [ 7, 5, 4, 6, 9, 3, 8, 1, 2 ],
+  "S_order2": [ 9, 6, 3, 7, 8, 2, 4, 5, 1 ],
+  "transversal_exponents": [ 0, 5, 6, 8, 3, 4, 7, 1, 2 ],
+  "group_order": 504,
+  "centralizer_S9": 1,
+  "members_all3_G_conjugate": [ 2 ]
+}

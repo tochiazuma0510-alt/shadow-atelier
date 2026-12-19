@@ -117,12 +117,21 @@ DPV3Output := Concatenation(
   "  \"predicate_rule\":\"F2_quotient\",\n",
   "  \"self_contained_E\":true,\n",
   "  \"c_in_K\":true,\n",   # RHS is always Identity in this formulation (no external c-twist)
-  "  \"tau_descends\":true,\n",
+  "  \"tau_descends\":\"NOT_APPLICABLE\",\n",   # item 5 (裁定1761): fixed value under (F2)-only operation
   "  \"F4_isolated\":\"NOT_EVALUATED\",\n",
   "  \"positive_recordability\":\"NONE\",\n",
   "  \"node_id\":", JStr(DPV3NodeId), ",\n",
   "  \"seed_key\":{\"word\":[],\"seed_name\":\"self_contained_E_all_charming_m\",\"digest\":", JStr(DPV3SeedKeyDigest), "},\n",
   "  \"wcp5d_ref\":\"docs/notes/wcp5d_resolution_v1.md (裁定164/165)\",\n",
+  ## item 2 (裁定1761): PGammaL's OWN validated convention (its own reference,
+  ## search/pgl28_independent_window_producer_v1.py's stage_component, uses
+  ## Wd:=f*y^m and LHS order Wd,tau(Wd),tau^2(Wd) -- i.e. "id,tau,tau2", a
+  ## DIFFERENT (but independently self-consistent and already validated,
+  ## valid_count=54 matching expected) ordering than the M-window's
+  ## "tau2,tau,id". Declared under its own distinct product_order value so
+  ## the checker does not conflate the two windows' conventions.
+  "  \"product_order\":\"id_tau_tau2\",\n",
+  "  \"word_eval_order\":\"not_applicable_self_contained\",\n",
   "  \"reduction_index_order\":\"not_applicable_self_contained\",\n",
   "  \"window\":{",
     "\"E_order\":1512",

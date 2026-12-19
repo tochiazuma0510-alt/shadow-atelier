@@ -1,0 +1,138 @@
+{
+  "attribution_conservative": {
+    "iv_sparse_row_arithmetic_seconds": 332.31934090100003,
+    "iv_sparse_row_arithmetic_share": 0.46971154392132514,
+    "method": "iv = target_reduction only (its tags are exclusively affine remainder/absorption operations, unambiguous)",
+    "non_iv_seconds": 375.17730294700004,
+    "non_iv_share": 0.5302884560786749
+  },
+  "attribution_generous": {
+    "iv_sparse_row_arithmetic_seconds": 435.55876696200005,
+    "iv_sparse_row_arithmetic_share": 0.6156336863918415,
+    "method": "iv = target_reduction + fresh_immutable_prefix (credits ALL of fresh_immutable_prefix's mixed pool/DAG/elimination work to arithmetic; an upper bound on the arithmetic share)"
+  },
+  "category_notes": {
+    "authenticated_input": "setup/IO (pin SHA + byte verification); not part of the 4-way split",
+    "base_columns": "Fox-gradient column construction; negligible (0.001s)",
+    "block_insertion": "AMBIGUOUS: tags span DAG growth (ii) AND sparse elimination/affine remainder (iv)",
+    "dual_correlation": "correlation search; negligible here (cached/summary), real cost is in 157eg's own job",
+    "fresh_immutable_prefix": "AMBIGUOUS: tags span pool/BFS (i), DAG growth (ii), AND sparse elimination (iv) simultaneously",
+    "raw_lambda_oracle": "dual/lambda DP computation; not part of the 4-way split as specified",
+    "section_witness": "proof-DAG witness bookkeeping; negligible (0.009s)",
+    "source_preflight": "setup (fresh 109-row remainder ledger reconstruction); not cleanly (i)-(iv)",
+    "target_reduction": "UNAMBIGUOUS (iv): tags are exclusively affine_full_remainder / affine_remainder / affine_transposed_row_absorption"
+  },
+  "generated_at_utc": "2026-08-21T12:36:01.954407+00:00",
+  "grade": "candidate; real phase_seconds is machine-measured fact, the (i)-(iv) category attribution is an implementer-level interpretation of the producer's own tag registry and is NOT falsifier-reviewed",
+  "input_provenance": {
+    "lexfirst_block_target6_v2": {
+      "bytes": 1314365,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json",
+      "sha256": "746ca938a962f4d918c07ee270d4e03c3e4f75e40689f3a0507c8daff9d57053"
+    }
+  },
+  "lane": "koubou157f-profile-v1",
+  "micro_benchmark_supplement": {
+    "blob_comparison_matches": 0,
+    "blob_comparison_ns_per_op": 39.37500005122274,
+    "blob_comparison_seconds": 0.0007875000010244548,
+    "dag_bookkeeping_ns_per_op": 282.5750008923933,
+    "dag_bookkeeping_seconds": 0.005651500017847866,
+    "distinct_real_blobs_used": 38,
+    "note": "local micro-benchmark on REAL 154-byte blobs from the pinned receipt; per-op costs, not a faithful replay (the true accumulated basis has 362,720 pivots which are not serialized in any committed receipt)",
+    "pool_search_ns_per_op": 179.77500101551414,
+    "pool_search_seconds": 0.0035955000203102827,
+    "reps": 20000
+  },
+  "operation_count_extrapolation": {
+    "DAG_edges": 494707,
+    "DAG_nodes": 673319,
+    "basis_live_sparse_entries": 3090463,
+    "checks": 396848,
+    "dag_bookkeeping_extrapolated_seconds": 0.33005494799233853,
+    "note": "these extrapolated totals are ORDER-OF-MAGNITUDE only (local micro-op costs are not the same as the producer's actual pool/DAG data-structure costs, which include canonicalization/hashing logic this benchmark does not reproduce); provided for context, not as a replacement for the real phase_seconds table",
+    "pool_search_extrapolated_seconds": 0.17554111996659777,
+    "pool_size": 976449
+  },
+  "phase_operation_tag_mapping": {
+    "authenticated_input": [
+      "authenticated_input"
+    ],
+    "base_columns": [
+      "base_columns"
+    ],
+    "block_insertion": [
+      "block_insertion",
+      "packed_provenance_dag_growth",
+      "packed_pivot_column_elimination",
+      "affine_full_remainder",
+      "affine_remainder"
+    ],
+    "dual_correlation": [
+      "dual_correlation"
+    ],
+    "fresh_immutable_prefix": [
+      "fresh_immutable_prefix",
+      "strong_wform_fresh_BFS",
+      "strong_wform_directed_round",
+      "packed_provenance_dag_growth",
+      "packed_pivot_column_elimination",
+      "packed_target_sparse_elimination",
+      "proof_DAG_array_bytes",
+      "proof_DAG_base64",
+      "proof_DAG_base64_complete"
+    ],
+    "raw_lambda_oracle": [
+      "raw_lambda_oracle",
+      "raw_lambda_reverse_dp"
+    ],
+    "section_witness": [
+      "section_witness",
+      "proof_DAG_array_bytes",
+      "proof_DAG_base64",
+      "proof_DAG_base64_complete"
+    ],
+    "source_preflight": [
+      "source_preflight",
+      "affine_source_preflight"
+    ],
+    "target_reduction": [
+      "target_reduction",
+      "affine_full_remainder",
+      "affine_remainder",
+      "affine_transposed_row_absorption"
+    ]
+  },
+  "preregistered": {
+    "agreement": false,
+    "predicate": "sparse row arithmetic (iv) share < 50% => bookkeeping-bound verdict",
+    "verdict_conservative_attribution": "bookkeeping_bound",
+    "verdict_generous_attribution": "arithmetic_bound"
+  },
+  "producer_reference": {
+    "note": "PHASE_OPERATION_TAGS below transcribed verbatim from this file's _REGISTRY_SOURCE; not independently re-derived from bytecode/profiling, so a hostile audit should re-grep this mapping against a fresh read of the producer before trusting the category split",
+    "path": "search/d972_b345_lexfirst_block_target6_v2.py"
+  },
+  "real_phase_seconds_from_receipt": {
+    "elapsed_seconds": 707.4966438480001,
+    "phase_seconds": {
+      "authenticated_input": 164.53766452600001,
+      "base_columns": 0.0011129600000003848,
+      "block_insertion": 1.8046488830000271,
+      "dual_correlation": 1.1425854270000286,
+      "fresh_immutable_prefix": 103.23942606100002,
+      "raw_lambda_oracle": 14.51184931299997,
+      "section_witness": 0.008891637999965951,
+      "source_preflight": 89.930795488,
+      "target_reduction": 332.31934090100003
+    },
+    "source": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json .performance",
+    "sum_check_pass": true
+  },
+  "schema": "koubou157f-profile/v1",
+  "spec_source": "commander instruction 2026-08-21 (task A); docs/notes/lift_algo_screening_v1.md section 7 (mathematician's bookkeeping-bound prediction)",
+  "unresolved": [
+    "categories (i) pool search, (ii) DAG/bookkeeping update, and (iii) blob comparison cannot be separated from each other with the CURRENT producer instrumentation -- fresh_immutable_prefix and block_insertion each carry tags spanning multiple categories simultaneously. A precise (i)/(ii)/(iii) split requires adding fine-grained timers INSIDE those phases in the producer, which this script does not attempt (out of scope for a read-only profiling pass; flagged for commander/mathematician decision on whether that instrumentation is worth adding to a NEW versioned producer)",
+    "this receipt's 707.5s run is ONE lex-first block (11 relator columns against a state already containing 362,720 pivots from prior generations), used as the best available proxy for '1 generation'; it is not proven equal in shape to the target6_dual_colgen pipeline's own generation loop (157en), which has a different phase decomposition (see that producer's own PHASE markers if a like-for-like comparison is wanted once 157en lands)"
+  ]
+}

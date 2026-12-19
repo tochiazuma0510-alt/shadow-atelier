@@ -1,0 +1,55 @@
+==============================================================================
+B1.  four combinations  (T-1 reading) x (DIR equivariance)  -- census hits + a
+==============================================================================
+  monomial layers m in [0, 8, 9, 17]  (chi = +-1 mod 9); e0 = 1..8
+  combination                  | hits over 4x8 cells    | a as a function of e0
+  -------------------------------------------------------------------------------
+  B x dir1                     | {1: 32}                | +e0
+  B x dir2                     | {1: 32}                | mixed/none
+  A x dir1                     | {0: 32}                | mixed/none
+  A x dir2                     | {0: 32}                | mixed/none
+
+  READ-OFF:
+   * reading A is killed by the census in BOTH DIR settings (0 hits).
+   * reading B survives in BOTH DIR settings, with a = +e0 (dir1) or a = -e0 (dir2).
+   => W-1 / T-1 decides A-vs-B (structure), NOT the sign of a.
+   => the SIGN of a is set by DIR = Lemma EQ's direction (spec sec.3.3', repair E-3).
+
+==============================================================================
+B2.  is DIR pinned?  the only non-vacuous internal test is sigma(x)=x^chi at chi != +-1
+==============================================================================
+   rho_lab = (j -> chi j - e0)  [Lemma BR];  SH = m(gamma_0) on labels
+   chi | dir1: rho^-1 SH rho | dir2: rho SH rho^-1 | sigma(x)=x^chi selects
+    1  | SH^1              | SH^1               | both (VACUOUS)
+    2  | SH^2              | SH^5               | dir1 only
+    4  | SH^4              | SH^7               | dir1 only
+    5  | SH^5              | SH^2               | dir1 only
+    7  | SH^7              | SH^4               | dir1 only
+    8  | SH^8              | SH^8               | both (VACUOUS)
+   => vacuous exactly at chi = +-1 mod 9, i.e. on ALL FOUR monomial layers m in [0,8,9,17],
+      i.e. at every prime the measurement can use (p=19,37,73 have chi=1).
+      The census-hit gate [DC-19] tests A-vs-B only; it is BLIND to DIR (see B1).
+
+==============================================================================
+B3.  does any *other* registered gate separate dir1 from dir2 ?
+==============================================================================
+   m= 0 e0=1 : a=+e0 pi=X^e Y^-e theta-test True | a=-e0 pi=X^-e Y^e theta-test True | both in pi_m: True
+   m= 0 e0=2 : a=+e0 pi=X^e Y^-e theta-test True | a=-e0 pi=X^-e Y^e theta-test True | both in pi_m: True
+   m= 0 e0=5 : a=+e0 pi=X^e Y^-e theta-test True | a=-e0 pi=X^-e Y^e theta-test True | both in pi_m: True
+   => the reduced hexagon theta(f)=f^-1 holds for BOTH signs; no separation.
+   => [G-C8]/DC-13 sit at e0=0 (BR-3) -> no separation.  [G-C2] pins L, not DIR.
+   => [G-C9]/DC-14' runs chi != +-1 : that IS where DIR becomes testable, but the
+      registered pass-condition (1 hit / non-monomial / L-shift moves) does NOT
+      compare dir1 vs dir2.
+
+==============================================================================
+B4.  proposed missing control DC-21: at chi != +-1, does dir2 fail the census?
+==============================================================================
+   m= 2 chi=5 : dir1 hits {1: 9} | dir2 hits {0: 9}
+   m= 3 chi=7 : dir1 hits {1: 9} | dir2 hits {0: 9}
+   m= 5 chi=2 : dir1 hits {1: 9} | dir2 hits {0: 9}
+   m= 6 chi=4 : dir1 hits {1: 9} | dir2 hits {0: 9}
+   m=11 chi=5 : dir1 hits {1: 9} | dir2 hits {0: 9}
+   m=12 chi=7 : dir1 hits {1: 9} | dir2 hits {0: 9}
+   m=14 chi=2 : dir1 hits {1: 9} | dir2 hits {0: 9}
+   m=15 chi=4 : dir1 hits {1: 9} | dir2 hits {0: 9}

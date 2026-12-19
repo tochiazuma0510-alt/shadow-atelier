@@ -1,0 +1,51 @@
+Sol(max) Task718 - Task713 independent P1 componentwise checker v1 release audit
+
+Role: adversarial mathematical/code auditor only. Do not edit implementation,
+run the real Task554 artifacts, run GHA, or perform git operations.
+
+Read in full:
+- sol/proof_r07_grade2_p1_componentwise_semantic_replay_v482.md
+- sol/sol_reply_706_audit_r07_v482_componentwise_semantics.md
+- sol/sol_reply_710_audit_r07_task709_p1_semantic_producer.md
+- sol/luna_reply_713_r07_p1_componentwise_independent_checker_v1.md
+- crosscheck/check_d972_r07_grade2_p1_componentwise_semantics_v1.py
+
+Audited checker receipt, independently remeasured by parent:
+- bytes 120,896; LF 2,502; final LF yes
+- SHA-256 8bdf4b915a7e1db04d2ba25c967d37e383293e70d7112e3f8e8ff195a0352c4f
+
+Audit only release-critical finite matters; do not request generic hardening,
+style work, or design expansion.
+
+1. Confirm runtime independence: standard library/numpy only, and no import or
+   execution of the Task709/711 producer, v4 source, Task554 structural replay,
+   Task565 helper, or any shared executable arithmetic/parser helper. Reading a
+   producer receipt/source only for authenticated provenance is allowed.
+2. Trace the actual production --check route. Confirm it independently replays
+   exactly the 65,340 obligations (176 old seed/lower, 8,056 old actor/lower,
+   32,928 packet components, 24,180 new-row actors), all 8,059 DAG nodes, four
+   packet ranges, Q1 endpoints/parity and Walsh [1,0,0,0], actor order/FIFO,
+   and canonical receipt comparison. Reject any counter-only or schema-only
+   substitute for semantic replay.
+3. Check exact five-artifact parsing: safe roots and stable identities, fixed
+   ancestry/digests, blob names/shapes/SHA/EOF, packet ranges/order, exact DAG
+   edges/coefficients, and equality-record bindings. The checker must not accept
+   a mutation merely because producer and artifact repeat the same bad value.
+4. Check memory/runtime path only for obvious release blockers: no resident
+   8059 x 96776 matrix, no accidental repeated full-context/closure rebuild in a
+   hot loop, and resource exhaustion yields UNKNOWN_RESOURCE with no success
+   receipt. Do not turn this into a general optimization review.
+5. Execute only py_compile and bounded selftest. Establish that fixtures enter
+   the same production kernels used by --check and that each advertised accept/
+   reject is real. Audit CLI mutual exclusion, deterministic perfect-input path,
+   atomic output, unique terminal marker, and strict nested bool rejection.
+6. Enforce claim boundary: independent_checker=true is metadata only; precision2,
+   A0, COMMON, compatible lift, fake, Ihara, and verified must remain false.
+   Actual five-artifact replay remains deferred to GHA.
+
+Reply only to sol/sol_reply_718_audit_r07_task713_p1_independent_checker.md with:
+- exact verdict PASS_P1_INDEPENDENT_CHECKER_SAFE_FOR_GHA or FAIL_P1_INDEPENDENT_CHECKER;
+- SAFE_TO_DISPATCH_GHA=yes/no;
+- finding-by-finding evidence and bounded commands/results;
+- exact reply bytes/LF/final-LF/SHA-256;
+- verified=false.

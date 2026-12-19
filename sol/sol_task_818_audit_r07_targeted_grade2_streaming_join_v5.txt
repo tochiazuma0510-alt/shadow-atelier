@@ -1,0 +1,67 @@
+# Task 818 — hostile audit of targeted grade-two streaming join v5
+
+Role: Sol(max) adversarial implementation/mathematical auditor.  Audit only;
+do not edit implementation, run the 8,059-row production path, dispatch GHA,
+or perform git operations.
+
+Read in full, first to last:
+
+1. `sol/sol_task_814_r07_targeted_grade2_streaming_join_v5.md`
+2. `sol/luna_reply_814_r07_targeted_grade2_streaming_join_v5.md`
+3. `sol/sol_reply_810_audit_r07_targeted_grade2_streaming_join_v4.md`
+4. `sol/proof_r07_targeted_grade2_direct_relative_literal_compiler_v518.md`
+5. `search/d972_r07_targeted_grade2_owner_generated_join_v5.py`
+6. `search/check_d972_r07_targeted_grade2_owner_generated_join_v5.py`
+
+Write only:
+
+- `sol/sol_reply_818_audit_r07_targeted_grade2_streaming_join_v5.md`
+
+Process all numbered sections below in order.
+
+## 1. Scope and receipts
+
+Recompute exact bytes/LF/CR/BOM/SHA-256 of both executables and check the
+Task814 reply.  Confirm no commissioned repair was omitted or broadened.
+
+## 2. Segment and one-pass audit
+
+Trace the honest production addressing path through every segment endpoint.
+Confirm local=`index-base`, no off-by-one/segment-length substitution, no
+prefix reopen/rescan, no hidden full-family decode, and the stated exact I/O
+bounds.  Inspect for unnecessary copies or dense retention on reached paths.
+
+## 3. Actor/order and source-owner audit
+
+Check v518 factor order independently, including noncommuting fixtures and
+adjoint convention.  Audit the live raw-injection ban, independent P1
+origin/reductions/scale binding, full Task554 origin/referenced-P1 binding,
+lead-keyed companions, and cache-row/actor/path mutation tests.  Detect
+fixtures which bypass the production code they purport to test.
+
+## 4. Honest terminal trace
+
+Trace minimal `run_core` without production blobs far enough to identify the
+first true boundary.  It must not fail first on a repairable shape/address
+bug.  MEMBER/NONMEMBER must remain impossible before an actual physical
+column generator exists.
+
+## 5. Independence and positive/negative safety
+
+Check that producer and checker do not share a result-defining helper or
+trust producer ancestry/metadata for the repaired fields.  Confirm no empty
+heuristic search becomes NONMEMBER and no fixture-only synthetic column can
+enter production.  `selftest=PASS` is not cross-checking.
+
+## 6. Bounded checks and performance
+
+Run only the Task814 compile and two selftest commands if useful.  Do not
+touch production parents.  Report actual bounded timings and any reached
+path that would cause avoidable time or memory growth.
+
+## 7. Verdict
+
+Give `PASS`, `PASS_WITH_EXPLICIT_NARROW_REPAIRS`, or `FAIL`.  If PASS, state
+whether the code is ready only for the next physical-column-generator
+implementation (not GHA production).  No rho2/A0/lift/fake/Ihara claim.
+End with `verified=false` and one machine-readable verdict line.

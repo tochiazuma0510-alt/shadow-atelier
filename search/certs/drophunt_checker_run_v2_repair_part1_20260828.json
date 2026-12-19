@@ -1,0 +1,18 @@
+{
+  "schema":"drophunt-checker-run-v2-repair-part1/v1",
+  "lins100_search_elapsed_ms":5513,
+  "total_elapsed_ms":5513,
+  "windows":[
+{"label":"cheap1_fib2","b3_index":96,"c_in_K":false,"K_ord":18,"F2":2,"F3_fib":2,"seed":"row36","evaluated":2,"expected":2,"valid":0,"blocked":2,"elapsed_ms":1056},
+{"label":"cheap1_fib2","b3_index":96,"c_in_K":false,"K_ord":18,"F2":2,"F3_fib":2,"seed":"row71","evaluated":2,"expected":2,"valid":0,"blocked":2,"elapsed_ms":0},
+{"label":"cheap2_fib3","b3_index":12,"c_in_K":false,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row36","evaluated":3,"expected":3,"valid":0,"blocked":3,"elapsed_ms":654},
+{"label":"cheap2_fib3","b3_index":12,"c_in_K":false,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row71","evaluated":3,"expected":3,"valid":0,"blocked":3,"elapsed_ms":0},
+{"label":"cheap3_fib3","b3_index":18,"c_in_K":true,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row36","evaluated":3,"expected":3,"valid":1,"blocked":0,"elapsed_ms":417},
+{"label":"cheap3_fib3","b3_index":18,"c_in_K":true,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row71","evaluated":3,"expected":3,"valid":1,"blocked":0,"elapsed_ms":0},
+{"label":"L3_fib3_K2ingredient","b3_index":3,"c_in_K":true,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row36","evaluated":3,"expected":3,"valid":1,"blocked":0,"elapsed_ms":470},
+{"label":"L3_fib3_K2ingredient","b3_index":3,"c_in_K":true,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row71","evaluated":3,"expected":3,"valid":1,"blocked":0,"elapsed_ms":1},
+{"label":"fib4_kordvalidated","b3_index":48,"c_in_K":false,"K_ord":36,"F2":2,"F3_fib":4,"seed":"row36","evaluated":4,"expected":4,"valid":0,"blocked":4,"elapsed_ms":780},
+{"label":"fib4_kordvalidated","b3_index":48,"c_in_K":false,"K_ord":36,"F2":2,"F3_fib":4,"seed":"row71","evaluated":4,"expected":4,"valid":0,"blocked":4,"elapsed_ms":1}
+  ],
+  "mu1_word_representative_invariance":{"status":"PASS_INVARIANT","label":"cheap3_fib3","m":0,"orig_word_len":42,"relator_len":8,"mut_word_len":50,"same_group_element":true,"orig_verdict":true,"mut_verdict":true,"same_verdict":true}
+}

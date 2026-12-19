@@ -1,0 +1,33 @@
+Sol Task898 -- narrow mathematical audit of v537-to-v504 typed bridge v539
+
+Role: independent Sol(max) mathematical auditor.  Read completely:
+
+1. `sol/proof_r07_physical_relative_fibre_selector_type_bridge_v539.md`;
+2. `sol/proof_r07_physical_relative_fibre_selector_v537.md`;
+3. `sol/sol_reply_873_audit_r07_physical_relative_fibre_selector_v537.md`;
+4. `sol/proof_r07_physical_jet_instruction_newton_lift_v504.md`; and
+5. `sol/sol_reply_770_audit_r07_physical_jet_newton_v504.md`.
+
+Write only
+`sol/sol_reply_898_audit_r07_physical_selector_type_bridge_v539.md`.  Do not
+edit proofs, implement, use Git/GHA, or perform computation.
+
+Audit exactly whether equations v539 (1.1)--(1.3) give the missing typed
+bridge: a v537 compatible `x=(x_n)` maps componentwise to a compatible
+`p=(q_n x_n)` in v504's completed source, and (1.2)--(1.3) prove the precise
+word-dependent equality `B^504_(w0)(p)=Phi^504(w0)`.  Check that no inverse-
+limit exactness, surjectivity of the limit map, value-to-word gluing, or
+identification of grade two with full A0 is smuggled in.  Decide whether this
+fully discharges Task873's sole narrow paper repair, subject to its explicit
+generator-level premises.
+
+Return PASS or the smallest exact repair.  No actual premise or conclusion is
+promoted.  End exactly:
+
+```text
+VERDICT=PASS or FAIL
+TASK873_TYPED_REPAIR_DISCHARGED=yes or no
+ACTUAL_A0/KERNEL_COVER/SATURATION=OPEN
+COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false
+```

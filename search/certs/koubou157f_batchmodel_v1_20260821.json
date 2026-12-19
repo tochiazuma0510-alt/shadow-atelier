@@ -1,0 +1,286 @@
+{
+  "data_points": [
+    {
+      "generation": 1,
+      "k": 396,
+      "t": 1673.024334895
+    },
+    {
+      "generation": 2,
+      "k": 7,
+      "t": 24.90744654199989
+    },
+    {
+      "generation": 3,
+      "k": 195,
+      "t": 695.3292023900003
+    },
+    {
+      "generation": 4,
+      "k": 310,
+      "t": 1188.7913346869996
+    },
+    {
+      "generation": 5,
+      "k": 276,
+      "t": 1056.054517697
+    },
+    {
+      "generation": 6,
+      "k": 274,
+      "t": 1034.138968196
+    },
+    {
+      "generation": 7,
+      "k": 288,
+      "t": 1167.5305988980008
+    },
+    {
+      "generation": 8,
+      "k": 340,
+      "t": 1440.434923453
+    },
+    {
+      "generation": 9,
+      "k": 1024,
+      "t": 8335.572909844
+    }
+  ],
+  "fit": {
+    "a": 1.9801911577244362,
+    "a_95ci": [
+      1.3781273703152568,
+      2.5822549451336156
+    ],
+    "a_se": 0.24605046058626387,
+    "b": 0.005971169888982082,
+    "b_95ci": [
+      0.00545899027684546,
+      0.006483349501118703
+    ],
+    "b_se": 0.00020931674035970827,
+    "c": 41.102470009829496,
+    "c_95ci": [
+      -85.44551762257225,
+      167.65045764223123
+    ],
+    "c_se": 51.717428110413096,
+    "fit_detail_by_generation": [
+      {
+        "generation": 1,
+        "k": 396,
+        "residual": -88.60881088432029,
+        "t_fitted": 1761.6331457793203,
+        "t_observed": 1673.024334895
+      },
+      {
+        "generation": 2,
+        "k": 7,
+        "residual": -30.348948896460783,
+        "t_fitted": 55.25639543846067,
+        "t_observed": 24.90744654199989
+      },
+      {
+        "generation": 3,
+        "k": 195,
+        "residual": 41.03572159536202,
+        "t_fitted": 654.2934807946383,
+        "t_observed": 695.3292023900003
+      },
+      {
+        "generation": 4,
+        "k": 310,
+        "residual": -39.9998205485831,
+        "t_fitted": 1228.7911552355827,
+        "t_observed": 1188.7913346869996
+      },
+      {
+        "generation": 5,
+        "k": 276,
+        "residual": 13.55945069212703,
+        "t_fitted": 1042.495067004873,
+        "t_observed": 1056.054517697
+      },
+      {
+        "generation": 6,
+        "k": 274,
+        "residual": 2.1725703844563213,
+        "t_fitted": 1031.9663978115436,
+        "t_observed": 1034.138968196
+      },
+      {
+        "generation": 7,
+        "k": 288,
+        "residual": 60.86036019180392,
+        "t_fitted": 1106.6702387061969,
+        "t_observed": 1167.5305988980008
+      },
+      {
+        "generation": 8,
+        "k": 340,
+        "residual": 35.800220650533674,
+        "t_fitted": 1404.6347028024663,
+        "t_observed": 1440.434923453
+      },
+      {
+        "generation": 9,
+        "k": 1024,
+        "residual": 5.529256815072586,
+        "t_fitted": 8330.043653028928,
+        "t_observed": 8335.572909844
+      }
+    ],
+    "method": "ordinary least squares (numpy.linalg.lstsq), n=9 points, p=3 parameters, df=6",
+    "model": "t(k) = a*k + b*k^2 + c",
+    "r_squared": 0.9996486234685351,
+    "ss_res": 17261.286843601825,
+    "ss_tot": 49124757.34119157
+  },
+  "fixed_overhead_per_generation": {
+    "cross_check_generations_2_to_10": [
+      {
+        "correlation_seconds": 0.001414452000062738,
+        "generation": 2,
+        "sum": 5.761008947999926,
+        "target_seconds": 5.759594495999863
+      },
+      {
+        "correlation_seconds": 0.0756331110001156,
+        "generation": 3,
+        "sum": 5.685976658000072,
+        "target_seconds": 5.610343546999957
+      },
+      {
+        "correlation_seconds": 0.1022482419998596,
+        "generation": 4,
+        "sum": 5.6887325889997555,
+        "target_seconds": 5.586484346999896
+      },
+      {
+        "correlation_seconds": 0.08044027699997969,
+        "generation": 5,
+        "sum": 5.835990027000662,
+        "target_seconds": 5.755549750000682
+      },
+      {
+        "correlation_seconds": 0.06892852400051197,
+        "generation": 6,
+        "sum": 5.620747248000953,
+        "target_seconds": 5.551818724000441
+      },
+      {
+        "correlation_seconds": 0.11090340299961099,
+        "generation": 7,
+        "sum": 5.6201976969996394,
+        "target_seconds": 5.5092942940000285
+      },
+      {
+        "correlation_seconds": 0.0897096730004705,
+        "generation": 8,
+        "sum": 5.641677648000041,
+        "target_seconds": 5.55196797499957
+      },
+      {
+        "correlation_seconds": 0.743227109000145,
+        "generation": 9,
+        "sum": 6.317161987999498,
+        "target_seconds": 5.573934878999353
+      },
+      {
+        "correlation_seconds": 0.10954808600217802,
+        "generation": 10,
+        "sum": 5.70587307200185,
+        "target_seconds": 5.596324985999672
+      }
+    ],
+    "cross_check_mean_seconds": 5.7641517638891555,
+    "definition": "mean(correlation_g_n + target_g_n) over generations where both phases are present in the receipt (generation 1 has no target_g1 -- it uses a one-time initial_target phase instead)",
+    "primary_generations_2_to_9": [
+      {
+        "correlation_seconds": 0.001414452000062738,
+        "generation": 2,
+        "sum": 5.761008947999926,
+        "target_seconds": 5.759594495999863
+      },
+      {
+        "correlation_seconds": 0.0756331110001156,
+        "generation": 3,
+        "sum": 5.685976658000072,
+        "target_seconds": 5.610343546999957
+      },
+      {
+        "correlation_seconds": 0.1022482419998596,
+        "generation": 4,
+        "sum": 5.6887325889997555,
+        "target_seconds": 5.586484346999896
+      },
+      {
+        "correlation_seconds": 0.08044027699997969,
+        "generation": 5,
+        "sum": 5.835990027000662,
+        "target_seconds": 5.755549750000682
+      },
+      {
+        "correlation_seconds": 0.06892852400051197,
+        "generation": 6,
+        "sum": 5.620747248000953,
+        "target_seconds": 5.551818724000441
+      },
+      {
+        "correlation_seconds": 0.11090340299961099,
+        "generation": 7,
+        "sum": 5.6201976969996394,
+        "target_seconds": 5.5092942940000285
+      },
+      {
+        "correlation_seconds": 0.0897096730004705,
+        "generation": 8,
+        "sum": 5.641677648000041,
+        "target_seconds": 5.55196797499957
+      },
+      {
+        "correlation_seconds": 0.743227109000145,
+        "generation": 9,
+        "sum": 6.317161987999498,
+        "target_seconds": 5.573934878999353
+      }
+    ],
+    "primary_mean_seconds": 5.771436600375068
+  },
+  "generated_at_utc": "2026-08-21T12:49:12.105905+00:00",
+  "grade": "candidate; OLS fit on 9 real machine-measured data points -- a small sample for a 3-parameter model (df=6), so confidence intervals are wide; falsifier/mathematician review recommended before this becomes the D29-FRZ translations_per_batch design input as a settled number rather than a provisional estimate",
+  "input_provenance": {
+    "157en_target6_dual_colgen_v2_receipt": {
+      "bytes": 14603356,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json",
+      "sha256": "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+    }
+  },
+  "lane": "koubou157f-batchmodel-v1",
+  "optimal_batch_cap": {
+    "N_source": "g9's actual observed selected_translation_count (commander instruction's explicit framing: current cap 1024 vs k*)",
+    "N_translations": 1024,
+    "T_at_current_cap_1024": 8335.815089629303,
+    "T_at_k_star": 3127.4760315184385,
+    "continuous_relaxation_k_check": 88.60043647211856,
+    "continuous_relaxation_note": "unconstrained sqrt((overhead+c)/b) minimizer of the per-item rate (overhead+t(k))/k, ignoring the ceil() step function -- a sanity cross-check on k_star's neighborhood, not the reported answer (the ceil()-exact grid search is)",
+    "grid_search_range": [
+      1,
+      5000
+    ],
+    "k_star": 79,
+    "speedup_vs_current_1024_cap": 2.6653489924852067,
+    "total_time_formula": "T(N,k) = ceil(N/k) * (overhead + a*k + b*k^2 + c)"
+  },
+  "preregistered": {
+    "b_95ci": [
+      0.00545899027684546,
+      0.006483349501118703
+    ],
+    "excludes_zero": true,
+    "predicate": "b's 95% CI excludes 0 => O(k^2) term is real",
+    "verdict": "O(k^2) TERM CONFIRMED REAL"
+  },
+  "schema": "koubou157f-batchmodel/v1",
+  "spec_source": "commander instruction 2026-08-21 (batch-cost model fit, small follow-on task)"
+}

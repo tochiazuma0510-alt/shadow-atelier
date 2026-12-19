@@ -26,6 +26,19 @@ FROZEN_TUPLE_DIGEST = "32e78ca5b97cd8a6fa59a150dac77719c1b8cb527f0467570c4d28460
 # Canonical JSON digest of Concatenation(K05 relators, five rho-orbit
 # copies of the 28 marked Q0 relators), serialized as compact JSON arrays.
 FROZEN_RELATOR_DIGEST = "12fc1146dce5179c2b5fc44a3ceed6356a6b2c4835a564b55e9a9cd679fccd2e"
+# Authoritative free-rho map from universal_v2.g / stage2_k05.g.  The
+# inverse of (g3*g5*g6), for example, is [-6,-5,-3], not the legacy JSON
+# spelling [-3,-5,-6].  Receipts must not be allowed to choose this map.
+FROZEN_RHO_WORDS = (
+    (-6, -5, -3), (3,), (5,), (-3, -2, -1), (-5, -4, -1), (1,),
+)
+FROZEN_RHO_DIGEST = "23db316e11e6486e0475b8425ff8ea6666941b5bff0943bf872e39761d0398ed"
+# Terminal receipts are tied to the corrected, versioned v2 input only.  The
+# legacy v1 JSON and temporary GAP-bridge hashes remain historical artifacts;
+# accepting either here would allow a receipt to carry the wrong rho field.
+FROZEN_SOURCE_SHA = (
+    "c61b2b77131127aca83a8d7c56b7fdadd2d519b040ea4d91093622c813c2b4a9"
+)
 # GAP's diagnostic HexSHA256(String(signed_relators)) was independently
 # observed as 28fd032503ce7cdef186592ceeb959f40253644ebc12006ff98b300cdf7a67f.
 # It is intentionally not the pin: GAP String inserts spaces and uses its
@@ -194,6 +207,10 @@ def verify_word_key_binding(words: Sequence[Sequence[int]],
 
 def selftest() -> None:
     global WORD_KEY_ARTIFACT_PATH, FROZEN_WORD_KEY_ARTIFACT_DIGEST
+    require(FROZEN_RHO_WORDS[0] == (-6, -5, -3) and
+            FROZEN_RHO_WORDS[3] == (-3, -2, -1) and
+            FROZEN_RHO_WORDS[4] == (-5, -4, -1),
+            "authoritative rho inverse-order pin")
     s = (2, 1, 3)
     one = (1, 2, 3)
     require(eval_word([-1], [s]) == s, "negative-letter selftest")
@@ -296,6 +313,17 @@ def main() -> int:
         rho = [[int(x) for x in w] for w in r["rho_words"]]
         rels = [[int(x) for x in w] for w in r["all_relators"]]
         require(len(rho) == 6 and len(rels) == 158, "rho/158-relator count gate")
+        require(r.get("rho_words_source") == "universal_v2_canonical",
+                "receipt rho source is not pinned")
+        require(tuple(tuple(w) for w in rho) == FROZEN_RHO_WORDS,
+                "receipt rho map is not the authoritative universal rho")
+        require(r.get("rho_words_sha256") == FROZEN_RHO_DIGEST,
+                "receipt rho digest is not pinned")
+        source_sha = str(r.get("source_sha256", ""))
+        require(source_sha == FROZEN_SOURCE_SHA,
+                "receipt source JSON SHA is not the corrected v2 pin")
+        require(r.get("rho_words_legacy_json_mismatch") is False,
+                "receipt must declare corrected canonical rho (mismatch=false)")
         rel_digest = hashlib.sha256(canonical_words(rels).encode()).hexdigest()
         require(rel_digest == FROZEN_RELATOR_DIGEST, "frozen relator digest mismatch")
         require(r.get("all_relators_sha256") == FROZEN_RELATOR_DIGEST,

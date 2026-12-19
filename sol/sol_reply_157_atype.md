@@ -137,18 +137,34 @@ INC-15 は制度が機能した例である。第一巡の対象系差分で slo
 
 ### 5.1 WO-157-1 — D972 GHA 修理
 
-`origin/master` の run `32575013338` は Ubuntu 24.04 で apt の `dmtcp` candidate がなく exit 100 だった。固定点では v2 workflow が既に DMTCP 4.2.0 の pinned source build、inventory、checkpoint/restart smoke を備えていたため、その経路を採用した。旧 `.github/workflows/d972-dovetail.yml` は削除した。
+`origin/master` の run `32575013338` は Ubuntu 24.04 で apt の `dmtcp` candidate がなく exit 100 だった。固定点の v2 workflow が持つ DMTCP 4.2.0 の pinned source build、inventory、checkpoint/restart smoke を採用し、旧 `.github/workflows/d972-dovetail.yml` は削除した。
 
-親 broker が branch `sol/157-d972-dovetail-restart` を作成し、次を push / dispatch した。
+親 broker は `bce25e75c60b752337208d7e9fda42dfe5127d78` を基点に branch `sol/157-d972-dovetail-restart` を fast-forward だけで進めた。最終 head は **`66c7398c182fc3348d4714261a615f909e00b666`**。基点との GitHub compare は `ahead=8`, `behind=0`、code-tree 差分は次の 4 paths だけである。
 
-| commit / run | 内容 | 結果 |
+| status | path | 最終 bytes / SHA-256 |
 |---|---|---|
-| `2617bfd701009582e7075dd971a3e1980274f6e1` | 旧 workflow だけを削除 | run `32581574880`: source build、static tests、DMTCP smoke は PASS。campaign が legacy seed の旧 workflow binding を検出して fail-closed、artifact なし |
-| `97d6bf657fff1ea20b00afd5d555346321c79e0f` | v2.1 fresh-genesis rebind を manifest/producer に追加 | run `32582162761`: `RUN_FINAL_STATUS_TBD` |
+| removed | `.github/workflows/d972-dovetail.yml` | — |
+| modified | `.github/workflows/d972-dovetail-v2.yml` | 39088 / `6eb791a13b0cc4131d1e0b5a5141fa9ff0082c5274d08adef90cb82a55d29740` |
+| modified | `search/d972_dovetail_manifest_v2.json` | 15327 / `dc0a67c3bdc5d4a15d5507d27f7eaad8a8364427e5f4480da9643e5a0d599fe7` |
+| modified | `search/d972_dovetail_producer_v2.py` | 41238 / `5f5fc4a729e13f49734fdf77a16c9d042426de092a2a801fc79e1d76785eae2b` |
 
-第一 run の失敗は数学的失敗ではなく、旧 workflow 削除と v1 seed binding の不整合を捕えたものだった。修理では既存 checkpoint を移行せず、`integrity.ready=false` の fresh genesis と旧 row 全体の exact match の場合だけ v2 workflow へ rebind する。precondition drift は `STATE_STOP`。successful predecessor artifact は 0 件なので、この限定は現状に合う。
+修理は run の各停止点を fail-closed のまま順に閉じた。主要な記録は次のとおりである。
 
-最終 branch の固定差分は旧 workflow 削除、`search/d972_dovetail_manifest_v2.json`、`search/d972_dovetail_producer_v2.py` の 3 paths だけである。v2 workflow 自体は 32056 bytes / SHA-256 `86806791346ed4cf9063a7c4fefaaa2c3aa414decc32973a3b4efa5633a41d7f` のまま。新 contract は `d972-dmtcp-whole-process/v2.1`、digest `343ffe0b5c14d186b6e423c449048084c2b6a03e0e651c160a61810887f0c750`。master cron は branch 統合まで旧状態なので、統合時に supervisor bytes と test commit の到達可能性を保つ。
+| commit / run | 結果 |
+|---|---|
+| `2617bfd701009582e7075dd971a3e1980274f6e1` / `32581574880` | build/static/DMTCP smoke PASS。旧 workflow を要求する legacy seed binding で停止、artifact なし。 |
+| `97d6bf657fff1ea20b00afd5d555346321c79e0f` / `32582162761` | fresh-genesis rebind 後、5 分 campaign まで到達。checkpoint 終了契約で停止。 |
+| `de05adcbec00bd7aab2056ed6e206dcc009c494f` / `32582938424` | DMTCP 4.2.0 の checkpoint rc 2 と killed token を実測。reap 前 image 検査 race で停止。 |
+| `4a4e86e0c95c5bba0af0e15a418f4106432a88ae` / `32583373439` | bounded stop/reap/image settle に直し、campaign seal と secret scan PASS。hidden-root upload で停止。 |
+| `45432f0e4b75652dab8c2f7a3ed0f14e36e4bcdd`, `7c59e60644136378270769630376ce031b49bee9`, `213cef57b99d1fb132e09d2bb57c5b309b6bef9b` / `32583769319`, `32584204903`, `32584601248` | upload action の外部 DMTCP log path と内部 restart link の差を切り分け。directory glob を廃止。 |
+| **`66c7398c182fc3348d4714261a615f909e00b666` / `32585104115`** | fresh genesis 5 分 run。全 17 step、envelope seal、tar packaging、artifact upload が **success**。 |
+| 同 head / **`32585468349`** | predecessor `32585104115` を自動選択。安全 archive 展開、envelope 検査、DMTCP restart、generation 1 の再 checkpoint/seal/upload が **success**。 |
+
+fresh seed rebind は `integrity.ready=false` と旧 row 全体の exact match に限定し、existing checkpoint は移行しない。precondition drift は `STATE_STOP`。checkpoint contract は `d972-dmtcp-whole-process/v2.2`、SHA-256 `5025d1cdcd3006c6a51b939aac062313aa4f419f175e53bdac386ac38331ba63`。`dmtcp_command --kcheckpoint` は rc 0 または rc 2 を許し、rc 2 では killed token を必須とし、両枝で restart script、image set、process death を要求する。
+
+Run `32585104115` は checkpoint `rc=2`, launcher `rc=0`, images 2、envelope `e0920b3f9612960a861c9295bc61eff1678928c8371961d435f2227a0b557fb4`。artifact `9478908111` は 59812006 bytes、service digest `sha256:bcdbc5b39ed375c01fce3b14f4528af071279b97cf67bc0f043a10270f5339e7`。run `32585468349` の artifact `9478998154` は 69324966 bytes、service digest `sha256:cea10fbaa0f788e66ee49a6c1efc40bbeeb57d4c3ec0881870c126ce3147d565`。download した tar の `pending-envelope.json` を再読し、generation 1、parent `e092…fb4`、current envelope `a89b05fa79ed2c8692a5f8bd26222d5873358aa058305131ca4dbef862ffd881`、source run `32585468349`、source commit `66c7398…b666` を確認した。
+
+これは provisioning/checkpoint/resume plumbing と UNKNOWN/RESUME artifact の成立であって、探索 cargo の A/B authority や数学的格を上げない。`master` cron は branch 統合まで旧状態なので、統合時に final supervisor bytes と head の到達可能性を保つ。
 
 ### 5.2 WO-157-2 — 83 checker v2
 
@@ -175,6 +191,8 @@ GAP v1_2 は stale comment を `{0,6}` / literal `u={1,13}` に直し、同じ W
 便 §4 の六項、すなわち W/pentagon 原典待ち、(iv)-w/M1、83 M1/M2/M3 と S7′、LEDGER 転記、Lean、独立 non-charming 空性タスクには手を広げていない。P-GRT-1 に後発測定を輸入せず、UNKNOWN を FAIL にせず、今回の数値主張を candidate から格上げしていない。
 
 実装報告は `sol/luna_reply_157a_gha_repair.md`、`sol/luna_reply_157b_83_checker_v2.md`、`sol/luna_reply_157c_pgrt1_prereg.md` に残した。GHA の commit と run ID は §5.1 のとおりである。
+
+なお Windows checker self-test の失敗時に空の `scratchpad/d972-v2-receipt-selftest-krla27pj` が生成され、deny ACL のため exact-path の PowerShell 削除も拒否された。remote commit には含めておらず、数学的 artifact でもないが、作業木監査のため副作用を開示する。
 
 最終条件は次の四点である。
 

@@ -1,0 +1,924 @@
+{
+  "all_pass": true,
+  "canary1_investigation": {
+    "confirmed_different_field": "raw_parent_manifest.rows[0].gradient_sha256 (matched exactly by this module's list-of-[component,element_hex,coefficient]-triples encoding -- see main check above)",
+    "field_investigated": "initial_target.target6.base_gradient.canonical_gradient_sha256",
+    "field_value": "0a2029c8b91b5cf09d52ad215ef69241cdb1d8a5a7afcfaa5fc796886561f9e8",
+    "match_found": null,
+    "note": "the receipt's own description field for both hashes claims the identical convention ('component then exact canonical E4 bytes'), but they are demonstrably different hashes of the same underlying gradient (this module reproduces gradient_sha256 exactly, entry counts match 72==72 in both places); canonical_gradient_sha256 therefore uses some other, unidentified serialization. This does not affect the load-bearing canary-2 check (gradient_sha256), which is fully reproduced.",
+    "status": "UNRESOLVED (GAP)",
+    "variants_tried": {
+      "component_hex_pairs_no_coeff": "e8de8286f4ba738b72d9e4469037baf89a3bf051ec64e52d5ab9854a04ad6b94",
+      "entry_count_plus_identity_blob": "f83547cfa3577e1637c585856fb21aae2bf7ee1d75ec21d6dead9f2e44a5466a",
+      "hex_only_sorted": "f00a165436c92150210ed9d5eda01a34f0b9aa18025372606fd90c5f93f56206",
+      "list_of_dicts": "937873780aca289ebd0adfecae7798992f8f20b25843068ef8103b531aec4abc",
+      "raw_bytes_concat_sorted": "75c07222c4521c5232d0db248f02af4eff63689e21f2eb62bf2ecc98e3b26e07"
+    }
+  },
+  "generated_at_utc": "2026-08-21T14:05:56.428031+00:00",
+  "grade": "candidate; independent second-system reconstruction, 109/109 gradients reproduced exactly against the frozen receipt's own raw_parent_manifest.rows[*].gradient_sha256; not falsifier-reviewed. This is cross-checked evidence, not 'verified' (Lean-reserved term).",
+  "independence_note": "this module reads only the frozen 157en receipt's raw JSON fields and search/d972_b345_seedspan_triple4_v1.py (the shared E4 group-arithmetic asset used across many lanes). It does NOT import, read, or otherwise depend on any search/koubou158_ladder_* file (implementation A) -- verified by inspection of this module's own import list. This is the intended second, independent system for the design's canary-2 (gradient formula vs. direct agreement).",
+  "input_provenance": {
+    "157en_q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "157en_target6_dual_colgen_v2_receipt": {
+      "bytes": 14603356,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json",
+      "sha256": "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "lane": "koubou158-stoch-v0",
+  "row_count": 109,
+  "schema": "koubou158-stoch-gradxcheck/v1",
+  "seed_rows_check": {
+    "all_109_match": true,
+    "all_seeds_d1_zero": true,
+    "all_seeds_match": true,
+    "per_seed": [
+      {
+        "d1_zero": true,
+        "entry_count": 574,
+        "entry_count_match": true,
+        "expected_entry_count": 574,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 1
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 574,
+        "entry_count_match": true,
+        "expected_entry_count": 574,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 2
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 612,
+        "entry_count_match": true,
+        "expected_entry_count": 612,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 3
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 612,
+        "entry_count_match": true,
+        "expected_entry_count": 612,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 4
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 574,
+        "entry_count_match": true,
+        "expected_entry_count": 574,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 5
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 574,
+        "entry_count_match": true,
+        "expected_entry_count": 574,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 6
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 612,
+        "entry_count_match": true,
+        "expected_entry_count": 612,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 7
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 612,
+        "entry_count_match": true,
+        "expected_entry_count": 612,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 8
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2608,
+        "entry_count_match": true,
+        "expected_entry_count": 2608,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 9
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2608,
+        "entry_count_match": true,
+        "expected_entry_count": 2608,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 10
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2619,
+        "entry_count_match": true,
+        "expected_entry_count": 2619,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 11
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2619,
+        "entry_count_match": true,
+        "expected_entry_count": 2619,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 12
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2007,
+        "entry_count_match": true,
+        "expected_entry_count": 2007,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 13
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2007,
+        "entry_count_match": true,
+        "expected_entry_count": 2007,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 14
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2030,
+        "entry_count_match": true,
+        "expected_entry_count": 2030,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 15
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2030,
+        "entry_count_match": true,
+        "expected_entry_count": 2030,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 16
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1455,
+        "entry_count_match": true,
+        "expected_entry_count": 1455,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 17
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1455,
+        "entry_count_match": true,
+        "expected_entry_count": 1455,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 18
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1501,
+        "entry_count_match": true,
+        "expected_entry_count": 1501,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 19
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1501,
+        "entry_count_match": true,
+        "expected_entry_count": 1501,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 20
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 4045,
+        "entry_count_match": true,
+        "expected_entry_count": 4045,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 21
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 4045,
+        "entry_count_match": true,
+        "expected_entry_count": 4045,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 22
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 4134,
+        "entry_count_match": true,
+        "expected_entry_count": 4134,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 23
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 4134,
+        "entry_count_match": true,
+        "expected_entry_count": 4134,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 24
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3461,
+        "entry_count_match": true,
+        "expected_entry_count": 3461,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 25
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3461,
+        "entry_count_match": true,
+        "expected_entry_count": 3461,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 26
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3529,
+        "entry_count_match": true,
+        "expected_entry_count": 3529,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 27
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3529,
+        "entry_count_match": true,
+        "expected_entry_count": 3529,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 28
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2904,
+        "entry_count_match": true,
+        "expected_entry_count": 2904,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 29
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2904,
+        "entry_count_match": true,
+        "expected_entry_count": 2904,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 30
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2995,
+        "entry_count_match": true,
+        "expected_entry_count": 2995,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 31
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2995,
+        "entry_count_match": true,
+        "expected_entry_count": 2995,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 32
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1140,
+        "entry_count_match": true,
+        "expected_entry_count": 1140,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 33
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1140,
+        "entry_count_match": true,
+        "expected_entry_count": 1140,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 34
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1241,
+        "entry_count_match": true,
+        "expected_entry_count": 1241,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 35
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1241,
+        "entry_count_match": true,
+        "expected_entry_count": 1241,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 36
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2116,
+        "entry_count_match": true,
+        "expected_entry_count": 2116,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 37
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2116,
+        "entry_count_match": true,
+        "expected_entry_count": 2116,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 38
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2164,
+        "entry_count_match": true,
+        "expected_entry_count": 2164,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 39
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2164,
+        "entry_count_match": true,
+        "expected_entry_count": 2164,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 40
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1715,
+        "entry_count_match": true,
+        "expected_entry_count": 1715,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 41
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1715,
+        "entry_count_match": true,
+        "expected_entry_count": 1715,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 42
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1789,
+        "entry_count_match": true,
+        "expected_entry_count": 1789,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 43
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1789,
+        "entry_count_match": true,
+        "expected_entry_count": 1789,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 44
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2017,
+        "entry_count_match": true,
+        "expected_entry_count": 2017,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 45
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2017,
+        "entry_count_match": true,
+        "expected_entry_count": 2017,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 46
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2056,
+        "entry_count_match": true,
+        "expected_entry_count": 2056,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 47
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2056,
+        "entry_count_match": true,
+        "expected_entry_count": 2056,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 48
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1419,
+        "entry_count_match": true,
+        "expected_entry_count": 1419,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 49
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1419,
+        "entry_count_match": true,
+        "expected_entry_count": 1419,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 50
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1444,
+        "entry_count_match": true,
+        "expected_entry_count": 1444,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 51
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1444,
+        "entry_count_match": true,
+        "expected_entry_count": 1444,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 52
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 844,
+        "entry_count_match": true,
+        "expected_entry_count": 844,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 53
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 844,
+        "entry_count_match": true,
+        "expected_entry_count": 844,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 54
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 874,
+        "entry_count_match": true,
+        "expected_entry_count": 874,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 55
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 874,
+        "entry_count_match": true,
+        "expected_entry_count": 874,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 56
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3456,
+        "entry_count_match": true,
+        "expected_entry_count": 3456,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 57
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3456,
+        "entry_count_match": true,
+        "expected_entry_count": 3456,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 58
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3521,
+        "entry_count_match": true,
+        "expected_entry_count": 3521,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 59
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3521,
+        "entry_count_match": true,
+        "expected_entry_count": 3521,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 60
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2866,
+        "entry_count_match": true,
+        "expected_entry_count": 2866,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 61
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2866,
+        "entry_count_match": true,
+        "expected_entry_count": 2866,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 62
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2941,
+        "entry_count_match": true,
+        "expected_entry_count": 2941,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 63
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2941,
+        "entry_count_match": true,
+        "expected_entry_count": 2941,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 64
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2297,
+        "entry_count_match": true,
+        "expected_entry_count": 2297,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 65
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2297,
+        "entry_count_match": true,
+        "expected_entry_count": 2297,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 66
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2364,
+        "entry_count_match": true,
+        "expected_entry_count": 2364,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 67
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2364,
+        "entry_count_match": true,
+        "expected_entry_count": 2364,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 68
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 570,
+        "entry_count_match": true,
+        "expected_entry_count": 570,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 69
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 570,
+        "entry_count_match": true,
+        "expected_entry_count": 570,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 70
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 627,
+        "entry_count_match": true,
+        "expected_entry_count": 627,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 71
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 627,
+        "entry_count_match": true,
+        "expected_entry_count": 627,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 72
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1722,
+        "entry_count_match": true,
+        "expected_entry_count": 1722,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 73
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1722,
+        "entry_count_match": true,
+        "expected_entry_count": 1722,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 74
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1852,
+        "entry_count_match": true,
+        "expected_entry_count": 1852,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 75
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1852,
+        "entry_count_match": true,
+        "expected_entry_count": 1852,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 76
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1146,
+        "entry_count_match": true,
+        "expected_entry_count": 1146,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 77
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1146,
+        "entry_count_match": true,
+        "expected_entry_count": 1146,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 78
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1239,
+        "entry_count_match": true,
+        "expected_entry_count": 1239,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 79
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1239,
+        "entry_count_match": true,
+        "expected_entry_count": 1239,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 80
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3202,
+        "entry_count_match": true,
+        "expected_entry_count": 3202,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 81
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3202,
+        "entry_count_match": true,
+        "expected_entry_count": 3202,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 82
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3275,
+        "entry_count_match": true,
+        "expected_entry_count": 3275,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 83
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 3275,
+        "entry_count_match": true,
+        "expected_entry_count": 3275,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 84
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2605,
+        "entry_count_match": true,
+        "expected_entry_count": 2605,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 85
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2605,
+        "entry_count_match": true,
+        "expected_entry_count": 2605,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 86
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2651,
+        "entry_count_match": true,
+        "expected_entry_count": 2651,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 87
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2651,
+        "entry_count_match": true,
+        "expected_entry_count": 2651,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 88
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2060,
+        "entry_count_match": true,
+        "expected_entry_count": 2060,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 89
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2060,
+        "entry_count_match": true,
+        "expected_entry_count": 2060,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 90
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2118,
+        "entry_count_match": true,
+        "expected_entry_count": 2118,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 91
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2118,
+        "entry_count_match": true,
+        "expected_entry_count": 2118,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 92
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2865,
+        "entry_count_match": true,
+        "expected_entry_count": 2865,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 93
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2865,
+        "entry_count_match": true,
+        "expected_entry_count": 2865,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 94
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2931,
+        "entry_count_match": true,
+        "expected_entry_count": 2931,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 95
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2931,
+        "entry_count_match": true,
+        "expected_entry_count": 2931,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 96
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2263,
+        "entry_count_match": true,
+        "expected_entry_count": 2263,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 97
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2263,
+        "entry_count_match": true,
+        "expected_entry_count": 2263,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 98
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2319,
+        "entry_count_match": true,
+        "expected_entry_count": 2319,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 99
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2319,
+        "entry_count_match": true,
+        "expected_entry_count": 2319,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 100
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1694,
+        "entry_count_match": true,
+        "expected_entry_count": 1694,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 101
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1694,
+        "entry_count_match": true,
+        "expected_entry_count": 1694,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 102
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1749,
+        "entry_count_match": true,
+        "expected_entry_count": 1749,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 103
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1749,
+        "entry_count_match": true,
+        "expected_entry_count": 1749,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 104
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1109,
+        "entry_count_match": true,
+        "expected_entry_count": 1109,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 105
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1759,
+        "entry_count_match": true,
+        "expected_entry_count": 1759,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 106
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 2036,
+        "entry_count_match": true,
+        "expected_entry_count": 2036,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 107
+      },
+      {
+        "d1_zero": true,
+        "entry_count": 1160,
+        "entry_count_match": true,
+        "expected_entry_count": 1160,
+        "gradient_sha256_match": true,
+        "seed_index_1based": 108
+      }
+    ],
+    "seed_count": 108
+  },
+  "spec_source": "docs/notes/direct_membership_design_v1_addendum_v1_1.md section \"S2.3' 追記\" (chain-rule box formula), cross-checked against ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json raw_parent_manifest",
+  "target_row_check": {
+    "d1_zero_canary": true,
+    "match": true,
+    "receipt_entry_count": 72,
+    "receipt_gradient_sha256": "0cb9f2a4c2a76c6042091b4a484d1d74e8170810cd30f3049410be41e713b7b8",
+    "reconstructed_entry_count": 72,
+    "reconstructed_gradient_sha256": "0cb9f2a4c2a76c6042091b4a484d1d74e8170810cd30f3049410be41e713b7b8",
+    "reconstructed_word_length": 72,
+    "row_index": 0
+  }
+}

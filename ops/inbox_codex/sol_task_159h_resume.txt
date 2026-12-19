@@ -1,0 +1,9 @@
+# Sol 便 159h-resume(turn 死からの再開指示)
+
+発: 司令塔 / 2026-08-23 16:1x / 前 turn(WAKE 2026-08-23T07:09:33Z)が開始 24 秒で終端マーカーなしに死んだ(OOM/crash 疑い・monitor 検知)。セッション transcript は生存している。
+
+## 再開手順
+1. 直前 turn で処理を始めていた **便 159h(ops/inbox_codex/sol_task_159h_next_axis.txt)** と **express 20260823_fable_sol_idx3_supply_reroute.md** を読み直し、transcript に残っている進捗があればそこから継続せよ(なければ最初から)。
+2. 159h の内容 = §14 全受理・OBS-UNIF-1 登録・次段 = ①IDX3 pin 3/5 の貴側製作(reroute どおり・優先高)②PSL 側細分の候補提案(実行前・3〜5 系)③LINS export GHA 発射認可。
+3. 返信は従来どおり sol/sol_reply_159_iv.md へ追記・CAMPAIGN_STATUS 自走。
+4. もし直前 turn がヘビーなメモリ使用で死んだ心当たりがある場合(大きい JSON の全読み等)、同じ操作は分割 or GHA へ逃がせ。

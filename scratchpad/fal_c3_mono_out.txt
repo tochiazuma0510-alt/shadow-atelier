@@ -1,0 +1,39 @@
+M1  ANALYTIC argument (exact, no numerics):
+    T_9((z+1/z)/2) = (z^9 + 1/z^9)/2.  Put u = z^9.  Then T_9 = w  <=>  u + 1/u = 2w,
+    i.e. u = w +- sqrt(w^2-1), and the 9 sheets are z_j = zeta_9^j u^{1/9}, with
+    x_j = (z_j + 1/z_j)/2 invariant under z -> 1/z.
+    mu1: phi = 2/(1+T_9), so w(t) = 2/t - 1.
+    * t -> 0 :  w ~ 2/t , u ~ 4/t , so s_j = 1/x_j ~ 2 (t/4)^{1/9} zeta_9^{-j}.
+      Lemma BR says s_j = zeta_9^j c^{-1/9} t^{1/9}; c^{-1/9} = 128^{1/9} = 2^{7/9}
+      and 2*4^{-1/9} = 2^{1-2/9} = 2^{7/9}  -- MATCH, with j_BR = -j_param.
+      2*4^(-1/9) = 1.7144879657061456    128^(1/9) = 1.7144879657061456
+    * gamma_0 (t -> t e^{2 pi i}) : u ~ 4/t picks up e^{-2 pi i}, u^{1/9} -> zeta_9^-1 u^{1/9},
+      z_j -> z_{j-1}; in BR labels j_BR -> j_BR + 1.  => m(gamma_0) = SH  (a THEOREM).
+    * gamma_1 (loop around t=1) : w -> 1 and u -> 1 is exactly the branch point of
+      u = w + sqrt(w^2-1); the monodromy is u -> 1/u, and since the loop stays in a
+      neighbourhood of u=1 where the 9th root is single valued and ~1, u^{1/9} -> u^{-1/9}
+      with NO extra zeta_9.  Hence x_j = (zeta^j u^{1/9} + zeta^-j u^{-1/9})/2 -> x_{-j}.
+      => m(gamma_1) = INV  EXACTLY.  c = 0 in 'j -> c - j'.  No floating point used.
+    * the fixed point of m(gamma_1) is j=0, and along real t in (0,1) x_0 is real and
+      -> 1 as t -> 1 : x=1 is precisely the SIMPLE root of T_9 - 1.  Consistent.
+
+M2  numerical confirmation through the SAME parametrisation (independent of the
+    cert's numpy.roots tracker):
+    gamma_0 : u^{1/9} multiplied by zeta_9^8  (|ratio|-1 = 0.00e+00)
+    => z_j -> z_{j+8}, i.e. in BR labels m(gamma_0) = SH^1
+    gamma_1 : u -> 0.055728+0.000000j (u0 = 17.944272+0.000000j) ; u*u0 = 1.000000000+0.000000000j  => u -> 1/u : True
+    gamma_1 : u^{1/9} -> 0.725563+0.000000j ; (r2*r0) = 1.000000000+0.000000000j => r2 = 1/r0 (no extra zeta_9) : True
+    induced permutation of the 9 sheets by gamma_1 : [0, 8, 7, 6, 5, 4, 3, 2, 1]   == INV (j -> -j) : True
+    complex conjugation on the fibre at real t: x_j real-conjugates to x_{-j} since
+    r0 is real (>0) and conj(zeta^j) = zeta^-j  =>  c.c. = INV  (BR-3, c_dih > 0).
+    r0 imaginary part = 0.00e+00 (real)
+
+M3  is a SIGN ever chosen by the census/roster anywhere?
+    <Xbar> cap <Ybar> = identity only : True
+    => the coset Xbar^{e} <Ybar> contains Xbar^a Ybar^-a for exactly a = e,
+       and NEVER for a = -e (e != 0).  The census is never offered a +/- choice.
+    C_{D9}(Ybar_dih) = [(0, 0), (8, 1)]  => the coset r^{e} C contains r^{e} and r^{e+8}s, NEVER r^{-e} (e != 0): True
+    Psi' (k -> -k) maps rotations to rotations, so 'the component is a rotation'
+    is invariant under the roster-swapping involution and carries NO orientation.
+
+wrote fal_c3_mono_out.json

@@ -1,0 +1,8 @@
+﻿=== PILOT-2 ben2 / step B : rrqr_fast == rrqr_ref ===
+k=2 N=100 rows=123 : piv identical true | max rel pivnorm diff 0.000e+00 | rank 97==97 true | dim 4==4 | echelon pivots true | max|dE| 7.328e-77 | ref 3.24s fast 1.32s speedup 2.46x
+k=2 N=160 rows=194 : piv identical true | max rel pivnorm diff 0.000e+00 | rank 157==157 true | dim 4==4 | echelon pivots true | max|dE| 1.011e-76 | ref 12.50s fast 5.71s speedup 2.19x
+k=6 N=120 rows=147 : piv identical true | max rel pivnorm diff 0.000e+00 | rank 106==106 true | dim 15==15 | echelon pivots true | max|dE| 5.182e-75 | ref 5.42s fast 2.51s speedup 2.16x
+
+[G4'-equiv] rrqr_fast is bit-level equivalent to rrqr_ref on all probes : true
+EXPORTED= scratchpad/pilot2_ben2_b_rrqr_equiv_out.json
+DONE

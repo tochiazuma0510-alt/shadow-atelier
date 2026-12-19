@@ -1,0 +1,54 @@
+== CONNECT ben1 : exact local expansions (all arithmetic exact) ==
+series truncation K = 26
+phi = k * X4^3 / B ,  k = -3456
+Q = +8*X1X3 -8*X2X2 +6*X2X4 +6*X3X3 -9*X4X4
+C = +32*X1X1X4 -32*X2X2X2 -48*X2X2X4 -54*X2X4X4 +54*X3X3X4 -45*X4X4X4
+B = +256*X1X1X1 +1152*X1X2X2 +432*X1X2X4 +540*X1X4X4 +432*X2X2X3 -648*X2X3X4 +108*X3X3X3 +1539*X3X4X4 -1728*X4X4X4
+
+-- points lie on X --
+   P_0    ['1', '0', '0', '0'] Q=0 C=0
+   P_1    ['3', '6', '-12', '8'] Q=0 C=0
+   P_inf  ['3', '-6', '-12', '-8'] Q=0 C=0
+   R      ['3', '0', '-4', '0'] Q=0 C=0
+
+-- [G-C3](i)  P_0 = (1:0:0:0) ; chart X1=1 ; LOCAL PARAMETER s := X2/X1 --
+   ord_P0(X2/X1) = 1  ord_P0(X3/X1) = 2  ord_P0(X4/X1) = 3
+   X3/X1 = 1*s^2 -3/2*s^4
+   X4/X1 = 1*s^3 3/2*s^5 9/4*s^7
+   gamma_3 := lim (X4/X1)/s^3 = 1    (spec sec.3.5 writes c0 = -27/2 * gamma_3^3)
+   ord_P0(B/X1^3) = 0   (B/X1^3)(P_0) = 256
+   ord_P0(phi) = 9
+   phi/s^9 =  -27/2*s^0 -2187/16*s^4
+   ==> c0 = -27/2
+   check  c0 == -27/2 * gamma_3^3 : True
+   [c0]_3 =  {2: 2}  representative 4    ( [2]^2 = 4 ?  True )
+   [c0]_9 =  {3: 3, 2: 8}  representative 6912    (UC-4: full 9th-power class)
+
+-- [G-C4] Lemma SYM : independent expansion at P_1 and P_inf --
+   P_1 = ['3', '6', '-12', '8'] : chart X1=1 , local parameter s_1 := X2/X1 - (2)
+   ord_P1(phi - 1) = 9
+   ==> c1 = -27/524288
+   [c1]_3 rep = 4    [c1]_9 rep = 6912
+   P_inf = ['3', '-6', '-12', '-8'] : chart X1=1 , local parameter s_inf := X2/X1 - (-2)
+   ord_Pinf(1/phi) = 9
+   ==> c_inf = 27/524288
+   [c_inf]_3 rep = 4    [c_inf]_9 rep = 6912
+
+   [G-C4] SYM  [c0]_9 == [c1]_9 == [c_inf]_9 : True
+   [G-C4] SYM  [c0]_3 == [c1]_3 == [c_inf]_3 : True
+
+-- chart-escape locus for [G-C2] : the point R (X4=0, B=0) --
+   R = ['3', '0', '-4', '0'] : chart X1=1 , local parameter u := X2/X1 - (0)
+   ord_R(X4/X1) = 3   ord_R(B/X1^3) = 9   ord_R(phi) = 0
+   ==> phi(R) = 2
+   ord_R(X2/X1) = 1  -> ord_R(v = X2/X4) = -2
+
+-- labelling asymptotics used by [G-C2] (chart X4=1, v = X2/X4) --
+   v = (X2/X1)/(X4/X1) : ord_P0 = -2
+   s^2 * v =  1*s^1 -3/2*s^3
+   ==> v = s^-2 * (0 + 1*s + 0*s^2 + ...)
+   b = X3/X4 : ord_P0 = -1
+   s^1 * b =  1*s^2 -3*s^4
+
+-- phi/s^9 as an exact series in s (input to the numeric Puiseux inversion) --
+   phi = s^9 * (-27/2*s^0 -2187/16*s^4 -6561/32*s^6 -741393/512*s^8 -729/8*s^9 + ...)

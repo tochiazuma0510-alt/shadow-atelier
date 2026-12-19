@@ -1,0 +1,13 @@
+out := "C:/Users/81905/Desktop/shadow-atelier/scratchpad/pilot2_ben6_f4_gtprobe_out.txt";;
+PrintTo(out, "");
+x := Indeterminate(Rationals,"x");;
+f := x^9-x-1;;
+AppendTo(out, "probe x^9-x-1 irreducible = ", IsIrreducible(f), "\n");
+t := GaloisType(f);;
+AppendTo(out, "probe x^9-x-1 GaloisType = 9T", t, " order ", Size(TransitiveGroup(9,t)), "\n");
+g := x^9+x^8-8*x^7-7*x^6+21*x^5+15*x^4-20*x^3-10*x^2+5*x+1;;
+AppendTo(out, "probe C9 (subfield of Q(zeta_19)) irreducible = ", IsIrreducible(g), "\n");
+t2 := GaloisType(g);;
+AppendTo(out, "probe C9 GaloisType = 9T", t2, " order ", Size(TransitiveGroup(9,t2)), "\n");
+AppendTo(out, "DONE\n");
+QUIT;

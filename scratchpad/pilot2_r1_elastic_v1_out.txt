@@ -1,0 +1,37 @@
+=== PILOT-2 R-1 replacement: independent re-derivation (mathematician) ===
+convention: left-to-right, i^(a*b) = (i^a)^b ; a^g = g^-1 a g
+
+member 1: |G|=504 C_S9(G)=1 | order3 solutions: 1 g=(3, 3, 1, 1, 1) ord=3 inG=False | pi(u)(3, 3, 1, 1, 1) fix3 pi(v)(3, 3, 1, 1, 1) fix3 F3=6 g(X/C3)=0.0
+    x<->y: n_sol=0  (no involution)
+    x<->z: n_sol=0  (no involution)
+    y<->z: n_sol=0  (no involution)
+member 2: |G|=504 C_S9(G)=1 | order3 solutions: 1 g=(3, 3, 3) ord=3 inG=True | pi(u)(3, 3, 3) fix0 pi(v)(3, 3, 3) fix0 F3=0 g(X/C3)=2.0
+    x<->y: n_sol=1 S=(2, 2, 2, 2, 1) Fix(S)=1 F_tau=2 g(X/C2)=2.0 inG=True
+    x<->z: n_sol=1 S=(2, 2, 2, 2, 1) Fix(S)=1 F_tau=2 g(X/C2)=2.0 inG=True
+    y<->z: n_sol=1 S=(2, 2, 2, 2, 1) Fix(S)=1 F_tau=2 g(X/C2)=2.0 inG=True
+member 3: |G|=504 C_S9(G)=1 | order3 solutions: 1 g=(3, 3, 1, 1, 1) ord=3 inG=False | pi(u)(3, 3, 1, 1, 1) fix3 pi(v)(3, 3, 1, 1, 1) fix3 F3=6 g(X/C3)=0.0
+    x<->y: n_sol=0  (no involution)
+    x<->z: n_sol=0  (no involution)
+    y<->z: n_sol=0  (no involution)
+member 4: |G|=504 C_S9(G)=1 | order3 solutions: 0  -> NO order-3 automorphism
+    x<->y: n_sol=0  (no involution)
+    x<->z: n_sol=0  (no involution)
+    y<->z: n_sol=1 S=(2, 2, 2, 2, 1) Fix(S)=1 F_tau=2 g(X/C2)=2.0 inG=True
+member 5: |G|=504 C_S9(G)=1 | order3 solutions: 0  -> NO order-3 automorphism
+    x<->y: n_sol=0  (no involution)
+    x<->z: n_sol=1 S=(2, 2, 2, 2, 1) Fix(S)=1 F_tau=2 g(X/C2)=2.0 inG=True
+    y<->z: n_sol=0  (no involution)
+member 6: |G|=504 C_S9(G)=1 | order3 solutions: 0  -> NO order-3 automorphism
+    x<->y: n_sol=1 S=(2, 2, 2, 2, 1) Fix(S)=1 F_tau=2 g(X/C2)=2.0 inG=True
+    x<->z: n_sol=0  (no involution)
+    y<->z: n_sol=0  (no involution)
+
+=== v1's Relabel-conjugator procedure: counterexample (member #2) ===
+  Relabel(0, 1, 2): n_conj=1 order=1 ctype=(1, 1, 1, 1, 1, 1, 1, 1, 1) inG=True
+  Relabel(0, 2, 1): n_conj=1 order=9 ctype=(9,) inG=True
+  Relabel(1, 0, 2): n_conj=1 order=2 ctype=(2, 2, 2, 2, 1) inG=True
+  Relabel(1, 2, 0): n_conj=1 order=3 ctype=(3, 3, 3) inG=True
+  Relabel(2, 0, 1): n_conj=1 order=3 ctype=(3, 3, 3) inG=True
+  Relabel(2, 1, 0): n_conj=1 order=9 ctype=(9,) inG=True
+  -> transposition-type relabels give order-9 conjugators, which are
+     geometrically impossible: h_tau^2 in Aut(phi) = C_S9(G) = 1.

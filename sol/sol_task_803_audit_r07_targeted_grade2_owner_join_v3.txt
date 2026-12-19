@@ -1,0 +1,63 @@
+Sol(max) Task803: hostile correctness and performance audit of targeted grade-two owner join v3
+
+Role: independent auditor only. Process every numbered section below, first
+to last. Do not edit code, run GHA, commit, push, or perform a large local
+calculation. Write the complete ruling only to
+`sol/sol_reply_803_audit_r07_targeted_grade2_owner_join_v3.md`.
+
+1. Read in full:
+
+- `sol/luna_task_799_r07_targeted_grade2_owner_generated_join_v3.md`
+- `sol/luna_reply_799_r07_targeted_grade2_owner_generated_join_v3.md`
+- `sol/luna_reply_790_r07_targeted_grade2_owner_generated_join_v2.md`
+- `sol/proof_r07_canonical_p1_dag_degree2_lift_v483.md`
+- `search/d972_r07_targeted_grade2_owner_generated_join_v2.py`
+- `search/check_d972_r07_targeted_grade2_owner_generated_join_v2.py`
+- `search/d972_r07_targeted_grade2_owner_generated_join_v3.py`
+- `search/check_d972_r07_targeted_grade2_owner_generated_join_v3.py`
+
+2. Decide the exact source type. Confirm or refute that each authenticated P1
+cache row is the 145,152-trit / 36,288-byte source degree-two component, while
+Task554 reconstructs a separate 96,776-trit precision-one truncation. Check
+that v3 binds cache offset/length/row receipt/predecessor/ancestry and
+`p1_sha256` to the intended object, does not concatenate/substitute the two
+grades, and never infers either from a physical row or caller payload.
+
+3. Independently inspect the producer and checker fixtures. Run only bounded
+py_compile/selftests. Confirm that the honest distinct pair accepts and all
+specified cache mutation, row swap, offset, precision-one mutation, width and
+grade-substitution cases reject for the intended reason rather than an
+unrelated malformed fixture.
+
+4. Hostile path/correctness audit. Check sequential node order, exact P1 DAG
+and Task554 reconstruction, connection descriptors, actor-word order, source
+versus physical types, complete EOF semantics, and the reported first new
+stop `NOT_READY:implementation.physical_lift.occurrence_aggregation`. Reject
+any path that can emit MEMBER/NONMEMBER before the complete preregistered
+universe and independent physical replay.
+
+5. Hostile performance audit, explicitly including hidden asymptotics. Trace
+every production and checker call to `_instruction`, `basis`,
+`basis_descriptor`, `literal_dag`, `p1_instruction_row`, and Task554 row
+reconstruction. Decide whether processing 8,059 nodes repeatedly rescans the
+instruction/cache prefix from row zero, recursively reopens prior nodes, or
+otherwise becomes O(8059^2) / repeated-DAG expansion. Reject needless whole-
+cache materialization, full-history copying, duplicate decoding, or repeated
+prefix authentication. State the smallest bounded repair if found (for
+example one forward streaming cursor plus compact authenticated metadata and
+direct row offsets); do not ask for a generalized framework or unrelated
+selftests.
+
+6. Confirm v2's inverse physical-row source join remains absent and that no
+new search or production selftest was added. Verify file byte/SHA receipts.
+
+7. Give exactly one terminal:
+
+- `VERDICT=PASS_TARGETED_GRADE2_OWNER_JOIN_V3` and
+  `SAFE_TO_BUILD_PHYSICAL_SUCCESSOR=yes`; or
+- `VERDICT=FAIL_TARGETED_GRADE2_OWNER_JOIN_V3` and
+  `SAFE_TO_BUILD_PHYSICAL_SUCCESSOR=no`, naming the smallest concrete
+  correctness/performance blocker(s).
+
+Also state `FRESH_RHO2/GRADE2_MEMBER/A0/COMMON/COMPATIBLE_LIFT/FAKE/IHARA=NOT_CLAIMED`
+and `verified=false`.

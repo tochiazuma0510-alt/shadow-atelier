@@ -1,0 +1,7 @@
+﻿=== PILOT-2 ben2 / step G : production tag=k2N717 k=2 N=717 budget=240.0 s ===
+[resume] step 107/718  t_mgs so far 231.2 s  (call #2)
+    step  150/ 718  pivnorm 8.4068e-01  [84 s]
+    step  200/ 718  pivnorm 7.1994e-01  [188 s]
+[mgs] 131 steps this call (241.4 s)  ->  238/718 done  total mgs 472.6 s
+[checkpoint] written in 4.3 s (81.9 MB) -- RE-INVOKE with the same tag to resume
+RESUME_NEEDED step=238/718

@@ -1,0 +1,412 @@
+﻿gap.exe : Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprim
+e_and_controls_v1.g:112
+発生場所 C:\Users\81905\Desktop\shadow-atelier\gap.ps1:13 文字:1
++ & "$gapRoot\runtime\opt\gap-4.16.0\gap.exe" -q --quitonbreak -o 2g @E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Syntax warning:...ntrols_v1.g:112:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  posOf := function(g) return Position(Els, g); end;;
+                                       ^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:132
+    Dx := List([1..n], i->zero3);;  Dy := List([1..n], i->zero3);;
+                   ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:132
+    Dx := List([1..n], i->zero3);;  Dy := List([1..n], i->zero3);;
+                                                   ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:133
+    pre := Identity(PN);;
+                    ^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:135
+      if l = 1 then Dx[posOf(pre)] := Dx[posOf(pre)] + one3;  pre := pre*x;
+                       ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:135
+      if l = 1 then Dx[posOf(pre)] := Dx[posOf(pre)] + one3;  pre := pre*x;
+                                         ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:135
+      if l = 1 then Dx[posOf(pre)] := Dx[posOf(pre)] + one3;  pre := pre*x;
+                                                                         ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:136
+      elif l = -1 then pre := pre*x^-1;  Dx[posOf(pre)] := Dx[posOf(pre)] + negone3;
+                                  ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:136
+      elif l = -1 then pre := pre*x^-1;  Dx[posOf(pre)] := Dx[posOf(pre)] + negone3;
+                                            ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:136
+      elif l = -1 then pre := pre*x^-1;  Dx[posOf(pre)] := Dx[posOf(pre)] + negone3;
+                                                              ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:137
+      elif l = 2 then Dy[posOf(pre)] := Dy[posOf(pre)] + one3;  pre := pre*y;
+                         ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:137
+      elif l = 2 then Dy[posOf(pre)] := Dy[posOf(pre)] + one3;  pre := pre*y;
+                                           ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:137
+      elif l = 2 then Dy[posOf(pre)] := Dy[posOf(pre)] + one3;  pre := pre*y;
+                                                                           ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:138
+      elif l = -2 then pre := pre*y^-1;  Dy[posOf(pre)] := Dy[posOf(pre)] + negone3;
+                                  ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:138
+      elif l = -2 then pre := pre*y^-1;  Dy[posOf(pre)] := Dy[posOf(pre)] + negone3;
+                                            ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:138
+      elif l = -2 then pre := pre*y^-1;  Dy[posOf(pre)] := Dy[posOf(pre)] + negone3;
+                                                              ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:159
+  imgU3 := List(KD3, v -> v*P3mat - v);;
+                            ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:167
+    mword := FreeReduce(Concatenation(w, RepWord(m0xy, -k)));;
+                                                 ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:168
+    ev := evXY(mword, x, y);;
+          ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:168
+    ev := evXY(mword, x, y);;
+                      ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:168
+    ev := evXY(mword, x, y);;
+                         ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:169
+    if ev <> Identity(PN) then Error("PhiMap3 BOOKKEEPING-FAIL"); fi;
+                      ^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:170
+    return [Fox3(mword), k mod 3];;
+            ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:191
+    for p in pivotsU3 do
+             ^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:215
+    return SolutionMat(redBasisCache3, RedVec3(fullvec));;
+                       ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:215
+    return SolutionMat(redBasisCache3, RedVec3(fullvec));;
+                                       ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:248
+    supp := Filtered([1..dBasis3], i -> xic[i] <> zero3);;
+                         ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:252
+      for r in [1..cnt] do Append(ww, basisWords3[i]); od;;
+                                      ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:260
+    phiW := PhiMap3(ww);;
+            ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:274
+    RRw := BuildRword3(Fsigma, ww, m, u);;
+           ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:275
+    phi1w := PhiMap3(RRw[1]);;  phi2w := PhiMap3(RRw[2]);;
+             ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:275
+    phi1w := PhiMap3(RRw[1]);;  phi2w := PhiMap3(RRw[2]);;
+                                         ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:276
+    v1w := RedVec3(Concatenation(phi1w[1],[phi1w[2]*one3]));;
+           ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:277
+    v2w := RedVec3(Concatenation(phi2w[1],[phi2w[2]*one3]));;
+           ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:290
+    RR0 := BuildRword3(Fsigma, [], m, u);;
+           ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:291
+    phi10 := PhiMap3(RR0[1]);;  phi20 := PhiMap3(RR0[2]);;
+             ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:291
+    phi10 := PhiMap3(RR0[1]);;  phi20 := PhiMap3(RR0[2]);;
+                                         ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:292
+    r1coeffs := ExpressInBasis3(Concatenation(phi10[1],[phi10[2]*one3]));;
+                ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:293
+    r2coeffs := ExpressInBasis3(Concatenation(phi20[1],[phi20[2]*one3]));;
+                ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:295
+    for j in [1..dBasis3] do
+                 ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:296
+      RRj := BuildRword3(Fsigma, basisWords3[j], m, u);;
+             ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:296
+      RRj := BuildRword3(Fsigma, basisWords3[j], m, u);;
+                                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:297
+      phi1j := PhiMap3(RRj[1]);;  phi2j := PhiMap3(RRj[2]);;
+               ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:297
+      phi1j := PhiMap3(RRj[1]);;  phi2j := PhiMap3(RRj[2]);;
+                                           ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:298
+      c1j := ExpressInBasis3(Concatenation(phi1j[1],[phi1j[2]*one3])) - r1coeffs;;
+             ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:299
+      c2j := ExpressInBasis3(Concatenation(phi2j[1],[phi2j[2]*one3])) - r2coeffs;;
+             ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:306
+    augMat := List([1..dBasis3], j -> Concatenation(TransposedMat(Mstack)[j],
+                       ^^^^^^^
+
+
+################ WINDOW [ 1152, 154161 ] ################
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:307
+              [ TVec3[j], GVec3[j], AVec3[j], BVec3[j] ]));;
+                ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:307
+              [ TVec3[j], GVec3[j], AVec3[j], BVec3[j] ]));;
+                          ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:307
+              [ TVec3[j], GVec3[j], AVec3[j], BVec3[j] ]));;
+                                    ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:307
+              [ TVec3[j], GVec3[j], AVec3[j], BVec3[j] ]));;
+                                              ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:314
+      for lv in leftNullAug do
+          ^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:321
+      for j in [1..dBasis3] do
+                   ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:322
+        RRj := BuildRword3(Fsigma, basisWords3[j], m, u);;
+               ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:322
+        RRj := BuildRword3(Fsigma, basisWords3[j], m, u);;
+                                   ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:323
+        phi1j := PhiMap3(RRj[1]);;  phi2j := PhiMap3(RRj[2]);;
+                 ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:323
+        phi1j := PhiMap3(RRj[1]);;  phi2j := PhiMap3(RRj[2]);;
+                                             ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:324
+        c1j := ExpressInBasis3(Concatenation(phi1j[1],[phi1j[2]*one3]));;
+               ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:325
+        c2j := ExpressInBasis3(Concatenation(phi2j[1],[phi2j[2]*one3]));;
+               ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:326
+        ej := List([1..dBasis3], k->zero3);;  ej[j] := one3;;
+                       ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:336
+      wr := WitnessFromXi(xiAug);;  witnessWord := wr[1];;  support := wr[2];;
+            ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:337
+      wt := TestWitness(Fsigma, witnessWord, m, u);;
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:355
+  pc1idx := First([1..dBasis3], j -> AVec3[j]=zero3 and BVec3[j]=zero3);;
+                                     ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:355
+  pc1idx := First([1..dBasis3], j -> AVec3[j]=zero3 and BVec3[j]=zero3);;
+                                                        ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:377
+  charmingSet := Filtered([0..Nord-1], mm -> Gcd(2*mm+1,Nord)=1);;
+                                                        ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:379
+  TTfn := function(g) return dlt*g*dlt^-1; end;;
+                             ^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:379
+  TTfn := function(g) return dlt*g*dlt^-1; end;;
+                                   ^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:380
+  THfn := function(g) return Dlt*g*Dlt^-1; end;;
+                             ^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:380
+  THfn := function(g) return Dlt*g*Dlt^-1; end;;
+                                   ^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:381
+  RtOfFn := function(m,f) local Wd; Wd := y^m*f; return TTfn(TTfn(Wd))*TTfn(Wd)*Wd; end;;
+                                          ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:381
+  RtOfFn := function(m,f) local Wd; Wd := y^m*f; return TTfn(TTfn(Wd))*TTfn(Wd)*Wd; end;;
+                                                        ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:381
+  RtOfFn := function(m,f) local Wd; Wd := y^m*f; return TTfn(TTfn(Wd))*TTfn(Wd)*Wd; end;;
+                                                             ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_mprime_and_cont
+rols_v1.g:381
+  RtOfFn := function(m,f) local Wd; Wd := y^m*f; return TTfn(TTfn(Wd))*TTfn(Wd)*Wd; end;;
+                                                                       ^^^^
+dimV3=98 dBasis3=98
+
+[NC-1] PC-fam-n4 (y^4 x^-4) BARE (w=[], no correction) charming filter:
+  (a,b,gamma)_f=[ -8, 8, 0 ] legal=true charming=false direct_verify=true  [PREDICTION: charming must be FALSE]
+[PC-1] N-basis-word #1 with (a,b)=(0,0) mod3, BARE (w=[]) charming filter:
+  (a,b,gamma)_f=[ -6, -6, 2 ] legal=true charming=false direct_verify=false  [PREDICTION: charming must be TRUE]
+
+[m'-sweep] K3_ord=36 confirmed -- testing m'=m,m+12,m+24 for every prior DIES candidate
+  [C6-elt4] m_base=0 testing m'=[ 0, 12, 24 ]
+    m'=0: SOLVABLE -- witness_support=15 legal=true charming=false direct_verify=false
+    m'=12: SOLVABLE -- witness_support=45 legal=true charming=false direct_verify=false
+    m'=24: SOLVABLE -- witness_support=43 legal=true charming=false direct_verify=false
+  -> [C6-elt4] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [C6-elt5] m_base=0 testing m'=[ 0, 12, 24 ]
+    m'=0: SOLVABLE -- witness_support=31 legal=true charming=true direct_verify=false
+    m'=12: SOLVABLE -- witness_support=39 legal=true charming=true direct_verify=false
+    m'=24: SOLVABLE -- witness_support=40 legal=true charming=true direct_verify=false
+  -> [C6-elt5] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [C6-elt6] m_base=0 testing m'=[ 0, 12, 24 ]
+    m'=0: SOLVABLE -- witness_support=19 legal=true charming=false direct_verify=false
+    m'=12: SOLVABLE -- witness_support=52 legal=true charming=false direct_verify=false
+    m'=24: SOLVABLE -- witness_support=54 legal=true charming=false direct_verify=false
+  -> [C6-elt6] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt1] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=44 legal=true charming=true direct_verify=false
+    m'=18: SOLVABLE -- witness_support=15 legal=true charming=true direct_verify=false
+    m'=30: SOLVABLE -- witness_support=47 legal=true charming=true direct_verify=false
+  -> [m6-elt1] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt2] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=54 legal=true charming=true direct_verify=false
+    m'=18: SOLVABLE -- witness_support=17 legal=true charming=true direct_verify=false
+    m'=30: SOLVABLE -- witness_support=54 legal=true charming=true direct_verify=false
+  -> [m6-elt2] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt3] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=39 legal=true charming=false direct_verify=false
+    m'=18: SOLVABLE -- witness_support=29 legal=true charming=false direct_verify=false
+    m'=30: SOLVABLE -- witness_support=36 legal=true charming=false direct_verify=false
+  -> [m6-elt3] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt4] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=11 legal=true charming=false direct_verify=false
+    m'=18: SOLVABLE -- witness_support=2 legal=true charming=false direct_verify=false
+    m'=30: SOLVABLE -- witness_support=11 legal=true charming=false direct_verify=false
+  -> [m6-elt4] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt5] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=33 legal=true charming=false direct_verify=false
+    m'=18: SOLVABLE -- witness_support=38 legal=true charming=false direct_verify=false
+    m'=30: SOLVABLE -- witness_support=38 legal=true charming=false direct_verify=false
+  -> [m6-elt5] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt6] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=20 legal=true charming=false direct_verify=false
+    m'=18: SOLVABLE -- witness_support=10 legal=true charming=false direct_verify=false
+    m'=30: SOLVABLE -- witness_support=22 legal=true charming=false direct_verify=false
+  -> [m6-elt6] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+
+
+################ WINDOW [ 1152, 154163 ] ################
+dimV3=50 dBasis3=50
+
+[NC-1] PC-fam-n4 (y^4 x^-4) BARE (w=[], no correction) charming filter:
+  (a,b,gamma)_f=[ -8, 8, 0 ] legal=true charming=false direct_verify=true  [PREDICTION: charming must be FALSE]
+[PC-1] N-basis-word #1 with (a,b)=(0,0) mod3, BARE (w=[]) charming filter:
+  (a,b,gamma)_f=[ -6, 0, 4 ] legal=true charming=false direct_verify=false  [PREDICTION: charming must be TRUE]
+
+[m'-sweep] K3_ord=36 confirmed -- testing m'=m,m+12,m+24 for every prior DIES candidate
+  [C6-elt4] m_base=0 testing m'=[ 0, 12, 24 ]
+    m'=0: SOLVABLE -- witness_support=20 legal=true charming=false direct_verify=false
+    m'=12: SOLVABLE -- witness_support=25 legal=true charming=false direct_verify=false
+    m'=24: SOLVABLE -- witness_support=20 legal=true charming=false direct_verify=false
+  -> [C6-elt4] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [C6-elt5] m_base=0 testing m'=[ 0, 12, 24 ]
+    m'=0: SOLVABLE -- witness_support=17 legal=true charming=false direct_verify=false
+    m'=12: SOLVABLE -- witness_support=20 legal=true charming=false direct_verify=false
+    m'=24: SOLVABLE -- witness_support=25 legal=true charming=false direct_verify=false
+  -> [C6-elt5] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [C6-elt6] m_base=0 testing m'=[ 0, 12, 24 ]
+    m'=0: SOLVABLE -- witness_support=27 legal=true charming=false direct_verify=false
+    m'=12: SOLVABLE -- witness_support=31 legal=true charming=false direct_verify=false
+    m'=24: SOLVABLE -- witness_support=28 legal=true charming=false direct_verify=false
+  -> [C6-elt6] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt1] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=14 legal=true charming=false direct_verify=false
+    m'=18: SOLVABLE -- witness_support=1 legal=true charming=false direct_verify=false
+    m'=30: SOLVABLE -- witness_support=15 legal=true charming=false direct_verify=false
+  -> [m6-elt1] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt2] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=28 legal=true charming=false direct_verify=false
+    m'=18: SOLVABLE -- witness_support=26 legal=true charming=false direct_verify=false
+    m'=30: SOLVABLE -- witness_support=27 legal=true charming=false direct_verify=false
+  -> [m6-elt2] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt3] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=19 legal=true charming=false direct_verify=false
+    m'=18: SOLVABLE -- witness_support=12 legal=true charming=false direct_verify=false
+    m'=30: SOLVABLE -- witness_support=20 legal=true charming=false direct_verify=false
+  -> [m6-elt3] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt4] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=22 legal=true charming=true direct_verify=false
+    m'=18: SOLVABLE -- witness_support=18 legal=true charming=true direct_verify=false
+    m'=30: SOLVABLE -- witness_support=25 legal=true charming=true direct_verify=false
+  -> [m6-elt4] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt5] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=26 legal=true charming=true direct_verify=false
+    m'=18: SOLVABLE -- witness_support=23 legal=true charming=true direct_verify=false
+    m'=30: SOLVABLE -- witness_support=28 legal=true charming=true direct_verify=false
+  -> [m6-elt5] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+  [m6-elt6] m_base=6 testing m'=[ 6, 18, 30 ]
+    m'=6: SOLVABLE -- witness_support=25 legal=true charming=true direct_verify=false
+    m'=18: SOLVABLE -- witness_support=18 legal=true charming=true direct_verify=false
+    m'=30: SOLVABLE -- witness_support=19 legal=true charming=true direct_verify=false
+  -> [m6-elt6] INDETERMINATE: some m' solvable but witness failed legal/charming/direct_verify gate, or a Fredholm cert was missing -- needs review
+
+MPRIME_AND_CONTROLS_DONE

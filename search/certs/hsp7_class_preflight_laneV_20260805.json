@@ -1,0 +1,19 @@
+{
+  "candidate_evaluations": 0,
+  "cert_path": "unused.json",
+  "class_id": "HS-NW7-CLASS-v3-draft-60404922f09480a1",
+  "class_manifest": "search/certs/hsp7_class_manifest_v3_draft_20260805.json",
+  "class_manifest_sha256": "5eb46e9a96394981ed5490e9e0fca44a0f7ff309017bb88fa0f14f5c634040c7",
+  "index_range": [
+    0,
+    53999
+  ],
+  "lane": "V",
+  "manifest": "search/certs/hsp7_shard_manifest_laneV_v3_20260805.json",
+  "manifest_sha256": "b97e6a7127d21817aadc802d2cbd799c1a873bb3be5a3b39e2de1d5ef78aabd2",
+  "reason": "source-and-manifest-preflight-only",
+  "schema": "hsp7-lane-job-receipt/v1",
+  "shard_id": "shard_00000",
+  "source_bundle_sha256": "d5b66484d17dec644797ced0ccb571399e69a7821c49455f96cfeca31ff553a7",
+  "status": "PASS"
+}

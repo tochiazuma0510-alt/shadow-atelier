@@ -1,0 +1,13 @@
+LoadPackage("lins");
+F := FreeGroup("a", "b");
+a := F.1;; b := F.2;;
+rel := a * b * a * (b * a * b)^-1;
+B3 := F / [rel];
+ga := B3.1;; gb := B3.2;;
+Print("B3 built ok\n");
+S3 := SymmetricGroup(3);
+phi := GroupHomomorphismByImages(B3, S3, [ga, gb], [(1,2), (2,3)]);
+Print("phi = ", phi, "\n");
+PB3 := Kernel(phi);
+Print("PB3 kernel computed ok, index of PB3 in B3? \n");
+QUIT;

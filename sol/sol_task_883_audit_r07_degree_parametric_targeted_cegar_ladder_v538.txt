@@ -1,0 +1,51 @@
+Sol Task883 — hostile mathematical audit of degree-parametric CEGAR ladder v538
+
+Role: Sol(max) mathematical auditor.  Do not implement, run a large
+calculation/GHA, use Git/credentials, or edit the proof.  Obey AGENTS.md and
+write only `sol/sol_reply_883_audit_r07_degree_parametric_targeted_cegar_ladder_v538.md`.
+
+Read every listed source completely:
+
+1. `sol/proof_r07_degree_parametric_targeted_cegar_ladder_v538.md`
+2. `sol/proof_r07_a0_affine_truncated_two_rung_engine_v443.md`
+3. `sol/proof_r07_filtered_transition_defect_closure_v444.md`
+4. `sol/proof_r07_first_rung_six_grade_character_schedule_v448.md`
+5. `sol/proof_r07_first_rung_six_grade_index_repair_v449.md`
+6. `sol/sol_reply_555_audit_r07_a0_six_grade_schedule_v1.md`
+7. `sol/proof_r07_first_rung_witness_presentation_dovetail_v479.md`
+8. `sol/proof_r07_rho2_cegar_dual_decision_repair_v474.md`
+9. `sol/proof_r07_targeted_grade2_direct_relative_literal_compiler_v518.md`
+10. `sol/proof_r07_actual_grade2_cegar_join_to_literal_member_v535.md`
+11. `sol/proof_r07_canonical_separator_joined_driver_v536.md`
+
+Audit these load-bearing points adversarially:
+
+A. Recompute all `h_d`, `H_d`, source-character, physical-top and
+lower/auxiliary dimensions.  Check that equal widths at grades two/four do
+not imply table-byte reuse.
+
+B. Decide whether v444/v449 plus occurrence-first physical aggregation really
+give v538 (2.2) at an arbitrary first-rung grade: lower-dependent lifted-old
+connections plus the four actor closures of all seed/transition defects.
+Look specifically for an omitted connection created by a physical dependency
+or an illicit action after aggregation.
+
+C. Check that v474's dual criterion and v536's reverse separator proof are
+dimension-independent under the typed replacements, including actor tuple
+order, raw-versus-normalized dual separation, strict rank rise, EOF and the
+bound `dim(P_d)-rank(S0)+1`.
+
+D. Check the MEMBER-to-literal handoff at general grade.  It may use the same
+noncommutative ancestry argument, but must not assume degree-two row bytes,
+identify a selected MEMBER ancestry with a complete next transition
+presentation, or skip direct lower/auxiliary replay.
+
+E. Check the concurrency and induction claim: fresh next residual and complete
+next presentation are independent branches, both required at their join;
+grades 2--6 are five actual decisions after grade one; `I^7=0` closes only the
+order-54,432 first rung.  Reject any implied full A0, second rung, automatic
+next-grade MEMBER, cofinal lift, fake or Ihara conclusion.
+
+Give PASS, REPAIRABLE, or FAIL with exact equation references and the smallest
+repair if any.  This is a paper audit only; `verified=false`.
+

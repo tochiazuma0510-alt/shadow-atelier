@@ -1,0 +1,32 @@
+﻿=== PILOT-2 ben2 / step G : production tag=k2N538 k=2 N=538 budget=210.0 s ===
+[resume] step 154/539  t_mgs so far 180.7 s  (call #2)
+    step  200/ 539  pivnorm 6.3769e-01  [41 s]
+    step  250/ 539  pivnorm 4.6066e-01  [76 s]
+    step  300/ 539  pivnorm 3.1135e-01  [127 s]
+    step  350/ 539  pivnorm 1.9628e-01  [154 s]
+    step  400/ 539  pivnorm 1.1618e-01  [171 s]
+    step  450/ 539  pivnorm 5.7487e-02  [183 s]
+    step  500/ 539  pivnorm 1.1706e-02  [189 s]
+[mgs] 385 steps this call (190.4 s)  ->  539/539 done  total mgs 371.1 s
+[finish] MGS complete -> rank, kernel, echelon basis, held-out residual
+  (D1) threshold   rank 511/539 -> dim = 28  MISMATCH
+  (D2) largest-gap rank 535/539 -> dim = 4  MATCH   (Riemann-Roch prediction 4)
+  sigma_r/sigma_(r+1) = 5.7943e+13 (runner-up 2.4813e+00, sep 2.34e+13)   sigma_(r+1)/sigma_1 = 5.5130e-18   sigma_1/sigma_r = 3.1944e-04
+  gap-position uniqueness: >=1e4 drops at [535]  (unique & = rank : true)
+  pivot-norm tail (/s1): 4.10e-04  3.73e-04  3.69e-04  3.59e-04  3.25e-04  3.19e-04  5.51e-18  4.90e-18  1.97e-18  1.68e-18
+  echelon pivots n = [0, 1, 2, 3]
+  f_1  held-out automorphy defect : max 1.0690e-13  median 5.5830e-15  (61 pts)
+  f_2  held-out automorphy defect : max 7.9028e-14  median 7.4419e-15  (61 pts)
+  f_3  held-out automorphy defect : max 2.5784e-14  median 4.2972e-15  (61 pts)
+  f_4  held-out automorphy defect : max 2.9586e-13  median 7.1291e-15  (61 pts)
+  overall max held-out defect = 2.9586e-13  ->  attained precision D = 12.53 decimal digits
+  rho^(N+1) = 9.0425e-16  (VW truncation scale)
+
+  --- lacunarity profile mod 9 of each echelon basis vector ---
+  f_1  pivot n=0   : dominant class n = 1 mod 9 (max 1.377e+00) ; max over other classes 1.295e+00 ; ratio 9.406e-01
+  f_2  pivot n=1   : dominant class n = 4 mod 9 (max 1.331e+00) ; max over other classes 1.147e+00 ; ratio 8.617e-01
+  f_3  pivot n=2   : dominant class n = 1 mod 9 (max 1.794e+00) ; max over other classes 1.407e+00 ; ratio 7.839e-01
+  f_4  pivot n=3   : dominant class n = 5 mod 9 (max 1.407e+00) ; max over other classes 1.033e+00 ; ratio 7.341e-01
+
+EXPORTED= C:\Users\81905\Desktop\shadow-atelier\scratchpad\pilot2_ben2_g_prod_k2N538_out.json
+DONE tag=k2N538

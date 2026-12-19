@@ -1,0 +1,62 @@
+{
+  "candidate_universe_contact": 0,
+  "interpretation": "Serialization/capacity measurement on deliberately invalid synthetic rows. Linear extrapolation only; not a main-run speed or output-size observation.",
+  "linear_extrapolation_all_lanes": {
+    "gzip_bytes": 17463126,
+    "raw_bytes": 344835250
+  },
+  "measurement": {
+    "P": {
+      "gzip_bytes_extrapolated": 1317198,
+      "gzip_bytes_measured": 224383,
+      "gzip_bytes_per_synthetic_row": 11.19125,
+      "gzip_header_footer_bytes": 558,
+      "gzip_sha256": "d668579c740f190564ff6978effbe44a1c51eb4ca8f4f001ecb91757b5cc87ff",
+      "linear_extrapolation_rows": 117649,
+      "raw_bytes_extrapolated": 27178797,
+      "raw_bytes_measured": 4621863,
+      "raw_bytes_per_synthetic_row": 231.00015,
+      "raw_header_footer_bytes": 1860,
+      "raw_sha256": "39b40f7cc369d60ef189fe3020e0909b0f0f733afa6f0e24d85f1be0ec5915a0",
+      "synthetic_rows_measured": 20000
+    },
+    "S": {
+      "gzip_bytes_extrapolated": 7977199,
+      "gzip_bytes_measured": 226562,
+      "gzip_bytes_per_synthetic_row": 11.30005,
+      "gzip_header_footer_bytes": 561,
+      "gzip_sha256": "e9feaf05b17f16dbe151a2a0f77b9f739a6390cf86163c90473af6e11ea03833",
+      "linear_extrapolation_rows": 705894,
+      "raw_bytes_extrapolated": 124239313,
+      "raw_bytes_measured": 3521866,
+      "raw_bytes_per_synthetic_row": 176.00015,
+      "raw_header_footer_bytes": 1863,
+      "raw_sha256": "a1e5973716ceb9b9678e8a0d2de0aaf0944fd1cb281174cc633abb50d5f92e03",
+      "synthetic_rows_measured": 20000
+    },
+    "V": {
+      "gzip_bytes_extrapolated": 8168729,
+      "gzip_bytes_measured": 232009,
+      "gzip_bytes_per_synthetic_row": 11.57135,
+      "gzip_header_footer_bytes": 582,
+      "gzip_sha256": "76040aec8eba161b9ffabe9ee7766ddffd166a1288f2e926a8291784aa22b21c",
+      "linear_extrapolation_rows": 705894,
+      "raw_bytes_extrapolated": 193417140,
+      "raw_bytes_measured": 5482081,
+      "raw_bytes_per_synthetic_row": 274.00015,
+      "raw_header_footer_bytes": 2078,
+      "raw_sha256": "45a6fb122c144cee9dfa064e34a8eef637c0673ba182aaf5e2aa59bd4a489437",
+      "synthetic_rows_measured": 20000
+    }
+  },
+  "production_record_shape_used": true,
+  "retention_policy": {
+    "artifact_retention_days": 30,
+    "cap_action": "STOP before upload; no truncation, sampling, or silent record deletion",
+    "per_shard_uncompressed_cap_bytes": 20971520,
+    "recovery": "retain immutable shard certs plus manifest/join receipt; rerun only an explicitly failed shard under the same class and source digests",
+    "whole_class_compressed_cap_bytes": 2147483648
+  },
+  "schema": "hsp7-capacity-noncontact/v1",
+  "synthetic_fixture_is_deliberately_invalid_candidate_data": true
+}

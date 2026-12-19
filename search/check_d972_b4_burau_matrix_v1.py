@@ -116,6 +116,14 @@ def eval_word(word: Iterable[int], gens: Sequence[Perm]) -> Perm:
     return out
 
 
+def free_ab_exponents(word: Iterable[int]) -> tuple[int, int]:
+    """Free-group abelianization of a signed two-generator word."""
+    ex = [0, 0]
+    for x in word:
+        ex[abs(x) - 1] += 1 if x > 0 else -1
+    return tuple(ex)
+
+
 def make_dn(n: int) -> tuple[Perm, Perm]:
     r = tuple(range(2, n + 1)) + (1,)
     s = tuple(((n - (j - 1)) % n) + 1 for j in range(1, n + 1))
@@ -547,6 +555,9 @@ def check_receipt(path: Path) -> dict[str, Any]:
             r.get("tuple_sha256") == TUPLE_SHA and
             r.get("row_count") == 972 and isinstance(r.get("rows"), list) and
             len(r["rows"]) == 972, "source/frozen hash drift")
+    require(r.get("source_word_role") ==
+            "roof/key binding only; literal source word need not lie in H'",
+            "source-word/H' semantic role drift")
     require_schema_contract(r)
     validate_semantics(r)
     roof = build_roof()
@@ -749,6 +760,12 @@ def selftest() -> None:
             "972 roof replay selftest failed")
     require(all(block(eval_word(x[2], roof), 0, 36) == roof_image_for_key(x[1])
                 for x in rows), "word/key roof binding selftest failed")
+    source_exponents = [free_ab_exponents(x[2]) for x in rows]
+    require(source_exponents[1] == (-4, -8) and
+            sum(pair != (0, 0) for pair in source_exponents) == 956,
+            "source-word roof-only negative fixture drift")
+    print("D972_B4_BURAU_MATRIX56_SOURCE_WORD_ROOF_ONLY_NEGATIVE_PASS "
+          "row=2 exponent=(-4,-8) nonzero=956")
     require(all(fmul(x, finv(x, 4), 4) == 1 for x in (1, 2, 3)),
             "GF4 arithmetic selftest failed")
     for q, a in ((3, -1), (4, 2), (5, 2)):

@@ -1,0 +1,79 @@
+Sol(max) Task810: hostile re-audit of targeted grade-two streaming join v4
+
+Role: independent mathematical/code/performance auditor only. Process every
+numbered section below, first to last. Do not edit code, run GHA, commit,
+push, or perform the 8,059-row production calculation. Write the complete
+ruling only to
+`sol/sol_reply_810_audit_r07_targeted_grade2_streaming_join_v4.md`.
+
+1. Read in full:
+
+- `sol/sol_task_803_audit_r07_targeted_grade2_owner_join_v3.txt`
+- `sol/sol_reply_803_audit_r07_targeted_grade2_owner_join_v3.md`
+- `sol/luna_task_806_r07_targeted_grade2_streaming_join_v4.md`
+- `sol/luna_reply_806_r07_targeted_grade2_streaming_join_v4.md`
+- `search/d972_r07_targeted_grade2_owner_generated_join_v3.py`
+- `search/check_d972_r07_targeted_grade2_owner_generated_join_v3.py`
+- `search/d972_r07_targeted_grade2_owner_generated_join_v4.py`
+- `search/check_d972_r07_targeted_grade2_owner_generated_join_v4.py`
+- `sol/proof_r07_canonical_p1_dag_degree2_lift_v483.md`
+- `sol/proof_r07_targeted_grade2_direct_relative_literal_compiler_v518.md`
+
+2. Recheck the exact source type, without reopening settled mathematics.
+Each P1 cache row must remain the 145,152-trit / 36,288-byte source
+degree-two component; Task554 supplies a separate 96,776-trit precision-one
+truncation. Confirm exact cache offset/length/row receipt/predecessor/ancestry,
+`p1_sha256`, origin, ordered reductions/direct parents and scale bindings.
+Reject any physical-row inverse, grade substitution, caller-supplied `lift=`
+bypass, or loss of actor-word left-to-right order.
+
+3. Audit the producer's actual production call graph. Prove or refute that a
+chronological 8,059-node pass performs exactly 8,059 instruction reads and
+8,059 cache-row reads, advances one owned cursor once per node, consumes the
+current record/row without hidden rereads, and retains compact metadata rather
+than decoded degree-two rows or flattened transitive ancestry. Search for all
+indirect calls, comprehensions, serialization copies and recursive closures.
+Reject any surviving quadratic/cubic prefix scan, repeated whole-history
+copy, dense whole-cache retention, or other unnecessary operation likely to
+make production materially slower or more memory-heavy. Give only the
+smallest bounded repair if one exists; do not demand a generalized framework.
+
+4. Audit the independent checker's actual production call graph. Confirm one
+forward parse/authentication of 8,059 instructions, fixed-offset access only
+for requested cache rows, at-most-once Task554 reconstruction per distinct
+node, compact direct-parent closure, and independently derived root fields.
+The checker may not trust producer-supplied physical replay, DAG semantics or
+terminal booleans. Quantify exact or tight upper bounds for instruction reads,
+cache reads/seeks, Task554 reconstructions, retained metadata, and any hidden
+copy/closure work.
+
+5. Check the terminal gates adversarially. Production MEMBER and NONMEMBER
+must both stop before terminal while the independent physical-column
+generator is missing. The private tiny NONMEMBER fixture must not be reachable
+as a production bypass and must require complete connection/orbit/dual/
+pairing/separator receipts, zero pairing against every generated column and
+nonzero fresh-rho pairing. A future MEMBER path must require independent
+regeneration of the selected expression. Confirm the honest first boundary
+remains exactly
+`NOT_READY:implementation.physical_lift.occurrence_aggregation` and that no
+later result is asserted.
+
+6. Run only py_compile and the two bounded selftests commissioned by Task806.
+Inspect that the genuine two-row cache-position swap uses two individually
+valid distinct rows/records and rejects for row binding, not for unrelated
+malformation. Check wrong width, byte/offset/precision-one/grade substitution,
+actor/path, omitted mandatory families and changed-pairing mutations for their
+intended reasons. Verify exact byte/LF/CR/BOM/SHA receipts. No new fixtures,
+large input generation, timing benchmark or production run.
+
+7. Give exactly one terminal:
+
+- `VERDICT=PASS_TARGETED_GRADE2_STREAMING_JOIN_V4` and
+  `SAFE_TO_BUILD_PHYSICAL_SUCCESSOR=yes`; or
+- `VERDICT=FAIL_TARGETED_GRADE2_STREAMING_JOIN_V4` and
+  `SAFE_TO_BUILD_PHYSICAL_SUCCESSOR=no`, naming only concrete correctness or
+  asymptotic blockers and their smallest bounded repairs.
+
+Also state
+`FRESH_RHO2/GRADE2_MEMBER/A0/COMMON/COMPATIBLE_LIFT/FAKE/IHARA=NOT_CLAIMED`
+and `verified=false`.

@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "C:\Users\81905\Desktop\shadow-atelier\search\drophunt_checker_v3.py", line 615, in <module>
+    sys.exit(main(sys.argv))
+             ~~~~^^^^^^^^^^
+  File "C:\Users\81905\Desktop\shadow-atelier\search\drophunt_checker_v3.py", line 609, in main
+    results = [check_receipt(p) for p in argv[1:]]
+               ~~~~~~~~~~~~~^^^
+  File "C:\Users\81905\Desktop\shadow-atelier\search\drophunt_checker_v3.py", line 469, in check_receipt
+    mblock_order = group_order([JX_mblock, JY_mblock], 36)
+  File "C:\Users\81905\Desktop\shadow-atelier\search\drophunt_checker_v3.py", line 167, in group_order
+    return chain_order(build_stabilizer_chain(gens, deg))
+                       ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\81905\Desktop\shadow-atelier\search\drophunt_checker_v3.py", line 129, in build_stabilizer_chain
+    orbit[q] = pmul(up, g)
+               ~~~~^^^^^^^
+  File "C:\Users\81905\Desktop\shadow-atelier\search\drophunt_checker_v3.py", line 82, in pmul
+    return tuple(b[a[i]] for i in range(len(a)))
+  File "C:\Users\81905\Desktop\shadow-atelier\search\drophunt_checker_v3.py", line 82, in <genexpr>
+    return tuple(b[a[i]] for i in range(len(a)))
+                 ~^^^^^^
+IndexError: tuple index out of range

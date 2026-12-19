@@ -1,0 +1,70 @@
+﻿=== PILOT-2 ben2 / step G : production tag=k8N460 k=8 N=460 budget=230.0 s ===
+[build] no checkpoint -> building the VW relation matrix
+[build] 579 sample points -> 551 rows x 461 cols (trivial 28, bad 0) maxw'=0.9357992  [7.7 s, 38.8 MB]
+[build] checkpoint written (36.1 MB)
+    step   50/ 461  pivnorm 3.5092e-01  [43 s]
+    step  100/ 461  pivnorm 1.7454e-01  [79 s]
+    step  150/ 461  pivnorm 9.9001e-02  [109 s]
+    step  200/ 461  pivnorm 5.4266e-02  [134 s]
+    step  250/ 461  pivnorm 3.1738e-02  [154 s]
+    step  300/ 461  pivnorm 2.0791e-02  [171 s]
+    step  350/ 461  pivnorm 1.0230e-02  [186 s]
+    step  400/ 461  pivnorm 4.0942e-03  [196 s]
+    step  450/ 461  pivnorm 2.4870e-12  [200 s]
+[mgs] 461 steps this call (200.3 s)  ->  461/461 done  total mgs 200.3 s
+[finish] MGS complete -> rank, kernel, echelon basis, held-out residual
+  (D1) threshold   rank 339/461 -> dim = 122  MISMATCH
+  (D2) largest-gap rank 440/461 -> dim = 21  MATCH   (Riemann-Roch prediction 21)
+  sigma_r/sigma_(r+1) = 8.0682e+07 (runner-up 2.0243e+00, sep 3.99e+07)   sigma_(r+1)/sigma_1 = 1.2515e-12   sigma_1/sigma_r = 1.0098e-04
+  gap-position uniqueness: >=1e4 drops at [440]  (unique & = rank : true)
+  pivot-norm tail (/s1): 1.91e-13  1.67e-13  1.44e-13  1.12e-13  1.09e-13  8.99e-14  8.52e-14  7.44e-14  5.34e-14  3.34e-14
+  echelon pivots n = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  f_1  held-out automorphy defect : max 2.2165e-07  median 1.4570e-08  (61 pts)
+  f_2  held-out automorphy defect : max 4.8402e-07  median 2.0563e-08  (61 pts)
+  f_3  held-out automorphy defect : max 3.3897e-08  median 5.4843e-09  (61 pts)
+  f_4  held-out automorphy defect : max 8.9393e-07  median 5.0077e-09  (61 pts)
+  f_5  held-out automorphy defect : max 5.2130e-08  median 3.4871e-09  (61 pts)
+  f_6  held-out automorphy defect : max 5.6121e-01  median 9.4333e-10  (61 pts)
+  f_7  held-out automorphy defect : max 1.7039e-08  median 1.8310e-09  (61 pts)
+  f_8  held-out automorphy defect : max 8.7261e-09  median 1.2831e-09  (61 pts)
+  f_9  held-out automorphy defect : max 7.3443e-08  median 1.6143e-09  (61 pts)
+  f_10 held-out automorphy defect : max 1.3691e-08  median 1.2691e-09  (61 pts)
+  f_11 held-out automorphy defect : max 1.5485e-08  median 1.7164e-09  (61 pts)
+  f_12 held-out automorphy defect : max 1.6426e-08  median 1.8713e-09  (61 pts)
+  f_13 held-out automorphy defect : max 3.2631e-08  median 1.7373e-09  (61 pts)
+  f_14 held-out automorphy defect : max 5.2109e-08  median 1.2399e-09  (61 pts)
+  f_15 held-out automorphy defect : max 2.6244e-01  median 4.1988e-09  (61 pts)
+  f_16 held-out automorphy defect : max 1.1404e-07  median 2.8671e-09  (61 pts)
+  f_17 held-out automorphy defect : max 2.2592e-07  median 2.9195e-09  (61 pts)
+  f_18 held-out automorphy defect : max 2.3114e-07  median 2.5332e-09  (61 pts)
+  f_19 held-out automorphy defect : max 5.3662e-07  median 2.6655e-09  (61 pts)
+  f_20 held-out automorphy defect : max 4.2053e-07  median 2.0486e-09  (61 pts)
+  f_21 held-out automorphy defect : max 2.1034e-06  median 2.0178e-09  (61 pts)
+  overall max held-out defect = 5.6121e-01  ->  attained precision D = 0.25 decimal digits
+  rho^(N+1) = 1.3592e-13  (VW truncation scale)
+
+  --- lacunarity profile mod 9 of each echelon basis vector ---
+  f_1  pivot n=0   : dominant class n = 2 mod 9 (max 1.245e+02) ; max over other classes 1.188e+02 ; ratio 9.539e-01
+  f_2  pivot n=1   : dominant class n = 8 mod 9 (max 8.023e+01) ; max over other classes 7.385e+01 ; ratio 9.205e-01
+  f_3  pivot n=2   : dominant class n = 0 mod 9 (max 5.635e+01) ; max over other classes 5.407e+01 ; ratio 9.596e-01
+  f_4  pivot n=3   : dominant class n = 2 mod 9 (max 3.237e+01) ; max over other classes 3.177e+01 ; ratio 9.815e-01
+  f_5  pivot n=4   : dominant class n = 7 mod 9 (max 2.647e+01) ; max over other classes 2.339e+01 ; ratio 8.835e-01
+  f_6  pivot n=5   : dominant class n = 5 mod 9 (max 3.848e+01) ; max over other classes 3.469e-08 ; ratio 9.014e-10
+  f_7  pivot n=6   : dominant class n = 6 mod 9 (max 2.005e+01) ; max over other classes 1.267e+01 ; ratio 6.321e-01
+  f_8  pivot n=7   : dominant class n = 4 mod 9 (max 1.326e+01) ; max over other classes 1.036e+01 ; ratio 7.809e-01
+  f_9  pivot n=8   : dominant class n = 7 mod 9 (max 9.732e+00) ; max over other classes 8.301e+00 ; ratio 8.530e-01
+  f_10 pivot n=9   : dominant class n = 1 mod 9 (max 9.477e+00) ; max over other classes 8.312e+00 ; ratio 8.771e-01
+  f_11 pivot n=10  : dominant class n = 0 mod 9 (max 7.083e+00) ; max over other classes 6.736e+00 ; ratio 9.509e-01
+  f_12 pivot n=11  : dominant class n = 0 mod 9 (max 3.960e+00) ; max over other classes 3.288e+00 ; ratio 8.304e-01
+  f_13 pivot n=12  : dominant class n = 1 mod 9 (max 7.702e+00) ; max over other classes 6.666e+00 ; ratio 8.654e-01
+  f_14 pivot n=13  : dominant class n = 7 mod 9 (max 6.712e+00) ; max over other classes 6.355e+00 ; ratio 9.469e-01
+  f_15 pivot n=14  : dominant class n = 5 mod 9 (max 3.443e+00) ; max over other classes 8.829e-09 ; ratio 2.564e-09
+  f_16 pivot n=15  : dominant class n = 4 mod 9 (max 5.433e+00) ; max over other classes 4.803e+00 ; ratio 8.841e-01
+  f_17 pivot n=16  : dominant class n = 4 mod 9 (max 7.968e+00) ; max over other classes 6.871e+00 ; ratio 8.623e-01
+  f_18 pivot n=17  : dominant class n = 1 mod 9 (max 3.520e+00) ; max over other classes 2.369e+00 ; ratio 6.731e-01
+  f_19 pivot n=18  : dominant class n = 6 mod 9 (max 5.799e+00) ; max over other classes 5.462e+00 ; ratio 9.419e-01
+  f_20 pivot n=19  : dominant class n = 1 mod 9 (max 4.410e+00) ; max over other classes 3.525e+00 ; ratio 7.993e-01
+  f_21 pivot n=20  : dominant class n = 4 mod 9 (max 8.582e+00) ; max over other classes 8.186e+00 ; ratio 9.538e-01
+
+EXPORTED= C:\Users\81905\Desktop\shadow-atelier\scratchpad\pilot2_ben2_g_prod_k8N460_out.json
+DONE tag=k8N460

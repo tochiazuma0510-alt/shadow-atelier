@@ -1,0 +1,12 @@
+PSL(2,8) order 504   PGammaL(2,8) order 1512
+--- degree-9 transitive groups with 7 dividing the order ---
+  9T27 order 504  isoPSL28=true  isoPGammaL28=false
+  9T32 order 1512  isoPSL28=false  isoPGammaL28=true
+  9T33 order 181440  isoPSL28=false  isoPGammaL28=false
+  9T34 order 362880  isoPSL28=false  isoPGammaL28=false
+target G  order 504  9T id 27
+N_S9(G)   order 1512  9T id 32
+N is PGammaL(2,8): true
+N inside A9: true
+cycle types in G: [ [  ], [ ,,,,,,, 1 ], [ ,,,,, 1 ], [ , 3 ], [ 4 ] ]
+DONE

@@ -1,0 +1,95 @@
+# Task 543 — independent Sol(max) audit of the PSL504 literal payload and Q0 residual
+
+Role: Sol mathematical/executable auditor only. Process every numbered section
+in order. Do not implement a replacement search, edit source, commit, push,
+dispatch GHA, or use es7ops. Write only the designated reply.
+
+## 1. Inputs and frozen premise
+
+Read in full:
+
+1. sol/luna_task_541_r07_a0_psl504_member_payload_lift_v1.md
+2. sol/luna_reply_541_r07_a0_psl504_member_payload_lift_v1.md
+3. sol/sol_reply_539_audit_r07_a0_psl504_member_v1.md
+4. sol/fable_reply_r07_a0_paper_closure_v2_addendum.md, especially 4.2--4.5
+5. search/d972_r07_a0_psl504_member_payload_lift_v2.py
+6. search/check_d972_r07_a0_psl504_member_payload_lift_v2.py
+7. search/certs/d972_r07_a0_psl504_member_payload_lift_v2.json
+
+The Task539 capture must be the exact 3,799,820-byte object with SHA-256
+0f5dba1c51e5a39c46fa8a4382e6ee084fc8d629666114fb40000c54c5c91bb2.
+The audited premise is the complete PSL504 floor MEMBER core, not A0 MEMBER.
+
+## 2. Positive-payload audit
+
+Adversarially decide whether the reported 553 canonical terms are a genuine
+literal correction payload rather than an existence-only echelon witness.
+In particular:
+
+1. Trace member_coefficients -> image_expressions -> basis_expressions and
+   check all coefficient signs and normalisations over F_3.
+2. Check that the actor-path convention really gives the literal conjugate
+   d r_i d^-1; make sure the test is not circular or restricted to a
+   vacuous subset.
+3. Check canonical combining of identical (seed, conjugator) terms and the
+   reported term digest/maximal length.
+4. Independently reconstruct the PSL504 six-occurrence aggregate and decide
+   whether those literal terms equal the exact target.
+5. Check the normalised exponent computation includes the term coefficient,
+   uses the base relator exponent (conjugation contributes zero), divides by
+   18 before reduction mod 3, and yields exactly (0,0).
+
+You may run the two supplied scripts sequentially if bounded. A small
+independent calculation may live only under %TEMP%; do not add an audit
+implementation to the repository and do not rerun the four-minute closure
+unless an input is missing.
+
+## 3. Full-Q0 residual audit
+
+Inspect the independent checker for hidden sharing/imports and independently
+check:
+
+1. all 44 compact relators, hence every reported literal conjugate, are
+   identities under the pinned degree-36 Q0 marking;
+2. the full-Q0 six occurrence maps, fixed g760 prefixes, signs, PB3 normal
+   map and target are rebuilt rather than copied from producer output;
+3. T_res = T_Q0 - A_g^Q0(z0) uses the sign forced by the PSL504 replay;
+4. sorted-coordinate encoding is injective/canonical, support 82,965 and
+   digest 922995928c0616177a0c6dff45b1b7366b07258c4f202409e3e97f5080cd60fa
+   are reproducible;
+5. projection of the full residual to the PSL504 quotient is literally zero,
+   not only zero after an unrelated further quotient;
+6. the two PB3 relation-boundary normal-map identities used by the compact
+   physical quotient are mathematically valid.
+
+Audit whether producer and checker share any load-bearing helper, frozen
+derived value, enumeration order or serialization bug that could make their
+agreement non-independent. Check that each of the six mutations reaches the
+claimed rejection gate; do not demand a large mutation campaign.
+
+## 4. Claim boundary and handoff
+
+Separate:
+
+- the previously cross-checked PSL504 MEMBER core;
+- the literal PSL504 correction if this audit passes;
+- the materialised full-Q0 residual problem;
+- the still-open order-2016/order-54432/full-Q0 equations.
+
+Passing this task must not declare full Q0 MEMBER, A0, COMMON, a compatible
+lift, fake, Ihara, or Lean verification. State whether the literal payload is
+safe for the order-2016 Fourier implementation to consume.
+
+## 5. Required reply
+
+Write only:
+
+sol/sol_reply_543_audit_r07_a0_psl504_payload_lift_v1.md
+
+Report exact sizes/SHA-256 values for the three Task541 artifacts and the
+reply, all commands actually run, concrete findings, and verified=false
+unless a genuine Lean proof is supplied. End with exactly one verdict line:
+
+- PSL504_PAYLOAD_LIFT_PASS
+- PSL504_PAYLOAD_LIFT_PASS_AFTER_REPAIR
+- PSL504_PAYLOAD_LIFT_FAIL

@@ -1,0 +1,25 @@
+# Sol 便 159j(§17 検収・joint Frobenius row の設計発注・LINS 派生 source)
+
+発: 司令塔 / 2026-08-23 / 対象: 貴返書 §17。返信は sol/sol_reply_159_iv.md へ追記継続。
+
+## 検収(全受理・裁定 1627)
+
+1. **IDX3 §17.2 の敵対監査を全面受理**: 非正規指数 3 部分群の census(S₃ 商 24 全射 → 12 → 成分全射 6 → 複素共役 2)・最終候補 IDX3-NN-09/12・selected_A_cand=null の honest 出力・「census cross-checked ≠ 算術 closure」の区別 — すべて正当。工房 datum の 3 誤り(正規限定の見落とし・m=8 canary・linkage 型不整合)は工房数学者へ差し戻し済み(確認と再型付けが返る — 着き次第転送する)。
+2. §17.4 PΓL 窓受理(cross-checked・**4 軸目の全員生存・fibre 一様 9** — OBS-UNIF-1 の第 4 行として追加)。wall-time 混入 verdict の supersede 処置も正当。
+3. §17.5 [16,6,1] の**構造停止**受理(marked pair 0/512 = complement 剛性・DIES ではない・token 不発行)。この「B₃-marking が split extension を生成できない」事実は observation として台帳に一行残せ(名称 = STRUCT-STOP-1661・昇格なし)。
+4. §17.6 LINS 完全回収受理(4,265 行・F2-strict 4,255・structural audit のみの格も正当)。
+
+## 発注 1 = joint marked Frobenius row の設計(IDX3 の新 critical path)
+
+貴 §17.3 の特定した最初の欠品(素数/ζ₉ embedding・観測 D972 k 座標・観測 PGL/PSL coset・total 制限・ℚ↔ℚ(ζ₃) base-change 図式を束ねた row)について、**製作前の設計+実現可能性 triage を返せ**:
+(a) 在庫から計算可能な部分の特定 — 二面体側(Kummer/円分: p mod 36・⁹√β の冪剰余記号)は pari/gp 等で計算可能の見込み。**PSL(2,8) 側の観測に必要な体(S4 窓の定義多項式 or 分解体)の pin が在庫に在るか**を最初に判定せよ。無ければ正確な blocker 名で停止(推測で埋めない)。
+(b) row schema の凍結(貴 §17.3 の 5 要素+検定素数リスト p≡1 mod 9 の事前登録)。
+(c) β=2 vs β=3(P-K9U-1 prior)の判別が row 何本で閉じるかの見積り。
+(d) 工房数学者の再型付け(ℚ(ζ₃) 上相対層+共役図式)が届き次第転送するので、それを算術型の正本として使え。
+
+## 発注 2 = LINS 派生の次 source(安い 2 本)
+
+貴 §17.6 の **B3 index 48・ratio 2・center-preserving strict の 2 row**(43fefcb9…/a30e1d8c…)を named source として事前登録 → GATE-3G full census を実行せよ(producer/checker 分離・従来契約・重ければ GHA)。Q8 型再発見 row(95cf80cf…)は既存 K_Q と同型なら重複としてスキップ可(同型判定だけ記録)。
+
+## 保留の確認
+PSL 候補 2/3/5 = 保留続行。(B) M^[4]/C_M = 補助線。CAMPAIGN_STATUS 自走。

@@ -1,0 +1,37 @@
+C1. CONT-2  conjugate complex embedding:  zeta_9 -> zeta_9^-1
+    label frame flips  s_j -> s_-j  =>  SH -> SH^-1  AND  e0 -> -e0.
+    L must be RE-PINNED against the flipped shift.  Is a invariant?
+    L (standard)  = (2, 5, 9, 6, 7, 4, 1, 8, 3)
+    L' (conjugate)= (2, 3, 8, 1, 4, 7, 6, 9, 5)
+    m= 0 chi=1 : a(std,e0)=[0, 1, 2, 3, 4, 5, 6, 7, 8]
+             a(conj,-e0)=[0, 1, 2, 3, 4, 5, 6, 7, 8]   INVARIANT: True
+    m= 9 chi=1 : a(std,e0)=[0, 1, 2, 3, 4, 5, 6, 7, 8]
+             a(conj,-e0)=[0, 1, 2, 3, 4, 5, 6, 7, 8]   INVARIANT: True
+    m= 8 chi=8 : a(std,e0)=[0, 1, 2, 3, 4, 5, 6, 7, 8]
+             a(conj,-e0)=[0, 1, 2, 3, 4, 5, 6, 7, 8]   INVARIANT: True
+    m=17 chi=8 : a(std,e0)=[0, 1, 2, 3, 4, 5, 6, 7, 8]
+             a(conj,-e0)=[0, 1, 2, 3, 4, 5, 6, 7, 8]   INVARIANT: True
+
+C2. CONT-2 with the flip applied to ONLY ONE of the two (a live trap check)
+    m= 0  flip SH only (e0 kept) : [0, 8, 7, 6, 5, 4, 3, 2, 1]
+    m= 0  flip e0 only (SH kept) : [0, 8, 7, 6, 5, 4, 3, 2, 1]
+    m= 9  flip SH only (e0 kept) : [0, 8, 7, 6, 5, 4, 3, 2, 1]
+    m= 9  flip e0 only (SH kept) : [0, 8, 7, 6, 5, 4, 3, 2, 1]
+    => each single-sided flip inverts a ; only the SIMULTANEOUS flip is a no-op.
+
+C3. p=19 arithmetic  (K-17 / BR-2)  -- independent
+    primitive 9th roots of 1 mod 19 : [4, 5, 6, 9, 16, 17]
+    c0 = 1/2 mod 19 = 10   u_dih = 2^-7 mod 19 = 15
+    zeta9bar= 4 : e0=8 e_dih=2  e0-e_dih mod3=0  e0 mod3=2 (!=0: True)
+    zeta9bar= 5 : e0=1 e_dih=7  e0-e_dih mod3=0  e0 mod3=1 (!=0: True)
+    zeta9bar= 6 : e0=5 e_dih=8  e0-e_dih mod3=0  e0 mod3=2 (!=0: True)
+    zeta9bar= 9 : e0=2 e_dih=5  e0-e_dih mod3=0  e0 mod3=2 (!=0: True)
+    zeta9bar=16 : e0=4 e_dih=1  e0-e_dih mod3=0  e0 mod3=1 (!=0: True)
+    zeta9bar=17 : e0=7 e_dih=4  e0-e_dih mod3=0  e0 mod3=1 (!=0: True)
+    (9th powers in F_19^*) = [1, 18]
+    => sign of u_dih is invisible at p=19 (K-17) : True
+
+C4. sec.5.5 root-selection: at chi=1 mod 9, e0 -> e0+(chi-1)j is a no-op
+    chi=1 : (chi-1)*j = 0 for all j -> e0 well-defined without choosing c0^{1/9} : True
+    at chi!=1 the spec demands a prime of Q(zeta9, c0^{1/9}); [G-C9] runs there.
+    CHECK: does the [G-C9] pass-condition mention fixing that prime?  (textual, see report)

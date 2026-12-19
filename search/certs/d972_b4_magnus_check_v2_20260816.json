@@ -1,0 +1,30 @@
+{
+  "artifact_sha256": "564a921be8114bdeb963f679c121e8d9aa90e148c65e95e393874fcba843e9f9",
+  "degrees": [
+    {
+      "degree": 2,
+      "ideal_rank": 27,
+      "quotient_dimension": 16,
+      "roof_defect_count": 0,
+      "status": "ALLPASS_UNKNOWN"
+    },
+    {
+      "degree": 3,
+      "ideal_rank": 233,
+      "quotient_dimension": 26,
+      "roof_defect_count": 0,
+      "status": "ALLPASS_UNKNOWN"
+    },
+    {
+      "degree": 4,
+      "ideal_rank": 1524,
+      "quotient_dimension": 31,
+      "roof_defect_count": 0,
+      "status": "ALLPASS_UNKNOWN"
+    }
+  ],
+  "finite_image_argument": "T_d/I_d is finite-dimensional over F2; its unit group is finite of 2-power order. For rho^5=1, the rho-stable finite-index core is the intersection of the five rho-translates of the kernel (equivalently the diagonal map into H^5).",
+  "input_sha256": "c61b2b77131127aca83a8d7c56b7fdadd2d519b040ea4d91093622c813c2b4a9",
+  "schema": "d972-b4-magnus-independent-check/v1",
+  "status": "UNKNOWN_ALLPASS_CONTINUE"
+}

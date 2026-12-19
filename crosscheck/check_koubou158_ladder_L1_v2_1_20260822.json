@@ -1,0 +1,194 @@
+{
+  "all_4_blocks_match_producer": true,
+  "block_results": [
+    {
+      "dimension": 3024,
+      "non_member": true,
+      "r108": 2012,
+      "r109": 2013,
+      "r_rel": 2012,
+      "relator_translate_columns": 5544,
+      "relator_translate_columns_exhaustive": true,
+      "separator_46_restricted_independent": {
+        "phi_nabla_b_on_full_rows": 1,
+        "phi_nabla_b_restricted": 1,
+        "support": 2,
+        "support_matches_deterministic_minimum_observed": true,
+        "terms": {
+          "4,010607020300040805": 2,
+          "6,000104080703050602": 1
+        },
+        "verified_target_nonzero": true,
+        "verified_zero_on_all_full_rows": true
+      },
+      "separator_all_rows_verified_zero_direct_dot_product": true,
+      "separator_support": 2,
+      "separator_target_verified_nonzero_direct_dot_product": true,
+      "separator_terms": {
+        "4,040508010602030007": 2,
+        "5,000105070304020806": 1
+      },
+      "size_Ebar": 504,
+      "start": 0
+    },
+    {
+      "dimension": 108,
+      "non_member": true,
+      "r108": 68,
+      "r109": 69,
+      "r_rel": 68,
+      "relator_translate_columns": 198,
+      "relator_translate_columns_exhaustive": true,
+      "separator_46_restricted_independent": {
+        "phi_nabla_b_on_full_rows": 1,
+        "phi_nabla_b_restricted": 1,
+        "support": 2,
+        "support_matches_deterministic_minimum_observed": true,
+        "terms": {
+          "4,010008070605040302": 2,
+          "6,000102030405060708": 1
+        },
+        "verified_target_nonzero": true,
+        "verified_zero_on_all_full_rows": true
+      },
+      "separator_all_rows_verified_zero_direct_dot_product": true,
+      "separator_support": 2,
+      "separator_target_verified_nonzero_direct_dot_product": true,
+      "separator_terms": {
+        "4,080001020304050607": 2,
+        "5,000102030405060708": 1
+      },
+      "size_Ebar": 18,
+      "start": 36
+    },
+    {
+      "dimension": 108,
+      "non_member": true,
+      "r108": 68,
+      "r109": 69,
+      "r_rel": 68,
+      "relator_translate_columns": 198,
+      "relator_translate_columns_exhaustive": true,
+      "separator_46_restricted_independent": {
+        "phi_nabla_b_on_full_rows": 2,
+        "phi_nabla_b_restricted": 2,
+        "support": 2,
+        "support_matches_deterministic_minimum_observed": true,
+        "terms": {
+          "4,010203040506070800": 2,
+          "6,000102030405060708": 1
+        },
+        "verified_target_nonzero": true,
+        "verified_zero_on_all_full_rows": true
+      },
+      "separator_all_rows_verified_zero_direct_dot_product": true,
+      "separator_support": 2,
+      "separator_target_verified_nonzero_direct_dot_product": true,
+      "separator_terms": {
+        "4,000807060504030201": 2,
+        "5,000102030405060708": 1
+      },
+      "size_Ebar": 18,
+      "start": 45
+    },
+    {
+      "dimension": 108,
+      "non_member": true,
+      "r108": 68,
+      "r109": 69,
+      "r_rel": 68,
+      "relator_translate_columns": 198,
+      "relator_translate_columns_exhaustive": true,
+      "separator_46_restricted_independent": {
+        "phi_nabla_b_on_full_rows": 2,
+        "phi_nabla_b_restricted": 2,
+        "support": 2,
+        "support_matches_deterministic_minimum_observed": true,
+        "terms": {
+          "4,000102030405060708": 2,
+          "6,010008070605040302": 1
+        },
+        "verified_target_nonzero": true,
+        "verified_zero_on_all_full_rows": true
+      },
+      "separator_all_rows_verified_zero_direct_dot_product": true,
+      "separator_support": 2,
+      "separator_target_verified_nonzero_direct_dot_product": true,
+      "separator_terms": {
+        "4,000807060504030201": 2,
+        "5,000102030405060708": 1
+      },
+      "size_Ebar": 18,
+      "start": 54
+    }
+  ],
+  "canary2_independent": true,
+  "checked_blocks": [
+    0,
+    36,
+    45,
+    54
+  ],
+  "checked_cert": "search/certs/koubou158_ladder_L1_v2_1_20260822.json",
+  "generated_at_utc": "2026-08-21T15:35:17.006430+00:00",
+  "grade": "cross-checked (independent re-implementation, 3-condition form: no AffineSystem, separate projection, direct per-row separator re-verification) IF all_4_blocks_match_producer is true; NOT falsifier-reviewed",
+  "independence_note": "no import of search/d972_b345_seedspan_triple4_v1.py, search/f3space_v1.py, search/koubou158_ladder_L1_v2.py, or search/check_koubou158_ladder_L1_v1.py; E4 arithmetic, PB4 relations, F3 bit-packed linear algebra (F3BitSpace/F3BitEchelon, distinct from f3space_v1.py's F3Space/Echelon), and separator extraction all reimplemented independently in this file",
+  "input_provenance": {
+    "157eh_lexfirst_block_target6_v2": {
+      "bytes": 1314365,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json",
+      "sha256": "746ca938a962f4d918c07ee270d4e03c3e4f75e40689f3a0507c8daff9d57053"
+    },
+    "157en_q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "157en_target6_dual_colgen_v2_receipt": {
+      "bytes": 14603356,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json",
+      "sha256": "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+    },
+    "producer_cert_L1_v2_1": {
+      "bytes": 20855,
+      "path": "search/certs/koubou158_ladder_L1_v2_1_20260822.json",
+      "sha256": "ebbd4daf93b1b7e7bb2491d99faa3f6f14eaf365aa7077a5e587c583afb0f019"
+    },
+    "seedspan_triple4_v1_module_FIXED_WORD_source_only": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "pb4_relations_word_for_word_match": {
+    "all_11_match": true,
+    "note": "this checker's independent pure_relations(4) reimplementation compared, relation-by-relation and letter-by-letter (not just up-to-equivalence), against q3_chief formulas.presentations.PB4.relations",
+    "per_relation": {
+      "1": true,
+      "10": true,
+      "11": true,
+      "2": true,
+      "3": true,
+      "4": true,
+      "5": true,
+      "6": true,
+      "7": true,
+      "8": true,
+      "9": true
+    }
+  },
+  "per_block_matches_producer": {
+    "0": true,
+    "36": true,
+    "45": true,
+    "54": true
+  },
+  "per_block_sep46_matches_producer": {
+    "0": true,
+    "36": true,
+    "45": true,
+    "54": true
+  },
+  "schema": "check-koubou158-ladder-L1/v2.1",
+  "wall_clock_seconds": 20.79869179998059
+}

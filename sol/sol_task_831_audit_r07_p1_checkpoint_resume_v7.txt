@@ -1,0 +1,40 @@
+Sol(max) Task 831 -- narrow hostile audit of P1 authenticated resume v7
+
+Read all sections first to last.  Reply only to
+sol/sol_reply_831_audit_r07_p1_checkpoint_resume_v7.md.  Audit only: do not
+edit code, run the actual 8059-row computation, dispatch GHA, use git/es7ops,
+or delegate.
+
+1. Inputs
+Read the complete Task827 commission/reply, the tracked producer-v7/workflow-v6
+baseline, and producer-v8/workflow-v7 successor, plus the v6 run facts recorded
+in v220 Delta476.  Compare the exact baseline -> successor diff.
+
+2. Frozen mathematics
+Prove by code inspection that producer v8 preserves the same 8059 global rows, order,
+DAG reductions, source arithmetic, packing and final candidate receipts.  The
+only intended change is authenticated operational checkpoint/resume.  Reject
+any reordered, skipped, recomputed-as-different, or weakened final row.
+
+3. Prefix and resume integrity
+Check atomic fsync-before-manifest checkpointing, exact prefix sizes/hashes,
+instruction row receipts and ancestry, frozen input/producer pins, false flags,
+and strict safe roster.  Resume must stream-authenticate once, reconstruct
+digests/row hashes/head/counters, append at exactly cursor, retain earlier
+positioned DAG reads, and handle cursor 0, every old/new boundary, and a
+mid-new cursor.  Check all commissioned mutation classes fail closed.
+
+4. Resource and performance
+Confirm internal stop occurs before outer kill, preserves exactly the last
+complete prefix, and workflow uploads it as UNCHECKED/UNKNOWN_RESOURCE rather
+than candidate.  Final candidate upload must require all 8059 rows.  Check no
+repeated whole-prefix scan, full dense matrix, duplicate live cache,
+multiprocessing writer, or heavyweight selftest was introduced.  A single
+resume-authentication pass and one stopped-run snapshot/upload are allowed.
+
+5. Bounded equivalence and release
+Run only compile/bounded tiny tests if needed.  Require resumed tiny output to
+match uninterrupted tiny output byte-for-byte in cache/instructions and in all
+semantic final fields.  Give PASS, PASS_WITH_EXPLICIT_NARROW_REPAIRS, or FAIL;
+state SAFE_TO_DISPATCH_GHA yes/no and the first exact blocker.  Include exact
+file/workflow SHA/bytes/LF/control receipts and end with verified=false.

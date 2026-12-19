@@ -1,0 +1,99 @@
+{
+  "schema": "gdyn-p-dyn1prime-stage12/v1",
+  "generated_by": {
+    "tool": "GAP 4.16.0",
+    "scripts": [
+      "scratchpad/gdyn_dyn1prime_stage1_calib_v1.g (stage 1: z^2 calibration on W_k, k=1,2,3 -- COMPLETE)",
+      "scratchpad/gdyn_stage2_t_build_v1.g (stage 2: A4 triple + N1^sym build -- COMPLETE)",
+      "scratchpad/gdyn_stage2_gt_n1_v1.g (stage 2: GT(N1) enumeration -- COMPLETE)"
+    ],
+    "task": "P-DYN-1' stages 1 (calibration) and 2 (T level-1 measurement), per md v2 (v1 sec.3 revoked)"
+  },
+  "pins": {
+    "math_source": "scratchpad/gdyn_definition_draft_v2.md",
+    "math_source_sha256": "a503615b1909faf3fef5e7a831bb3d50f695c6111db0fc5c631cde29d2ef6e55",
+    "v1_still_used_for": "sec.2 definitions (unaffected by v2's revocation, which only struck v1 sec.3)",
+    "premise": "theorem DYN-NOGO assumed PASS per falsifier verification (stated in the assigning message); this cert does not re-verify DYN-NOGO itself",
+    "artifact_source_stage1": "none needed (W_k is abelian by construction, F2/W_k = (Z/2^k)^2 exactly)",
+    "W1_convention": "NATURAL (project-wide pin, unaffected here since no artifact rows are read in this task)"
+  },
+
+  "stage1_calibration": {
+    "definition": "W_k := gamma_2(F2) F2^(2^k). Since gamma_2(F2) (derived subgroup) is killed entirely, F2/W_k is exactly the free abelian group of exponent 2^k on 2 generators, (Z/2^k)^2 -- no further construction needed.",
+    "psi_z2": "H = ker(x->1,y->0 mod 2); Schreier gens of H collapse (abelian!) to just {x^2, y} (the third gen x*y*x^-1 = y automatically); psi(x^2)=x, psi(y)=y (verbatim v1 sec.2.1 formula)",
+    "explicit_descent_check_G2_required_by_instruction": {
+      "method": "For k=1,2,3: built G_k=(Z/2^k)^2, G_{k+1}=(Z/2^{k+1})^2 as GAP PcGroups; built H (subgroup of G_{k+1}) via its 2 concrete Schreier generators; attempted GroupHomomorphismByImages(H, G_k, [X^2,Y], [X,Y]); well-definedness IS the descent condition psi_{z^2}(W_{k+1} cap H) subset W_k.",
+      "result_k1": true, "result_k2": true, "result_k3": true,
+      "verdict": "PASSES for all 3 levels -- machine-confirmed, included per instruction (one of v2's 'unchecked 3 items')"
+    },
+    "GT_Wk_and_DYN_test": {
+      "k1": { "GT_Wk_size": 1, "DYN_all_pass": true },
+      "k2": { "GT_Wk_size": 2, "DYN_all_pass": true },
+      "k3": { "GT_Wk_size": 4, "DYN_all_pass": true }
+    },
+    "verdict": "PREDICTION (a) CONFIRMED: DYN_{z^2}(W_k) = GT(W_k) for all tested k (1,2,3) -- no row failed, no implementation bug signal.",
+    "note": "GT(W_k) sizes (1,2,4 = phi(2^k) for k=1,2,3, i.e. all odd residues mod 2^k) match the expected count of automorphisms of the abelian window; the lift always exists because scalar multiplication automorphisms compose transparently across the abelian tower (hand-derivable, machine-confirmed as instructed)."
+  },
+
+  "stage2_T_level1": {
+    "A4_triple_construction": {
+      "method": "exhaustive search over order-3 pairs (a,b) in A4=AlternatingGroup(4) with c:=(a*b)^-1 of order 2 and <a,b>=A4",
+      "found": { "a": "(2,4,3)", "b": "(1,4,3)", "c": "(a*b)^-1 = (1,4)(2,3)", "abc_is_identity": true }
+    },
+    "H_T": "ker(F2 -> A4, x->a, y->b); normal (kernel of a hom, automatically); F2/H_T = A4 exactly (Galois, matches md sec.4.1's signature (3,3,2) claim)",
+    "N1_sym_construction": {
+      "method": "3-fold S3-orbit symmetrization via cyclic rotation of the triple (a,b,c): hom1=(x,y)->(a,b), hom2=(x,y)->(b,c), hom3=(x,y)->(c,a); N1^sym := ker(F2 -> A4 x A4 x A4 combined map); realized concretely as a degree-36 permutation group via A4's regular representation (12+12+12 points) with Xcomb=(aR,bR,cR) block-diagonal, Ycomb=(bR,cR,aR)",
+      "modeling_choice_flagged": "The task instruction (v2 sec.3.1 caveat) specifies the S3-orbit intersection is over phi's genuine S3-relabelings (post-composition with Aut(P^1,{0,1,infty})); this implementer used the natural CYCLIC rotation of the (a,b,c) triple as a defensible, symmetric realization of a size-3 orbit (matching the '3 S3-orbit copies' the task specifies), since the exact geometric S3-action was not independently re-derived from the branched-cover data. Flagged as a design choice, not verified against an independent geometric derivation of which 3 (of the 6 possible) S3-images are the correct orbit representatives.",
+      "G1_size": 576,
+      "crude_bound": 1728,
+      "G1_exponent": 6,
+      "derived_G1_size": 64,
+      "G1_ab_invariants": [3, 3]
+    },
+    "GT_N1_enumeration": {
+      "method": "reused search/week3-battery-common.g:EnumerateReducedHexagon (same hexagon+charming+onto machinery as the 972/S4-window certs), qrec=(Xcomb,Ycomb,G1), charmingSet=[0..Exponent(G1)-1]=[0..5]",
+      "candidate_total": 384,
+      "dwords_count": 64,
+      "h10_fail": 336,
+      "h11_fail": 40,
+      "generation_fail": 0,
+      "GT_N1_size": 8,
+      "shadows": [
+        { "m": 0, "f_word": [] },
+        { "m": 5, "f_word": [] },
+        { "m": 0, "f_word": "x^3 y^3" },
+        { "m": 5, "f_word": "x^3 y^3" },
+        { "m": 2, "f_word": "x y x^3 y^2 x^-1" },
+        { "m": 3, "f_word": "x y x^3 y^2 x^-1" },
+        { "m": 2, "f_word": "x y^-1 x^-2 y^2 x y^-1" },
+        { "m": 3, "f_word": "x y^-1 x^-2 y^2 x y^-1" }
+      ],
+      "positive_control_present": {
+        "unit_shadow_m0_f_empty": true,
+        "complex_conjugation_type_m5_u_equiv_neg1_mod6": true,
+        "note": "m=5 gives u=2*5+1=11 = -1 mod 6 = Exponent(G1), matching the complex-conjugation signature u=-1; its presence in GT(N1) is a necessary (not sufficient) precondition for it to later be confirmed as the genuine arithmetic image"
+      }
+    },
+    "DYN_T_N1_lift_test": {
+      "status": "NOT COMPLETED THIS SESSION",
+      "headline_answer": "UNDETERMINED -- |GT(N1)|=8 is solid; |DYN_T(N1)| could not be safely computed in the time available",
+      "reason": "The two-window DYN test (md v2 sec.3.0/3.1) requires constructing N2^sym = {g in N1^sym : psi_T(r^-1 g r) in N1^sym, for all r in R} where R = 12 coset representatives of H_T in F2 (NOT of N1^sym). This requires: (i) explicit F2-WORD coset representatives for H_T (Reidemeister-Schreier transversal, 12 words), (ii) psi_T as an explicit map from H_T's 13 Schreier generators to {x,y,z,1} per md sec.4.1's boxed formula (this implementer correctly identified WHICH generator is 'x^3-conjugate at basepoint' [r=1] and 'y^3-conjugate at basepoint' [r=1, i.e. plain y^3] via the geometric argument that A4's REGULAR action makes r=1 the natural basepoint-coset for both x's and y's inertia orbits containing 0 and 1 respectively; but the THIRD kept generator, 'the OTHER y^3-conjugate from infinity', requires identifying which of the 3 remaining non-identity right-cosets of <b> in A4 corresponds geometrically to the specific preimage t=infinity -- this is genuine analytic/monodromy data not recoverable from the abstract (a,b,c) triple alone; this implementer's best defensible choice is r'=x [i.e. generator x*y^3*x^-1, since hom_T(x)=a exactly], but this was NOT independently verified against the actual rational map T(t)'s monodromy, so is flagged rather than used to compute a claimed number), (iii) generators of N1^sym itself as an F2-subgroup (Nielsen-Schreier rank = 576*(2-1)+1 = 577 generators) so that psi_T(r^-1 g r) can be evaluated for g ranging over (a generating set of) N1^sym.",
+      "path_investigated_and_not_pursued": "GAP's fr package (Nekrashevych's Functionally Recursive groups / IMG construction, found installed at pkg/fr) may provide a direct, purpose-built API for constructing IMG_k(T) as a wreath-recursion without manual Reidemeister-Schreier surgery; this implementer located the package (TreeWreathProduct and related operations in group.gd) but did not have time to learn its interface and validate a correct construction within this session -- flagged as the most promising next step rather than attempted ad hoc.",
+      "what_would_NOT_work": "A single-window test (checking N1^sym directly against ANY H_phi with G-1+G-2 both required) is exactly what theorem DYN-NOGO forbids; this implementer did not fall back to that degenerate/invalid shortcut."
+    }
+  },
+
+  "headline_one_line": "Stage 1 (calibration, z^2 on W_1/W_2/W_3): CONFIRMED, DYN=GT with zero cut, no bug signal. Stage 2 (T level 1): |GT(N1)|=8 measured and solid (N1^sym order 576, well under the 1728 crude bound); |DYN_T(N1)| -- and therefore whether T cuts GT at level 1 -- is UNDETERMINED this session, blocked on constructing the finer tower window N2^sym (needs Reidemeister-Schreier machinery for H_T's 13 Schreier generators + N1^sym's 577 generators, or the fr/IMG GAP package's wreath-recursion API, neither completed here).",
+  "grade": "candidate, single-system; stage 1 is a clean confirmed calibration result, stage 2's GT(N1)=8 count is solid but the DYN comparison (the actually-requested headline) is not yet available",
+  "controls": {
+    "stage1_positive": "identity/unit shadow trivially passes DYN at every level by construction (the identity automorphism always lifts to itself)",
+    "stage1_destructive": "not separately run -- stage1's own machine-confirmed descent check (which DID fail-fast with an Error() call if violated, none triggered) served as the fail-closed gate",
+    "stage2_positive_present_in_GT_N1": "unit shadow (m=0,f=1) and complex-conjugation-type shadow (m=5, u=-1 mod 6) both confirmed present in GT(N1) (necessary precondition, not yet extended to DYN membership)",
+    "stage2_destructive": "not run -- blocked on the same N2^sym construction gap as the main DYN test"
+  },
+  "open_questions_for_mathematician_or_next_session": [
+    "Confirm or correct this implementer's choice of the 3 S3-orbit relabelings (cyclic rotation of (a,b,c)) against the actual geometric S3-action on Belyi-extending maps (post-composition with Aut(P^1,{0,1,infty}))",
+    "Confirm or correct the 'infinity' Schreier generator identification (r'=x choice) against the actual monodromy/path-lifting structure of T(t)",
+    "Decide whether to invest in the fr/IMG package's wreath-recursion API (likely the more robust and reusable path for ALL future IMG-tower measurements, not just this one) versus hand-rolled Reidemeister-Schreier for N2^sym"
+  ]
+}

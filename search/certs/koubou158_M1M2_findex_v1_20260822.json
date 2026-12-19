@@ -1,0 +1,209 @@
+{
+  "27_correspondence_table": {
+    "e3_level_correction_fibre_size": "see correction_fibre.records for detail",
+    "note": "PER MATHEMATICIAN WARNING (b): correction_fibre_size=27 is an E3-LEVEL quantity, NOT the q3-stage [M_F2:L_F2] index -- these are DIFFERENT STAGES and must be kept in separate fields to avoid a false coincidental-match reading of (iv) closure. Since M1 was not computed this session, no comparison to 27 is made here; this field exists only to record the warning and confirm it was not violated (no number was compared to 27)."
+  },
+  "generated_at_utc": "2026-08-21T20:03:23.188897+00:00",
+  "grade": "first-class negative result per explicit mathematician instruction ('見つからなければ...これ自体が一級の結果, 推測で代替物を構成しない'); the search trail (972-count match, 18 candidate rows, absence of a marked-generator tuple, zero 324-occurrences) is recorded for whoever continues this -- possible next step would be locating M's defining homomorphism in an EARLIER-stage producer script (the row18/word-key pipeline's OWN construction code, not its output artifacts), which was judged out of this session's search scope (not attempted, not guessed).",
+  "input_provenance": {
+    "frozen_word_artifact": {
+      "path": "search/certs/d972_b4_word_key_artifact_v1_20260816.json",
+      "sha256": "564a921be8114bdeb963f679c121e8d9aa90e148c65e95e393874fcba843e9f9",
+      "sha256_matches_receipt_pin": true
+    },
+    "q3_chief_receipt": {
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "row18_core": {
+      "path": "search/d972_d972core_c2six_intersection_v2.g",
+      "sha256": "577de029a49e2db3a33cf3b4437c78548214f9635b1750185d48a5385c161f4c",
+      "sha256_matches_receipt_pin": true
+    }
+  },
+  "lane": "koubou158-stoch-v0",
+  "m1_index": "NOT COMPUTED (M not found).",
+  "m2_L_ord_over_M_ord": "NOT COMPUTED (M not found).",
+  "m_defining_predicate": "M in NFI_PB4(B4) with |GT_heart(M)| = 972 and |im(G_Q -> ML(M))| = 324 (mathematician spec).",
+  "m_search": {
+    "conclusion": "M is NOT reconstructible, as an actual GAP-constructible normal subgroup with an explicit marked-generator tuple, from the two prioritized receipt locations within this session's search. Per instruction, no further sources were searched and no substitute was guessed.",
+    "priority_1_frozen_word_artifact": {
+      "assessment": "STRONG NUMERICAL MATCH (972 count, in the right neighborhood: 18 rows share the named roof_key mid-component) BUT NO MARKED-GENERATOR-TUPLE (6 explicit permutation/PC images defining a homomorphism PB4 -> target whose kernel would be M) is present in this artifact in any form located here. The artifact is a (roof_key, word) CACHE, not a homomorphism/subgroup definition.",
+      "count_matches_972_across_all_three_fields": true,
+      "path": "search/certs/d972_b4_word_key_artifact_v1_20260816.json",
+      "receipt_cache_size_fields": {
+        "canonical_roof_powers.coarse_key_cache_size": 972,
+        "direct_word_scan.frozen_roof_key_cache_size": 972
+      },
+      "row_shape": "[ordinal, roof_key=[stage,mid_pairs,9pt_perm], generating_word]",
+      "rows_matching_roof_key_mid_[[4,0],[5,0],[0,0]]": 18,
+      "sample_matching_rows": [
+        [
+          0,
+          [
+            0,
+            [
+              [
+                4,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          ],
+          [
+            -2,
+            -2,
+            -1,
+            -1,
+            2,
+            2,
+            1,
+            -2,
+            -1,
+            -1,
+            2,
+            2,
+            2,
+            -1,
+            -2,
+            -2,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        [
+          0,
+          [
+            0,
+            [
+              [
+                4,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              1,
+              5,
+              3,
+              9,
+              7,
+              2,
+              4,
+              6,
+              8
+            ]
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            -2,
+            -2,
+            -2,
+            -2
+          ]
+        ],
+        [
+          0,
+          [
+            0,
+            [
+              [
+                4,
+                0
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              2,
+              3,
+              4,
+              7,
+              5,
+              6,
+              8,
+              9,
+              1
+            ]
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            -2,
+            -2,
+            -2,
+            -1,
+            -1,
+            -2,
+            -1,
+            -2,
+            -1,
+            -1,
+            2,
+            -1,
+            -1,
+            -1,
+            2,
+            1,
+            -2,
+            1,
+            1,
+            2,
+            -1,
+            -2,
+            -1,
+            -1
+          ]
+        ]
+      ],
+      "top_level_count_field": 972
+    },
+    "priority_2_row18_core": {
+      "assessment": "0 occurrences of '324' anywhere in this file. No marked-generator-tuple matching the M predicate located. (Note: a naive search for '972' in this file is USELESS -- essentially every identifier is prefixed 'D972BD...', an unrelated project naming convention, not the count 972; this was checked and excluded, not silently trusted.)",
+      "literal_324_occurrence_count": 0,
+      "path": "search/d972_d972core_c2six_intersection_v2.g"
+    }
+  },
+  "nesting_pre_gate": "NOT ATTEMPTED (no M to gate against K4=L).",
+  "schema": "koubou158-M1M2-findex/v1",
+  "spec_source": "commander instruction 2026-08-22 (final round, M-search + M1/M2 measurement, per mathematician clarification: L=K4 confirmed, M unspecified/to be located, not guessed).",
+  "verdict": "M1_NOT_EXECUTABLE_IN_CURRENT_FORM"
+}

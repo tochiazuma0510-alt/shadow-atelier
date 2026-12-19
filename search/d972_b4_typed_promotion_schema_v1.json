@@ -1,0 +1,106 @@
+{
+  "schema": "d972-b4-typed-promotion-contract/v1",
+  "purpose": "Finite typed B4-A promotion; never a global genuine/cofinal/Ihara verdict.",
+  "canonical_input": {
+    "schema": "d972-b4-p2-magnus-input/v2",
+    "generator_count": 6,
+    "relator_count": 158,
+    "rho_word_count": 6,
+    "roof_count": 972,
+    "unique_norm_count": 486,
+    "required_digests": {
+      "target_key": "9c77e6768feb7ffe7143abf18f753af70e81b8e9cc792910c30ae0075d3b1d62",
+      "relators": "12fc1146dce5179c2b5fc44a3ceed6356a6b2c4835a564b55e9a9cd679fccd2e",
+      "roof_words": "3015b4e00a02ca2a9d6183dad4cb7ddabfd21ef03828837198aa96b2dc3461f8",
+      "norms": "ecf0cc8425bc24bdf6a8a352c223398221c4b179e09ee9a0bfe3dc888861683e",
+      "duplicate_map": "2832877965172167d00401dc6a8c5fdb5a49cc0c71636e4b2ddb281b5b1b560a"
+    }
+  },
+  "finite_image": {
+    "schema": "d972-b4-finite-image/v2",
+    "required": [
+      "source_sha256",
+      "h_images[6]",
+      "rho5=true",
+      "relator_bools[158]=true",
+      "target_keys[972]",
+      "independent_check"
+    ],
+    "independent_check_schema": "d972-b4-finite-image-independent-check/v2",
+    "accepted_candidate_statuses": [
+      "B4_A_SIDE_CROSSCHECKED",
+      "UNKNOWN_ALLPASS_CONTINUE"
+    ]
+  },
+  "bridge_schema": "d972-b4-typed-bridge/v1",
+  "gates_in_order": [
+    {
+      "code": "UNKNOWN_NO_CANONICAL_F6_158_972",
+      "name": "canonical F6/158/rho/972 binding"
+    },
+    {
+      "code": "UNKNOWN_NO_TYPED_FINITE_IMAGE",
+      "name": "finite permutation image, all relators, rho^5, independent checker"
+    },
+    {
+      "code": "UNKNOWN_NO_PB4_SEMANTIC_MAP",
+      "name": "six U generator images into pinned PB4 presentation and 158 relation replay"
+    },
+    {
+      "code": "UNKNOWN_NO_FIVE_COFASE_BINDING",
+      "name": "all five A.18 coface maps with relation preservation and compatibility"
+    },
+    {
+      "code": "UNKNOWN_NO_M_BINDING",
+      "name": "M definition, five-face intersection, normality and B4 stability"
+    },
+    {
+      "code": "UNKNOWN_NO_KERNEL_CORE_ISOLATED",
+      "name": "finite normal B4-stable kernel, target-preserving core, isolatedization or NFI/non-lift"
+    },
+    {
+      "code": "UNKNOWN_FACE_CORE_VACUOUS",
+      "name": "avoidance of B4-VAC face-core N0=intersection d_i^-1(M_F)"
+    },
+    {
+      "code": "UNKNOWN_NO_FULL_FIBER_COMPLETENESS",
+      "name": "complete source and target fibers, exact keys, duplicate map, all-row non-lift"
+    },
+    {
+      "code": "UNKNOWN_NO_PENTAGON_D_TILDE",
+      "name": "canonical row-to-D-tilde PB4 map and independent nonidentity evaluation"
+    },
+    {
+      "code": "UNKNOWN_NO_B4_GT_PAIR",
+      "name": "original 2008 B4 GT pair: two hexagons, pentagon, onto, representative independence"
+    }
+  ],
+  "positive_status": "B4_A_TYPED_FINITE_PROMOTED",
+  "negative_statuses": [
+    "UNKNOWN_INPUT_REJECTED",
+    "UNKNOWN_NO_CANONICAL_F6_158_972",
+    "UNKNOWN_NO_TYPED_FINITE_IMAGE",
+    "UNKNOWN_NO_PB4_SEMANTIC_MAP",
+    "UNKNOWN_NO_FIVE_COFASE_BINDING",
+    "UNKNOWN_NO_M_BINDING",
+    "UNKNOWN_NO_KERNEL_CORE_ISOLATED",
+    "UNKNOWN_FACE_CORE_VACUOUS",
+    "UNKNOWN_NO_FULL_FIBER_COMPLETENESS",
+    "UNKNOWN_NO_PENTAGON_D_TILDE",
+    "UNKNOWN_NO_B4_GT_PAIR"
+  ],
+  "global_status_always_without_external_cofinal_receipt": "GLOBAL_SURVIVAL_UNKNOWN",
+  "forbidden_positive_statuses": [
+    "B4_B_DIRECT_LOGGED_TERMINAL",
+    "B4_B",
+    "B4_A",
+    "GLOBAL_GENUINE",
+    "IHARA_COUNTEREXAMPLE"
+  ],
+  "required_nonclaims": [
+    "A fixed U all-pass is local only.",
+    "SAT/low-index/finite all-pass is not terminal.",
+    "B3-gentle or 2401 definitions cannot discharge the original 2008 B4 gates.",
+    "No cofinal compatible family is inferred from one finite target."
+  ]
+}

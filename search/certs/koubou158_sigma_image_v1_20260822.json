@@ -1,0 +1,76 @@
+{
+  "schema": "shadow-atelier/koubou158-sigma-image/v1",
+  "generated_by": "search/koubou158_sigma_image_v1.py",
+  "generated_at_unix": 1787336964.5032704,
+  "spec_source": "mathematician verbatim, 2026-08-22 (S1-S5, replacing withdrawn extended membership test on w=[1,6,6,-4,6,6])",
+  "newcoord_cert_annotated": "search/certs/koubou158_sat_newcoord_v1_20260822.json",
+  "safe_over_approximation_note": "Delta/K/V are built from context structure ONLY (x |-> g1, y |-> g2 as defined by the 3 contexts), NOT from any additional legal-correction-word conditions. If the true legal kernel K^(31) is a proper subgroup of this K^(3), V is an OVER-approximation of the true reachable span: a NO verdict (target not in V+im D2bar) is SAFE and still valid against the tighter true kernel; a YES verdict would need re-examination against K^(31) before being treated as conclusive.",
+  "no_prediction": true,
+  "blocks": {
+    "36": {
+      "start": 36,
+      "size_Ebar": 18,
+      "n_Delta": 324,
+      "n_schreier_generators": 325,
+      "dim_V": 18,
+      "dim_V_plus_imD2": 86,
+      "MEMBER (pi_*nabla_b in V+imD2bar)": true,
+      "verdict": "YES",
+      "wall_seconds": 2.111701488494873
+    },
+    "45": {
+      "start": 45,
+      "size_Ebar": 18,
+      "n_Delta": 2916,
+      "n_schreier_generators": 2917,
+      "dim_V": 18,
+      "dim_V_plus_imD2": 86,
+      "MEMBER (pi_*nabla_b in V+imD2bar)": true,
+      "verdict": "YES",
+      "wall_seconds": 27.38956069946289
+    },
+    "54": {
+      "start": 54,
+      "size_Ebar": 18,
+      "n_Delta": 324,
+      "n_schreier_generators": 325,
+      "dim_V": 18,
+      "dim_V_plus_imD2": 86,
+      "MEMBER (pi_*nabla_b in V+imD2bar)": true,
+      "verdict": "YES",
+      "wall_seconds": 2.4584193229675293
+    },
+    "0": {
+      "start": 0,
+      "size_Ebar": 504,
+      "n_Delta": 504,
+      "n_schreier_generators": 505,
+      "dim_V": 406,
+      "dim_V_plus_imD2": 2418,
+      "MEMBER (pi_*nabla_b in V+imD2bar)": true,
+      "verdict": "YES",
+      "wall_seconds": 13.142750978469849
+    }
+  },
+  "x0_y0_z0": {
+    "x0": [
+      4
+    ],
+    "y0": [
+      6
+    ],
+    "z0": [
+      -4,
+      -6
+    ]
+  },
+  "summary": {
+    "n_blocks": 4,
+    "n_YES": 4,
+    "n_NO": 0,
+    "ALL_YES": true,
+    "any_NO_blocks": []
+  },
+  "interpretation": "S5=YES at all 4 blocks -- this stage (the 2-letter legal-correction-word universe, over-approximated via Delta/K/V) has lost its power to kill the branch. The branch tag remains DEAD-per-prior-sweep -> now UNDECIDED at this finer level (NOT 'revived' -- that word is not used per instruction). Next step per the mathematician would be L3.",
+  "wall_seconds": 64.59028196334839
+}

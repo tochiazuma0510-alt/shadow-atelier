@@ -1,0 +1,18 @@
+{
+  "schema":"drophunt-checker-stage0b/v1",
+  "b3_index":1944,
+  "lins1944_search_elapsed_ms":1494005,
+  "K_ord":108,
+  "F2":162,
+  "F3_fib":972,
+  "c_in_K":false,
+  "size_G":238085568,
+  "degree":1980,
+  "build_ms":72,
+  "warmup_ms":11914,
+  "evaluated_count":972,
+  "valid_count":0,
+  "blocked_count":972,
+  "per_candidate_ms_approx":5957/486,
+  "gasman_stats_raw":"rec( full := rec( cumulative := 24546, deadbags := 104018637, deadkb := 42233246, freekb := 159764, livebags := 10915538, livekb := 977597, time := 1453, totalkb := 1422848 ), nfull := 47, npartial := 6504, partial := rec( cumulative := 47445, deadbags := 68161, deadkb := 80225, freekb := 81344, livebags := 271, livekb := 52, time := 16, totalkb := 1422848 ) )"
+}

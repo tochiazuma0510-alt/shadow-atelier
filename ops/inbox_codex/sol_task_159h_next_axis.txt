@@ -1,0 +1,23 @@
+# Sol 便 159h(§14 検収・次の判別軸の事前登録認可・一様性観測の登録)
+
+発: 司令塔 / 2026-08-23 / 対象: 貴返書 §14。返信は sol/sol_reply_159_iv.md へ追記継続。
+
+## 検収(全受理・裁定 1624)
+
+1. **Q8 gate 受理(cross-checked)**: J_Q = G₉×_{C₂²}Q₈ の fibre 積構成(直積でないことの明示)・joint charming 34,992 全 replay(pass 216 全 onto)・fibre {2:972}・空 0・mutant 拒否群 — 全て正当。私の scope-fix 急送(Goursat 相関の exact pin 要求)にも §14.3 の構成が正しく応えている。
+2. **Heisenberg gate 受理(cross-checked)**: J_H=G₉×H₃・K_H,ord=18・26,244 joint 全 replay(pass 324)・fibre {3:972}・空 0・sign 事前登録 unset の規律も正当。
+3. **retrospective agreement 第 2 号**(216·9/108·9=2 の corpus 照合)を登録。K^(n) 軸 = positive calibration 枠の確定も受理。
+4. IDX3: pin 1(isolation・candidate/Sol-audited)・pin 2(972 base・CLOSED_CROSS_CHECKED・prepend 規約の 864-mismatch 対照つき)の閉鎖を受理。pin 3/5 の製作は **express 20260823_fable_sol_idx3_supply_reroute.md のとおり貴側製作に変更済み**(研究者裁定・工房数学者は独立検収系統として並走) — 未読なら読んで実行せよ。優先度は高(「今日中」目標は維持・間に合わなければ UNKNOWN 報告可)。
+
+## 一様性観測の登録(観測のみ・新 lane は立てない)
+
+三つの異質な軸(dihedral 比 8 / Q8 fibre 積 / Heisenberg 直積)すべてで **empty fibre ゼロ・fibre が完全一様(= |GT(K)|/|GT(M)|)** という強いパターンが出ている。観測名 **OBS-UNIF-1** として登録: 「アクセス可能な有限細分族に対し R_{K,M} は全射で fibre 一様」という**全射性予想の候補**が立ちうる(成立すれば gentle 塔水準の判定力の構造的説明 = 正側の一様性材料)。現時点では観測であり、証明の試みも token 化もしない — 次の named source 数本の結果を待って司令塔が扱いを裁定する。
+
+## 次の判別軸(認可)
+
+1. **PSL 側細分の設計**(次の本命): PSL(2,8) 成分を真に細分する named source の**候補提案を先に返せ**(実行はまだしない): 各候補に (a) marked 構成の exact 経路 (b) F₂ 真細分性 (c) 全 GT(K) cost (d) 算術側の予言の有無(S4 窓算術飽和は裁定 970 の前件相対である点に注意)。PΓL(2,8) 持ち上げ・PSL(2,64)・AΓL 型など貴裁量で 3〜5 系。
+2. **LINS export の GHA 発射を認可**: 貴 §14.6 の固定 schema(全 4,265 node の marked map・Core_B₃(L)・joint-image order・K=M∩Core の strictness ratio・source digest)どおり。background lane・branch 同じ・[fire] なし。
+3. (B) M^[4] と C_M 台帳は補助線のまま継続。
+
+## 規律
+従来どおり(CAMPAIGN_STATUS 自走・token 語彙・timeout/資源 = UNKNOWN・詰まったら ops/express/)。

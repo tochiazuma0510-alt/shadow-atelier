@@ -1,0 +1,278 @@
+[
+ {
+  "pair_fiber": "lt384:idx24:pair0",
+  "index": 24,
+  "m0_id_group": [
+   24,
+   3
+  ],
+  "m1_id_group": [
+   24,
+   3
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx72:pair2",
+  "index": 72,
+  "m0_id_group": [
+   72,
+   3
+  ],
+  "m1_id_group": [
+   72,
+   3
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx120:pair6",
+  "index": 120,
+  "m0_id_group": [
+   120,
+   15
+  ],
+  "m1_id_group": [
+   120,
+   15
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx120:pair7",
+  "index": 120,
+  "m0_id_group": [
+   120,
+   5
+  ],
+  "m1_id_group": [
+   120,
+   5
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx168:pair11",
+  "index": 168,
+  "m0_id_group": [
+   168,
+   22
+  ],
+  "m1_id_group": [
+   168,
+   22
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx216:pair16",
+  "index": 216,
+  "m0_id_group": [
+   216,
+   3
+  ],
+  "m1_id_group": [
+   216,
+   3
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx264:pair24",
+  "index": 264,
+  "m0_id_group": [
+   264,
+   12
+  ],
+  "m1_id_group": [
+   264,
+   12
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx312:pair27",
+  "index": 312,
+  "m0_id_group": [
+   312,
+   25
+  ],
+  "m1_id_group": [
+   312,
+   25
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx336:pair30",
+  "index": 336,
+  "m0_id_group": [
+   336,
+   208
+  ],
+  "m1_id_group": [
+   336,
+   208
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx336:pair35",
+  "index": 336,
+  "m0_id_group": [
+   336,
+   114
+  ],
+  "m1_id_group": [
+   336,
+   114
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx360:pair38",
+  "index": 360,
+  "m0_id_group": [
+   360,
+   14
+  ],
+  "m1_id_group": [
+   360,
+   14
+  ]
+ },
+ {
+  "pair_fiber": "lt384:idx360:pair39",
+  "index": 360,
+  "m0_id_group": [
+   360,
+   51
+  ],
+  "m1_id_group": [
+   360,
+   51
+  ]
+ },
+ {
+  "pair_fiber": "idx384:608",
+  "index": 384,
+  "m0_id_group": [
+   384,
+   608
+  ],
+  "m1_id_group": [
+   384,
+   608
+  ]
+ },
+ {
+  "pair_fiber": "idx750:pair0",
+  "index": 750,
+  "m0_id_group": [
+   750,
+   6
+  ],
+  "m1_id_group": [
+   750,
+   6
+  ]
+ },
+ {
+  "pair_fiber": "idx750:pair1",
+  "index": 750,
+  "m0_id_group": [
+   750,
+   6
+  ],
+  "m1_id_group": [
+   750,
+   6
+  ]
+ },
+ {
+  "pair_fiber": "idx750:pair2",
+  "index": 750,
+  "m0_id_group": [
+   750,
+   6
+  ],
+  "m1_id_group": [
+   750,
+   6
+  ]
+ },
+ {
+  "pair_fiber": "idx750:pair3",
+  "index": 750,
+  "m0_id_group": [
+   750,
+   6
+  ],
+  "m1_id_group": [
+   750,
+   6
+  ]
+ },
+ {
+  "pair_fiber": "idx750:pair4",
+  "index": 750,
+  "m0_id_group": [
+   750,
+   6
+  ],
+  "m1_id_group": [
+   750,
+   6
+  ]
+ },
+ {
+  "pair_fiber": "idx750:pair5",
+  "index": 750,
+  "m0_id_group": [
+   750,
+   6
+  ],
+  "m1_id_group": [
+   750,
+   6
+  ]
+ },
+ {
+  "pair_fiber": "idx750:pair6",
+  "index": 750,
+  "m0_id_group": [
+   750,
+   6
+  ],
+  "m1_id_group": [
+   750,
+   6
+  ]
+ },
+ {
+  "pair_fiber": "idx750:pair7",
+  "index": 750,
+  "m0_id_group": [
+   750,
+   6
+  ],
+  "m1_id_group": [
+   750,
+   6
+  ]
+ },
+ {
+  "pair_fiber": "idx750:pair8",
+  "index": 750,
+  "m0_id_group": [
+   750,
+   6
+  ],
+  "m1_id_group": [
+   750,
+   6
+  ]
+ },
+ {
+  "pair_fiber": "idx750:pair9",
+  "index": 750,
+  "m0_id_group": [
+   750,
+   6
+  ],
+  "m1_id_group": [
+   750,
+   6
+  ]
+ }
+]

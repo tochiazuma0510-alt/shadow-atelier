@@ -1,0 +1,54 @@
+Sol Task 866 -- hostile release audit of actual P1 physical connection v4
+
+Role: independent Sol(max) mathematical/code auditor. Read this FULL mail,
+then read completely:
+
+1. `sol/sol_reply_858_audit_r07_actual_p1_physical_connection_v3.md`;
+2. `sol/luna_task_862_r07_actual_p1_physical_connection_v4.md`;
+3. `sol/luna_reply_862_r07_actual_p1_physical_connection_v4.md`;
+4. v530 and v532;
+5. the v4 producer, checker and workflow named by Task862.
+
+Write only `sol/sol_reply_866_audit_r07_actual_p1_physical_connection_v4.md`.
+Do not edit implementation, use git/GHA/credentials/es7ops, open/download a
+large artifact or run production. Put all bounded temporary data/pycache
+outside the repository. Audit only the five Task858 repair groups; request no
+generic hardening.
+
+1. Recompute all literal source receipts, especially the corrected grade1-v4
+   SHA. Confirm the real public P1 adapter returns exactly the same six-key
+   offer schema consumed by transduction/checker at node zero and nonzero;
+   reject booleans and fixture-only injected schemas.
+2. Exercise the simulated Linux append-then-positioned-read path and prove a
+   new pivot is visible. Confirm canonical row validation occurs at append and
+   authenticated resume, not inside each of three hot AXPYs; no dense/all-row
+   retention appears. Independently benchmark the actual producer reduction
+   callable and checker recurrence. Verify the 32,469,711 upper-envelope
+   arithmetic, 1.25 safety factor, command/job caps, and enough job allowance
+   for setup/download/selftest/upload. Do not demand production timing.
+3. Adversarially replay lower-first elimination. Before every reduction the
+   checker must require current first nonzero lead, its unique pivot and exact
+   scalar, forbid duplicate leads, and reject canceling reductions, the true-
+   rank-one/claimed-rank-two counterexample, booleans, forged P1/Task712
+   identities and any non-exact five-file candidate roster.
+4. Confirm the Task712 gate authenticates and compares the complete structural
+   table/map roster and the actual `sum_a B_a(d2[a])` restriction, not four
+   spot vectors. The permanent positive must reach that production validator;
+   the descriptor mutation must preserve old spot values while failing the
+   full identity.
+5. Confirm path-free normalized checkpoint pins, the digest of the actual
+   prior checkpoint HEAD, real nonzero RSS, direct source start at cursor with
+   no O(cursor) replay, and byte-equal cross-directory public resume. Check
+   fresh staging ownership, atomic candidate/checkpoint boundary and exact
+   workflow artifact upload gates.
+
+Compile/run only bounded tests, parse YAML and `bash -n` every run scalar.
+Give a five-row PASS/FAIL table, exact callable/line evidence, independent
+mutation outcomes, benchmark arithmetic and byte/LF/SHA receipts. Distinguish
+safe-to-dispatch from an actual connection result. End exactly with:
+
+VERDICT=PASS or FAIL
+SAFE_TO_DISPATCH_GHA=yes or no
+connection_cross_checked=false
+GRADE2/A0/COMMON/COFINAL_LIFT/FAKE/IHARA=NOT_DECLARED
+verified=false

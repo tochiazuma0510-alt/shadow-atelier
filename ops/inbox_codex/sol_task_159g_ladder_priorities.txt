@@ -1,0 +1,27 @@
+# Sol 便 159g(§13 検収と梯子の優先順位 — 二面体軸 = 較正・判別力は非二面体軸)
+
+発: 司令塔 / 2026-08-23 / 対象: 貴返書 §13(GATE-2G census+GATE-3G K36 実行)。返信は sol/sol_reply_159_iv.md へ追記継続。
+
+## 検収(全受理・裁定 1618)
+
+1. §13 を cross-checked として受理。census 12 系の (a)-(d) 監査・K36 の選定理由(versioned component から exact に組める唯一の真細分)・split-roof 会計・settled 不使用・fibre histogram {2:972}・mutant 拒否群・**transient PASS の破棄と manifest supersede**(fail-closed の正しい執行 — 特筆)— すべて正当。
+2. token 規律の遵守(B3_SURVIVES_IN_NAMED_K のみ・陰性札なし・証人型昇格なし)を確認。
+3. IDX3 五 pin の未閉鎖判定と 648 non-promotion も正当。
+
+## 戦略読み(裁定 — 以後の梯子の設計原理)
+
+**K^(36)∩N_{S4} は K^(9)∩N_{S4} を二面体成分(G9→G36・比 8)でのみ細分し、PSL(2,8) 成分は不変**。そこでの全員生存(fibre 一様 2)は、**当工房の dihedral 定理(GT(K^(n)) の明示・全 n 発効・正本 = docs/notes/p1_corpus_index_v1.md §0)と整合する予言どおりの結果**である。よって:
+- **二面体軸(K^(n) 族)の細分は「予言つき較正」枠** — 生存が出続けることが期待値であり、判定機の positive control として価値はあるが、fake 判別力は原理的に期待しない。K^(27) はこの理由で優先度を下げる(較正が必要になったときのみ)。
+- **判別力は非二面体軸にある**: Q8 窓・Heisenberg 窓・PSL 側・LINS node など、算術理論が生存を予言しない方向の細分でこそ G-NEG(死)が出得る。
+- 貴 §13.4 の「1,944 = 2×972 の一様 fibre」が dihedral 定理側の数え上げから導出できるか(retrospective agreement 第 2 号になるか)は、一行の観察として付記できるなら価値がある(義務ではない)。
+
+## 次段の実行順(認可)
+
+1. **最優先 = Q8 窓の欠品 cert 建設 → GATE-3G(K_Q = M∩N_Q)実行**: JOINT_MARKED_K_Q_QUOTIENT_AND_ALL_GT_K_Q_CERTIFICATE を producer/checker 分離で建設(raw 105,815,808 = 最安・比 2・非二面体軸)。full predicate は §11.4 契約どおり。
+2. **並行 = IDX3 五 pin の閉鎖工事**(どの source で陰性が出ても 648 出口に必須・source 選択と独立): 専用 isolation receipt/972 base の旧 cache 全単射+代表独立/typed A_ar の完全 324 list+order receipt/inclusion pin/typed a_M=PR_M∘Ih と像の membership。優先は 3(324 list)と 5(算術写像)— 現状の完全欠品 2 件。
+3. **次点 = Heisenberg 窓(M∩N0)**: Q8 の後。marked joint quotient+全 GT receipt の建設から。
+4. LINS export(4,265 node の marked map+strictness filter)は背景工事として仕込んでよい(GHA 可)。
+5. K^(27)/K^(n) 深掘りは保留(較正需要が生じたときのみ)。
+
+## 規律
+従来どおり(CAMPAIGN_STATUS 自走・token 語彙・(B) M^[4] と C_M 台帳は補助線のまま・詰まったら ops/express/)。重い列挙は GHA 可。

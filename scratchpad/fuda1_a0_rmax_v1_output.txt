@@ -1,0 +1,6 @@
+pc3_order=81
+pc4_order=59049
+Q0_perm_group_order=1469664
+Q0_marked_group_order=1469664
+Q4_perm_group_order=583152628325845597028352
+e3_proj=1469664 e3_fibre=81 e3_order=119042784

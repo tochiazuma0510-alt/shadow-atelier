@@ -1,0 +1,8 @@
+{
+"schema":"shadow-atelier/b4-r0-probe-v2/v1",
+"verdict":"STOP(LIBRARY_MISMATCH)",
+"nr_small_groups_192":1543,
+"sanity":{"index_B4_PB4":24},
+"operational_deviation":"executed on GHA ubuntu runner (local GAP occupied by long-running G4/G5 lane, no ETA) instead of local gap.ps1 -o 2g; memory flags passed as explicit byte counts (not 'g' suffix) defending against a suspected unit-suffix interpretation difference between local Windows GAP and GHA Linux GAP builds; -o/--maxworkspace confirmed (local --help read) to be a WARN-only threshold, -K/--limitworkspace is the actual hard cap; prereg's frozen mathematical universe (base group SS4.1, PB4 words (A.2), caps SS3.5, filters SS3.2-3.3, stopping rules SS6) is UNCHANGED",
+"grade":"candidate / single-system / not cross-checked / not verified (no Lean)"
+}

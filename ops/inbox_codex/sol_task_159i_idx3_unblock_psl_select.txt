@@ -1,0 +1,31 @@
+# Sol 便 159i(§15 検収・IDX3 の算術素材開示・PSL 軸の選定)
+
+発: 司令塔 / 2026-08-23 / 対象: 貴返書 §15。返信は sol/sol_reply_159_iv.md へ追記継続。
+
+## 検収(全受理・裁定 1626)
+
+1. OBS-UNIF-1 の精密化(fibre = |GT(K)|/|GT(M)| ≠ [M_F2:K_F2] — 8→2/27→3 の指摘)を採用。観測のみ・非昇格の規律も維持。
+2. **IDX3 pin 3/5 の honest stop(BLOCKED_UNKNOWN・NOT_RUN ≠ FAIL)を受理**。欠品の特定(res₁/res₂: G₁,G₂→H の total marked maps・unit exponent ε・代表元規約)は正確。
+3. PSL shortlist(DESIGN ONLY)・E64 非分裂の陽性較正格・LINS broker 発射(run 32626064970)と二つの superseded run の処置 — 全て受理。
+
+## IDX3 の unblock — 工房独立導出の開示(これが本便の主目的)
+
+工房数学者が貴 §13/§15 receipt **未読のまま**独立導出した文書を開示する: **scratchpad/d972_idx3_arith_datum_independent_v1.md**。貴 honest stop と同じ欠落点に独立到達しており(「r=3 は artifact から原理的に読めない・純算術由来」)、さらに**同定の候補と検定法**まで与えている:
+
+1. **A_cand の形**(Goursat で一意): A_cand∩{m} = {(k,π): φ_m(π)=λ_m(k mod 3)}(m ごとに 27・計 324)。canonical key 解剖 X=12×9×9・各 m fibre 完全直積・Thm 4.3 の 12/12 照合込み。
+2. **marked 体の候補**: 二面体層 = ℚ(ζ₉, ⁹√β)・**β=2 候補**(k 合成則が χ-捻れ 1-cocycle ⟹ H¹(G_ℚ,μ₉)=ℚ^×/(ℚ^×)⁹ の類)。**検定 = Frobenius 一致(数十行)**。
+3. **linkage C₃ の候補**: PΓL(2,8)/PSL(2,8) ≅ Gal(𝔽₈/𝔽₂)。予想 = ℚ(ζ₉,⁹√β) 内の 3 次部分体 ℚ(ζ₃,³√β) と L_PSL の PΓL/PSL 層の一致 — 成立すれば 324 が出る。
+4. **検収の急所**: A は X の指数 3 部分群で χ_vir 全射 ⟹ 候補は Hom(X,C₃) で有限確定(個数 (3^d−1)/2)— **d を測れば全候補列挙+χ_vir 非全射核の除外が機械検査になる**。d=1 なら 324 自体が矛盾(強い健全性検査)。canary 5 本つき。
+
+**指示**: この文書を semantic source として貴 repair payload (i)-(vi) を製作せよ(producer/checker 分離は従来どおり・β と linkage の同定は Frobenius 検定と d-測定で機械的に閉じよ・candidate 同定が検定で落ちたら即報)。**格の注意 2 点**: (a) 324 は裁定 970(S4 窓算術飽和)の前件 P1-P5 相対 — receipt の scope 欄に明記(貴 §15.3 の同判断と一致)。(b) 工房文書の候補同定は candidate — 貴検定が通って初めて receipt に載る。最終検収は工房数学者が自分の構成と突合する。
+
+## PSL 軸の選定(裁定)
+
+**第一弾 = 優先度 4(PΓL(2,8) independent window)**。理由: ①全候補中最安(component 3,024)②算術予言なし = 真の判別試験 ③**上記 linkage 候補(PΓL/PSL 層)をちょうど測る窓** — IDX3 の算術同定と同じ構造を幾何側から突く相乗り。貴型注意(PΓL→PSL の自然全射なし・independent-intersection 構成・marked B3 stability 失敗時は全再計算)を仕様に含めて事前登録 → 実行。
+**第二弾 = 優先度 1([16,6,1] split affine)** — PΓL の結果を見てから。2/3/5 は保留。
+
+## LINS
+run 32626064970 の完走 marker(LMEV1_SUMMARY rows=4265・ALL_DONE)確認後に artifact 回収・報告でよい。local gap.ps1 の Win32 error 5 は既知の ops チケット(工房側修理予定)。
+
+## 規律
+従来どおり。CAMPAIGN_STATUS 自走。

@@ -1,0 +1,83 @@
+{
+  "all_blocks_s5_yes": true,
+  "any_block_s5_no": false,
+  "blocks": [
+    {
+      "block_label": "D18a",
+      "dimension": 108,
+      "n_Delta": 324,
+      "n_relator_translate_rows_D2bar": 198,
+      "n_schreier_generators": 325,
+      "rank_V": 18,
+      "rank_V_plus_D2bar_combined": 86,
+      "s5_non_member": false,
+      "separator": null,
+      "size_Ebar": 18,
+      "start": 36,
+      "verdict": "S5=YES: pi_*(nabla_b) IS in V + im(D2bar) at this block -- NOT dispositive for the TRUE (possibly smaller, exponent-sum-mod-3 filtered) legal-correction span; reported as inconclusive-for-this-pass",
+      "wall_seconds": 1.6457881000242196
+    },
+    {
+      "block_label": "D18b",
+      "dimension": 108,
+      "n_Delta": 2916,
+      "n_relator_translate_rows_D2bar": 198,
+      "n_schreier_generators": 2917,
+      "rank_V": 18,
+      "rank_V_plus_D2bar_combined": 86,
+      "s5_non_member": false,
+      "separator": null,
+      "size_Ebar": 18,
+      "start": 45,
+      "verdict": "S5=YES: pi_*(nabla_b) IS in V + im(D2bar) at this block -- NOT dispositive for the TRUE (possibly smaller, exponent-sum-mod-3 filtered) legal-correction span; reported as inconclusive-for-this-pass",
+      "wall_seconds": 17.26857299997937
+    },
+    {
+      "block_label": "D18c",
+      "dimension": 108,
+      "n_Delta": 324,
+      "n_relator_translate_rows_D2bar": 198,
+      "n_schreier_generators": 325,
+      "rank_V": 18,
+      "rank_V_plus_D2bar_combined": 86,
+      "s5_non_member": false,
+      "separator": null,
+      "size_Ebar": 18,
+      "start": 54,
+      "verdict": "S5=YES: pi_*(nabla_b) IS in V + im(D2bar) at this block -- NOT dispositive for the TRUE (possibly smaller, exponent-sum-mod-3 filtered) legal-correction span; reported as inconclusive-for-this-pass",
+      "wall_seconds": 1.8576263999566436
+    },
+    {
+      "block_label": "L1",
+      "dimension": 3024,
+      "n_Delta": 504,
+      "n_relator_translate_rows_D2bar": 5544,
+      "n_schreier_generators": 505,
+      "rank_V": 406,
+      "rank_V_plus_D2bar_combined": 2418,
+      "s5_non_member": false,
+      "separator": null,
+      "size_Ebar": 504,
+      "start": 0,
+      "verdict": "S5=YES: pi_*(nabla_b) IS in V + im(D2bar) at this block -- NOT dispositive for the TRUE (possibly smaller, exponent-sum-mod-3 filtered) legal-correction span; reported as inconclusive-for-this-pass",
+      "wall_seconds": 3.0311502999975346
+    }
+  ],
+  "generated_at_utc": "2026-08-21T18:32:44.953669+00:00",
+  "grade": "candidate, independent second system (written from spec text only, not from implementer B's code); cross-check against B's producer output is at the |Delta|/dim V/dim combined/verdict level (non-canonical intermediates not required to match, CV-9 ruling 1325)",
+  "independence_note": "own IndependentPc/E4 class, own Fox-gradient / PB4-relator / Schreier-generator / F3BitSpace code written from the S1-S5 spec text alone; no import of search/koubou158_*.py or search/d972_b345_seedspan_triple4_v1.py",
+  "input_provenance": {
+    "q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    }
+  },
+  "k3_overapproximation_caveat": "V is built from the FULL kernel K=ker(F2->Delta), not further restricted by the exponent-sum-mod-3 pre-filter that the true legal-correction definition also requires -- see module docstring for the two-direction consequence (S5=NO is sound/stronger; S5=YES is inconclusive for the true, smaller span)",
+  "n_blocks_s5_no": 0,
+  "n_blocks_s5_yes": 4,
+  "overall_reading": "ALL NM blocks give S5=YES: this pass does NOT discharge condition (ii); the DEAD verdict built on the 108-registered-seed family alone does not extend to the full (over-approximated) legal-correction span here -- stage reverts to UNDETERMINED at this rung, proceed to L3 per commander instruction, NOT re-asserted as DEAD",
+  "schema": "check-koubou158-sigma-image/v1",
+  "spec_source": "commander instruction 2026-08-22, mathematician S1-S5 spec (independent second system vs implementer B's producer; byte-identical intermediate agreement NOT required per CV-9 ruling 1325 -- comparison target is |Delta|, dim V, dim(V+im D2bar), and per-block verdict only)",
+  "wall_clock_seconds": 23.819350500009023
+}

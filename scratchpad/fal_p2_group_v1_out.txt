@@ -1,0 +1,77 @@
+SRC_SHA16 26bc39a21b1936b5 (spec claims 26bc39a21b1936b5)
+HEADLINE_N 3 PASSPORT_N 18 POINTED_N 18
+HEADLINE [[8, 3, 7, 1, 6, 2, 4, 9, 5], [9, 3, 4, 6, 8, 1, 2, 7, 5], [3, 4, 7, 8, 1, 9, 2, 6, 5]]
+BASE_FIELD_DATA_PRESENT False
+REL lam1*lam2*lam3==id (L->R): False
+REL lam3*lam2*lam1==id (L->R): True
+REL lam1.lam2.lam3==id (R->L): True
+REL lam3.lam2.lam1==id (R->L): False
+DBW_ALL_xyz_id True
+HEADLINE_EQUALS_MEMBER [3]
+G_ORDER 504
+G_TRANSITIVE True
+CENTRALIZER_S9(G)_ORDER 1
+NORMALIZER_S9(G)_ORDER 1512
+N_ELEMENTS_ORDER_9 168
+N_G_CLASSES_ORDER_9 3 sizes [56, 56, 56]
+N_ORDER9_TRIPLES_TOTAL 9576
+N_GENERATING_TRIPLES 9072
+NON_GENERATING 504 their subgroup orders [9]
+N_REFINED_PASSPORTS 18 of 27 ordered class triples; structure-constant-zero: 9
+RIGIDITY_ALL_504 True orbit counts [504]
+N_COSET_REPS_of_G_in_N 3
+N_DESSINS 6 orbit sizes [1512]
+PARTITION_by_normaliser [((1, 1, 1), (2, 2, 2), (3, 3, 3)), ((1, 1, 3), (2, 2, 1), (3, 3, 2)), ((1, 2, 2), (2, 3, 3), (3, 1, 1)), ((1, 2, 3), (2, 3, 1), (3, 1, 2)), ((1, 3, 1), (2, 1, 2), (3, 2, 3)), ((1, 3, 2), (2, 1, 3), (3, 2, 1))]
+POWERMAP_ON_CLASSES  n=2: [2, 3, 1]  n=4: [3, 1, 2]  n=8: [1, 2, 3]
+PARTITION_by_powermap_n2 [((1, 1, 1), (2, 2, 2), (3, 3, 3)), ((1, 1, 3), (2, 2, 1), (3, 3, 2)), ((1, 2, 2), (2, 3, 3), (3, 1, 1)), ((1, 2, 3), (2, 3, 1), (3, 1, 2)), ((1, 3, 1), (2, 1, 2), (3, 2, 3)), ((1, 3, 2), (2, 1, 3), (3, 2, 1))]
+PARTITIONS_EQUAL True
+COSET_REP (4,6,7)(5,8,9) acts on the 3 order-9 classes as [2, 3, 1]
+COSET_REP (4,7,6)(5,9,8) acts on the 3 order-9 classes as [3, 1, 2]
+DBW_REFINED_PASSPORTS [(1, 2, 3), (3, 3, 3), (2, 1, 3), (2, 3, 3), (3, 2, 3), (1, 1, 3)]
+MEMBERS_WITH_CCC [2]
+MEMBER_TO_DESSIN [4, 5, 1, 0, 3, 2]
+MAT2PERM homomorphism? False  anti-homomorphism? True
+CENSUS_P4_ORDER 504 ORDERS [9, 9, 9] CTYPES [(9,), (9,), (9,)]
+CENSUS_X4 (1,8,3,2,5,9,6,7,4) Y4 (1,2,6,4,5,8,9,3,7) Z4 (1,6,3,5,7,8,2,4,9)
+CENSUS_P4_EQUALS_G False
+CENSUS_X4~Y4 True X4~Z4 True
+READING R1_(X,Y) -> DB members [2] n_(member,relabel) hits 6
+READING R2_(Y,X) -> DB members [2] n_(member,relabel) hits 6
+READING R3_(Xi,Yi) -> DB members [2] n_(member,relabel) hits 6
+READING R4_(Yi,Xi) -> DB members [2] n_(member,relabel) hits 6
+ANCHOR_CONJUGATOR member=2  n_conjugators 1  c = (2,8,6,7,4,9,3)
+MIRROR_preserves_relator True
+MIRROR_preserves_rp True
+MIRROR_same_dessin_ALL True
+--- S3 relabelling action, per DB member ---
+MEMBER 1 rp (1, 2, 3) dessin 4 images [4, 1, 1, 4, 4, 1] n_fixing 3 fixed_by [(0, 1, 2), (1, 2, 0), (2, 0, 1)]
+MEMBER 2 rp (3, 3, 3) dessin 5 images [5, 5, 5, 5, 5, 5] n_fixing 6 fixed_by [(0, 1, 2), (0, 2, 1), (1, 0, 2), (1, 2, 0), (2, 0, 1), (2, 1, 0)]
+MEMBER 3 rp (2, 1, 3) dessin 1 images [1, 4, 4, 1, 1, 4] n_fixing 3 fixed_by [(0, 1, 2), (1, 2, 0), (2, 0, 1)]
+MEMBER 4 rp (2, 3, 3) dessin 0 images [0, 0, 3, 2, 3, 2] n_fixing 2 fixed_by [(0, 1, 2), (0, 2, 1)]
+MEMBER 5 rp (3, 2, 3) dessin 3 images [3, 2, 0, 0, 2, 3] n_fixing 2 fixed_by [(0, 1, 2), (2, 1, 0)]
+MEMBER 6 rp (1, 1, 3) dessin 2 images [2, 3, 2, 3, 0, 0] n_fixing 2 fixed_by [(0, 1, 2), (1, 0, 2)]
+--- relabel conjugators = Aut(X) elements, per DB member ---
+MEMBER 1 rho3_(012) (4,7,6)(5,9,8) order 3 ctype (3, 3, 1, 1, 1) fixed_pts 3 in_G False n_conj 1
+MEMBER 1 rho2_(01) NONE (dessin not invariant)
+MEMBER 1 rho2_(12) NONE (dessin not invariant)
+MEMBER 1 rho2_(02) NONE (dessin not invariant)
+MEMBER 2 rho3_(012) (1,8,7)(2,9,5)(3,6,4) order 3 ctype (3, 3, 3) fixed_pts 0 in_G True n_conj 1
+MEMBER 2 rho2_(01) (1,9)(2,6)(4,7)(5,8) order 2 ctype (2, 2, 2, 2, 1) fixed_pts 1 in_G True n_conj 1
+MEMBER 2 rho2_(12) (1,4,2,8,9,6,3,7,5) order 9 ctype (9,) fixed_pts 0 in_G True n_conj 1
+MEMBER 2 rho2_(02) (1,5,6,7,9,8,4,3,2) order 9 ctype (9,) fixed_pts 0 in_G True n_conj 1
+MEMBER 3 rho3_(012) (1,6,8)(2,7,3) order 3 ctype (3, 3, 1, 1, 1) fixed_pts 3 in_G False n_conj 1
+MEMBER 3 rho2_(01) NONE (dessin not invariant)
+MEMBER 3 rho2_(12) NONE (dessin not invariant)
+MEMBER 3 rho2_(02) NONE (dessin not invariant)
+MEMBER 4 rho3_(012) NONE (dessin not invariant)
+MEMBER 4 rho2_(01) NONE (dessin not invariant)
+MEMBER 4 rho2_(12) (1,5,6,4,2,9,3,7,8) order 9 ctype (9,) fixed_pts 0 in_G True n_conj 1
+MEMBER 4 rho2_(02) NONE (dessin not invariant)
+MEMBER 5 rho3_(012) NONE (dessin not invariant)
+MEMBER 5 rho2_(01) NONE (dessin not invariant)
+MEMBER 5 rho2_(12) NONE (dessin not invariant)
+MEMBER 5 rho2_(02) (1,2,6,8,9,4,7,5,3) order 9 ctype (9,) fixed_pts 0 in_G True n_conj 1
+MEMBER 6 rho3_(012) NONE (dessin not invariant)
+MEMBER 6 rho2_(01) (1,8)(2,9)(3,5)(4,7) order 2 ctype (2, 2, 2, 2, 1) fixed_pts 1 in_G True n_conj 1
+MEMBER 6 rho2_(12) NONE (dessin not invariant)
+MEMBER 6 rho2_(02) NONE (dessin not invariant)

@@ -1,0 +1,38 @@
+# Sol Task 849 — narrow hostile re-audit of A4 reached production paths v8
+
+Act as Sol(max), independent auditor.  Read Task845, Luna845, Task843's FAIL,
+Task830, and the exact v33/v43/v55 sources completely.  Do not edit, open the
+841-MB archive, dispatch GHA, or add unrelated gates.
+
+Re-audit exactly the five Task843 failures and two retained gates:
+
+1. The RESOURCE bridge emitter and checker must be installed on the actual
+   ordinary/physical paths; independently replay count/head for complete
+   injective item serialization, retain native digests separately, and reject
+   a changed physical item.  No temporary restore to an older relation.
+2. Exact terminal key sets and full bodies for each terminal kind must reject
+   resealed `coefficients`, `boundary_Q`, `K_coefficients`, extra-key and
+   missing-key mutations through the production validator; retain actual 2/1
+   normalization.
+3. The real outer result callable must suppress the inherited first O(B)
+   roster before construction and make exactly one measured B metadata pass,
+   without a second list or dense map.  Reject post-hoc literal counters.
+4. The production RESOURCE validator must reach a completed K-rise followed
+   by an open query, carry virtual rank on the actually queried object, and
+   instrument zero transient K construction at the real boundary.
+5. Authority-shaped nonempty-K data must actually reach candidate reduction,
+   the production positive result and full kernel comparator, independently
+   derive scale-two K, and compare every invariant field.  Reject fabricated
+   equal leaf objects and post-hoc counters.
+6. Reconfirm only the unchanged authenticated row-27/arbitrary row-28 path and
+   genuine sequential EOF.
+7. Run bounded external compile, both fixtures, external GAP v55 generation
+   and `bash -n`.  Confirm v55 pins the new production owners and does not
+   silently invoke v32/v42.  Inspect for avoidable repeated B scans/copies but
+   do not optimize unrelated paths.
+
+Write only `sol/sol_reply_849_reaudit_r07_a4_reached_production_paths_v8.md`.
+End with `PASS / SAFE_TO_DISPATCH_GHA=yes` or `FAIL /
+SAFE_TO_DISPATCH_GHA=no` and the smallest exact remaining blocker.  A4 stays
+1/3 until an actual independently accepted run; all downstream/verified
+claims remain false.

@@ -1,0 +1,28 @@
+Sol(max) Task725 - audit v485 canonical packed connection transducer
+
+Audit mathematics only. Do not implement, run real artifacts/GHA, edit the
+proof, or perform git operations.
+
+Read in full:
+- sol/proof_r07_canonical_connection_transducer_v485.md
+- sol/proof_r07_canonical_p1_dag_degree2_lift_v483.md
+- sol/proof_r07_rho2_cegar_dual_decision_repair_v474.md
+- sol/sol_reply_626_reaudit_r07_rho2_targeted_dual_v474.md
+- sol/sol_reply_647_r07_task640_to_v474_grade2_launch_contract.md
+
+Adjudicate only:
+1. exact typing of `ell`, `g`, lower/top rows and global 8,059 offer order;
+2. subtraction signs, reductions and common normalization scale in (2.2)-(2.3);
+3. the triangular proof that dependent `k_i` form a basis of `ker ell`, and
+   hence their `c_i` span exactly `g(ker ell)` without claiming independence;
+4. whether one coefficient row and one top row per offer plus lower rows only
+   for pivots is lossless for replay and MEMBER ancestry;
+5. exact packed byte arithmetic and absence of hidden resident global matrix;
+6. whether the accepted transducer may truly be reused across changing v474
+   separators while only pairings reset;
+7. any circularity with v483/v474 and the claim boundary.
+
+Reply only to sol/sol_reply_725_audit_r07_v485_connection_transducer.md with
+verdict PASS_CANONICAL_CONNECTION_TRANSDUCER / PASS_WITH_TEXT_REPAIR / FAIL,
+exact findings, corrected arithmetic if any, claim boundary, exact reply
+bytes/LF/final-LF/SHA-256, and verified=false.

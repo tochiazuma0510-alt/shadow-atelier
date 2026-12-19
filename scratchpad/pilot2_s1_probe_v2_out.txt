@@ -1,0 +1,115 @@
+﻿
+  LastRunCInN := rec(sBarSquaredIsIdentity:=(cfg.Sperm^2 = ()));;
+  result := EnumerateReducedHexagon(qrec, charmingSet);;
+  LastRunEnum := rec(gSize:=gSize, dwordsCount:=result.dwords_count,
+  qt := BuildQTGeneral(Gg, Xperm, Yperm, ());;
+    targetY := AbstractProd([f^-1, Yperm^u, f]);;
+  LastRunSettled := rec(settledCount:=settledCount, settledDetail:=settledDetail, shadowTotal:=Length(result.shadows));;
+  kernelEqDetail := [];;
+    psi := GroupHomomorphismByImages(Gg, Gg, [Xperm, Yperm], [Xperm^u, AbstractProd([f^-1, Yperm^u, f])]);;
+    psi := GroupHomomorphismByImages(Gg, Gg, [Xperm, Yperm], [Xperm^u, AbstractProd([f^-1, Yperm^u, f])]);;
+    if psi = fail then
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=false, kernel_trivial:=false, kernel_size:=fail));
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=true, kernel_trivial:=(Size(Kernel(psi))=1), kernel_size:=Size(K
+ernel(psi))));
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=true, kernel_trivial:=(Size(Kernel(psi))=1), kernel_size:=Size(K
+ernel(psi))));
+      Add(kernelEqDetail, rec(m:=m, f_word:=sh.word, well_defined:=true, kernel_trivial:=(Size(Kernel(psi))=1), kernel_size:=Size(K
+ernel(psi))));
+  LastRunKernelEq := rec(detail:=kernelEqDetail);;
+  LastRunKernelEq := rec(detail:=kernelEqDetail);;
+    "{\"S\":", JStr(cfg.SmatStr), ",\"T\":", JStr(cfg.TmatStr),
+    "{\"S\":", JStr(cfg.SmatStr), ",\"T\":", JStr(cfg.TmatStr),
+    Add(genDetailJson, Concatenation("{\"m\":", String(gd.m), ",\"f_word\":", WordToJson(gd.f_word),
+        ",\"pass\":", JB(gd.pass), ",\"stage\":\"", gd.stage, "\"}"));
+      Add(settledJson, Concatenation("{\"m\":", String(sd.m), ",\"f_word\":", WordToJson(sd.f_word),
+      Add(settledJson, Concatenation("{\"m\":", String(sd.m), ",\"f_word\":", WordToJson(sd.f_word),
+  for gm in centW.generator_mats do Add(centGenJson, JStr(cfg.autElementToStr(gm))); od;
+    ",\"n_ord\":", String(nOrd), ",\"charming_set\":", JArr(List(charmingSet,String)),
+    "\"generation_detail\":", JArr(genDetailJson), ",",
+    "\"frobenius_zero\":", JArr(List(frobeniusZero,String)), ",",
+    "\"m_missing\":", JArr(List(mMissing,String)), ",",
+    "\"settled_detail\":", JArr(settledJson), ",",
+    "\"centralizer_witness\":{\"order\":", String(centW.order), ",\"generator_mats\":", JArr(centGenJson), "},",
+  WriteFile(Concatenation("certificates/", cfg.id, ".v2.json"), s);;
+week3-psl-common.g loaded.
+SCHEMA pilot2-s1-probe/v2
+TARGET_SRC_SHA16 26bc39a21b1936b5
+===== genus-4 target [9,9,9] =====
+G_ORDER 504
+G_TRANSITIVE true G_PRIMITIVE true
+SELECTED_CYCLE_TYPES [ [ 9 ], [ 9 ], [ 9 ] ]
+SELECTED_REL_t3t2t1 true REL_t1t2t3 false
+RH_2g_minus_2 6
+AUT_DESSIN_centralizer_in_S9 1
+ORDERS [ 9, 9, 9 ]
+N_GENERATING_TRIPLES 9072
+N_REFINED_PASSPORTS 18
+RIGIDITY_ALL_ONE true
+N_S9_OF_G_ORDER 1512
+N_DESSINS_S9_classes 6
+PARTITION_by_S9normaliser [ [ [ 1, 1, 1 ], [ 2, 2, 2 ], [ 3, 3, 3 ] ], [ [ 1, 1, 3 ], [ 2, 2, 1 ], [ 3, 3, 2 ] ], [ [ 1, 2, 2 ], [ 
+2, 3, 3 ], [ 3, 1, 1 ] ], [ [ 1, 2, 3 ], [ 2, 3, 1 ], [ 3, 1, 2 ] ], [ [ 1, 3, 1 ], [ 2, 1, 2 ], [ 3, 2, 3 ] ], [ [ 1, 3, 2 ], [ 2,
+ 1, 3 ], [ 3, 2, 1 ] ] ]
+PARTITION_by_powermap_n2 [ [ [ 1, 1, 1 ], [ 2, 2, 2 ], [ 3, 3, 3 ] ], [ [ 1, 1, 3 ], [ 2, 2, 1 ], [ 3, 3, 2 ] ], [ [ 1, 2, 2 ], [ 2
+, 3, 3 ], [ 3, 1, 1 ] ], [ [ 1, 2, 3 ], [ 2, 3, 1 ], [ 3, 1, 2 ] ], [ [ 1, 3, 1 ], [ 2, 1, 2 ], [ 3, 2, 3 ] ], [ [ 1, 3, 2 ], [ 2, 
+1, 3 ], [ 3, 2, 1 ] ] ]
+PARTITIONS_EQUAL true
+POWERMAP_n8_is_identity_on_rps true
+CENSUS_P4_ORDER 504
+CENSUS_P4_CONJ_TO_G_in_S9 true
+CENSUS_P4_EQUALS_G false
+CENSUS_ORDERS [ 9, 9, 9 ]
+CENSUS_CYCLE_TYPES [ [ 9 ], [ 9 ], [ 9 ] ]
+CENSUS_X4_conj_Y4_in_P4 true
+CENSUS_X4_conj_Z4_in_P4 true
+CENSUS_REFINED_PASSPORT_IS_CCC true
+CENSUS_CENTRALIZER_IN_S9 1
+DBW_ALL_xyz_id true
+DBW_REFINED_PASSPORTS [ [ 2, 3, 1 ], [ 1, 1, 1 ], [ 3, 2, 1 ], [ 3, 1, 1 ], [ 1, 3, 1 ], [ 2, 2, 1 ] ]
+MIRRORC_preserves_relator true
+MIRRORC_preserves_rp true
+MIRRORC_is_G_conjugate_to_original_ALL true  (=> every dessin here is reflexible)
+READING R1_anchor_(X,Y) matches DB members: [member=2,relabel=()] [member=2,relabel=(2,3)] [member=2,relabel=(1,3)] [member=2,relab
+el=(1,3,2)] [member=2,relabel=(1,2,3)] [member=2,relabel=(1,2)] 
+READING R2_swap_(Y,X) matches DB members: [member=2,relabel=()] [member=2,relabel=(2,3)] [member=2,relabel=(1,3)] [member=2,relabel
+=(1,3,2)] [member=2,relabel=(1,2,3)] [member=2,relabel=(1,2)] 
+READING R3_inv_(X^-1,Y^-1) matches DB members: [member=2,relabel=()] [member=2,relabel=(2,3)] [member=2,relabel=(1,3)] [member=2,re
+label=(1,3,2)] [member=2,relabel=(1,2,3)] [member=2,relabel=(1,2)] 
+READING R4_inv_swap matches DB members: [member=2,relabel=()] [member=2,relabel=(2,3)] [member=2,relabel=(1,3)] [member=2,relabel=(
+1,3,2)] [member=2,relabel=(1,2,3)] [member=2,relabel=(1,2)] 
+ANCHOR_CONJUGATOR member=2 c=(2,8,6,7,4,9,3) unique=true
+OUR_DESSIN_INDEX 0 (0 = census triple not literally in G's orbit list)
+DESSIN_REPS_RP [ [ 1, 3, 2 ], [ 3, 1, 1 ], [ 3, 2, 3 ], [ 3, 1, 2 ], [ 3, 3, 3 ], [ 3, 3, 2 ] ]
+RELABEL_ON_DESSINS () -> [ 1, 2, 3, 4, 5, 6 ]
+RELABEL_ON_DESSINS (2,3) -> [ 4, 2, 6, 1, 5, 3 ]
+RELABEL_ON_DESSINS (1,3) -> [ 4, 6, 3, 1, 5, 2 ]
+RELABEL_ON_DESSINS (1,3,2) -> [ 1, 3, 6, 4, 5, 2 ]
+RELABEL_ON_DESSINS (1,2,3) -> [ 1, 6, 2, 4, 5, 3 ]
+RELABEL_ON_DESSINS (1,2) -> [ 4, 3, 2, 1, 5, 6 ]
+EQUILATERAL_DESSIN_INDEX 5 rp=[ 3, 3, 3 ]
+EQUILATERAL_IS_RELABEL_INVARIANT true
+CYCLIC_RELABEL_CONJUGATOR (1,3,4)(2,5,7)(6,8,9) in_G true order 3 cycle_type [ 3, 3, 3 ] n_fixed_points 0
+TRANSPOSITION_RELABEL_CONJUGATOR (1,6)(2,8)(3,5)(4,9) in_G true order 2 cycle_type [ 2, 2, 2, 2, 1 ] n_fixed_points 1
+ELLIPTIC_ORDERS_OF_X [ [ 1 ], [ 1 ], [ 1 ] ]
+GAMMA_TORSION_FREE true
+DIM_S_k_for_k_2_4_6_8_10_12 [ 3, 9, 15, 21, 27, 33 ] (=3(k-1) for k>=4; k=2 special)
+DIM_S_2 4  DIM_S_k_even_ge4 3(k-1)
+KITE_AREA_over_pi 4/3  FD_AREA_over_pi 12  GAUSS_BONNET_2pi(2g-2)/pi 12
+CAL0_SRC_SHA16 69a2118d5b792b65
+CAL0_DB_SIZE 1
+CAL0_G_ORDER 504
+CAL0_CYCLE_TYPES [ [ 7, 1, 1 ], [ 2, 2, 2, 2, 1 ], [ 3, 3, 3 ] ]
+CAL0_REL_t3t2t1 true
+CAL0_N_GENERATING_TRIPLES 1512
+CAL0_N_CLASSES_ORDER7 3
+CAL0_REFINED_PASSPORTS [ 1, 2, 3 ]
+CAL0_RIGIDITY_ALL_ONE true
+CAL0_N_S9_ORDER 1512
+CAL0_N_DESSINS 1
+CAL0_AUT_DESSIN 1
+CAL0_POWERMAP_ORBIT_ON_7CLASSES [ [ 1, [ 1, 2, 3 ] ], [ 2, [ 3, 1, 2 ] ], [ 3, [ 2, 3, 1 ] ], [ 4, [ 2, 3, 1 ] ], [ 5, [ 3, 1, 2 ] 
+], [ 6, [ 1, 2, 3 ] ] ]
+DONE
+
+

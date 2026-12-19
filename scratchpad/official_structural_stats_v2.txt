@@ -1,0 +1,61 @@
+distinct windows 358
+row36 vs row71 mult_set MISMATCHED windows: 0
+windows with mult=3 (row36 mult_set) count: 94
+windows with ANY mult>1 (dedup by window): 198
+
+verdict_counts Counter({'PASS': 716})
+valid_total_hist (per receipt, 716 total) {1: 94, 2: 104, 3: 164, 4: 88, 6: 114, 8: 20, 9: 8, 12: 62, 18: 36, 24: 10, 30: 16}
+per_m_total 1424 null 70
+per_m_value_hist {1: 888, 2: 32, 3: 226, 6: 92, 9: 8, 12: 46, 18: 36, 24: 10, 30: 16}
+
+=== mult=3 windows (first 50) ===
+{'node_id16': '00000d4c4c89a02d', 'b3_index': 576, 'fib_K': 12, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '03729da2dbb627b4', 'b3_index': 1152, 'fib_K': 24, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '0e214ebc9f0a0c70', 'b3_index': 1458, 'fib_K': 81, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '0eafc1e876a11cbc', 'b3_index': 144, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '0f5812635fb58579', 'b3_index': 1296, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '11519d5f48e168ea', 'b3_index': 72, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '17b6816a016e8c2c', 'b3_index': 72, 'fib_K': 12, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '18728d85e447ab9c', 'b3_index': 72, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '1a019c6f66836850', 'b3_index': 1944, 'fib_K': 81, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '1a2b572ddf021428', 'b3_index': 1728, 'fib_K': 36, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '1d9c56cae9d0f91e', 'b3_index': 1944, 'fib_K': 81, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '1ea0a96149c9382d', 'b3_index': 144, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '1f5cbca45fc606cb', 'b3_index': 216, 'fib_K': 36, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '1f6a84366429e51b', 'b3_index': 48, 'fib_K': 24, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '2185c1efaa4a664b', 'b3_index': 216, 'fib_K': 36, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '2349d5e6584a24bb', 'b3_index': 972, 'fib_K': 81, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '288b6cc2b699d66e', 'b3_index': 1728, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '293c4cdd11653dc5', 'b3_index': 486, 'fib_K': 81, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '296cef03d45af4b0', 'b3_index': 36, 'fib_K': 36, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '2ab128e25c02d3e7', 'b3_index': 72, 'fib_K': 36, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '2c18a6e33a81e725', 'b3_index': 1152, 'fib_K': 24, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '2c64e1e52c00a02e', 'b3_index': 486, 'fib_K': 27, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '2c865c3175d197e1', 'b3_index': 144, 'fib_K': 36, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '2cc63a7b7839ddc6', 'b3_index': 972, 'fib_K': 27, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '3108c26b3d522f94', 'b3_index': 1728, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '38a39421ab1ace63', 'b3_index': 1152, 'fib_K': 24, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '39547123fc3eff00', 'b3_index': 1944, 'fib_K': 81, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '39d837747f57347a', 'b3_index': 1728, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '3a5a556f56494fd8', 'b3_index': 864, 'fib_K': 36, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '3cacf389ee78c630', 'b3_index': 24, 'fib_K': 24, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '40e5267fd8e01421', 'b3_index': 576, 'fib_K': 24, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '466154260592d63e', 'b3_index': 288, 'fib_K': 48, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '48323f0eb2982ed9', 'b3_index': 972, 'fib_K': 81, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '4be12e008ac820ba', 'b3_index': 1152, 'fib_K': 96, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '4d5d1441fbaae826', 'b3_index': 144, 'fib_K': 12, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '4db2ec536d2f2853', 'b3_index': 648, 'fib_K': 27, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '562b7fb9b0cb8482', 'b3_index': 1152, 'fib_K': 48, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '5684e1e457369799', 'b3_index': 1152, 'fib_K': 48, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '57e8892651c5b30a', 'b3_index': 324, 'fib_K': 27, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '5c4c49abeaf00dab', 'b3_index': 96, 'fib_K': 24, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '5fc5594ff4dc8613', 'b3_index': 96, 'fib_K': 48, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '623147507f579925', 'b3_index': 144, 'fib_K': 24, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '64c1f158666f8cd3', 'b3_index': 432, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '690b1eb639aad5c1', 'b3_index': 576, 'fib_K': 48, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '6e8b1f3849a375b9', 'b3_index': 432, 'fib_K': 36, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '7450541345386670', 'b3_index': 1296, 'fib_K': 36, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '76f084c327ef127a', 'b3_index': 432, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '77f1112b8194d447', 'b3_index': 288, 'fib_K': 12, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '7b42c388c0937188', 'b3_index': 432, 'fib_K': 72, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}
+{'node_id16': '7d1c9f27744d89cd', 'b3_index': 96, 'fib_K': 48, 'mult_set_row36': (3,), 'mult_set_row71': (3,)}

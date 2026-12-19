@@ -1,0 +1,29 @@
+{
+  "schema": "shadow-atelier/koubou158-sweep-P5-aggregate/v2",
+  "n_branches_collected": 1,
+  "n_branches_expected": 162,
+  "COMPLETE": false,
+  "PARTIAL_note": "only 1/162 branches collected -- NO overall ALIVE/DEAD verdict is declared. Missing branch_ids listed below.",
+  "missing_branch_ids_sample": [
+    "r0_c1",
+    "r0_c10",
+    "r0_c11",
+    "r0_c12",
+    "r0_c13",
+    "r0_c14",
+    "r0_c15",
+    "r0_c16",
+    "r0_c17",
+    "r0_c18",
+    "r0_c19",
+    "r0_c2",
+    "r0_c20",
+    "r0_c21",
+    "r0_c22",
+    "r0_c23",
+    "r0_c24",
+    "r0_c25",
+    "r0_c26",
+    "r0_c3"
+  ]
+}

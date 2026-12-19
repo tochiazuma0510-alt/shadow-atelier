@@ -1,0 +1,22 @@
+﻿=== PILOT-2 ben2 / step C : dimension scan, N = 300, weights [8, 10] ===
+rho = 0.9377554273752922   truncation floor rho^(N+1) = 3.9715999380568055e-9
+Riemann-Roch (Gamma' torsion-free, genus 4): dim S_k = [21, 27]
+(k=2 -> g = 4 ; even k>=4 -> 3(k-1))
+k= 8 rows=360 cols=301 (triv  18 bad 0) maxw'=0.93090 | build   2.5s mgs   40.3s
+      (D1) threshold   rank=256 dim= 45  MISMATCH   (gap at cut 1.021e+00)
+      (D2) largest-gap rank=280 dim= 21  MATCH   (ratio 9.9316e+03 ; runner-up 1.5731e+00 ; sep 6.31e+03)
+      pred=21 | sigma_(rG+1)/sigma_1 = 5.9685e-08   sigma_1/sigma_rG = 5.9277e-04
+      indices with a >=1e4 drop = Int64[] (unique & = rank_D2 : false)
+      pivot-norm tail (/s1) : 1.03e-08  9.48e-09  7.77e-09  5.87e-09  3.73e-09  3.57e-09  3.07e-09  2.77e-09
+      Float64 svdvals tail (capped at ~1e-16, reference only) : 4.25e-09  4.05e-09  2.97e-09  1.86e-09  1.81e-09  1.73e-09  1.49e-09
+k=10 rows=360 cols=301 (triv  18 bad 0) maxw'=0.93090 | build   1.6s mgs   38.4s
+      (D1) threshold   rank=189 dim=112  MISMATCH   (gap at cut 1.060e+00)
+      (D2) largest-gap rank=274 dim= 27  MATCH   (ratio 1.3371e+03 ; runner-up 1.4470e+00 ; sep 9.24e+02)
+      pred=27 | sigma_(rG+1)/sigma_1 = 1.3969e-07   sigma_1/sigma_rG = 1.8678e-04
+      indices with a >=1e4 drop = Int64[] (unique & = rank_D2 : false)
+      pivot-norm tail (/s1) : 9.79e-09  8.10e-09  5.85e-09  5.27e-09  5.27e-09  3.86e-09  3.29e-09  2.54e-09
+      Float64 svdvals tail (capped at ~1e-16, reference only) : 3.76e-09  3.34e-09  2.72e-09  2.63e-09  1.94e-09  1.07e-09  1.03e-09
+
+weights done so far: [2, 4, 6, 8, 10]   all match: true
+EXPORTED= scratchpad/pilot2_ben2_c_dimscan_out.json
+DONE

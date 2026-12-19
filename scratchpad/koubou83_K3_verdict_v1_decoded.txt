@@ -1,0 +1,313 @@
+﻿gap.exe : Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdi
+ct_v1.g:112
+発生場所 C:\Users\81905\Desktop\shadow-atelier\gap.ps1:13 文字:1
++ & "$gapRoot\runtime\opt\gap-4.16.0\gap.exe" -q --quitonbreak -o 2g @E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Syntax warning:...erdict_v1.g:112:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  posOf := function(g) return Position(Els, g); end;;
+                                       ^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+2
+    Dx := List([1..n], i->zero3);;  Dy := List([1..n], i->zero3);;
+                   ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+2
+    Dx := List([1..n], i->zero3);;  Dy := List([1..n], i->zero3);;
+                                                   ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+3
+    pre := Identity(PN);;
+                    ^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+5
+      if l = 1 then Dx[posOf(pre)] := Dx[posOf(pre)] + one3;  pre := pre*x;
+                       ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+5
+      if l = 1 then Dx[posOf(pre)] := Dx[posOf(pre)] + one3;  pre := pre*x;
+                                         ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+5
+      if l = 1 then Dx[posOf(pre)] := Dx[posOf(pre)] + one3;  pre := pre*x;
+                                                                         ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+6
+      elif l = -1 then pre := pre*x^-1;  Dx[posOf(pre)] := Dx[posOf(pre)] + negone3;
+                                  ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+6
+      elif l = -1 then pre := pre*x^-1;  Dx[posOf(pre)] := Dx[posOf(pre)] + negone3;
+                                            ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+6
+      elif l = -1 then pre := pre*x^-1;  Dx[posOf(pre)] := Dx[posOf(pre)] + negone3;
+                                                              ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+7
+      elif l = 2 then Dy[posOf(pre)] := Dy[posOf(pre)] + one3;  pre := pre*y;
+                         ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+7
+      elif l = 2 then Dy[posOf(pre)] := Dy[posOf(pre)] + one3;  pre := pre*y;
+                                           ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+7
+      elif l = 2 then Dy[posOf(pre)] := Dy[posOf(pre)] + one3;  pre := pre*y;
+                                                                           ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+8
+      elif l = -2 then pre := pre*y^-1;  Dy[posOf(pre)] := Dy[posOf(pre)] + negone3;
+                                  ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+8
+      elif l = -2 then pre := pre*y^-1;  Dy[posOf(pre)] := Dy[posOf(pre)] + negone3;
+                                            ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:13
+8
+      elif l = -2 then pre := pre*y^-1;  Dy[posOf(pre)] := Dy[posOf(pre)] + negone3;
+                                                              ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:15
+9
+  imgU3 := List(KD3, v -> v*P3mat - v);;
+                            ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:16
+8
+    mword := FreeReduce(Concatenation(w, RepWord(m0xy, -k)));;
+                                                 ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:16
+9
+    ev := evXY(mword, x, y);;
+          ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:16
+9
+    ev := evXY(mword, x, y);;
+                      ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:16
+9
+    ev := evXY(mword, x, y);;
+                         ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:17
+0
+    if ev <> Identity(PN) then Error("PhiMap3 BOOKKEEPING-FAIL"); fi;
+                      ^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:17
+1
+    return [Fox3(mword), k mod 3];;
+            ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:19
+2
+    for p in pivotsU3 do
+             ^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:21
+6
+    return SolutionMat(redBasisCache3, RedVec3(fullvec));;
+                       ^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:21
+6
+    return SolutionMat(redBasisCache3, RedVec3(fullvec));;
+                                       ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:25
+8
+    supp := Filtered([1..dBasis3], i -> xic[i] <> zero3);;
+                         ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:26
+2
+      for r in [1..cnt] do Append(ww, basisWords3[i]); od;;
+                                      ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:27
+1
+    phiW := PhiMap3(ww);;
+            ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:28
+5
+    RRw := BuildRword3(Fsigma, ww, m, u);;
+           ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:28
+6
+    phi1w := PhiMap3(RRw[1]);;  phi2w := PhiMap3(RRw[2]);;
+             ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:28
+6
+    phi1w := PhiMap3(RRw[1]);;  phi2w := PhiMap3(RRw[2]);;
+                                         ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:28
+7
+    v1w := RedVec3(Concatenation(phi1w[1],[phi1w[2]*one3]));;
+           ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:28
+8
+    v2w := RedVec3(Concatenation(phi2w[1],[phi2w[2]*one3]));;
+           ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:30
+3
+    RR0 := BuildRword3(Fsigma, [], m, u);;
+           ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:30
+4
+    phi10 := PhiMap3(RR0[1]);;  phi20 := PhiMap3(RR0[2]);;
+             ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:30
+4
+    phi10 := PhiMap3(RR0[1]);;  phi20 := PhiMap3(RR0[2]);;
+                                         ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:30
+5
+    r1coeffs := ExpressInBasis3(Concatenation(phi10[1],[phi10[2]*one3]));;
+                ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:30
+6
+    r2coeffs := ExpressInBasis3(Concatenation(phi20[1],[phi20[2]*one3]));;
+                ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:30
+9
+    for j in [1..dBasis3] do
+                 ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:31
+0
+      RRj := BuildRword3(Fsigma, basisWords3[j], m, u);;
+             ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:31
+0
+      RRj := BuildRword3(Fsigma, basisWords3[j], m, u);;
+                                 ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:31
+1
+      phi1j := PhiMap3(RRj[1]);;  phi2j := PhiMap3(RRj[2]);;
+               ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:31
+1
+      phi1j := PhiMap3(RRj[1]);;  phi2j := PhiMap3(RRj[2]);;
+                                           ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:31
+2
+      c1j := ExpressInBasis3(Concatenation(phi1j[1],[phi1j[2]*one3])) - r1coeffs;;
+             ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:31
+3
+      c2j := ExpressInBasis3(Concatenation(phi2j[1],[phi2j[2]*one3])) - r2coeffs;;
+             ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:32
+4
+    augMat := List([1..dBasis3], j -> Concatenation(TransposedMat(Mstack)[j],
+
+
+################ WINDOW [ 1152, 154161 ] ################
+                       ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:32
+5
+              [ TVec3[j], GVec3[j], AVec3[j], BVec3[j] ]));;
+                ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:32
+5
+              [ TVec3[j], GVec3[j], AVec3[j], BVec3[j] ]));;
+                          ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:32
+5
+              [ TVec3[j], GVec3[j], AVec3[j], BVec3[j] ]));;
+                                    ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:32
+5
+              [ TVec3[j], GVec3[j], AVec3[j], BVec3[j] ]));;
+                                              ^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:33
+3
+      wr := WitnessFromXi(xiAug);;  witnessWord := wr[1];;  support := wr[2];;
+            ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:33
+4
+      wt := TestWitness(Fsigma, witnessWord, m, u);;
+            ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:36
+1
+          cand := WitnessFromXi(candXi);;
+                  ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:36
+2
+          wt := TestWitness(Fsigma, cand[1], m, u);;
+                ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:37
+3
+          cand := WitnessFromXi(candXi);;
+                  ^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:37
+4
+          wt := TestWitness(Fsigma, cand[1], m, u);;
+                ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:41
+8
+      for j in [1..dBasis3] do
+                   ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:41
+9
+        RRj := BuildRword3(Fsigma, basisWords3[j], m, u);;
+               ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:41
+9
+        RRj := BuildRword3(Fsigma, basisWords3[j], m, u);;
+                                   ^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:42
+0
+        phi1j := PhiMap3(RRj[1]);;  phi2j := PhiMap3(RRj[2]);;
+                 ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:42
+0
+        phi1j := PhiMap3(RRj[1]);;  phi2j := PhiMap3(RRj[2]);;
+                                             ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:42
+1
+        c1j := ExpressInBasis3(Concatenation(phi1j[1],[phi1j[2]*one3]));;
+               ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:42
+2
+        c2j := ExpressInBasis3(Concatenation(phi2j[1],[phi2j[2]*one3]));;
+               ^^^^^^^^^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:42
+3
+        ej := List([1..dBasis3], k->zero3);;  ej[j] := one3;;
+                       ^^^^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:43
+8
+  charmingSet := Filtered([0..Nord-1], mm -> Gcd(2*mm+1,Nord)=1);;
+                                                        ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:44
+0
+  TTfn := function(g) return dlt*g*dlt^-1; end;;
+                             ^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:44
+0
+  TTfn := function(g) return dlt*g*dlt^-1; end;;
+                                   ^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:44
+1
+  THfn := function(g) return Dlt*g*Dlt^-1; end;;
+                             ^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:44
+1
+  THfn := function(g) return Dlt*g*Dlt^-1; end;;
+                                   ^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:44
+2
+  RtOfFn := function(m,f) local Wd; Wd := y^m*f; return TTfn(TTfn(Wd))*TTfn(Wd)*Wd; end;;
+                                          ^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:44
+2
+  RtOfFn := function(m,f) local Wd; Wd := y^m*f; return TTfn(TTfn(Wd))*TTfn(Wd)*Wd; end;;
+                                                        ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:44
+2
+  RtOfFn := function(m,f) local Wd; Wd := y^m*f; return TTfn(TTfn(Wd))*TTfn(Wd)*Wd; end;;
+                                                             ^^^^
+Syntax warning: Unbound global variable in C:\Users\81905\Desktop\shadow-atelier\scratchpad\koubou83_K3_verdict_v1.g:44
+2
+  RtOfFn := function(m,f) local Wd; Wd := y^m*f; return TTfn(TTfn(Wd))*TTfn(Wd)*Wd; end;;
+                                                                       ^^^^
+dimV3=98
+dBasis3=98
+[PC-unit] m=0 u=1 augmented_solvable=true witness_support=0 [t3]=0 (a,b,gamma)_f=[ 0, 0, 0 ] (a,b,gamma)_w=[ 0, 0, 0 ] legal=true charming=true direct_verify=true
+[PC-fam-n4] m=0 u=1 augmented_solvable=true witness_support=37 [t3]=0 (a,b,gamma)_f=[ -8, 8, 0 ] (a,b,gamma)_w=[ -70, -20, -30 ] legal=true charming=true direct_verify=true
+[C6-elt2] m=0 u=1 augmented_solvable=true witness_support=37 [t3]=0 (a,b,gamma)_f=[ -2, 2, 0 ] (a,b,gamma)_w=[ -70, -20, -30 ] legal=true charming=true direct_verify=true
+[C6-elt3] m=0 u=1 augmented_solvable=true witness_support=7 [t3]=0 (a,b,gamma)_f=[ 2, -2, 0 ] (a,b,gamma)_w=[ -2, -16, 0 ] legal=true charming=true direct_verify=true
+[C6-elt4] m=0 u=1 augmented_solvable=true witness_support=15 [t3]=0 (a,b,gamma)_f=[ -6, -6, 0 ] (a,b,gamma)_w=[ -30, 0, -6 ] legal=true charming=false direct_verify=false
+    [residual] augmented solution failed cond3/direct_verify gate; ker(augMat) dim=124

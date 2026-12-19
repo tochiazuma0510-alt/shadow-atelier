@@ -1,0 +1,527 @@
+{
+ "CC-14": {
+  "c0_and_u0_same_9th_power_class": true,
+  "c0_over_u0": "38443359375/512",
+  "cert_field_input_u0_inverse": "-1423828125/256",
+  "is_ninth_power_of": "15/2",
+  "u0_reciprocal": "-256/1423828125"
+ },
+ "DC-12": {
+  "pass": true,
+  "per_layer_counts": {
+   "0": [
+    27,
+    27
+   ],
+   "11": [
+    27,
+    27
+   ],
+   "12": [
+    27,
+    27
+   ],
+   "14": [
+    27,
+    27
+   ],
+   "15": [
+    27,
+    27
+   ],
+   "17": [
+    27,
+    27
+   ],
+   "2": [
+    27,
+    27
+   ],
+   "3": [
+    27,
+    27
+   ],
+   "5": [
+    27,
+    27
+   ],
+   "6": [
+    27,
+    27
+   ],
+   "8": [
+    27,
+    27
+   ],
+   "9": [
+    27,
+    27
+   ]
+  }
+ },
+ "DC-13": {
+  "in_intersection": true,
+  "row": 891,
+  "verdict": "UNDECIDABLE(both)"
+ },
+ "DC-14prime_e0_edih_mod3": true,
+ "DC-14prime_full_pipeline_p7": {
+  "SELECT": "NN-09",
+  "agrees_with_baseline": true,
+  "census_hits": 1,
+  "chi": 7,
+  "d00": 2,
+  "e0": 2,
+  "e_dih": 2,
+  "in_symdiff": true,
+  "m": 3,
+  "monomial_layer": false,
+  "p": 7,
+  "pi_1based": [
+   5,
+   8,
+   4,
+   6,
+   9,
+   3,
+   2,
+   7,
+   1
+  ],
+  "row_index": 185,
+  "star_solutions": 9
+ },
+ "DC-14prime_root_prime_P": {
+  "c0_mod_p": 4,
+  "c_dih_mod_p": 4,
+  "chi_mod9": 7,
+  "e0": 2,
+  "e_dih": 2,
+  "field": "F_7^9",
+  "gamma_ninth_power_is_c0": true,
+  "gamma_ninth_power_is_c_dih": true,
+  "irreducible": true,
+  "k": 9,
+  "m": 3,
+  "min_poly_coeffs_asc": [
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "p": 7,
+  "reading": "zeta_9bar^e = gamma^(p-1)",
+  "zeta9bar_is_gamma_cubed": true,
+  "zeta9bar_poly": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "L_shift_sensitivity_p7": {
+  "NN-09": 81,
+  "NN-12": 0,
+  "achievable_e_shifts_mod3_per_layer": {
+   "0": [
+    0
+   ],
+   "11": [
+    0,
+    1,
+    2
+   ],
+   "12": [
+    0
+   ],
+   "14": [
+    0,
+    1,
+    2
+   ],
+   "15": [
+    0
+   ],
+   "17": [
+    0,
+    1,
+    2
+   ],
+   "2": [
+    0,
+    1,
+    2
+   ],
+   "3": [
+    0
+   ],
+   "5": [
+    0,
+    1,
+    2
+   ],
+   "6": [
+    0
+   ],
+   "8": [
+    0,
+    1,
+    2
+   ],
+   "9": [
+    0
+   ]
+  },
+  "grid": {
+   "0,0": "NN-09",
+   "0,1": "NN-09",
+   "0,2": "NN-09",
+   "0,3": "NN-09",
+   "0,4": "NN-09",
+   "0,5": "NN-09",
+   "0,6": "NN-09",
+   "0,7": "NN-09",
+   "0,8": "NN-09",
+   "1,0": "NN-09",
+   "1,1": "NN-09",
+   "1,2": "NN-09",
+   "1,3": "NN-09",
+   "1,4": "NN-09",
+   "1,5": "NN-09",
+   "1,6": "NN-09",
+   "1,7": "NN-09",
+   "1,8": "NN-09",
+   "2,0": "NN-09",
+   "2,1": "NN-09",
+   "2,2": "NN-09",
+   "2,3": "NN-09",
+   "2,4": "NN-09",
+   "2,5": "NN-09",
+   "2,6": "NN-09",
+   "2,7": "NN-09",
+   "2,8": "NN-09",
+   "3,0": "NN-09",
+   "3,1": "NN-09",
+   "3,2": "NN-09",
+   "3,3": "NN-09",
+   "3,4": "NN-09",
+   "3,5": "NN-09",
+   "3,6": "NN-09",
+   "3,7": "NN-09",
+   "3,8": "NN-09",
+   "4,0": "NN-09",
+   "4,1": "NN-09",
+   "4,2": "NN-09",
+   "4,3": "NN-09",
+   "4,4": "NN-09",
+   "4,5": "NN-09",
+   "4,6": "NN-09",
+   "4,7": "NN-09",
+   "4,8": "NN-09",
+   "5,0": "NN-09",
+   "5,1": "NN-09",
+   "5,2": "NN-09",
+   "5,3": "NN-09",
+   "5,4": "NN-09",
+   "5,5": "NN-09",
+   "5,6": "NN-09",
+   "5,7": "NN-09",
+   "5,8": "NN-09",
+   "6,0": "NN-09",
+   "6,1": "NN-09",
+   "6,2": "NN-09",
+   "6,3": "NN-09",
+   "6,4": "NN-09",
+   "6,5": "NN-09",
+   "6,6": "NN-09",
+   "6,7": "NN-09",
+   "6,8": "NN-09",
+   "7,0": "NN-09",
+   "7,1": "NN-09",
+   "7,2": "NN-09",
+   "7,3": "NN-09",
+   "7,4": "NN-09",
+   "7,5": "NN-09",
+   "7,6": "NN-09",
+   "7,7": "NN-09",
+   "7,8": "NN-09",
+   "8,0": "NN-09",
+   "8,1": "NN-09",
+   "8,2": "NN-09",
+   "8,3": "NN-09",
+   "8,4": "NN-09",
+   "8,5": "NN-09",
+   "8,6": "NN-09",
+   "8,7": "NN-09",
+   "8,8": "NN-09"
+  },
+  "other": 0,
+  "pinned_pair_verdict": "NN-09",
+  "reason": "L -> L o SH^b shifts e by b(1-chi) mod 9; for chi = 1 mod 3 this is 0 mod 3"
+ },
+ "T1_T3_existence_argument": {
+  "hits": {
+   "m0_A_dir1": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "m0_A_dir2": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "m0_B_dir1": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "m0_B_dir2": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "m9_A_dir1": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "m9_A_dir2": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "m9_B_dir1": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "m9_B_dir2": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "pass": true,
+  "statement": "reading A gives 0 census hits for every e_0 != 0 in both measurement layers and under both directions; reading B gives exactly 1. Since the shadow of Frob_p is a census row and e_0 was measured nonzero, reading B is forced. SELECT therefore does not rest on spec sec.3.8's verbatim producer-code archaeology."
+ },
+ "baseline": [
+  "NN-09"
+ ],
+ "controls": {
+  "CONT7_both_sides_flip": {
+   "expected": "NN-09",
+   "note": "SELECT must be INVARIANT (sec.4.3: only the relative sign matters)",
+   "pass": true,
+   "result": [
+    "NN-09"
+   ]
+  },
+  "DC-10prime_eps_B_flip": {
+   "expected": "NN-12",
+   "note": "SELECT must swap (a is live in the implementation)",
+   "pass": true,
+   "result": [
+    "NN-12"
+   ]
+  },
+  "DC-11pp_u2": {
+   "expected": "NN-12",
+   "note": "flips iff u = 2 mod 3 (u^-1 mod 3)",
+   "pass": true,
+   "result": [
+    "NN-12"
+   ]
+  },
+  "DC-11pp_u4": {
+   "expected": "NN-09",
+   "note": "flips iff u = 2 mod 3 (u^-1 mod 3)",
+   "pass": true,
+   "result": [
+    "NN-09"
+   ]
+  },
+  "DC-11pp_u5": {
+   "expected": "NN-12",
+   "note": "flips iff u = 2 mod 3 (u^-1 mod 3)",
+   "pass": true,
+   "result": [
+    "NN-12"
+   ]
+  },
+  "DC-11pp_u7": {
+   "expected": "NN-09",
+   "note": "flips iff u = 2 mod 3 (u^-1 mod 3)",
+   "pass": true,
+   "result": [
+    "NN-09"
+   ]
+  },
+  "DC-11pp_u8": {
+   "expected": "NN-12",
+   "note": "flips iff u = 2 mod 3 (u^-1 mod 3)",
+   "pass": true,
+   "result": [
+    "NN-12"
+   ]
+  },
+  "DC-11prime_u2": {
+   "expected": "NN-09",
+   "note": "CONT-1: invariant",
+   "pass": true,
+   "result": [
+    "NN-09"
+   ]
+  },
+  "DC-11prime_u4": {
+   "expected": "NN-09",
+   "note": "CONT-1: invariant",
+   "pass": true,
+   "result": [
+    "NN-09"
+   ]
+  },
+  "DC-11prime_u5": {
+   "expected": "NN-09",
+   "note": "CONT-1: invariant",
+   "pass": true,
+   "result": [
+    "NN-09"
+   ]
+  },
+  "DC-11prime_u7": {
+   "expected": "NN-09",
+   "note": "CONT-1: invariant",
+   "pass": true,
+   "result": [
+    "NN-09"
+   ]
+  },
+  "DC-11prime_u8": {
+   "expected": "NN-09",
+   "note": "CONT-1: invariant",
+   "pass": true,
+   "result": [
+    "NN-09"
+   ]
+  },
+  "DC-17_fake_c0_cube": {
+   "expected": [
+    "UNDECIDABLE(neither)",
+    "UNDECIDABLE(both)"
+   ],
+   "note": "a = 0 mod 3 -> undecidable, as pre-registered",
+   "pass": true,
+   "result": [
+    "UNDECIDABLE(neither)"
+   ]
+  },
+  "DC-17_fake_c0_inverse_class": {
+   "expected": "NN-12",
+   "note": "inverse cube class -> SELECT flips",
+   "pass": true,
+   "result": [
+    "NN-12"
+   ]
+  },
+  "DC-20_u0_trap": {
+   "expected": "NN-12",
+   "note": "the frozen spec sec.2.2 value of 'u0'",
+   "pass": true,
+   "result": [
+    "NN-12"
+   ]
+  },
+  "eps_D_flip": {
+   "expected": "NN-12",
+   "note": "SELECT must swap (k is live)",
+   "pass": true,
+   "result": [
+    "NN-12"
+   ]
+  },
+  "u_dih_same_class_2m4": {
+   "expected": "NN-09",
+   "note": "same cube class -> no-op (guards against a spurious 'any change flips')",
+   "pass": true,
+   "result": [
+    "NN-09"
+   ]
+  },
+  "u_dih_sensitivity_2m8": {
+   "expected": "NN-12",
+   "note": "the recorded local3 sensitivity: [2^-8]_3 = [2] != [2]^2",
+   "pass": true,
+   "result": [
+    "NN-12"
+   ]
+  },
+  "u_dih_sign": {
+   "expected": "NN-09",
+   "note": "sign is a 9th power -> invariant",
+   "pass": true,
+   "result": [
+    "NN-09"
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "verdict": "PASS",
+ "control_prime": 7,
+ "chi": 7,
+ "layer_m": 3,
+ "c0_mod_p": 4,
+ "root_prime_P": {
+  "gamma_min_poly_over_Fp": "X^9 + 3",
+  "gamma_min_poly_coeffs_asc": [
+   3,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "residue_field": "F_7^9",
+  "X9_minus_c0_factorisation": [
+   "X^9 + 3"
+  ],
+  "canonical_factor_rule": "smallest by (degree, coefficient vector)",
+  "zeta_9bar_as_poly_in_gamma": "X^3",
+  "zeta_9bar_min_poly_over_Fp": "X^3 + 3",
+  "zeta_9bar_equals": "(gamma^{p-1})^5",
+  "reading": "zeta_9bar^{e0} = gamma^{p-1}",
+  "e0": 2,
+  "e0_mod_3": 2
+ },
+ "gates": {
+  "a_single_hit": true,
+  "b_non_monomial": true,
+  "c_L_shift_moves": {
+   "pass": true,
+   "count": 6
+  },
+  "d_DC21_dir2_zero": true,
+  "e_root_prime_recorded": true
+ },
+ "pi_hit_1based": [
+  5,
+  8,
+  4,
+  6,
+  9,
+  3,
+  2,
+  7,
+  1
+ ]
+}

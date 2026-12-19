@@ -1,0 +1,10 @@
+﻿=== PILOT-2 ben2 / step G : production tag=k2N538 k=2 N=538 budget=180.0 s ===
+[build] no checkpoint -> building the VW relation matrix
+[build] 675 sample points -> 648 rows x 539 cols (trivial 27, bad 0) maxw'=0.9338726  [8.1 s, 53.3 MB]
+[build] checkpoint written (49.7 MB)
+    step   50/ 539  pivnorm 1.3314e+00  [71 s]
+    step  100/ 539  pivnorm 9.3804e-01  [125 s]
+    step  150/ 539  pivnorm 7.4877e-01  [175 s]
+[mgs] 154 steps this call (180.7 s)  ->  154/539 done  total mgs 180.7 s
+[checkpoint] written in 1.6 s (46.9 MB) -- RE-INVOKE with the same tag to resume
+RESUME_NEEDED step=154/539

@@ -1,0 +1,39 @@
+You are Sol(max), an adversarial narrow auditor. Read this task and every
+commissioned input completely. Do not implement, use git/GHA/credentials,
+open production artifacts, or change any file except the specified reply.
+
+Read in order:
+
+1. sol/luna_reply_877_r07_grade2_scalar_dualpivot_general_v7.md
+2. sol/sol_reply_867_audit_r07_grade2_scalar_live_owner_v6.md
+3. sol/luna_task_877_r07_grade2_scalar_dualpivot_general_v7.md
+4. the complete v15 producer/checker
+5. v474 and sol/proof_r07_grade2_joined_scalar_violation_receipts_v534.md
+
+Audit exactly Task867 Gate 3 plus regression of its six passing gates.
+
+1. Confirm the prior normalized-dual state is file-backed, exactly joined to
+   separator generation/S head/lambda/character, has an exact row/record EOF
+   roster, unique normalized leads and a rolling head. No dense all-row list.
+2. Through both public CLIs, replay a nonempty ordered reduction of a raw q
+   against at least two prior pivots. Derive each clearing scalar from the
+   live remainder, then recompute remainder/new lead/raw scalar/scale/
+   normalized row and the general `id=rank_before`, `rank_after=rank_before+1`
+   transition. Check a scalar-two case.
+3. Run all eight commissioned separately resealed mutations and ensure they
+   fail for the intended public-path reason. Ensure a dependent zero remainder
+   cannot be accepted as DualPivot.
+4. Confirm producer/checker executable independence and that rank-zero first
+   pivot is merely one specialization, not a hard-coded universe.
+5. Regress the six Task867 PASS gates, especially registered seed 2 value 2,
+   streaming S, exact child q joins, both terminals, Task712 semantics,
+   completed 15/16 rejection and one P1 pass/five arrays/zero extra opens.
+
+Run bounded external-temp compile/selftests/public fixtures only. Give exact
+commands, counters, receipts and a concise PASS/FAIL table. Write only:
+
+sol/sol_reply_878_audit_r07_grade2_scalar_dualpivot_general_v7.md
+
+Conclude PASS or FAIL. A PASS accepts only the scalar/dual-pivot primitive;
+it is not an actual orbit, grade2, A0, COMMON, cofinal, fake, Ihara,
+cross_checked or verified result.

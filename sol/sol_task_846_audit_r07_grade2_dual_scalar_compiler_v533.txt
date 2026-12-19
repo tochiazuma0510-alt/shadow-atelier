@@ -1,0 +1,42 @@
+# Sol Task 846 — hostile audit of the v533 scalar defect compiler
+
+Role: Sol(max), independent mathematics auditor.  Do not implement, edit the
+candidate, run production, dispatch GHA, or broaden the theorem.
+
+Read in full, first to last:
+
+1. `sol/proof_r07_grade2_dual_scalar_defect_compiler_v533.md`;
+2. `sol/proof_r07_actual_grade2_defect_roster_on_demand_v531.md`;
+3. `sol/proof_r07_rho2_cegar_dual_decision_repair_v474.md`;
+4. `sol/proof_r07_targeted_grade2_direct_relative_literal_compiler_v518.md`;
+5. only the directly cited Task712/v482/v483/v486 rulings needed to decide
+   whether their stated premises really support the formulas.
+
+Audit exactly these load-bearing points:
+
+1. The v533 `SeedPair` and `ActorPair` formulas agree coefficient-for-
+   coefficient with the complete v531 global reductions (all old/new blocks),
+   with the correct sign, sparse-row orientation, character slice, and actor
+   adjoint order.
+2. Each accepted raw dual representative is genuinely of the form
+   `B_a^*(lambda) T_w`; normalized pivots are not silently substituted for the
+   raw word-bearing representative.  Check that a first nonzero scalar implies
+   `lambda(B_a T_w d) != 0`, hence strict physical-span increase after the
+   stated materialization.
+3. The exact grade-two roster/EOF is 44 seeds plus four actors for each of
+   8,059 P1 rows, i.e. 32,280 pairings per accepted dual pivot, with no use of
+   the old 8,232 grade-one packet origins and no lost/duplicated actor child.
+4. The five value vectors can really be obtained in one chronological P1-cache
+   pass and replace only eager defect-row materialization.  Check the unpacked
+   and packed byte counts and ensure no text claims an asymptotic shortcut for
+   full NONMEMBER EOF.
+5. The lazy first-violation materializer carries sufficient source reduction,
+   actor-word, physical map, and pivot-reduction ancestry for v518 literal
+   back-substitution.  State the smallest exact repair if this interface is
+   under-specified.
+
+Write the complete ruling only to
+`sol/sol_reply_846_audit_r07_grade2_dual_scalar_compiler_v533.md`.
+End with `PASS` or `PASS_WITH_EXPLICIT_NARROW_REPAIR` or `FAIL`, followed by
+one exact implementation authorization line.  Preserve all candidate/false
+claim boundaries and `verified=false`.

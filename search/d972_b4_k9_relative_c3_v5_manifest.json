@@ -1,0 +1,57 @@
+{
+  "schema": "d972-b4-k9-relative-c3-manifest/v5",
+  "cell": "d972-k3-c3-exponent-v5",
+  "action": "trivial",
+  "coefficient_ring": "Z/9Z",
+  "lambda": [1, 1, 1],
+  "c9_radix": [1, 2, 4, 5, 7, 8],
+  "pb3_presentation": "<x12,x13,x23 | [c,xi]=1, c=x12*x13*x23>",
+  "pb3_native_marking": ["x12", "x13", "x23"],
+  "paper_to_native_coface": [1, 3, 2],
+  "tau_gap_word": "X^-1*Y^-1",
+  "edge_order": ["12", "13", "14", "23", "24", "34"],
+  "a18_native_words": [
+    [[1], [2], [4]],
+    [[4], [5], [6]],
+    [[2, 4], [3, 5], [6]],
+    [[1, 2], [3], [5, 6]],
+    [[1], [2, 3], [4, 5]]
+  ],
+  "expected": {
+    "M_order": 1469664,
+    "H_equals_P": true,
+    "H_to_M_onto": true,
+    "P_to_M_onto": true,
+    "H_to_M_kernel_order": 3,
+    "P_to_M_kernel_order": 3,
+    "center_order": 3,
+    "coface_count": 5,
+    "pb3_candidate_relation_pass": true,
+    "N_PB3_intersection_exact": true,
+    "finite_factor_P_to_joint": true,
+    "finite_factor_joint_to_P": true
+  },
+  "semantic_binding": {
+    "name": "M=K^(9) intersect N_S4",
+    "exact": false,
+    "reason": "independent K9/N_S4 kernel equality receipt is absent"
+  },
+  "frozen_972": {
+    "row_count": 972,
+    "outside_648_identified": false,
+    "word_artifact_sha256": "564a921be8114bdeb963f679c121e8d9aa90e148c65e95e393874fcba843e9f9",
+    "canonical_cert_sha256": "fdf5fd367cdd00e4aafde4d1ac4ef3708e6f3efd338f7b7945646879e0002fd2",
+    "canonical_rows_sha256": "e9e1cb711dc700b3588902b7b05f83ae0ca1967983d70d46fc22825b96b0136c"
+  },
+  "terminal_policy": {
+    "all_pass_is_B": false,
+    "zero_fiber_is_A_candidate": true,
+    "terminal_allowed": false,
+    "arithmetic_bridge": "UNKNOWN",
+    "outside_648_label": "UNKNOWN"
+  },
+  "producer": "search/probe/b4_cal_v1/d972_b4_k9_relative_c3_v5.g",
+  "checker": "search/check_d972_b4_k9_relative_c3_v5.py",
+  "local_gap_run": false,
+  "infinite_fp_api_used": false
+}

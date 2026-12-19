@@ -1,0 +1,21 @@
+{
+  "schema": "drophunt-degree-distribution/v1",
+  "status": "CANDIDATE_ARITHMETIC_DERIVATION",
+  "verified": false,
+  "degree_guard_max": 2000,
+  "K2_out_of_checker_scope_note": "K2's own degree is 23,340 (23,328-point G36 right-regular representation + 9-point PSL(2,8) block + 3-point L3 block), far exceeding this degree guard. K2 is NOT part of the 358-window fib<=100 sweep set (it is a separate, hand-built calibration window via K1=K^(36) cap N_S4, not a single LINS row against roof M) and its Python-checker round-trip is already known to be performance-limited at this scale (search/certs/drophunt_checker_v6_final_20260829.json). The degree guard formalizes this: any window with degree>2000 is out of the Python checker's practical scope and must be flagged, not silently attempted.",
+  "fib_leq_100_358_set": {
+    "total": 358,
+    "within_guard_degree_leq_2000": 358,
+    "excluded_degree_gt_2000": 0,
+    "excluded_windows": []
+  },
+  "degree_distribution_all_358": {
+    "min": 39,
+    "median": 468,
+    "p90": 1494,
+    "p99": 1980,
+    "max": 1980,
+    "mean": 639.8
+  }
+}

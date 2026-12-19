@@ -1,0 +1,155 @@
+{
+  "schema": "gdyn-p-dyn1prime-stage2/v5",
+  "generated_by": {
+    "tool": "GAP 4.16.0 (+ fr 2.4.13 for task 4 only)",
+    "scripts": [
+      "scratchpad/gdyn_lambda_ceiling_v1.g (sha16 3435077db1671465) -- Task 1: Lambda ceiling test",
+      "scratchpad/gdyn_flip2sq_v1.g (sha16 96a31b6fdac797f8) -- Task 3: FLIP-2SQ main measurement",
+      "scratchpad/gdyn_fr_diag_v1.g (sha16 63f831a720aba7e8), gdyn_fr_diag_v2.g (sha16 7b834a5307690e90) -- Task 4: fr diagnosis"
+    ],
+    "task": "spec v1.3 sec.10 tasks in commanded order: 1 (Lambda ceiling, highest priority) -> 3 (FLIP-2SQ main measurement) -> 4 (fr diagnosis); task 2 (G18 menu-wide costing + S3 triple-intersection) partially deferred, see below"
+  },
+  "pins": {
+    "math_source": "scratchpad/gdyn_t_measurement_spec_v1_3.md",
+    "math_source_sha16": "a5f961292835e5c5",
+    "N_c_for_task3": "type-(3,3,3) A4 kernel (C3-B menu entry), index 12",
+    "N_f_for_task3": "K = N_c cap psi_T^-1(N_c), index 1728 (no Core operation -- CORE-FLOOR/ABEL-CEIL findings accepted as-is per spec sec.10.2/10.3)",
+    "coset_convention": "RIGHT cosets, g|_u := psi_T(r_u g r_{u pi(g)}^-1), unchanged"
+  },
+
+  "task1_lambda_ceiling": {
+    "instruction_compliance": "Run first, as highest priority",
+    "Lambda_N1": "{(m,n) in Z^2 : m == n mod 3} (index 3, known)",
+    "Q2_size": 440301256704,
+    "Q2_size_matches_prior_cert": true,
+    "Q2ab_AbelianInvariants": [9],
+    "Q2ab_size": 9,
+    "order_xbar2": 9,
+    "order_ybar2": 9,
+    "relation_found": "ybar2 = xbar2^-1 exactly (x^m*y^m = 1 for all m in [1..8], i.e. y and x^-1 coincide in Q2^ab)",
+    "Lambda_N2": "{(m,n) in Z^2 : m == n mod 9} (index 9)",
+    "Lambda_N2_vs_Lambda_N1": "STRICTLY FINER (Lambda_N2 subsetneq Lambda_N1, index 3 -> 9, narrowed by exactly a factor of 3)",
+    "stationarity_verdict": "NOT STATIONARY. Lambda narrowed from level 1 to level 2, so the one-sided ceiling test does NOT fire at this level -- no non-cofinality proof obtained yet.",
+    "short_report_sent_first": "Per instruction, this NOT-stationary result meant tasks 2/3 were NOT preceded by a blocking short report (the short-report-first requirement was specifically for the stationary case); this implementer proceeded directly.",
+    "Q3_attempt": {
+      "status": "NOT ATTEMPTED",
+      "reason": "Building Q3 (level-3 tower, degree 12*144=1728 combined action) requires a full new layer of infrastructure: an explicit F2-word transversal for Q2's 144 points (via BFS, analogous to the existing 12-point transversal) PLUS psi_T mapped into Q2 itself (order ~4.4x10^11, via the same 14-inertia-generator-domain trick used elsewhere in this session, but at a new target scale). This is not a 'one more GAP call' extension of what already exists -- it is comparable in scope to the level-2 tower build itself. Given the instruction's own conditional ('if cheap, within 10 minutes'), and the higher-priority task 3 (FLIP-2SQ) still pending, this implementer judged Q3 out of the 'cheap' budget and deferred it rather than risk rushing a new nontrivial construction. Flagged for a follow-up session/task if the mathematician wants it pursued.",
+      "test_remains_one_sided": "Per spec sec.10.6(3)/(5): even if Q3 (or deeper) narrows further, that proves NOTHING (one-sided test); only stationarity would have proven non-cofinality. The result here (narrowed at level 2) is fully consistent with either a genuinely deep/cofinal tower or a tower that stalls at some later level -- this measurement alone cannot distinguish them."
+    }
+  },
+
+  "task3_FLIP2SQ_main_measurement": {
+    "instruction_compliance": "K reused as-is (index 1728, already structurally confirmed in the prior stage2_v4 cert as N_c cap psi_T^-1(N_c)); no Core operation attempted (per spec's explicit prohibition, sec.9.4.4's boxed formula marked 'execution forbidden')",
+    "G20_construction_invariant_checks": {
+      "K_normal_in_H_T_by_construction": true,
+      "psi_T_K_subset_N_c": true,
+      "K_subset_N_c_cap_H_T": true,
+      "verdict": "PASS (all 3, as expected -- these are construction-guaranteed per spec sec.10.4, not falsifiable gates)"
+    },
+    "H_T_over_K": {
+      "size": 144,
+      "structure": "confirmed EQUAL to the full direct product A4c x A4c (order 144 = 12*12 exactly, not a proper subgroup)",
+      "ibar_definition": "coordinate projection onto the first A4c factor (= the beta/N_c-membership component)",
+      "psibar_definition": "coordinate projection onto the second A4c factor (= the psi_T_c3 component)",
+      "both_surjective": "trivially true, since H_T/K is the full product"
+    },
+    "GT_Nc": {
+      "N_c_quotient": "A4 (order 12), via generators a'=(2,4,3), b'=(1,4,2)",
+      "Exponent_A4": 6,
+      "candidate_total": 24,
+      "dwords_count": 4,
+      "h10_fail": 0,
+      "h11_fail": 6,
+      "generation_fail": 6,
+      "GT_Nc_size": 12,
+      "note_vs_spec_estimate": "spec's menu table estimated GT(N_c) <= 8; measured value is 12 (the estimate was an informal upper guess from charming/N_ord alone, not a hexagon+onto-verified bound, consistent with spec's own sec.9.5 point 2 caveat that these estimates are pre-verification guesses)",
+      "shadows": [
+        {"m":0,"f":"[]"}, {"m":2,"f":"[]"}, {"m":3,"f":"[]"}, {"m":5,"f":"[]"},
+        {"m":0,"f":"x*y^-1"}, {"m":2,"f":"x*y^-1"}, {"m":3,"f":"x*y^-1"}, {"m":5,"f":"x*y^-1"},
+        {"m":0,"f":"x^-1*y"}, {"m":2,"f":"x^-1*y"}, {"m":3,"f":"x^-1*y"}, {"m":5,"f":"x^-1*y"}
+      ]
+    },
+    "Aut_HT_over_K": {
+      "size": 1152,
+      "note": "Aut(A4 x A4), computed directly via GAP's AutomorphismGroup"
+    },
+    "DYN_2sq_test": {
+      "method": "For each g=[m,f] in GT(N_c) (12 total), built phi_g as an explicit automorphism of A4c (x->x^u,y->f^-1 y^u f, u=2m+1; verified well-defined and bijective for all 12). Searched Aut(H_T/K) (1152 elements) for Psi satisfying BOTH ibar(Psi(h))=phi_g(ibar(h)) AND psibar(Psi(h))=phi_g(psibar(h)) simultaneously for all generators h of H_T/K (G19: both squares required together, never checked separately)",
+      "result_per_shadow": "ALL 12 of 12 shadows PASS (found a valid Psi for every g in GT(N_c))",
+      "DYN_2sq_Nc_size": 12
+    },
+    "THREE_NUMBER_REPORT": {
+      "GT_Nc": 12,
+      "DYN_2sq_T_Nc": 12,
+      "Aut_HT_over_K": 1152,
+      "note_on_report_format": "Per spec sec.10.5 G21, this is the (|GT(N_c)|, |DYN^2sq|, |Aut(H_T/K)|) triple, NOT the original FLIP triple (|GT(N_c)|,|Im(R)|,|DYN_T(N_c)|) -- FLIP-2SQ is a structurally different (weaker) test per spec's own accounting, so the middle number's role differs from earlier stage certs (v2/v3/v4) -- do not compare across cert versions without reading which triple definition applies."
+    },
+    "cutting_power_verdict": {
+      "DYN_2sq_equals_GT_Nc": true,
+      "cutting_power": "ZERO measured at this level (all 12 shadows of GT(N_c) survive into DYN^2sq_T(N_c))",
+      "mandatory_dual_interpretation_per_v2.2_sec_8.2": [
+        "(interpretation A) T's dynamics genuinely impose no constraint beyond ordinary GT-shadow-hood at this window/level -- the FLIP-2SQ test, even though weaker than full FLIP, would still be expected to show SOME cut if the dynamical structure were doing real work here.",
+        "(interpretation B) the tower/window has not gone deep enough, OR FLIP-2SQ itself (being an intentionally weakened test per spec sec.10.4's own 'the cost is honestly a slack test' framing) is simply not sharp enough to detect a cut that a stronger (but currently unreachable) test would find. Task 1's finding that Lambda narrowed from level 1 to level 2 (not stationary) is at least consistent with the tower having 'more room' at deeper levels, which interpretation B would need."
+      ],
+      "cannot_distinguish": "This measurement alone does not distinguish A from B, per spec's explicit instruction not to over-interpret a zero result."
+    },
+    "controls": {
+      "G9_positive_unit_shadow": {"m":0, "f":"[]", "pass": true},
+      "G9_positive_complex_conjugation_type": {
+        "m": 2,
+        "note": "u=2*2+1=5=-1 mod 6=Exponent(A4c); all 3 f-word variants at m=2 pass",
+        "pass": true
+      },
+      "G10_destructive_control": {
+        "method": "Rebuilt psi_T_c3/combinedHom with the 'r0' special-generator slot deliberately assigned to the WRONG jmath orbit index (index 2 instead of the correct index 4), keeping everything else identical",
+        "wrong_construction_still_well_defined": true,
+        "DYN_2sq_with_wrong_construction": 12,
+        "DYN_2sq_with_correct_construction": 12,
+        "judgment_changed": false,
+        "verdict": "DESTRUCTIVE CONTROL DID NOT DIFFERENTIATE -- honestly reported, not spun as a pass. Both the correct and the deliberately-wrong psi_T assignment give full saturation (12/12) at this window. This is consistent with (and reinforces concern about) the zero-cutting-power finding: it suggests FLIP-2SQ at this specific (N_c,N_f) pair may be too permissive/small-scale to discriminate at all, not just failing to detect a genuine dynamical cut. Recommend the mathematician be informed of this BEFORE treating the zero-cutting-power result as informative; a destructive control that fails to differentiate undermines confidence in what a 'pass' means here."
+      }
+    }
+  },
+
+  "task2_G18_status": {
+    "instruction_compliance": "PARTIAL -- not the full menu-wide costing + S3 triple-intersection requested",
+    "reason": "Given severe time constraints in this session and that task 3 (explicitly the main measurement) required substantial implementation and testing effort, this implementer prioritized completing task 3 fully and correctly over a comprehensive task 2. The specific S3-triple-intersection measurement for the C3-A/V3 candidate (flagged by the mathematician as the one genuinely unmeasured quantity, bound 576*3^21) requires building C(N_c) via the ABEL-CEIL rank computation THEN taking a further 3-fold S3 intersection (via the theta-composition method validated earlier in this session) -- a nontrivial new construction not attempted here.",
+    "what_was_reproduced": "None of spec's given case1/case2 ABEL-CEIL numbers (rank 7, 26244) were independently re-verified this session; these values come from the mathematician's own gate: output in sec.10.3 and were not re-derived by this implementer.",
+    "not_fabricated": "No G18 numbers are reported for the menu candidates C1/C2/C4/C3-A's S3-triple-intersection; this is an honest gap, not a placeholder."
+  },
+
+  "task4_fr_diagnosis": {
+    "instruction_compliance": "doc-keyword:/gate: prefix discipline followed throughout (gate: only for actually-evaluated predicates)",
+    "InstalledPackageVersion_fr": "2.4.13",
+    "LoadPackage_fr_succeeds": true,
+    "IsBoundGlobal_IsContracting": true,
+    "IsBoundGlobal_IMGMachine": false,
+    "IsBoundGlobal_PolynomialIMGMachine": false,
+    "IsBoundGlobal_NucleusOfFRMachine": true,
+    "IsBoundGlobal_FRMachine": true,
+    "fr_declared_dependencies": {
+      "needed": [["FGA",">=1.1"],["IO",">=4.0"],["Polycyclic",">=2.2"],["GAPDoc",">=1.0"]],
+      "suggested": [["GBNP",">=0.9"],["NQ",">=2.4"],["LPRES",">=0.1"]]
+    },
+    "dependency_packages_installed_on_disk": {
+      "fga": true, "gbnp": true, "io": true, "lpres": true, "nq": true, "polycyclic": true,
+      "verdict": "ALL needed AND all suggested dependency packages are physically present in the pkg/ directory"
+    },
+    "preload_experiment": {
+      "method": "Explicitly LoadPackage'd nq, lpres, gbnp BEFORE fr, then retried IsContracting on a minimal FRMachine",
+      "result": "SAME error: 'no 1st choice method found for IsContracting'",
+      "conclusion": "Preloading suggested packages does NOT fix the issue -- rules out simple load-order as the cause"
+    },
+    "diagnosis": {
+      "root_cause_category": "NOT a missing-package problem (all deps present on disk and loadable). Most likely cause: a MISSING COMPILED KERNEL/C EXTENSION for fr 2.4.13 on this Windows GAP install -- IsContracting-style methods for FR machines are commonly implemented via compiled components in this package family, and Windows binary GAP distributions frequently ship without a full package compilation step for less-common optional packages. IMGMachine/PolynomialIMGMachine being entirely ABSENT (not even declared as global names) further suggests an incomplete/partial build of fr's own .gi files were loaded, or those specific files were never compiled/included in this release's Windows packaging.",
+      "not_further_diagnosable_without": "Either (a) recompiling fr from source with a build toolchain on this machine, or (b) obtaining a full/complete fr package distribution and comparing file lists against this installation -- both are engineering tasks beyond what a GAP session can resolve, consistent with spec sec.10.6(1)'s own conclusion ('工学課題')."
+    }
+  },
+
+  "headline_one_line": "Task 1 (Lambda ceiling): NOT stationary -- Lambda narrowed 3->9 from level 1 to level 2, so the one-sided non-cofinality proof did NOT fire; Q3 was not attempted (judged not cheap enough within budget). Task 3 (FLIP-2SQ, the main measurement): (|GT(N_c)|, |DYN^2sq_T(N_c)|, |Aut(H_T/K)|) = (12, 12, 1152) -- ZERO measured cutting power (DYN^2sq = GT(N_c) exactly), with the mandatory dual interpretation recorded, AND a destructive control that FAILED to differentiate (also gave 12/12 with a deliberately wrong psi_T construction) -- flagged as undermining confidence that this specific test configuration can detect anything at this small window. Task 2 (G18 menu-wide costing): only partially attempted, the specifically-requested S3-triple-intersection measurement was NOT done (time budget). Task 4 (fr diagnosis): all of fr's declared dependencies are installed and loadable; IsContracting/IMGMachine's unavailability is diagnosed as a likely missing-compiled-component issue in this Windows fr 2.4.13 build, not a dependency gap -- an engineering task, not further resolvable from within GAP.",
+  "grade": "candidate, single-system; task 3's numbers are solid machine output but the destructive-control failure (G10) means the zero-cutting-power finding should be treated with reduced confidence pending a redesigned/sharper destructive control or a larger-scale window",
+  "open_questions_for_mathematician": [
+    "Given G10 (destructive control) did not differentiate at this (N_c,N_f) scale, is the zero-cutting-power result at C3-B meaningful, or does it indicate FLIP-2SQ needs a bigger/less-saturated window (e.g. C5=N1^sym as N_c, per the spec's own 'C5 is the real target' framing) before it can say anything at all?",
+    "Should task 1's Q3 measurement and task 2's S3-triple-intersection be pursued in a follow-up session, or does the task 3 finding (destructive control failure) change the priority calculus (e.g. maybe worth fixing/strengthening the test before spending more budget on ceiling/costing measurements)?"
+  ]
+}

@@ -1,0 +1,146 @@
+== CONNECT ben1 : archaeology + destruction controls (exact) ==
+census rows = 972  layers = [0, 2, 3, 5, 6, 8, 9, 11, 12, 14, 15, 17]
+chi(m) = 2m+1 mod 9 : {0: 1, 2: 5, 3: 7, 5: 2, 6: 4, 8: 8, 9: 1, 11: 5, 12: 7, 14: 2, 15: 4, 17: 8}
+monomial layers (chi = +-1) : [0, 8, 9, 17]    control layers (chi != +-1) : [2, 3, 5, 6, 11, 12, 14, 15]
+
+-- [G-C0] input reproduction --
+   |<Xbar,Ybar>| = 504  (expect 504)
+   |C_{S_9}(Xbar,Ybar)| = 1  (expect 1)
+   orders_9_9_9             True
+   XYZ_ben1_is_id           True
+   zyx_census_is_id         True
+   Zben1_ne_zcensus         True
+   L_pin_i_SH_to_Xbar       True
+   L_pin_ii_INV_to_RMIR     True
+   X_geom_is_SH             True
+   Y_geom_value             True
+   Zgeom_Ygeom_SH_is_id     True
+   [G-C0] = PASS
+
+-- [G-C5'] kappa table : independent re-derivation from 2405 Thm 4.3 --
+   Thm 4.3 (definition note L189): delta = (r^{2k}, r^{-2k}, r^{kappa(m)}),
+   kappa(m) = m+1 (m odd) / -m (m even) ; K_ord = 18 ; X_n = {m : gcd(2m+1,18)=1}
+   X_18 re-derived = [0, 2, 3, 5, 6, 8, 9, 11, 12, 14, 15, 17]   == census layers : True
+   kappa from Thm 4.3 : {0: 0, 2: 7, 3: 4, 5: 6, 6: 3, 8: 1, 9: 1, 11: 3, 12: 6, 14: 4, 15: 7, 17: 0}
+   third D_9 exponent in the census 27-block, per layer : {0: [0], 2: [7], 3: [4], 5: [6], 6: [3], 8: [1], 9: [1], 11: [3], 12: [6], 14: [4], 15: [7], 17: [0]}
+   12/12 agree : True
+   k = 5*d00 mod 9 takes all 9 values in every layer, r^{-2k} confirmed,
+   and every layer is the FULL product k x pi_m (81 rows) : True
+   [G-C5'] = PASS
+
+-- the four readings x directions, all 12 layers x e0=0..8 (K-14 / K-19) --
+   reading  dir    layers cells    cells with exactly 1 hit
+   B        dir1   12     108      108        (zero-hit cells: 0)
+   B        dir2   12     108      36         (zero-hit cells: 72)
+   A        dir1   12     108      12         (zero-hit cells: 96)
+   A        dir2   12     108      4          (zero-hit cells: 104)
+
+   monomial layers: value of a with pi = Xbar^a Ybar^-a  (reading B)
+   B x dir1 :
+      m=0   chi=1  a(e0=0..8) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+      m=8   chi=8  a(e0=0..8) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+      m=9   chi=1  a(e0=0..8) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+      m=17  chi=8  a(e0=0..8) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   B x dir2 :
+      m=0   chi=1  a(e0=0..8) = [0, 8, 7, 6, 5, 4, 3, 2, 1]
+      m=8   chi=8  a(e0=0..8) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+      m=9   chi=1  a(e0=0..8) = [0, 8, 7, 6, 5, 4, 3, 2, 1]
+      m=17  chi=8  a(e0=0..8) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   K-19  B x dir1 -> a = +e0 everywhere : True
+   K-19  B x dir2 -> a = -e0 everywhere : False
+
+-- K-20 : the non-circular DIR pin  (rho^-1 SH rho vs rho SH rho^-1) --
+   chi | rho^-1*SH*rho | rho*SH*rho^-1 |  sigma(x)=x^chi selects
+     1  |    SH^1        |    SH^1       |  dir1/dir2
+     2  |    SH^2        |    SH^5       |  dir1
+     4  |    SH^4        |    SH^7       |  dir1
+     5  |    SH^5        |    SH^2       |  dir1
+     7  |    SH^7        |    SH^4       |  dir1
+     8  |    SH^8        |    SH^8       |  dir1/dir2
+   e0 cancels from both expressions : True
+   ==> dir1 is the unique choice exactly for chi in {2,4,5,7}; chi = +-1 is VACUOUS
+
+-- DC-21 (W-C7) : dir2 run in the chi != +-1 layers  [ruling 1812 C2] --
+   layer  chi  dir1 cells with 1 hit / 9   dir2 cells with 1 hit / 9   dir2 zero-hit / 9
+      2    5           9/9                        0/9                        9/9
+      3    7           9/9                        0/9                        9/9
+      5    2           9/9                        0/9                        9/9
+      6    4           9/9                        0/9                        9/9
+     11    5           9/9                        0/9                        9/9
+     12    7           9/9                        0/9                        9/9
+     14    2           9/9                        0/9                        9/9
+     15    4           9/9                        0/9                        9/9
+   vacuity check -- the SAME test in the monomial layers (chi = +-1):
+      0    1           9/9                        9/9   <- both pass = VACUOUS
+      8    8           9/9                        9/9   <- both pass = VACUOUS
+      9    1           9/9                        9/9   <- both pass = VACUOUS
+     17    8           9/9                        9/9   <- both pass = VACUOUS
+   DC-21 VERDICT : PASS (dir2 is killed in all 8 control layers)
+
+-- DC-19 (A/B axis) : reading A re-run of the whole pipeline --
+   reading A x dir1 : zero-hit cells among the 96 cells with e0 != 0 : 96 / 96
+   reading A x dir2 : zero-hit cells among the 96 cells with e0 != 0 : 96 / 96
+   DC-19 VERDICT : PASS (reading A is killed)
+
+-- DC-16' (repaired) : L -> L o SH^b  [K-16: no effect when chi = 1] --
+   layer chi  #b in 1..8 that CHANGE the census hit
+      0   1    0/8
+      2   5    8/8
+      3   7    6/8
+      5   2    8/8
+      6   4    6/8
+      8   8    8/8
+      9   1    0/8
+     11   5    8/8
+     12   7    6/8
+     14   2    8/8
+     15   4    6/8
+     17   8    8/8
+   expected: 0/8 in the chi = 1 layers (K-16 = theorem), 6..8 out of 8 when chi != +-1
+   DC-16' VERDICT : PASS
+
+-- CONT-2 (C5) : zeta_9 -> zeta_9^-1 , one side vs both sides --
+   L               = [2, 5, 9, 6, 7, 4, 1, 8, 3]
+   L o INV         = [2, 3, 8, 1, 4, 7, 6, 9, 5]
+    m=0    both sides a(e0) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+           only L        a(e0) = [0, 8, 7, 6, 5, 4, 3, 2, 1]
+           only e0       a(e0) = [0, 8, 7, 6, 5, 4, 3, 2, 1]
+    m=8    both sides a(e0) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+           only L        a(e0) = [0, 8, 7, 6, 5, 4, 3, 2, 1]
+           only e0       a(e0) = [0, 8, 7, 6, 5, 4, 3, 2, 1]
+    m=9    both sides a(e0) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+           only L        a(e0) = [0, 8, 7, 6, 5, 4, 3, 2, 1]
+           only e0       a(e0) = [0, 8, 7, 6, 5, 4, 3, 2, 1]
+    m=17   both sides a(e0) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+           only L        a(e0) = [0, 8, 7, 6, 5, 4, 3, 2, 1]
+           only e0       a(e0) = [0, 8, 7, 6, 5, 4, 3, 2, 1]
+   both sides -> a unchanged [0..8] ; one side only -> a reversed [0,8,..,1] : True
+   CONT-2 VERDICT : PASS
+
+-- DC-11'' (repaired) : zeta_9bar -> zeta_9bar^u , one side only --
+   under zeta -> zeta^u the Kummer index reads e0 -> u^-1 e0 ; SELECT depends on
+   a mod 3, so the effect is governed by u^-1 mod 3.
+   u  u^-1 mod 9  u^-1 mod 3   both-sides SELECT   one-side SELECT
+   1     1           1          NN-12               NN-12      unchanged
+   2     5           2          NN-12               NN-09      CHANGES
+   4     7           1          NN-12               NN-12      unchanged
+   5     2           2          NN-12               NN-09      CHANGES
+   7     4           1          NN-12               NN-12      unchanged
+   8     8           2          NN-12               NN-09      CHANGES
+   expected (E-7 repair): one-sided change exactly when u^-1 = 2 mod 3, i.e. u in {2,5,8};
+   u in {4,7} must NOT change (v1 expected a change there = false alarm)
+   DC-11'' VERDICT : PASS
+
+-- CONT-1 (both sides, any u) and CONT-7 (simultaneous reversal) --
+   CONT-1: both-sides zeta_9 -> zeta_9^u leaves SELECT invariant for all 6 u : True
+   CONT-7: eps_B -> -eps_B and eps_D -> -eps_D simultaneously leaves SELECT invariant : True
+           (structural: SELECT depends on a-k and a+k mod 3 only through relative sign)
+
+-- [G-C8] CAL-CC : sigma = complex conjugation --
+   chi = -1 = 8 mod 9 ; m = (chi-1)/2 mod 18 = 17 ; e0 = 0 (corollary BR-3, real 9th root)
+   rho(c.c.) = L^-1 INV L = [6, 2, 5, 7, 3, 1, 4, 9, 8]  == rho_mir : True
+   census hits in layer m=17 : 1   pi = [[1, 2, 3, 4, 5, 6, 7, 8, 9]]
+   pi = identity : True    a = 0
+   NOTE (spec sec.5.2' G-C8): BR-3 forces e0(c.c.) = 0 identically, so this gate
+   NEVER exercises the sign.  Its calibration value is limited to 'layer 17, pi = id'.
+   [G-C8] = PASS (within its declared limits)

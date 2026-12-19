@@ -1,0 +1,36 @@
+Sol Task889 — hostile audit of physical-connection v9 artifact repository schema
+
+Role: Sol(max) release auditor only.  Obey AGENTS.md.  Do not implement, use
+Git/GHA/credentials, alter files, or inspect artifact payloads.  Write only
+`sol/sol_reply_889_audit_r07_physical_connection_artifact_repository_v9.md`.
+
+Read completely:
+
+1. `sol/luna_task_888_r07_physical_connection_artifact_repository_v9.md`
+2. `sol/luna_reply_888_r07_physical_connection_artifact_repository_v9.md`
+3. `.github/workflows/d972-r07-canonical-p1-physical-connection-v9.yml`
+4. `.github/workflows/d972-r07-canonical-p1-physical-connection-v8.yml`
+5. `sol/sol_reply_887_audit_r07_physical_connection_authority_conclusion_v8.md`
+6. `sol/sol_reply_882_audit_r07_physical_connection_branch_launch_v7.md`
+
+Audit only the actual API-schema repair and exact non-regression:
+
+A. Independently query metadata (not payloads) for at least one fixed Task554
+artifact and fixed P1 artifact.  Confirm the exact keys and repository id
+`1312092366`; confirm nested `workflow_run.head_repository.full_name` is absent.
+
+B. Both expiring/non-expiry artifact-query branches and resume use exact
+`workflow_run.repository_id` and `head_repository_id`, while retaining all
+id/name/bytes/digest/expiry/run/head/repo-scoped endpoint checks.  Mutations of
+either repository id and each other named identity must reject.
+
+C. Regress v8's fixed conclusion typing, resume `ANY_COMPLETED`, branch/input
+resolution, exact v9 marker, producer/checker/source byte pins, YAML/shell/
+heredoc checks, timeouts and publication.  Recover v8 bytes after stripping
+only v9 labels/schema delta.  No Python v9 fork may exist.
+
+PASS only if exactly one v9 marker push is safe on the named branch against
+fixed P1 artifact 9931437113.  State `SAFE_TO_PUSH_TRIGGER_GHA=yes/no`.
+No connection/grade2/A0/COMMON/cofinal/fake/Ihara/cross_checked/verified
+claim is authorized.
+

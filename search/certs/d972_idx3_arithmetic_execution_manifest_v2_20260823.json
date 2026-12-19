@@ -1,0 +1,33 @@
+{
+  "checker_or_checker_output_read": false,
+  "commands": [
+    "python -B search/d972_idx3_arithmetic_producer_v2.py --selftest-only",
+    "python -B search/d972_idx3_arithmetic_producer_v2.py"
+  ],
+  "finite_census": {
+    "complex_conjugation_survivors_after_components": 2,
+    "component_surjective_nonnormal": 6,
+    "nonnormal_index3": 12,
+    "normal_index3": 1,
+    "selected_arithmetic_candidate": null
+  },
+  "gha_required": false,
+  "git_or_network_used": false,
+  "heavy_computation_required": false,
+  "producer": {
+    "bytes": 52173,
+    "path": "search/d972_idx3_arithmetic_producer_v2.py",
+    "sha256": "b41a841695243548b12f7127aebcdddffbc22ba054c3ab68fbac8a579194ef2e"
+  },
+  "receipt": {
+    "bytes": 249817,
+    "path": "search/certs/d972_idx3_arithmetic_receipt_v2_20260823.json",
+    "schema": "d972-idx3-arithmetic-receipt/v2",
+    "sha256": "1fca084f396605a8755534d19412a47f60af76406ca01a2ef99bc0c06f00e7d9",
+    "status": "BLOCKED_UNKNOWN_ARITHMETIC_SELECTION",
+    "terminal": "IDX3_ARITHMETIC_UNKNOWN_JOINT_MARKED_FROBENIUS_ROWS_MISSING"
+  },
+  "result": "complete finite index-3 census; arithmetic selection stopped at missing joint marked Frobenius/type diagram",
+  "schema": "d972-idx3-arithmetic-execution-manifest/v2",
+  "status": "COMPLETED_BLOCKED_UNKNOWN_ARITHMETIC_SELECTION"
+}

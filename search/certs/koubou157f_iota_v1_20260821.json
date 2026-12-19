@@ -1,0 +1,273 @@
+{
+  "generated_at_utc": "2026-08-21T11:40:23.099023+00:00",
+  "grade": "candidate; iota canonicalization NOT falsifier-reviewed (spec-flagged risk: wrong canonicalization gives a false equivariance verdict)",
+  "input_provenance": {
+    "gap_iota_rewrite_output": {
+      "bytes": 2057,
+      "path": "ci/out/koubou157f_iota_rewrite_v1.json",
+      "sha256": "651291a073a33632301e17965a7212bca9f00c86bbc66ad5e9a61536c92ef48f"
+    },
+    "gap_iota_rewrite_script": {
+      "bytes": 8100,
+      "path": "search/koubou157f_iota_rewrite_v1.g",
+      "sha256": "705c662d6bb05a64b7c5e2bbd29adeb22db3235de2529e947ab3de54b68f9fe4"
+    },
+    "lexfirst_block_target6_v2": {
+      "bytes": 1314365,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_lexfirst_block_target6_v2.json",
+      "sha256": "746ca938a962f4d918c07ee270d4e03c3e4f75e40689f3a0507c8daff9d57053"
+    },
+    "q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157eh_lexblock_artifacts_32401947156/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "iota_a_words": {
+    "component1_pair[1, 2]": [
+      -1
+    ],
+    "component2_pair[1, 3]": [
+      -4,
+      -2,
+      4
+    ],
+    "component3_pair[1, 4]": [
+      -6,
+      -5,
+      -3,
+      5,
+      6
+    ],
+    "component4_pair[2, 3]": [
+      -4
+    ],
+    "component5_pair[2, 4]": [
+      -6,
+      -5,
+      6
+    ],
+    "component6_pair[3, 4]": [
+      -6
+    ]
+  },
+  "iota_images_e4_coordinates": {
+    "component1_pair[1, 2]": {
+      "pc_hex": "02000000000000000000",
+      "perm_hex": "000102030405060708090a0b0c0d0e0f101116171518141a1913121f201e211d23221c1b2425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f50515253545556575859625a5b5c5d5e5f6061636b6a6968676665646c74737271706f6e6d7d75767778797a7b7c7e868584838281807f878f8e8d8c8b8a8988"
+    },
+    "component2_pair[1, 3]": {
+      "pc_hex": "00020000000002000000",
+      "perm_hex": "0001020304050607080d0e0c0f0b11100a0912131415161718191a1d1e22201c211b231f2425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e473f4041424344454648504f4e4d4c4b4a495159585756555453525a5b5c5d5e5f606162636465666768696a6b6c6d6e6f7071727374757d7c7b7a797877767f7e8685848382818088898a8b8c8d8e8f87"
+    },
+    "component3_pair[1, 4]": {
+      "pc_hex": "00000200000000020200",
+      "perm_hex": "0001020304050607080b0c100e0a0f09110d141519171318121a161b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f47464544434241404948504f4e4d4c4b4a5253545556575859515a6261605f5e5d5c5b64636b6a69686766656d6e6f70717273746c75767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f"
+    },
+    "component4_pair[2, 3]": {
+      "pc_hex": "00000002000000000000",
+      "perm_hex": "040503060208070100090a0b0c0d0e0f101112131415161718191a1e1b2322201d1c1f212c2425262728292a2b2d3534333231302f2e363e3d3c3b3a3938373f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737476757d7c7b7a797877867e7f80818283848588878f8e8d8c8b8a89"
+    },
+    "component5_pair[2, 4]": {
+      "pc_hex": "00000000020000000002",
+      "perm_hex": "020307050106000804090a0b0c0d0e0f101115121a1917141316181b1c1d1e1f20212223242c2b2a29282726252e2d3534333231302f3738393a3b3c3d3e363f404142434445464748494a4b4c4d4e4f505152535455565758595b5a6261605f5e5d5c6b636465666768696a6d6c74737271706f6e75767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f"
+    },
+    "component6_pair[3, 4]": {
+      "pc_hex": "00000000000200000000",
+      "perm_hex": "0300080705020104060c0911100e0b0a0d0f12131415161718191a1b1c1d1e1f2021222325242c2b2a29282726352d2e2f303132333437363e3d3c3b3a3938403f474645444342415048494a4b4c4d4e4f5251595857565554535a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f"
+    }
+  },
+  "lane": "koubou157f-iota-v1",
+  "preregistered": {
+    "FRZ-I1": {
+      "fail_meaning": "false => wall7 dies; also closes FC-21-B4",
+      "pass_meaning": "true => wall7 fires (2x, multiplicative)",
+      "predicate": "equivariant (iota descends to a well-defined automorphism of E4 AND the 11 base columns' iota-images lie in the existing translate span)",
+      "status": "gate PASSED; step2/3b required to decide"
+    }
+  },
+  "schema": "koubou157f-iota/v1",
+  "spec_source": "docs/notes/lift_algo_screening_v1.md section 3, FRZ-I1",
+  "well_definedness_gate": {
+    "all_11_relations_hold": true,
+    "all_iota_squared_hold_at_coordinate_level": true,
+    "iota_squared_coordinate_results": [
+      {
+        "component": 1,
+        "holds": true
+      },
+      {
+        "component": 2,
+        "holds": true
+      },
+      {
+        "component": 3,
+        "holds": true
+      },
+      {
+        "component": 4,
+        "holds": true
+      },
+      {
+        "component": 5,
+        "holds": true
+      },
+      {
+        "component": 6,
+        "holds": true
+      }
+    ],
+    "method": "commander instruction 2026-08-21 (Route B4-ACTION, corrected): substitute a_ij -> iota(a_ij) images into all 11 PB4 defining relations and demand identity in E4; also re-verify iota^2=id at E4 coordinate level",
+    "relation_results": [
+      {
+        "holds": true,
+        "relation": [
+          -1,
+          2,
+          1,
+          2,
+          4,
+          -2,
+          -4,
+          -2
+        ],
+        "relation_index": 1
+      },
+      {
+        "holds": true,
+        "relation": [
+          -1,
+          4,
+          1,
+          2,
+          -4,
+          -2
+        ],
+        "relation_index": 2
+      },
+      {
+        "holds": true,
+        "relation": [
+          -1,
+          3,
+          1,
+          3,
+          5,
+          -3,
+          -5,
+          -3
+        ],
+        "relation_index": 3
+      },
+      {
+        "holds": true,
+        "relation": [
+          -1,
+          5,
+          1,
+          3,
+          -5,
+          -3
+        ],
+        "relation_index": 4
+      },
+      {
+        "holds": true,
+        "relation": [
+          -1,
+          6,
+          1,
+          -6
+        ],
+        "relation_index": 5
+      },
+      {
+        "holds": true,
+        "relation": [
+          -2,
+          3,
+          2,
+          3,
+          6,
+          -3,
+          -6,
+          -3
+        ],
+        "relation_index": 6
+      },
+      {
+        "holds": true,
+        "relation": [
+          -2,
+          5,
+          2,
+          3,
+          6,
+          -3,
+          -6,
+          -5,
+          6,
+          3,
+          -6,
+          -3
+        ],
+        "relation_index": 7
+      },
+      {
+        "holds": true,
+        "relation": [
+          -2,
+          6,
+          2,
+          3,
+          -6,
+          -3
+        ],
+        "relation_index": 8
+      },
+      {
+        "holds": true,
+        "relation": [
+          -4,
+          3,
+          4,
+          -3
+        ],
+        "relation_index": 9
+      },
+      {
+        "holds": true,
+        "relation": [
+          -4,
+          5,
+          4,
+          5,
+          6,
+          -5,
+          -6,
+          -5
+        ],
+        "relation_index": 10
+      },
+      {
+        "holds": true,
+        "relation": [
+          -4,
+          6,
+          4,
+          5,
+          -6,
+          -5
+        ],
+        "relation_index": 11
+      }
+    ],
+    "relation_source_cross_check": "GAP job's p4.relations and this script's independent Python pure_relations(4) reimplementation compared byte-for-byte equal before use",
+    "well_defined": true
+  }
+}

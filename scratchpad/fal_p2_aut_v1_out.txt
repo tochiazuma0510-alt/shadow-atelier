@@ -1,0 +1,49 @@
+### order-3 symmetry (h_mu) and X/C3 --------------------------------
+member | exists | g (=h_mu on the fibre) | ctype | Fix(pi u) | Fix(pi v) | F3 | g(X/C3)
+member 1 | yes | g = (4,6,7)(5,8,9) | ctype (3, 3, 1, 1, 1) | pi(u)fix 3 | pi(v)fix 3 | F3 = 6 | g(X/C3) = 0.0 | n_sol 1 | pi(v) ctype (3, 3, 1, 1, 1)
+member 2 | yes | g = (1,7,8)(2,5,9)(3,4,6) | ctype (3, 3, 3) | pi(u)fix 0 | pi(v)fix 0 | F3 = 0 | g(X/C3) = 2.0 | n_sol 1 | pi(v) ctype (3, 3, 3)
+member 3 | yes | g = (1,8,6)(2,3,7) | ctype (3, 3, 1, 1, 1) | pi(u)fix 3 | pi(v)fix 3 | F3 = 6 | g(X/C3) = 0.0 | n_sol 1 | pi(v) ctype (3, 3, 1, 1, 1)
+member 4 | NO order-3 automorphism
+member 5 | NO order-3 automorphism
+member 6 | NO order-3 automorphism
+
+### involutions and X/C2 --------------------------------------------
+member | pair swapped | S | order | ctype | Fix(S) | Ftau | g(X/C2)
+member 1 | x<->y (fix branch of z) | NONE
+member 1 | x<->z (fix branch of y) | NONE
+member 1 | y<->z (fix branch of x) | NONE
+member 2 | x<->y (fix branch of z) | S = (1,9)(2,6)(4,7)(5,8) | order 2 | ctype (2, 2, 2, 2, 1) | Fix(S) 1 | Ftau 2 | g(X/C2) 2.0 | n_sol 1
+member 2 | x<->z (fix branch of y) | S = (1,3)(2,7)(4,9)(5,8) | order 2 | ctype (2, 2, 2, 2, 1) | Fix(S) 1 | Ftau 2 | g(X/C2) 2.0 | n_sol 1
+member 2 | y<->z (fix branch of x) | S = (1,9)(2,7)(3,5)(6,8) | order 2 | ctype (2, 2, 2, 2, 1) | Fix(S) 1 | Ftau 2 | g(X/C2) 2.0 | n_sol 1
+member 3 | x<->y (fix branch of z) | NONE
+member 3 | x<->z (fix branch of y) | NONE
+member 3 | y<->z (fix branch of x) | NONE
+member 4 | x<->y (fix branch of z) | NONE
+member 4 | x<->z (fix branch of y) | NONE
+member 4 | y<->z (fix branch of x) | S = (2,7)(3,8)(4,5)(6,9) | order 2 | ctype (2, 2, 2, 2, 1) | Fix(S) 1 | Ftau 2 | g(X/C2) 2.0 | n_sol 1
+member 5 | x<->y (fix branch of z) | NONE
+member 5 | x<->z (fix branch of y) | S = (1,7)(2,8)(3,6)(4,5) | order 2 | ctype (2, 2, 2, 2, 1) | Fix(S) 1 | Ftau 2 | g(X/C2) 2.0 | n_sol 1
+member 5 | y<->z (fix branch of x) | NONE
+member 6 | x<->y (fix branch of z) | S = (1,8)(2,9)(3,5)(4,7) | order 2 | ctype (2, 2, 2, 2, 1) | Fix(S) 1 | Ftau 2 | g(X/C2) 2.0 | n_sol 1
+member 6 | x<->z (fix branch of y) | NONE
+member 6 | y<->z (fix branch of x) | NONE
+
+### cross-check: the spec's `Relabel`-conjugator vs the geometric one ---
+member2 relabel (0, 1, 2) -> Relabel-conjugator () order 1 ctype (1, 1, 1, 1, 1, 1, 1, 1, 1)
+member2 relabel (0, 2, 1) -> Relabel-conjugator (1,4,2,8,9,6,3,7,5) order 9 ctype (9,)
+member2 relabel (1, 0, 2) -> Relabel-conjugator (1,9)(2,6)(4,7)(5,8) order 2 ctype (2, 2, 2, 2, 1)
+member2 relabel (1, 2, 0) -> Relabel-conjugator (1,8,7)(2,9,5)(3,6,4) order 3 ctype (3, 3, 3)
+member2 relabel (2, 0, 1) -> Relabel-conjugator (1,7,8)(2,5,9)(3,4,6) order 3 ctype (3, 3, 3)
+member2 relabel (2, 1, 0) -> Relabel-conjugator (1,5,6,7,9,8,4,3,2) order 9 ctype (9,)
+
+### CAL-B: KMSV Example 5.27 (printed p.50), independent check --------
+KMSV527 rel sigma_inf*sigma_1*sigma_0 == id (L->R): True
+KMSV527 rel sigma_0*sigma_1*sigma_inf == id (L->R): False
+KMSV527 |G| = 168 orders [7, 7, 7] ctypes [(7,), (7,), (7,)]
+KMSV527 N_S7(G) = 168  C_S7(G) = 1
+KMSV527 n_classes_order7 = 2 sizes [24, 24]
+KMSV527 n_generating_triples = 336
+KMSV527 refined passports [(1, 1, 1), (2, 2, 2)] counts [168, 168]
+KMSV527 n_dessins = 2
+KMSV527 powermap n=3 on the 2 classes: [2, 1]
+KMSV527 printed triple's refined passport: (1, 1, 1)

@@ -1,0 +1,217 @@
+{
+  "schema": "p5_closure_checker_baseline/v1",
+  "generated_at_jst": "2026-08-23T18:55:15+09:00",
+  "role": "independent checker preregistration before producer receipt handoff",
+  "firewall": {
+    "producer_source_opened": false,
+    "producer_helper_imported": false,
+    "producer_report_opened": false,
+    "permitted_handoff": [
+      "immutable producer receipt path and sha256",
+      "immutable producer execution manifest path and sha256"
+    ],
+    "checker_must_reject_if": [
+      "either handoff digest does not match the bytes read",
+      "the receipt promotes equality of Kummer classes or generated cyclic subgroups to equality of representatives",
+      "route_b uses only a permutation-triple conjugator to infer a first-order local-coordinate coefficient",
+      "route_c promotes finitely many Frobenius or factor-pattern matches beyond candidate necessary-condition evidence",
+      "the intrinsic local parameter is defined by transporting the measured parameter after seeing u0",
+      "an orientation unit exponent is silently set to one",
+      "a missing exact marked local datum is represented as zero, identity, or a default normalization"
+    ]
+  },
+  "mail": {
+    "path": "ops/inbox_codex/sol_task_159k_p5_closure.txt",
+    "bytes": 2875,
+    "sha256": "81f11696015dd330e9d6acdbbdbaf97360fa7660663e30af5a7b9d6d463a9ccd"
+  },
+  "evidence_inventory": [
+    {
+      "path": "docs/notes/s4_recon_device_v1.md",
+      "bytes": 11220,
+      "sha256": "a5b9abcde2e3a5a21f6b93ba0957bfb798177f74b9dc8b3de34e5d606d0c33da",
+      "semantic_role": "original P1-P5 device card and exact-P5 gap declaration"
+    },
+    {
+      "path": "search/certs/ds4_receipt_v1_20260812.json",
+      "bytes": 2575,
+      "sha256": "f4658b2d7f4552694b35ebcf0a2e77fb2f2328bb812000b55449694a74ec21a8",
+      "semantic_role": "conditional ord([u0^-1]_9)=9 receipt; P5 self-reported unconfirmed"
+    },
+    {
+      "path": "search/ds4_receipt_v1.py",
+      "bytes": 8814,
+      "sha256": "d4b3e5323123f9cca1a9dd4fac91ef9bf7481fb79875a17f606814610e12374d",
+      "semantic_role": "receipt computation and stop line"
+    },
+    {
+      "path": "search/certs/u_meas_uloc_v2_20260731.json",
+      "bytes": 3848,
+      "sha256": "712361ad3eeef21cb927404a8fbf8d8c8304ce860d0a181c0d72c415284b4f20",
+      "semantic_role": "measured model-C representative u0 and exact measured local parameter"
+    },
+    {
+      "path": "search/probe/wac_v1/u_meas_uloc_fire2.py",
+      "bytes": 9444,
+      "sha256": "a05b41915415cf124667988a90f1b8d55643e547a7bee376a7525a39b7f40411",
+      "semantic_role": "independent-audit target for extraction of u0 from s_meas=1/x"
+    },
+    {
+      "path": "docs/notes/u_meas_m3_caseb_v1_addendum_p7p13.md",
+      "bytes": 38622,
+      "sha256": "3a150f7412a42818afc7ebe96f135be108811a2e4e6d285bc7a2dd01dcc16710",
+      "semantic_role": "exact model C and exact t formula inventory"
+    },
+    {
+      "path": "docs/notes/c1prime_s4_design_v1.md",
+      "bytes": 25632,
+      "sha256": "9271845db4d2791883734927203cfc05390b13719aca0980ce0975a7771a93e9",
+      "semantic_role": "C1-prime design, marked dessin binding, and failed shortcuts"
+    },
+    {
+      "path": "docs/notes/c1prime_s4_p5prime_closure_v2.md",
+      "bytes": 8155,
+      "sha256": "3ce5f53923c63c20de95c5f5d36377457918ab5a7aa5ebb277de09a76e764bfc",
+      "semantic_role": "accepted P5-prime statement u0=uS4*gamma^-9; representative equality explicitly not claimed"
+    },
+    {
+      "path": "search/certs/c1prime_s4_p5prime_v2_20260813.json",
+      "bytes": 4809,
+      "sha256": "4acf635b508abf84c22b072e22f90fd0c530f32ff14798a90345452b22ff9b52",
+      "semantic_role": "finite C1-prime/P5-prime binding receipt"
+    },
+    {
+      "path": "search/certs/c1prime_s4_p5prime_v2_check_20260813.json",
+      "bytes": 962,
+      "sha256": "c26b9266fa5d2061f242b2f10cceffd6b2e9a546932f994c2018e9f9ee6b101d",
+      "semantic_role": "existing helper-disjoint check of the finite binding, not an exact-P5 check"
+    },
+    {
+      "path": "docs/notes/c1p5_closure_review_v1.md",
+      "bytes": 34403,
+      "sha256": "b4f009402e249e91d7520df0699e7545fabab75a7f32be38f88d32917b2bec8d",
+      "semantic_role": "review adopting generated-subgroup weakening and rejecting representative promotion"
+    },
+    {
+      "path": "docs/notes/c1p5_v2_diff_review_v1.md",
+      "bytes": 15599,
+      "sha256": "0ab2d1193ff649514cca47b7008f01e95bab80b5dfcf8c83ee9f623fc5c88b9e",
+      "semantic_role": "ruling-1145-era final differential review"
+    },
+    {
+      "path": "docs/notes/litgate_positive_genus_belyi_v1.md",
+      "bytes": 7930,
+      "sha256": "ceb83ecfd7cf5c3bbce01c3cd8d4459c2ec87ce972fd6338c36d7440193f6ce9",
+      "semantic_role": "delivery memorandum whose section I states a desired object, not an explicit intrinsic equation or local parameter"
+    },
+    {
+      "path": "docs/notes/surj_s4_v2.md",
+      "bytes": 21214,
+      "sha256": "62fe30c88368fe05cde42cb2ed804265f94f0d57deca822cc62d3035c2082ab8",
+      "semantic_role": "S4 window/Hol(Z/9) marking and conditional arithmetic bridge"
+    },
+    {
+      "path": "certificates/S4.v2.json",
+      "bytes": 287984,
+      "sha256": "c878673aa96dc22e0039e2e2b7868d68984d684ffed622de713af4ad566e0f4d",
+      "semantic_role": "marked S4 window and 54 settled shadows"
+    },
+    {
+      "path": "scratchpad/d972_idx3_arith_datum_independent_v1.md",
+      "bytes": 25422,
+      "sha256": "67ccbe9fcdf00da01cc185b11b1a6f06be5d04fcdf0f59d891e224dd3a236bb6",
+      "semantic_role": "TYPE-ODD correction and current exact-P5 blocker"
+    },
+    {
+      "path": "papers/2405.11725-nonabelian-quotients-gt-elementary.pdf",
+      "bytes": 710490,
+      "sha256": "dafa86c0f9e475800067a27dfeaaf7ef38abfdc66a5686579af6c5b9e3a1bcf3",
+      "semantic_role": "primary-source check of the finite GT(K^(n)) coordinate formulas; PDF pages 20-23 inspected as page images"
+    }
+  ],
+  "p1_p5_inventory": {
+    "namespace_warning": "these are device-card labels, not the research program's P1/P2 names",
+    "P1_TB1_TB4": "framework-relative and source-pinned; not re-promoted by this campaign",
+    "P2_Z18_link": "historically listed not_assessed; later link-free bridge can remove it for class/order claims, but exact representative naming is not supplied by that removal",
+    "P3_C1prime_S4": "finite dessin/model binding accepted at theorem-candidate/cross-checked finite-part level; it identifies a cover, not a first-order local-coordinate scale",
+    "P4_fullpre_A_S4": "not established by ds4 receipt; outside exact-P5 checker scope and must not be inferred from the census",
+    "P5_u0_eq_uS4_representative": "unconfirmed",
+    "known_weaker_P5prime": "u0 = uS4*gamma^-9 after a Q-rational local-parameter comparison, with possible orientation exponent epsilon; equality of generated cyclic Kummer subgroups only"
+  },
+  "exact_representative_gap": {
+    "measured_side": {
+      "curve": "y^2=(x^3-x/5)^2-512/421875",
+      "local_parameter": "s_meas=1/x at infinity_plus",
+      "u0": "-256/1423828125",
+      "u0_inverse": "-1423828125/256"
+    },
+    "intrinsic_side_available": "abstract marked permutation/dessin data and a Q-model existence premise",
+    "intrinsic_side_missing": [
+      "an explicit intrinsic curve and Belyi-function equation independent of model C",
+      "an explicit pre-existing intrinsic local uniformizer s_int with fixed scale",
+      "an exact marked algebraic isomorphism iota carrying the labelled cusp",
+      "the first-jet coefficient gamma in s_meas=gamma*s_int+O(s_int^2)",
+      "an orientation convention fixing epsilon rather than only its unit-exponent orbit"
+    ],
+    "coordinate_dependence": "rescaling s_int by a nonzero rational a changes uS4 by a^-9; therefore representative equality is not an invariant of the permutation triple or dessin without a scale normalization",
+    "precise_blocker_name": "P5-REP-MISSING-PREEXISTING-SINT-IOTA-FIRST-JET",
+    "one_line_external_datum": "Supply an independently specified exact intrinsic (C_can,t_can,P0,s_int), an exact marked Q-isomorphism iota to model C, and its first jet gamma with the orientation convention; then compare uS4 and u0 in Q exactly."
+  },
+  "route_acceptance_contract": {
+    "route_a": {
+      "classification": "finite exact algebraic route in principle, not executable from current inventory",
+      "accept_exact_P5_only_if": [
+        "the intrinsic model and scaled s_int are pinned independently before the comparison",
+        "uS4 is recomputed from exact intrinsic equations rather than copied from u0",
+        "the exact iota first jet gamma is computed",
+        "the receipt proves gamma=1 and epsilon=1 under the pre-existing marking, or directly proves the two rational representatives equal",
+        "all rational equalities are checked by exact numerator/denominator arithmetic"
+      ],
+      "reject_shortcuts": [
+        "define s_int as the transport of s_meas and call the resulting gamma=1 a proof",
+        "replace exact equality by a ninth-power ratio",
+        "replace exact equality by equality of Kummer classes, their orders, or generated cyclic subgroups"
+      ]
+    },
+    "route_b": {
+      "classification": "structurally insufficient for representative equality when it consists only of a finite permutation-triple isomorphism witness",
+      "maximum_grade": "C1-prime/P5-prime cover binding",
+      "reason": "a permutation conjugator records branch-cycle incidence but not the scalar on the cotangent line at the labelled cusp"
+    },
+    "route_c": {
+      "classification": "candidate necessary-condition test only",
+      "maximum_grade": "candidate even if all 12 preregistered prime patterns match",
+      "reason": "finite Frobenius data cannot prove equality of number fields, and any Kummer extension/factor-pattern test is invariant under multiplying a representative by a ninth power",
+      "must_not_be_called": [
+        "P5 closed",
+        "representatives equal",
+        "cross-checked equality"
+      ]
+    }
+  },
+  "independent_X2_check": {
+    "input_model": "X2=Hol(Z/9)=Z/9 semidirect (Z/9)^x under the accepted phi-bijective marking",
+    "multiplication": "(a,u)*(b,v)=(a+u*b mod 9, u*v mod 9)",
+    "order": 54,
+    "derived_subgroup": {
+      "description": "all translations {(a,1):a in Z/9}",
+      "order": 9
+    },
+    "abelianization": {
+      "description": "(Z/9)^x",
+      "order": 6,
+      "structure": "C6",
+      "coset_element_orders": [1, 2, 3, 3, 6, 6]
+    },
+    "S3_quotient": {
+      "map": "q(a,u)=(a mod 3,u mod 3) in Aff(F3)",
+      "kernel": "a divisible by 3 and u congruent to 1 mod 3",
+      "kernel_order": 9,
+      "image_order": 6,
+      "image_nonabelian": true,
+      "image_structure": "Aff(F3)=S3"
+    },
+    "scope": "finite group calculation only; it supplies P-c but does not identify the arithmetic odd Kummer coordinate or close P5"
+  },
+  "pre_handoff_terminal": "P5_CHECKER_BASELINE_FROZEN_WAITING_FOR_IMMUTABLE_RECEIPT_AND_MANIFEST"
+}

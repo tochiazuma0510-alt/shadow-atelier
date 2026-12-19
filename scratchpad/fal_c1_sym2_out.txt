@@ -1,0 +1,20 @@
+== S2'. one-sided dihedral flip  k -> -k  (kappa(m) kept) ==
+  maps rows onto rows : True  involution : True
+  Psi(NN-09) == NN-12 : True
+  Psi(NN-12) == NN-09 : True
+== S3'. CONT-7 : both sides flipped ==
+  (Phi.Psi)(NN-09) == NN-09 : True
+  (Phi.Psi)(NN-12) == NN-12 : True
+
+== S5. [G-C8] / DC-13 : the only 'known answer' calibration sits at a = 0 ==
+  rho(c) == RMIR : True
+  candidates F with F^-1 in the m=17 pi-layer : 1  ; is the hit the identity : [True]
+  => F = id and a = 0 come out for BOTH pins; the calibration never exercises a sign.
+  BR-3 forces e0(complex conj) = 0 identically, so a = -a there.
+
+== S6. sanity: what SELECT would be for each (eps_B,eps_D) at p=19 ==
+  [c0]_3 = [u_dih]_3 = [2]^2  =>  e0 = e_dih =: e  (mod 3), e != 0
+   eps_B=+1 eps_D=+1 :  a = +1 e , k = +1 e  =>  a == k mod 3 ? True  =>  SELECT = NN-12
+   eps_B=+1 eps_D=-1 :  a = +1 e , k = -1 e  =>  a == k mod 3 ? False  =>  SELECT = NN-09
+   eps_B=-1 eps_D=+1 :  a = -1 e , k = +1 e  =>  a == k mod 3 ? False  =>  SELECT = NN-09
+   eps_B=-1 eps_D=-1 :  a = -1 e , k = -1 e  =>  a == k mod 3 ? True  =>  SELECT = NN-12

@@ -1,0 +1,32 @@
+Sol(max) Task716 — audit v483 canonical P1-DAG degree-two lift
+
+Audit mathematics only.  Do not implement, run GHA, edit the proof, or perform
+git operations.
+
+Read in full:
+- sol/proof_r07_canonical_p1_dag_degree2_lift_v483.md
+  (8,383 bytes / 226 LF / final LF; SHA-256
+  `60b745781b5a10ada68445b852ca8c79958a8ac2ae2fb7a5b922275afbcc7393`)
+- sol/proof_r07_grade2_p1_componentwise_semantic_replay_v482.md
+- sol/proof_r07_grade1_to_grade2_split_presentation_handoff_repair_v451.md
+- sol/proof_r07_grade2_direct_character_slice_v453.md
+- sol/sol_reply_647_r07_task640_to_v474_grade2_launch_contract.md
+- the precise recurrence in
+  search/d972_r07_a0_first_rung_grade2_prebuild_v1.py lines/functions
+  origin_full_lift and build_b1_degree2_lifts, as translation evidence only.
+
+Adjudicate:
+1. well-foundedness of the old/new global DAG order and every dependency;
+2. the sign and normalization scale in recurrence (3.1);
+3. whether truncation commutes with every raw-origin construction used;
+4. the essential distinction that a new packet leaf still has a nonzero P1
+   packet and therefore needs the full filtered P_lambda, whereas v453 direct
+   slicing is used only after the final defect is zero through degree one;
+5. whether the stated input premises really imply tau(tilde b_i)=b_i for all
+   8,059 rows and zero lower part for all 32,280 final defects;
+6. counts/packed byte ceiling and claim boundary;
+7. any hidden circularity with v482 or v474.
+
+Reply only to sol/sol_reply_716_audit_r07_v483_canonical_dag_lift.md with verdict
+PASS_CANONICAL_DAG_LIFT / PASS_WITH_TEXT_REPAIR / FAIL, exact findings, claim
+boundary, reply bytes/LF/final-LF/SHA-256, and verified=false.

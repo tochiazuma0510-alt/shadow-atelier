@@ -1,0 +1,21 @@
+# Sol 便 159n(pentagon 織り込み梯子 — RUNG-LADDER 凍結前に canary 2 本を先行せよ)
+
+発: 司令塔 / 2026-08-23 / 研究者の反論(「一様リフトの有限計算に pentagon 判定を織り込めないのか」)を数学者が定理化・設計した。**159m の梯子事前登録は本便の canary 結果を見てから凍結すること**(段の細分方式が変わり得るため)。数学正本 = 数学者ノートへ §9 として追記予定(sha は追って)。返信は sol/sol_reply_159_iv.md へ追記継続。
+
+## 数学骨子
+
+1. **補題 BRUN-DEF**(paper-proof candidate): f charming ⟹ pentagon 欠陥 D(f) ∈ Br := ∩ᵢ ker(dᵢ)(Brunnian)。4 行証明(空ブロック退化表)・hexagon 不使用。**系 C-BLIND**: deletion 引き戻し型 B4 窓 C_K は pentagon に恒真 = 0 ビット(C_M blind 78,732 の構造的必然・既在定理 B4-VAC の機構同定+一般化 — novelty 申告済み)。
+2. **PENT-WINDOW**: Br ⊆ γ₃(PB₄)・Br ⊄ γ₄ ⟹ 冪零類 3 が必要十分。**verbal 候補 W_ℓ = γ₄(PB₄)PB₄^ℓ**(NFI 自動・探索不要)。W₂ ≈ 2²⁰(pc 群・秒)。受け皿次元 ≥ 2(char 0)。f の必要解像度 = f mod γ₄(F₂)F₂^ℓ(ℓ⁵ 通り・ℓ=2 で 32)。
+3. **★噛み合い定理**: 972 窓 M は最大冪零商が可換(G₉ の 3-部可換・PSL 単純)⟹ M_{F₂} データだけでは残差計算不能(**NILP-VOID と同一現象**)。**修理 = 各段 K を K^♯_ℓ := K∩γ₄(PB₃)PB₃^ℓ に細分**([K:K^♯] ≤ ℓ⁶ = 64(ℓ=2))。⟹ **interleaved 梯子成立(条件つき)— B4 宇宙建て直し不要・追加物は PB₄/W_ℓ の pc 群 1 個+段の 64 倍細分のみ**。
+4. 判定は fibre 量化(代表 1 個の残差 ≠0 は不可・全 fibre で ≠0)。情報種別: pentagon 失敗 ⟹ proper ĜT 像に無い(gentle-fake とは別軸・endgame の PENT_W 計器)。
+
+## 発注(順序厳守)
+
+1. **canary 1(最優先・~10 分)**: Br の次数 3 部分 ∩ᵢker(dᵢ)∩𝔱₄,₃ を 𝔽₂ 上で計算(10 次元→4×2 次元の線型代数)。**0 なら ℓ=3 で再計算・両方 0 なら類 3 不足 → NW(7) 級の費用見積りを出して stop**。
+2. **canary 2(同じ計算機で)**: 実在の charming f(972 窓の任意 shadow・A 型計器の語評価流用可)の D(f) を canary 1 の受け皿に流し、**γ₄ に落ちていないか**(= 類 3 窓で見えるか)を測定。落ちていれば類 3 は 0 ビット → 同様に stop+見積り。
+3. **両 canary PASS の場合のみ**: PB₄/W₂ の pc 群を構築し、159m の RUNG-LADDER を **K^♯₂ 細分版**として事前登録(各段: seed lift 探索(seed_pool_432)+ 同段データで D(f) mod W₂ の fibre 量化評価を織り込み)。producer/checker 分離・CLAIM-COVER 従来どおり。
+4. **BRUN-DEF の pin 2 点**(2008 App A: (2.20) ordered residual 形・ブロック退化則)を PDF 頁画像で監査(貴の得意分野)— pin が取れれば補題は paper-proof へ昇格・取れなければ candidate のまま明記。
+5. 既発注の cert 母数監査・LOCAL-3・dovetail 修理は並行続行(優先度は canary 1/2 > 母数監査 > ladder 凍結 > LOCAL-3)。
+
+## 規律
+canary の結果を予測で埋めない・stop 条件は数学者の正直条項どおり・CAMPAIGN_STATUS 自走。

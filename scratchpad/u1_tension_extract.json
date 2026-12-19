@@ -1,0 +1,292 @@
+[
+  {
+    "id_group": [
+      1008,
+      521
+    ],
+    "n_ord_field": 12,
+    "u_modulus_M": 24,
+    "3_divides_M": true,
+    "derived_subgroup_order": 14,
+    "der_odd_prime_factors": [
+      7
+    ],
+    "der_has_odd_factor": true,
+    "shadow_total": 48,
+    "charming_set_size": 8,
+    "u_universe": [
+      1,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "settled_u": [
+      1,
+      7,
+      13,
+      19
+    ],
+    "nonsettled_u": [
+      5,
+      11,
+      17,
+      23
+    ],
+    "u_neg1_mod_M": 23,
+    "u_neg1_in_universe": true,
+    "u_neg1_settled": false
+  },
+  {
+    "id_group": [
+      1008,
+      683
+    ],
+    "n_ord_field": 6,
+    "u_modulus_M": 12,
+    "3_divides_M": true,
+    "derived_subgroup_order": 56,
+    "der_odd_prime_factors": [
+      7
+    ],
+    "der_has_odd_factor": true,
+    "shadow_total": 72,
+    "charming_set_size": 4,
+    "u_universe": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "settled_u": [
+      1,
+      7
+    ],
+    "nonsettled_u": [
+      5,
+      11
+    ],
+    "u_neg1_mod_M": 11,
+    "u_neg1_in_universe": true,
+    "u_neg1_settled": false
+  },
+  {
+    "id_group": [
+      1134,
+      55
+    ],
+    "n_ord_field": 3,
+    "u_modulus_M": 6,
+    "3_divides_M": true,
+    "derived_subgroup_order": 7,
+    "der_odd_prime_factors": [
+      7
+    ],
+    "der_has_odd_factor": true,
+    "shadow_total": 12,
+    "charming_set_size": 2,
+    "u_universe": [
+      1,
+      5
+    ],
+    "settled_u": [
+      1
+    ],
+    "nonsettled_u": [
+      5
+    ],
+    "u_neg1_mod_M": 5,
+    "u_neg1_in_universe": true,
+    "u_neg1_settled": false
+  },
+  {
+    "id_group": [
+      1134,
+      53
+    ],
+    "n_ord_field": 9,
+    "u_modulus_M": 18,
+    "3_divides_M": true,
+    "derived_subgroup_order": 7,
+    "der_odd_prime_factors": [
+      7
+    ],
+    "der_has_odd_factor": true,
+    "shadow_total": 36,
+    "charming_set_size": 6,
+    "u_universe": [
+      1,
+      5,
+      7,
+      11,
+      13,
+      17
+    ],
+    "settled_u": [
+      1,
+      7,
+      13
+    ],
+    "nonsettled_u": [
+      5,
+      11,
+      17
+    ],
+    "u_neg1_mod_M": 17,
+    "u_neg1_in_universe": true,
+    "u_neg1_settled": false
+  },
+  {
+    "id_group": [
+      1152,
+      154161
+    ],
+    "n_ord_field": 12,
+    "u_modulus_M": 24,
+    "3_divides_M": true,
+    "derived_subgroup_order": 64,
+    "der_odd_prime_factors": [],
+    "der_has_odd_factor": false,
+    "shadow_total": 48,
+    "charming_set_size": 8,
+    "u_universe": [
+      1,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "settled_u": [
+      1,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "nonsettled_u": [],
+    "u_neg1_mod_M": 23,
+    "u_neg1_in_universe": true,
+    "u_neg1_settled": true
+  },
+  {
+    "id_group": [
+      1152,
+      154163
+    ],
+    "n_ord_field": 12,
+    "u_modulus_M": 24,
+    "3_divides_M": true,
+    "derived_subgroup_order": 64,
+    "der_odd_prime_factors": [],
+    "der_has_odd_factor": false,
+    "shadow_total": 48,
+    "charming_set_size": 8,
+    "u_universe": [
+      1,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "settled_u": [
+      1,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "nonsettled_u": [],
+    "u_neg1_mod_M": 23,
+    "u_neg1_in_universe": true,
+    "u_neg1_settled": true
+  },
+  {
+    "id_group": [
+      1872,
+      568
+    ],
+    "n_ord_field": 12,
+    "u_modulus_M": 24,
+    "3_divides_M": true,
+    "derived_subgroup_order": 26,
+    "der_odd_prime_factors": [
+      13
+    ],
+    "der_has_odd_factor": true,
+    "shadow_total": 96,
+    "charming_set_size": 8,
+    "u_universe": [
+      1,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23
+    ],
+    "settled_u": [
+      1,
+      7,
+      13,
+      19
+    ],
+    "nonsettled_u": [
+      5,
+      11,
+      17,
+      23
+    ],
+    "u_neg1_mod_M": 23,
+    "u_neg1_in_universe": true,
+    "u_neg1_settled": false
+  },
+  {
+    "id_group": [
+      1872,
+      780
+    ],
+    "n_ord_field": 6,
+    "u_modulus_M": 12,
+    "3_divides_M": true,
+    "derived_subgroup_order": 104,
+    "der_odd_prime_factors": [
+      13
+    ],
+    "der_has_odd_factor": true,
+    "shadow_total": 144,
+    "charming_set_size": 4,
+    "u_universe": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "settled_u": [
+      1,
+      7
+    ],
+    "nonsettled_u": [
+      5,
+      11
+    ],
+    "u_neg1_mod_M": 11,
+    "u_neg1_in_universe": true,
+    "u_neg1_settled": false
+  }
+]

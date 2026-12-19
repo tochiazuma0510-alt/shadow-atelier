@@ -1,0 +1,45 @@
+Sol(max) Task785: R07 exact-origin to legal-literal compiler, constructive paper design
+
+Role: mathematical auditor and co-designer only.  Do not implement or run a
+large computation.  Read the full task, first numbered section to last, and
+reply only to sol/sol_reply_785_r07_origin_to_literal_compiler_design.md.
+
+1. Read the current frontier, at minimum:
+   - sol/proof_r07_signature_bucket_source_ancestry_split_v507.md
+   - sol/sol_reply_783_audit_r07_signature_bucket_ancestry_v506.md
+   - sol/proof_r07_physical_jet_instruction_newton_lift_v504.md
+   - sol/sol_reply_778_audit_r07_evaluated_instruction_owner_saturation_v505.md
+   - the accepted Task595/Task601 source-ancestry and literal-leaf papers,
+     tasks, replies, and producer/checker schemas that v507 cites
+   - v398's exact commutator-connection argument and the current v220 ledger.
+
+2. Identify exactly what an element of the authenticated original-origin
+   registry denotes.  Determine whether the existing source-ancestry,
+   source-refs, literal-leaves, graph, and parent receipts already determine
+   an ordered signed R07 literal instruction DAG, or only a linear/evaluated
+   origin.  Quote filenames, field names, and precise mathematical types.
+
+3. Give the smallest correct source-to-literal compiler theorem which would
+   close v507 equation (3.3).  Its hypotheses and conclusion must explicitly
+   cover coefficient two, all eleven typed occurrence paths, side/boundary/
+   localization gates, reduction compatibility, common owner, and an
+   independently replayable finite receipt.  Separate what follows formally
+   from authenticated ancestry from what needs a new constructor theorem.
+
+4. Try constructively to prove the theorem for the actual chi_07 class and
+   current Task595 source, not for an arbitrary module.  Reuse literal
+   commutator words and v398 subtraction wherever legal.  If the proof fails,
+   exhibit the first exact missing map/value/preimage; do not report a vague
+   'A4 is open'.  Decide whether the missing item is finite enumeration,
+   finite local algebra, or a genuinely new infinite/cofinal argument.
+
+5. State whether a successful canonical P1 prior-only DAG receipt can feed
+   this compiler directly without bucket representatives.  Give the exact
+   join key from P1 origins to Task601 ancestry, or state that it is absent.
+
+6. Return a compact verdict table with YES/NO/CONDITIONAL for:
+   EXISTING_PARENT_ALREADY_LITERAL, COMPILER_THEOREM_PAPER_PROVABLE,
+   ACTUAL_CHI07_COMPILABLE_NOW, P1_JOIN_KEY_PRESENT, NEW_A4_ENUMERATION_NEEDED,
+   SAME_OWNER_PREIMAGE_REMAINING, ONE_SUCCESS_TO_ALL_LEVELS_IMPACT,
+   FAKE_IHARA_IMPACT, verified.  Recommend exactly one next mathematical or
+   implementation action, scoped to the first missing gate.

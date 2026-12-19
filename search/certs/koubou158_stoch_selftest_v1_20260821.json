@@ -1,0 +1,80 @@
+{
+  "all_self_tests_pass": true,
+  "generated_at_utc": "2026-08-21T14:05:41.910015+00:00",
+  "grade": "candidate; placeholder score definition per work order, not falsifier-reviewed, not mathematician-designed",
+  "input_provenance": {
+    "157en_q3_chief_receipt": {
+      "bytes": 231570,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_q3_chief_v1.json",
+      "sha256": "3d37c8c5f1fae47c66877090f9f73d1a8ff4a826214ed610175cf6e8ac41da72"
+    },
+    "157en_target6_dual_colgen_v2_receipt": {
+      "bytes": 14603356,
+      "path": "ci/b345_157en_artifacts_32458556448/d972_b345_target6_dual_colgen_v2.json",
+      "sha256": "54e795e0411af5cc5194ebad10235363e16623f06a4e11db475e638fcb783135"
+    },
+    "seedspan_triple4_v1_module": {
+      "bytes": 535219,
+      "path": "search/d972_b345_seedspan_triple4_v1.py",
+      "sha256": "fe18fc31fdf3f9416ebb829112ccbd514c27e6a8d30fe24691842865277a0b29"
+    }
+  },
+  "interface_extension_note": "evaluate_candidate() now returns a 2-output shape (score, quotient_consistent) per commander instruction mid-task: quotient-guidance is to be a HARD CONSTRAINT on the search space eventually, not a score nudge; that fibre-restriction belongs in the walk layer (search/koubou158_stoch_rng_v1.py), not here. No quotient_constraints set is wired in yet (see quotient_dimension_context below), so quotient_consistent is None in every self-test case -- a distinct, non-silent placeholder value.",
+  "lane": "koubou158-stoch-v0",
+  "obstruction_vector": {
+    "aggregated_nonzero_support_count": 51,
+    "raw_occurrence_count": 76,
+    "source": "directed_base_support.occurrences (157en receipt, raw, re-aggregated mod 3 by this module -- NOT read off any receipt summary boolean/hash)"
+  },
+  "quotient_dimension_context": {
+    "consistent": false,
+    "note": "informative only, from the receipt's own affine_system block; the raw 33,687 equations are not stored in this receipt (row-space is hashed, not serialized), so no quotient_constraints list is derivable from it yet -- quotient_consistent below is None in every self-test",
+    "nullity": 54,
+    "rank": 54,
+    "row_space_sha256": "5dd0bd3411afae0a9adafca4254b6fda739774a8b970b59e661d67e686f549be",
+    "variables": 108
+  },
+  "rng_self_test": {
+    "executed_steps": 40,
+    "final_state_sha256": "45355308704ac1079f1d2c563721b832f111808c60e754101eab2aa8cc82892b",
+    "initial_state_term_count": 51,
+    "module": "search/koubou158_stoch_rng_v1.py",
+    "note": "walks the exact-cancellation candidate's term list with the two placeholder move types (coeff_change, translate_swap; no accept/reject rule -- see rng module docstring), then independently re-derives the RNG from seed_label and re-proposes every move from scratch to verify the log is fully reproducible",
+    "replay_all_steps_reproduced": true,
+    "replay_mismatches": [],
+    "requested_steps": 40,
+    "seed_label": "koubou158-stoch-rng-v1/selftest/exact_candidate_walk"
+  },
+  "schema": "koubou158-stoch-eval/v1",
+  "scope_deviation_note": "work order named '157dp candidate 124' as the self-test's known-complete-solution example; that artifact/name was not located in this repo (see comment above negate_vector_as_terms call in main()). This self-test substitutes an exact-cancellation candidate built from the pinned 157en receipt's own real directed_base_support data instead. Flagging for mathematician/commander confirmation.",
+  "self_tests": {
+    "exact_cancellation_candidate": {
+      "candidate_term_count": 51,
+      "expected_score": 1.0,
+      "note": "candidate = -O (exact negation of the receipt's own aggregated obstruction vector); substitute for the unlocated '157dp candidate 124' example, see scope_deviation_note",
+      "pass": true,
+      "quotient_consistent": null,
+      "score": 1.0
+    },
+    "identity_candidate": {
+      "candidate_term_count": 0,
+      "expected_score": 0.0,
+      "note": "baseline: no-op correction eliminates nothing",
+      "pass": true,
+      "quotient_consistent": null,
+      "score": 0.0
+    },
+    "partial_cancellation_candidate": {
+      "candidate_term_count": 25,
+      "eliminated_key_count": 25,
+      "expected_score": 0.49019607843137253,
+      "note": "candidate cancels exactly the first half (deterministic sort order) of the support keys",
+      "pass": true,
+      "quotient_consistent": null,
+      "score": 0.49019607843137253,
+      "total_support_count": 51
+    }
+  },
+  "spec_source": "koubou158 implementer work order 2026-08-2x (確率的 witness 探索脚の基盤実装, item 1+4): search/koubou158_stoch_eval_v1.py + this self-test",
+  "status_note": "PROVISIONAL / PLACEHOLDER SCORE -- see module docstring. The score definition, both candidate input shapes, and the elimination-condition choice (O+C==0 mod 3) are all placeholders pending the mathematician's family/score/move-set design; this cert calibrates the placeholder, not a final result."
+}

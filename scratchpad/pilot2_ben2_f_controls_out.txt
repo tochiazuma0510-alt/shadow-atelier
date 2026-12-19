@@ -1,0 +1,15 @@
+﻿=== PILOT-2 ben2 / step F : destructive controls, N = 160 ===
+delta_a in Gamma' ?  sigma_a(1) = 8  (Gamma' = stabiliser of coset 1, so delta_a is in Gamma' iff sigma_a(1)==1) -> false
+k=2  baseline dim= 4 (pred  4, gap 3.11e+03) | MU-A' [j^{-k}] dim=11 (gap 1.25e+00) | MU-B' [gamma*delta_a] dim= 0 (gap Inf)
+k=6  baseline dim=15 (pred 15, gap 3.31e+01) | MU-A' [j^{-k}] dim=33 (gap 1.80e+00) | MU-B' [gamma*delta_a] dim= 1 (gap 4.05e+01)
+[G4'-f] both mutations destroy the predicted dimension while the baseline reproduces it : true
+
+=== MU-4' : what happens if the held-out points are mixed into the fit ===
+  honest fit (held-out shell excluded) : dim=4  max held-out defect = 7.4125e-03
+  MU-4' (held-out shell mixed in)      : dim=4  max held-out defect = 9.4196e-04   ratio 1.271e-01
+  => the residual collapses when the test points are in the fit; this is exactly what the
+     radius/angle separation of step A prevents.  Separation is STRUCTURAL, not statistical:
+     the held-out radius 0.99950*rho is not equal to any fit radius as an exact BigFloat.
+
+EXPORTED= scratchpad/pilot2_ben2_f_controls_out.json
+DONE

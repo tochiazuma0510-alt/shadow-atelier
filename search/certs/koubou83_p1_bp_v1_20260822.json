@@ -1,0 +1,96 @@
+{
+  "B1_aut_stability_check": {
+    "reading_i": "docs/notes/F_stage2_completion_v1.md L40 labels the seed pair (a,b) 'witness (cert s2_3_pre_gen23_v1, trial 1)' -- explicit trial/search language, not a formula. The actual script (search/s2_3_pre_gen23_v1.g) draws a,b as RANDOM conjugates of fixed diagonal matrices (MyRandomInvertibleMat) and accepts the FIRST trial (of up to max_trials=2000) whose pair generates the target group -- a randomized search, not a canonical/language-theoretic construction. docs/notes/iso_family_lemma_v1.md L66 (mathematician's own prior reasoning, for the closely related ISO-RIGID question) already flags: 'witness が trial 1 で当たったことも示唆的 ⟹ 単一軌道は成り立ちにくい' (hitting a witness on trial 1 suggests such pairs are abundant, undermining single-orbit/rigidity). No passage found anywhere framing N' as N' = intersection of kernels of ALL surjections, nor as the kernel of an isomorphism-class-closed canonical construction.",
+    "reading_ii_machine_check": {
+      "interpretation": "trace(xA)=353 != trace(xB)=283 (mod 691), both on the SAME det=-1 branch -- witness A and witness B are PROVABLY not related by any g in GL(2,691), hence not by any element of Aut(SL(2,691)). Both are independently-found, braid-relation-satisfying, target-generating pairs (each already on record in this repo, not constructed for this check) -- this is DIRECT, machine-checked counter-evidence that valid surjections PB3->SL(2,691)-type targets form MORE THAN ONE Aut-orbit, falsifying the sufficient condition.",
+      "method": "trace is a GL(2,p)-conjugacy invariant; Aut(SL(2,p)) for a prime field p is exactly PGL(2,p)-conjugation (no field automorphisms) -- a subgroup of GL(2,p)-conjugation -- so differing traces between two generating pairs PROVE they lie in different Aut-orbits, with no group enumeration needed.",
+      "same_branch_det": true,
+      "trace_xAyA": 690,
+      "trace_xByB": 690,
+      "traces_match": false,
+      "witness_A": {
+        "braid_relation_ok": true,
+        "det_x": 690,
+        "det_y": 690,
+        "source": "F_stage2_completion_v1.md / 裁定1058 (mod 691, det=-1 branch)",
+        "trace_x": 353,
+        "trace_y": 353,
+        "x": [
+          [
+            386,
+            326
+          ],
+          [
+            476,
+            658
+          ]
+        ],
+        "y": [
+          [
+            175,
+            337
+          ],
+          [
+            156,
+            178
+          ]
+        ]
+      },
+      "witness_B": {
+        "braid_relation_ok": true,
+        "det_x": 690,
+        "det_y": 690,
+        "source": "search/certs/w691_gen23_braid_backconv_v1_20260812.json, label H_2 (independent random-search run, det_order=2 branch)",
+        "trace_x": 283,
+        "trace_y": 283,
+        "x": [
+          [
+            658,
+            159
+          ],
+          [
+            595,
+            316
+          ]
+        ],
+        "y": [
+          [
+            399,
+            232
+          ],
+          [
+            423,
+            575
+          ]
+        ]
+      }
+    },
+    "sufficient_condition_holds": false,
+    "verdict": "FAIL"
+  },
+  "B2_N_ord_check": {
+    "N_ord": 47679,
+    "N_ord_greater_than_2": true,
+    "source": "search/certs/q3_m1_v1_20260813.json field N_ord (machine value, GAP 4.16.0, already on record -- no new computation performed for B2)",
+    "verdict": "PASS: N'_ord=47679 >> 2, chi_vir separates X'={[0,1],[-1,1]} (no redesign needed)"
+  },
+  "c_touched": false,
+  "claim_boundary_same_line_as_verdict": "Scope: this check concerns ONLY whether N' is Aut(PB3)-stable via the specific 'single Aut-orbit of valid surjections PB3->SL(2,Z/691^2)' sufficient condition. Per 裁定1076/settled_layer_verdict_v1.md, the ③ line's reachable claim was ALREADY scoped to 'no non-arithmetic element inside GT^settled(N')' (the settled part only) -- the non-settled torsor part (#C(N') multiple) is out of scope for this entire lane, unaffected by this B1/B2 result either way. No prediction was made before running; both PASS and FAIL were treated as first-class outcomes.",
+  "generated_at_utc": "2026-08-22T02:20:28.547425+00:00",
+  "grade": "candidate, single-system producer measurement; cites existing stock certs (q3_m1_v1, w691_gen23_braid_backconv_v1) as raw machine-value inputs, combined with a new (small, self-contained) trace-invariance computation; no independent second-system cross-check has been run yet",
+  "input_provenance": {
+    "q3_m1_cert": {
+      "path": "search/certs/q3_m1_v1_20260813.json",
+      "sha256": "a0f9c1a90adb794f6d367aeac09f17ce5ff66c9211cfbc25df396155a90c6178"
+    },
+    "w691_gen23_braid_backconv_cert": {
+      "path": "search/certs/w691_gen23_braid_backconv_v1_20260812.json",
+      "sha256": "60bfeaae1acdfc73a2bbcc819b4d55290618780a167d4a9e1b370481af919a50"
+    }
+  },
+  "no_verdict_note": "machine values + direct GL(2,p)-conjugacy-invariance argument only; no interpretation beyond the stated verdicts. u/c untouched.",
+  "overall_verdict": "B1 FAILS (sufficient condition for Aut(PB3)-stability of N' does not hold, via direct machine counter-evidence: >=2 non-Aut-equivalent valid witness pairs already on record). Per commander instruction, B1 failing is itself the STOP condition -- this cert does NOT claim N' is unstable under Aut(PB3) (only that THIS sufficient condition fails; other routes to stability are not ruled out and are outside this script's scope), and does NOT declare line ③ closed. B2 passes (N'_ord=47679>2, from existing stock, no rework needed on that front) but is moot given B1's failure.",
+  "schema": "koubou83-p1-bp/v1",
+  "spec_source": "commander instruction 2026-08-22 (koubou83 P1, Prop BP recipe): f_c no longer needed; remaining checks are B2 (N'_ord>2) and B1 (Aut(PB3)-stability of N', sufficient condition = single Aut-orbit of valid surjections PB3->SL(2,Z/691^2))",
+  "u_touched": false
+}

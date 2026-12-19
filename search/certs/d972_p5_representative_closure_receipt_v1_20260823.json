@@ -1,0 +1,129 @@
+{
+  "campaign": "Sol-159k",
+  "claim_grade": {
+    "cross_checked": false,
+    "p5_literal": "NOT_RUN / blocked",
+    "p5prime": "inherited theorem-candidate package; not regraded",
+    "verified": false,
+    "x2": "producer finite observation; checker pending"
+  },
+  "input_revalidation": {
+    "all_match": true,
+    "count": 16
+  },
+  "inventory_ledger": {
+    "card_P1_TB1_TB4": {
+      "current": "framework inheritance / later reconciliation; not re-proved here",
+      "relevance_to_literal_P5": "not the first blocker"
+    },
+    "card_P2_Z18_link": {
+      "current": "historically named, later link-free reconciliation; not the first blocker",
+      "relevance_to_literal_P5": "none at representative-normalization level"
+    },
+    "card_P3_C1prime_S4": {
+      "current": "C1prime plus P5prime theorem-candidate package in force",
+      "finite_binding": "producer/checker package pins passport, PSL(2,8), and marked dessin"
+    },
+    "card_P4_fullpre_A_S4": {
+      "current": "outside this literal representative audit",
+      "relevance_to_literal_P5": "not the first blocker"
+    },
+    "card_P5_u0_eq_uS4": {
+      "correct_invariant_already_available": "< [u0^-1]_9 > = < [uS4^-1]_9 >; representative equality is explicitly not claimed",
+      "current": "unconfirmed at literal representative level"
+    },
+    "p5prime_boundary": {
+      "coefficient_change": "u0=uS4*gamma^-9, up to unit exponent for orientation",
+      "generated_cyclic_subgroups_equal": true,
+      "intrinsic_Q_model_pin_shared_with_requirement_C": true,
+      "local_parameter_change": "s_meas=gamma*s_intr*(1+O(s_intr))",
+      "numeric_local_class_read": false,
+      "representative_equality_claimed": false
+    },
+    "u0_measurement": {
+      "mod3_class": "[2]",
+      "mod3_exponents": {
+        "2": 1,
+        "3": 0,
+        "5": 0
+      },
+      "ord_mod9": 9,
+      "quar_triggered": false,
+      "u0_inverse": "-1423828125/256",
+      "valuations": {
+        "2": -8,
+        "3": 6,
+        "5": 9
+      }
+    }
+  },
+  "operations": {
+    "checker_source_opened": false,
+    "es7ops": false,
+    "gha": false,
+    "git": false
+  },
+  "optional_X2_measurement": {
+    "abelianization_max_element_order": 6,
+    "abelianization_order": 6,
+    "abelianization_structure": "C6",
+    "affine_identification": "AGL(1,Z/9)=Hol(Z/9)",
+    "affine_pair_count": 54,
+    "derived_subgroup_order": 9,
+    "generated_group_order": 54,
+    "grade": "producer finite observation; checker pending",
+    "mod3_reduction_image_nonabelian": true,
+    "mod3_reduction_image_order": 6,
+    "mod3_reduction_kernel_order": 9,
+    "mod3_reduction_quotient_structure": "S3",
+    "s3_quotient_exists": true,
+    "source_settled_witness_count": 54,
+    "unique_witness_count": 54
+  },
+  "preregistration": {
+    "bytes": 5850,
+    "path": "search/certs/d972_p5_representative_closure_preregistration_v1_20260823.json",
+    "sha256": "90ef0301c38cfebfe6fdd0a25a343e12a2f55831495ed56463e9457a13a1ca27"
+  },
+  "representative_level_diagnosis": {
+    "reason": "Replacing s_int by a*s_int changes the raw representative uS4 by a^-9 while leaving the intrinsic Kummer class unchanged. Finite monodromy/marked-triple data do not fix a tangent scalar.",
+    "transformation_law": "s_meas=gamma*s_int*(1+O(s_int)); u0=uS4*gamma^-9",
+    "truth_value_of_literal_equality_without_normalization": "not invariant / not presently well-defined",
+    "u0_status": "defined relative to the explicit model-C parameter s_meas=1/x",
+    "uS4_status": "only its Kummer class/generated cyclic subgroup is intrinsic in the pinned package"
+  },
+  "role": "producer",
+  "route_results": [
+    {
+      "id": "a",
+      "reason": "No independent intrinsic-side canonical local parameter or exact numeric uS4 representative is present. The only exact coefficient is u0 from model C.",
+      "status": "BLOCKED_NOT_RUN"
+    },
+    {
+      "id": "b",
+      "reason": "The finite marked dessin isomorphism is pinned, but no explicit Q-cover map at the local-ring level and no exact tangent scalar gamma are serialized. A permutation conjugator cannot recover gamma.",
+      "status": "BLOCKED_NOT_RUN"
+    },
+    {
+      "id": "c",
+      "promotion_forbidden": true,
+      "reason": "Factor patterns are at most necessary monodromy/coset controls and cannot determine a raw local coefficient. Independent S4 decomposition rows at the frozen twelve primes are also absent.",
+      "status": "NOT_RUN_CANDIDATE_ONLY"
+    }
+  ],
+  "schema": "d972-p5-representative-closure-receipt/v1",
+  "terminal": {
+    "blocker": "P5-REP-STOP-MISSING-CANONICAL-SINT-IOTA-TANGENT",
+    "equality_manufactured": false,
+    "first_missing_external_datum": "An explicit intrinsic Q-model with a canonically frozen Q-rational local parameter s_int at the labelled index-9 cusp, together with an exact marked Q-cover isomorphism iota_C from model C and the exact tangent scalar gamma=lim(s_meas/(s_int o iota_C)); the loop orientation/unit must be frozen in the same datum.",
+    "p5_literal_closed": false,
+    "status": "NOT_RUN"
+  },
+  "typed_consequence": {
+    "automatic_frobenius_execution": "not authorized by literal-P5 success condition",
+    "beta2_vs_beta3_sign_free": "available at subgroup/field level",
+    "field_level_sign_free_result": "P5prime plus [u0^-1]_3=[2] fixes the nonzero cubic subgroup/field Q(zeta3,cuberoot(2)) up to inversion; this is not an oriented representative equality.",
+    "observed_frobenius_rows": 0,
+    "oriented_canonical_row": "still blocked by unit/orientation and embedding/normalization pins"
+  }
+}

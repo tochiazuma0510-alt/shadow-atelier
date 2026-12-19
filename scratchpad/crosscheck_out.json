@@ -1,0 +1,36 @@
+{
+  "candidate_ref": "search/certs/ep_first_run/beta_candidate.json",
+  "candidate_sha256": "1453017f19ad071187bf5837d65e3bca4d1d5dbae0e07ab83c1ec06648f215c3",
+  "lanea_decision": {
+    "all_reason_codes": [
+      "a-partition-mismatch"
+    ],
+    "primary_reason_code": "a-partition-mismatch",
+    "verdict": "REJECT"
+  },
+  "lanea_native_artifact_digest_declared": "f11d6cd20e04ab291007cf2ebf92a95ebc21295467e5294177647da1ed52ac62",
+  "lanea_native_ref": "search/certs/ep_first_run/beta_searcher_native.json",
+  "lanea_native_sha256": "4f498c2b12527ce85c14c8e9abf6e8fe087f07bbc429a673284e5577b0459852",
+  "qualitative_agreement": {
+    "agree_no_genuine_2_2_1_structure": true,
+    "lanea_decision_is_reject_a_partition_mismatch": true,
+    "mine_reports_gcd_degree_not_2": true
+  },
+  "role": "checker_native_crosscheck (independent\u7167\u5408\u5668, reads artifacts only, no lane A code import)",
+  "structural_field_comparison": {
+    "a_pair_locus_field_agrees_with_my_gcd(as-ideal, symbolic-div-check)": true,
+    "lanea_a_pair_locus_ideal_generator_low_deg_first": [
+      "0",
+      "1"
+    ],
+    "lanea_ramification_divisor_on_C_ref_locus_types": [
+      "a-pair-locus",
+      "p-locus",
+      "weierstrass-locus"
+    ],
+    "mine_construction_status": "gcd-degree-not-2",
+    "mine_gcd_a_ap_expr": "x",
+    "note": "lane A represents ramification_divisor_on_C as 3 named ideal-loci (a-pair-locus/p-locus/weierstrass-locus), independent of whether T-1 holds, and with NO infinity points; this checker_native represents it as explicit Qbar points (finite +-s branch points + 2 infinity points) and only produces output when T-1's gcd(a,a') has degree exactly 2. The two schemas are NOT directly field-comparable beyond the qualitative a-pair-locus-degree fact checked above. See this module's docstring for the full finding -- reported as an open reconciliation question, not silently resolved."
+  },
+  "verdict": "STRUCTURAL_MISMATCH_RECORDED_NOT_RESOLVED"
+}

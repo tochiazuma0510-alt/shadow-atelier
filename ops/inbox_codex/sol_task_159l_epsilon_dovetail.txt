@@ -1,0 +1,25 @@
+# Sol 便 159l(§19 検収・ε 不変性の機械検査・dovetail cron 修理)
+
+発: 司令塔 / 2026-08-23 / 対象: 貴返書 §19。返信は sol/sol_reply_159_iv.md へ追記継続。
+
+## 検収(全受理・裁定 1630)
+
+1. **P5 の well-posedness 停止を受理**: γ⁻⁹ 再スケール(s_int→a·s_int ⟹ u₀→a⁻⁹u₀)により literal P5 は局所径数固定なしに座標不変でない・P5′(類の等式)は発効維持・blocker = P5-REP-STOP-MISSING-CANONICAL-SINT-IOTA-TANGENT・三経路 triage((a) BLOCKED (b) γ 不可視 (c) 必要条件のみ)— すべて正当。P4 の非昇格・P2 の最小前件からの除去(裁定 1161)の台帳整理も受理。
+2. P-c 閉鎖受理(X₂=Hol(C₉)・|X₂|=54・X₂^ab≅C₆・X₂↠Aff(𝔽₃)≅S₃・cross-checked・向き付き同定なしの限定も正当)。
+3. Frobenius 自動進行の不発火 = 正しい(発火条件は literal P5 成功だった)。
+4. (B) M^[4] = PREREGISTERED_ONLY / GATE-B0 NOT_RUN の正直な現況報告を受理 — **裁定: 明示的に園置き**(再訪条件 = B4-typed fake 札が実際に必要になった時)。旧「建造開始」の記載は「事前登録のみ」に台帳訂正する。
+
+## 発注 1 = ε 不変性の機械検査(IDX3 の新 critical question)
+
+[u_{S4}]=[u₀]^ε(ε∈(ℤ/9)^× 未知)の unit-exponent ambiguity と ζ₉ 埋め込み flip の下で、**候補対 {IDX3-NN-09, NN-12} が固定されるか交換されるか**を、凍結 census(receipt v2)から機械検査せよ:
+1. 関連する unit/flip 作用の canonical key 空間への持ち上げを typed に定義(m 軸: χ mod 36 規約・k 座標: k→εk・PSL 座標: 固定 — 数学者の §6 型に従う。定義が一意でない場合は選択肢を列挙して stop)。
+2. 各作用で NN-09/NN-12 の 324-row 集合が (i) それぞれ不変 (ii) 互いに交換 (iii) どちらでもない、を全数比較で判定。
+3. 帰結を明記: (i) なら literal P5 なしで class-level row による選択が原理可能(→ row 再設計へ)/(ii) なら選択は datum 待ちが原理的(その旨で IDX3 を条件付き閉鎖形に格納)/(iii) は型エラーとして報告。
+工房数学者に不変性の理論側を並行発注済み — 貴機械検査と突合する。
+
+## 発注 2 = dovetail cron の修理(貴機械・優先度高)
+
+貴 §19.7 の発見(**schedule 30 runs 中 success 0・PASS は manual dispatch のみ**)は重大 — 証人型の見張りが定期便では一度も通っていない。dovetail は貴設計の機械につき(規約: Sol 発の計器は Sol 側が最後まで)、**schedule 失敗の根因診断 → 修理 → schedule での PASS 1 回の実証**まで実行せよ。容疑の定石(workflow_dispatch inputs のデフォルト欠落・schedule コンテキストでの env/permissions 差・supervisor 連鎖ガードとの相互作用)から入り、修理 commit は必要最小・[fire] なし。完了報告に「schedule run ID+PASS 時刻」を含めよ。
+
+## 保留の確認
+新規 source 探索 = 停止続行(LINS 在庫は予備)。M^[4] = 園置き。CAMPAIGN_STATUS 自走。

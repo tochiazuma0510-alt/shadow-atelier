@@ -1,0 +1,13 @@
+# Task1059 — v4 WF容量制限の限定修理（TEMP提案のみ）
+
+宛先: 既存 packet_bounds_audit。1055/1057の固定内容は変更しない。新 `%TEMP%/shadow-atelier-audit163/task1059/` と `sol/luna_reply_1059_r07_v4_workflow_size_envelope.md` だけに修正提案を作る。repo source/WFを変更せず、Git/GHA/network/credentials/secret/Python/import/AST/compile/GAP/数学/新agentは禁止。静的raw/文字列/bytes/SHA/.NET file metadataのみ。本実装修理のworkflow変更は具体案をrootが全静読した後に司令塔再承認へ回す。承認前にrepo昇格しない。
+
+事実: rootは裁定2190のexact3pathをcommit cb9b5c7e99664553d7f757426e9ce91d9ee2f958としてpushした。P284974/3ba71767585b6a49efccb5d20bb60eb8939848669c19692a63018b9486f41d36、C261170/a29380ec00876225cc618c7025d671a3da79aea3b31b829dedba13c59ba84633、WF599085/e22c225a3f8706b648543c260b3ba603f6b6620cdcfadcdf573199b0f4f339f4は全raw pin一致。GitHub Contents APIの新commit上のWF全rawも一致。しかし13:39:51Z以降の複数実APIで当WF run0・workflow API404・workflow一覧134にもv4無し。push周辺の旧workflow skip/Lean CIはあるが研究v4実行は0。GitHub公式 https://docs.github.com/en/actions/reference/limits#workflow-file-size は500 KB超のWFが起動しないと明記する。599085は500000/512000のどちらも超える。root/作者/読者の静的監査の見落としであり、P/C算術失敗ではない。
+
+目的は500000 Bを十分下回る新versioned envelopeと、必要なら固定driverの別raw repo file提案を作ること。P/C284974/261170、driver529340/22942fcb260d55657be6c80afb3babd768c271ed562127b5ca2f1a0bc033dbae、registry235914/36ae3dc38419bcb711499b4f0216f1d9997d10fb6d23ff96cc8e79a48efc1867の実行byteを全て不変にする。新schemaへの移行やcap/source/kernel修理はしない。旧WF599085もversioned履歴として残す。
+
+第一案: 新WF `.github/workflows/d972-r07-fixed-lambda-cycle-batch-v4-envelope-v2.yml`、新driver `search/d972_r07_fixed_lambda_cycle_batch_v4_workflow_driver.py`（529340/22942fcb…の全rawコピー）。WFから巨大heredocを除き、checkoutした同commitのregular non-symlink driverを固定bytes/SHAで認証してからfresh REPORT/driver.pyへrawコピーし、コピー後全bytes/SHAを再認証して従来stepへ渡す。driverの局所importや実行をせず、Bash bootstrapの静的proposalだけ。余分なrepo registry fileは作らず、235914のraw literalはdriver内に保持。外枠は元WFの残りと最小diff。source closure/driver/source receipt/launch/WF_FILE/全保持/always/retentionが新driver配置と新WF名を受け入れることを公開metadata codeで全接続確認する。driver新名が余分な実行依存として脱落しないか確認し、REPORT/driver.py全pinとcheckout同commit新pathの認証を記録する。既存driver全rawのまま不可能なら変更をせず、その具体箇所と別案をrootへ返す。
+
+新WF nameは明確にenvelope-v2、branchは同sol/r07-explicit-lift-20260825、markerは `[r07-fixed-lambda-cycle-batch-v4-envelope-v2-run]`。push pathsは新WF/新driver/P4/C4をexact列挙する。env WF_FILEは新WF exactpath。数学schema/REPORT dirs/artifact v4 names/同16親/親1578/旧64/一batch128/no-refill/caps/本P-C/metadata16/P[30,10,6]/C[28,9,6]/全gate/always/権限/checkout persist-credentials=false/secret取扱いは保持。旧v4自体を再dispatchしてもサイズ問題は解消しないのでrootも実行しない。新run追加可否は具体新版の再承認へ含める。
+
+返信は全差分全文と全pin/bytes/LF/ASCII/BOM・固定driver/raw registry同一・P/C無変更・WF最大サイズの明示gate・bootstrap転記経路の全静的確認・未実行と承認待ちを記録する。全修理はlaunch packagingだけとし、source数学PASSやGHA実PASSとは言わない。第一draftと全差分を早めにpin通知してroot別読へ回す。最終行 AUDIT_1059_VERDICT: 。

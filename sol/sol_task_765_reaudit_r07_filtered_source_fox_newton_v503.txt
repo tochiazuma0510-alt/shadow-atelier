@@ -1,0 +1,48 @@
+Sol Task 765 — hostile re-audit of filtered source-Fox Newton lift v503
+
+Role: Sol(max), mathematical audit only. Process every numbered section in
+order. Read in full:
+
+1. `sol/sol_reply_762_audit_r07_one_member_actual_image_newton_lift_v501.md`
+2. `sol/proof_r07_filtered_source_fox_newton_lift_v503.md`
+3. the dependencies cited there whenever needed to check an inference.
+
+Write only
+`sol/sol_reply_765_reaudit_r07_filtered_source_fox_newton_v503.md`. Do not
+edit the proof, implement, use git/GHA/es7ops, or delegate.
+
+Audit every Task762 blocker, in particular:
+
+1. closed-power topology, completeness of the intrinsic image, ambient
+   J-separation, and the specialization P=P_C;
+2. typed occurrence semilinearity and the direction/filtration of the tagged
+   full-action quotient;
+3. the base case and induction in source-Fox congruence (3.6), including the
+   exact crossed-Fox identity, connection term, lower-3-central augmentation
+   inclusion, and coefficient-2 inverse;
+4. the full identity (4.2), the previously omitted per-factor terms, and
+   whether every new-new/fixed-moving/outer H1/H2/A.18 term is genuinely
+   exhausted without using v266 ambient depth as intrinsic membership;
+5. compact joint fibres in Lemma 4.2: nonemptiness, closedness, nesting, one
+   compatible Fox ancestry, and absence of a hidden continuous selector;
+6. whether (5.3)--(5.4) really land in B_w(J^(d+1)P_C) with occurrencewise
+   actions retained, and whether v501's Neumann argument then proves Theorem
+   6.1 with the displayed indices;
+7. exact claim boundary: the full same-owner ABI and initial full member must
+   remain actual open gates; no endpoint, compatible lift, fake or Ihara
+   promotion is allowed.
+
+Search actively for circular assumptions, especially whether (2.6)--(2.7)
+merely rename the desired nonlinear closure, whether q has the correct
+direction, and whether a tagged remainder is shown to exist before descent.
+Continue past the first failure. Give the smallest exact repair if any.
+
+End with exactly one of:
+
+`VERDICT=PASS_V503_PAPER_THEOREM`
+
+or
+
+`VERDICT=FAIL_V503_WITH_FINITE_BLOCKERS`
+
+Also state `SAFE_TO_RECORD_IN_V220=yes|no` and `verified=false`.

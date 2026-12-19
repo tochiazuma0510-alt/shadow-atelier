@@ -1,0 +1,38 @@
+{
+  "schema": "drophunt-mutant-receipts-v5/v1",
+  "base_receipt": "search/certs/drophunt_checker_v3_receipt_cheap3_fib3_row36_20260829.json",
+  "all_rejected": true,
+  "results": {
+    "MU2_receipt_form": {
+      "status": "REJECTED",
+      "checker_status": "FAIL",
+      "checker_errors": [
+        "HEX311_MISMATCH: row m=0: recomputed=True producer=False"
+      ]
+    },
+    "MU3_receipt_form": {
+      "status": "REJECTED",
+      "checker_status": "FAIL",
+      "checker_errors": [
+        "HEX311_MISMATCH: row m=0: recomputed=True producer=False",
+        "ONTO_MISMATCH: row m=0",
+        "VALID_COUNT_MISMATCH: recomputed=0 declared=1"
+      ]
+    },
+    "MU9_receipt_form": {
+      "status": "REJECTED",
+      "checker_status": "FAIL",
+      "checker_errors": [
+        "HEX310_MISMATCH: row m=0: recomputed=True producer=False",
+        "VALID_COUNT_MISMATCH: recomputed=0 declared=1"
+      ]
+    },
+    "MU8_receipt_form": {
+      "status": "REJECTED",
+      "checker_status": "FAIL",
+      "checker_errors": [
+        "SS4_SEED_KEY_WORD_DOES_NOT_MATCH_SEED_NAME: seed_name=row36 word=[-1, -1, 2, 2, -1, -2, -1, -1, 2, 1, -2, 1, 1, 2] expected=[-2, -2, -1, -1, 2, 2, 1, -2, -1, -1, 2, 2, 2, -1, -2, -2, 1, 1, 1, 1]"
+      ]
+    }
+  }
+}

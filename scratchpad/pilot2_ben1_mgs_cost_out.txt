@@ -1,0 +1,37 @@
+=== PILOT-2 ben1 / MGS cost harness ===
+rho = 0.9377554273752921170603763306836099648351503943957203827542286212412530428524939
+production N for D = 15/20/25/30 : [538, 717, 896, 1075]
+sample radii |w| = [0.9190003188277863, 0.8439798846377629]   (rho = 0.9377554273752922)
+
+--- sampling geometry (ben2 design input) ---
+  |w| = 0.656429 (= 0.70 rho) : trivial rows 100.0 %  -> oversampling factor 240.00
+  |w| = 0.797092 (= 0.85 rho) : trivial rows 100.0 %  -> oversampling factor 240.00
+  |w| = 0.843980 (= 0.90 rho) : trivial rows  55.0 %  -> oversampling factor 2.22
+  |w| = 0.881490 (= 0.94 rho) : trivial rows  20.0 %  -> oversampling factor 1.25
+  |w| = 0.909623 (= 0.97 rho) : trivial rows  10.0 %  -> oversampling factor 1.11
+  |w| = 0.928378 (= 0.99 rho) : trivial rows   2.5 %  -> oversampling factor 1.03
+  |w| = 0.937755 (= 1.00 rho) : trivial rows   0.0 %  -> oversampling factor 1.00
+  (FD is the regular 18-gon: inradius in w = 0.8294934 [boundary scan], circumradius = rho = 0.9377554273752922.  |w| < inradius => always trivial.)
+N= 60 rows= 56 cols= 61 | build    0.24 s (   4.4 ms/row) | MGS     0.47 s | A =     0.5 MB | maxwp 0.919000 triv 24 bad 0
+N=100 rows= 96 cols=101 | build    0.55 s (   5.8 ms/row) | MGS     2.42 s | A =     1.5 MB | maxwp 0.915661 triv 36 bad 0
+N=160 rows=147 cols=161 | build    0.75 s (   5.1 ms/row) | MGS     8.81 s | A =     3.6 MB | maxwp 0.919000 triv 63 bad 0
+N=240 rows=220 cols=241 | build    1.27 s (   5.8 ms/row) | MGS    30.02 s | A =     8.1 MB | maxwp 0.919000 triv 94 bad 0
+N=320 rows=292 cols=321 | build    1.76 s (   6.0 ms/row) | MGS    70.54 s | A =    14.3 MB | maxwp 0.919000 triv 126 bad 0
+
+fits:  t_build = 2.561e-03 * N^1.133      t_MGS = 2.587e-06 * N^2.969      mem(A) = 1.651e-04 * N^1.971 MB
+(theory: build ~ N^2, MGS ~ N^3, mem ~ N^2)
+
+--- extrapolation to production N (8 GB RAM, single-run budget, W1 threshold X = 3 h) ---
+D=15  N= 538 :  build     3.2 s (  0.1 min)   MGS    331.1 s (  5.5 min)   total  0.09 h   A ~     40 MB  (peak ~ 0.2 GB with the MGS workspace)
+D=20  N= 717 :  build     4.4 s (  0.1 min)   MGS    776.8 s ( 12.9 min)   total  0.22 h   A ~     70 MB  (peak ~ 0.3 GB with the MGS workspace)
+D=25  N= 896 :  build     5.7 s (  0.1 min)   MGS   1505.5 s ( 25.1 min)   total  0.42 h   A ~    109 MB  (peak ~ 0.4 GB with the MGS workspace)
+D=30  N=1075 :  build     7.0 s (  0.1 min)   MGS   2585.3 s ( 43.1 min)   total  0.72 h   A ~    156 MB  (peak ~ 0.6 GB with the MGS workspace)
+
+cube-law cross-check (MGS, anchored at the largest measured N):
+  D=15 N= 538 : t_MGS ~    335.2 s (0.09 h)
+  D=20 N= 717 : t_MGS ~    793.4 s (0.22 h)
+  D=25 N= 896 : t_MGS ~   1548.4 s (0.43 h)
+  D=30 N=1075 : t_MGS ~   2674.1 s (0.74 h)
+
+EXPORTED= scratchpad/pilot2_ben1_mgs_cost_out.json
+DONE

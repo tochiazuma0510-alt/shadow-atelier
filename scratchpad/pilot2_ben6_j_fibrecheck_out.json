@@ -1,0 +1,34 @@
+{
+ "schema": "pilot2-ben6-j-fibrecheck/v1",
+ "working_digits": 70,
+ "rows": [
+  {
+   "t0": "3",
+   "shape_position": true,
+   "n_roots": 9,
+   "n_distinct_roots": 9,
+   "max_abs_Q_aff": "2.14e-62",
+   "max_abs_C_aff": "1.28e-60",
+   "max_abs_phi_minus_t0": "4.51e-60"
+  },
+  {
+   "t0": "5",
+   "shape_position": true,
+   "n_roots": 9,
+   "n_distinct_roots": 9,
+   "max_abs_Q_aff": "3.24e-66",
+   "max_abs_C_aff": "2.59e-65",
+   "max_abs_phi_minus_t0": "1.90e-64"
+  },
+  {
+   "t0": "7",
+   "shape_position": true,
+   "n_roots": 9,
+   "n_distinct_roots": 9,
+   "max_abs_Q_aff": "4.28e-67",
+   "max_abs_C_aff": "9.73e-67",
+   "max_abs_phi_minus_t0": "5.35e-65"
+  }
+ ],
+ "reading": "for every tested t0 the 9 roots of the eliminant reconstruct to 9 DISTINCT points that lie on X (Q = C = 0) and satisfy phi = t0, to 60+ digits.  The eliminant is therefore the fibre polynomial and nothing else."
+}

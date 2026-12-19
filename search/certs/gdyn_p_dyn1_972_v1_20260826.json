@@ -1,0 +1,62 @@
+{
+  "schema": "gdyn-p-dyn1-972/v1",
+  "generated_by": {
+    "tool": "GAP 4.16.0",
+    "scripts": [
+      "scratchpad/gdyn_p_dyn1_972_test10_v1.g (timing/diagnostic probe, first 10 rows)",
+      "scratchpad/gdyn_debug_g2_v1.g (G-2 relator diagnostic, phi1=z^2)",
+      "scratchpad/gdyn_debug_g2_v2.g (G-2 relator diagnostic, phi2=4z(1-z))",
+      "scratchpad/gdyn_p_dyn1_972_v1.g (full 972-row driver, written but NOT executed to completion -- blocked at G-2, see verdict)"
+    ],
+    "task": "P-DYN-1: measure intersection_phi DYN_phi(M) for the 972 window, phi1=z^2, phi2=4z(1-z)"
+  },
+  "pins": {
+    "math_source": "scratchpad/gdyn_definition_draft_v1.md",
+    "math_source_sha256": "2dd0d41aeaef64947fd02b8e4cb3695c2e793bf6487f1241de2cc027f501cfd8",
+    "math_source_sections_used": ["sec.2.1 (explicit psi_phi formulas for z^n and 4z(1-z))", "sec.3.1 (finite-window DYN test spec, G-1/G-2 gates)"],
+    "artifact_source": "search/certs/d972_b4_word_key_artifact_v1_20260816.json (972 canonical rows, all used)",
+    "W1_convention": "NATURAL (confirmed pin, scratchpad/d972_idx3_pretask_v1.g TASK2)"
+  },
+  "pre_registration": {
+    "target": "972-row window M = K^(9) cap N_S4; G := F2/M_F2 built as combined degree-(27+9)=36 permutation representation (G9 x Swin block-diagonal)",
+    "maps": ["phi1 = z^2 (n=2, H = ker(x->1,y->0 mod 2))", "phi2 = 4z(1-z) (d=2, H = ker(x->0,y->1 mod 2))"],
+    "gates_to_check_before_running_rows": ["G-1: N_F2 subset H_phi <=> G^ab has the needed Z/d quotient", "G-2: psi_phi(N_F2 cap H_phi) subset N_F2, equivalently bar-psi_phi well-defined on H_phi/N_F2 (=H1 or H2 as a subgroup of G)"],
+    "planned_output_if_gates_pass": "row-by-row pass/fail ledger (no early stop, all 972 rows x 2 maps), intersection set + order, comparison against IDX3-NN-09/NN-12 row sets"
+  },
+  "g1_result": {
+    "G_size": 1469664,
+    "G_ab_size": 4,
+    "G_ab_structure": "C2 x C2 with {xbar, ybar} confirmed as an independent basis (computed, matches md sec.3.2 table prediction for the 972 window)",
+    "hom1_x_to_1_y_to_0_well_defined": true,
+    "hom2_x_to_0_y_to_1_well_defined": true,
+    "H1_index": 2,
+    "H2_index": 2,
+    "verdict": "G-1 PASSES for both maps"
+  },
+  "g2_result": {
+    "method": "For each map j, built H_j's Reidemeister-Schreier generators {g_ja,g_jb,g_jc} as CONCRETE elements of G (verified Group(g_ja,g_jb,g_jc) = H_j exactly, by direct GAP equality check), then attempted GroupHomomorphismByImages(H_j, G, [g_ja,g_jb,g_jc], [t_ja,t_jb,t_jc]) with target images t_ja,t_jb,t_jc taken VERBATIM from md sec.2.1's explicit psi formulas (psi(x^2)=x, psi(y)=y, psi(xyx^-1)=1 for z^2; psi(x)=x, psi(yxy^-1)=y, psi(y^2)=1 for 4z(1-z)). This construction is the direct/forced computation of bar-psi_phi: H_phi/N_F2 -> G (equal by definition to a hom from the finite group H_j into G on these specific generator images -- no freedom to choose different targets, since psi_phi is defined on the free group and these are literally its values on H_phi's free generators, reduced mod N_F2). Well-definedness is exactly the G-2 gate.",
+    "root_cause_identified": "Order(x9)=Order(y9)=18 in G9 (NOT 9 -- each of x9,y9 mixes one order-9 dihedral-rotation block with two order-2 reflection blocks, giving lcm(9,2,2)=18), while Order(Xperm_S4)=Order(Yperm_S4)=9 in the PSL(2,8) window. Combined Order(Xg)=Order(Yg)=lcm(18,9)=18 in G. The z^n-style relator (x^2)^9=x^18=1 holds trivially on the SOURCE generator g1a=x^2 (Order(g1a)=9 in G, confirmed, matches H1's presentation), but the TARGET t1a=x itself has Order 18 in G, so t1a^9 = x^9 is a nontrivial order-2 element, NOT identity -- directly falsifying relator #1 (F1^9=1) under the target assignment. This is a genuine structural fact about M (a non-verbal window), not a computation bug: verified Group(g1a,g1b,g1c)=H1 exactly (size 734832 = |G|/2 both sides) before running the relator check, and verified the relators evaluate to identity on the SOURCE generators (sanity: no relator failed on g1a,g1b,g1c themselves).",
+    "phi1_z2": {
+      "num_relators_of_H1_on_chosen_generators": 28,
+      "num_relators_violated_by_target_assignment": 28,
+      "psi1_well_defined": false
+    },
+    "phi2_4z1z": {
+      "num_relators_of_H2_on_chosen_generators": 25,
+      "num_relators_violated_by_target_assignment": 24,
+      "psi2_well_defined": false
+    },
+    "verdict": "G-2 FAILS for BOTH maps on the 972 window M (28/28 and 24/25 relators violated respectively -- decisive, not marginal)"
+  },
+  "downstream_status": {
+    "row_by_row_DYN_test": "NOT RUN -- blocked upstream by G-2 failure. bar-psi_phi is not a well-defined map H_phi/N_F2 -> G for either phi1 or phi2 on this window, so DYN_phi(M) as specified in md sec.3.1 cannot even be defined here, independent of any per-row (m,f) data. Running the row loop would require silently picking SOME other (unjustified) target assignment, which was not done.",
+    "intersection_computed": false
+  },
+  "headline_one_line": "G-2 gate FAILS for both phi1=z^2 and phi2=4z(1-z) on the 972 window M (28/28 and 24/25 Reidemeister-Schreier relators violated) -- DYN_phi(M) is NOT well-defined via the md sec.2.1/3.1 formulas taken at face value for this non-verbal window; the intersection experiment cannot proceed as specified, and no comparison to NN-09/NN-12 was possible.",
+  "grade": "candidate, single-system (implementer-only; not cross-checked by an independent second implementation)",
+  "scope_and_open_questions": [
+    "Md sec.3.1 explicitly flags 'verbal window (gamma_k F2^l) de wa jido' (automatic for verbal windows) as the ONLY case where G-2 is guaranteed; M = K^(9) cap N_S4 is not obviously verbal, so a G-2 failure here is plausible and not surprising in hindsight -- but this was not treated as a foregone conclusion and was checked directly.",
+    "This finding does NOT say P-DYN-1 (the intersection-vs-324 question) is false or true -- it says the SPECIFIC finite-window test as literally spec'd in sec.3.1 cannot be run on M via the naive Reidemeister-Schreier target assignment. Whether some OTHER (weaker or corrected) formulation of DYN_phi could still be defined on M is a mathematician-level question, not attempted here (would require re-deriving psi_phi's finite-quotient behavior from scratch for this specific non-verbal M, not a mechanical implementer task).",
+    "The atlas table in md sec.3.2 predicting z^2/4z(1-z) as 'definable' (G-1 column, checkmark) on the 972 window is about G-1 only (confirmed correct here) -- it makes no claim about G-2, and none should be inferred from that table."
+  ]
+}

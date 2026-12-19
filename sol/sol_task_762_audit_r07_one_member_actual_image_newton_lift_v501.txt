@@ -1,0 +1,58 @@
+Sol(max) Task762 — hostile audit of one-member actual-image Newton lift v501
+
+ROLE
+You are Sol(max), mathematical auditor.  Read this mail from first line to
+last, then read the complete files below.  Write only
+`sol/sol_reply_762_audit_r07_one_member_actual_image_newton_lift_v501.md`.
+No implementation, real parent, GHA, git, row-36 audit, or broad literature
+search.
+
+PRIMARY SOURCE
+- `sol/proof_r07_one_member_actual_image_newton_lift_v501.md`
+
+MANDATORY DEPENDENCIES
+- `sol/proof_r07_occurrencewise_transported_jacobian_v357.md`
+- `sol/proof_r07_free_seed_filtered_commutator_materialization_v369.md`
+- `sol/proof_r07_compact_separated_leading_onto_lift_v377.md`
+- `sol/proof_r07_primitive_relative_ideal_absorbs_ordered_fox_divisors_v388.md`
+- `sol/proof_r07_actual_image_square_captures_all_fox_divisors_v389.md`
+- `sol/proof_r07_full_actor_tagged_derivative_and_actual_square_v392.md`
+- `sol/proof_r07_reachable_class_one_defect_with_saturation_v382.md`
+- `sol/proof_r07_class_two_nonlinear_remainder_vanishes_v356.md`
+- `sol/proof_r07_class_two_quadratic_remainder_compiler_v266.md`
+
+AUDIT QUESTIONS
+1. Is Lemma 1.1 correct with closed ideal powers: specifically
+   `B(J^dP)=J^dB(P)`, closedness, and separatedness?  Identify every topology
+   hypothesis actually used.
+2. Does v357's filtered section lemma apply to `B:P -> N=B(P)` with the
+   filtration chosen in v501, or is completeness/finite-grade compatibility
+   missing or circular?
+3. Check Theorem 2.1 algebra literally: domains/codomains of `sT`, whether
+   `(1+K)` and its inverse preserve each depth, and whether the moving-base
+   image and strictness follow.
+4. Check Theorem 3.1 for indexing, the depth-zero correction, convergence,
+   common-word materialization, and whether it really turns one full member
+   plus structural closure into all depths without smuggling in repeated
+   membership.
+5. Most important: decide whether Theorem 4.1 actually follows from its four
+   stated clauses and the cited v266/v356/v357/v388/v389/v392 results.  Audit
+   every nonlinear term type and the claimed `J^(d+1)` power.  If clause 3 is
+   merely the desired conclusion restated, say so and give the smallest
+   noncircular replacement.  Distinguish formal paper proof from still-open
+   physical ABI authentication.
+6. Check that endpoint A0 is not mislabeled as the full path-bearing member,
+   and that v501 does not overclaim cofinal/fake/Ihara status.
+
+Do not demand an all-generator target solve, a continuous Lambda-linear
+section, or new computations unless logically unavoidable.  Do not turn
+style/fixture preferences into blockers.  If repair is finite, state exact
+replacement text/formulas.  Final verdict must be exactly one of:
+
+VERDICT=PASS_PAPER_THEOREM
+VERDICT=PASS_WITH_TEXT_REPAIRS
+VERDICT=FAIL_WITH_FINITE_BLOCKERS
+VERDICT=FAIL_STRUCTURAL
+
+Also state `SAFE_TO_RECORD_IN_V220=yes|no` and list the precise consequence
+that may be recorded.

@@ -8,3 +8,8 @@
   alpha=1 full class : |S0|= 14 |Sinf|= 14 triples=  196 orbits=1 matches=[1]
   alpha=1 line       : |S0|= 42 |Sinf|= 42 triples= 1764 orbits=9 matches=[1, 2, 3]
   alpha=2 exact      : |S0|=  7 |Sinf|=  7 triples=   49 orbits=1 matches=[2]
+  alpha=2 full class : |S0|= 14 |Sinf|= 14 triples=  196 orbits=1 matches=[2]
+  alpha=2 line       : |S0|= 42 |Sinf|= 42 triples= 1764 orbits=9 matches=[1, 2, 3]
+  alpha=3 exact      : |S0|=  7 |Sinf|=  7 triples=   49 orbits=1 matches=[3]
+  alpha=3 full class : |S0|= 14 |Sinf|= 14 triples=  196 orbits=1 matches=[3]
+  alpha=3 line       : |S0|= 42 |Sinf|= 42 triples= 1764 orbits=9 matches=[1, 2, 3]

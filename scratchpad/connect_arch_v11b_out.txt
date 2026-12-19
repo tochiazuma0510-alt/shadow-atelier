@@ -1,0 +1,42 @@
+== C1.  the six orderings vs the two z-conventions ==
+   census (d972 core L205) : z := AbstractProd([x,y])^-1 = (y*x)^-1 = Zrev
+   ben1   (g1.g L89)       : Z4 := (X4*Y4)^-1
+
+   (x,y,z) assignment          | conj | third^c == Zrev? | third^c == Z4?
+   (sig_0  ,sig_1  ,sig_inf) |  1   |  True  |  False
+   (sig_0  ,sig_inf,sig_1  ) |  1   |  False |  True 
+   (sig_1  ,sig_0  ,sig_inf) |  1   |  False |  True 
+   (sig_1  ,sig_inf,sig_0  ) |  1   |  True  |  False
+   (sig_inf,sig_0  ,sig_1  ) |  1   |  True  |  False
+   (sig_inf,sig_1  ,sig_0  ) |  1   |  False |  True 
+
+== C2.  CONT-3 sensitivity : what a would we get if x4 were m(gamma_inf)? ==
+   x4 = m(gamma_0)   [census convention] : a(e0) = [0, 1, 2, 3, 4, 5, 6, 7, 8]
+   Z4 = m(gamma_0)   [ben1 convention ] : no L satisfies both pins (9 with pin (i) only)
+   Zrev = m(gamma_0)                     : no L satisfies both pins (9 with pin (i) only)
+
+== C3.  DC-11'' repaired : one-sided zeta9 flip zeta -> zeta^u, effect on SELECT ==
+   a -> u^-1 a ,  k unchanged.  SELECT = NN-12 iff a == k mod 3.
+   u   u^-1 mod 9   u^-1 mod 3   SELECT flips?  (a=k=e, e!=0 mod 3)
+   1      1            1           NO  <- no-op
+   2      5            2           YES
+   4      7            1           NO  <- no-op
+   5      2            2           YES
+   7      4            1           NO  <- no-op
+   8      8            2           YES
+
+== C4.  [G-C5] vacuity confirmed + a fail-closed replacement that CAN fail ==
+   every layer's pi-set has size 9 : True
+   union over layers = 27 values   : 27
+   |PSL(2,8)| = 504 ; pi-values are 27 of the 504 => a random element lands in the
+   census pi-column with prob 27/504 = 0.0536  -> the replacement predicate below CAN fail.
+   replacement [G-C5']: assert  pi in X4^{e0}<Y4> AND pi in pi_m  (both, before reading a).
+     e0=0 : |coset cap pi_9| = 1   |coset cap PSL| = 9  -> the cut is 1/9, not vacuous
+     e0=1 : |coset cap pi_9| = 1   |coset cap PSL| = 9  -> the cut is 1/9, not vacuous
+     e0=2 : |coset cap pi_9| = 1   |coset cap PSL| = 9  -> the cut is 1/9, not vacuous
+     e0=3 : |coset cap pi_9| = 1   |coset cap PSL| = 9  -> the cut is 1/9, not vacuous
+     e0=4 : |coset cap pi_9| = 1   |coset cap PSL| = 9  -> the cut is 1/9, not vacuous
+     e0=5 : |coset cap pi_9| = 1   |coset cap PSL| = 9  -> the cut is 1/9, not vacuous
+     e0=6 : |coset cap pi_9| = 1   |coset cap PSL| = 9  -> the cut is 1/9, not vacuous
+     e0=7 : |coset cap pi_9| = 1   |coset cap PSL| = 9  -> the cut is 1/9, not vacuous
+     e0=8 : |coset cap pi_9| = 1   |coset cap PSL| = 9  -> the cut is 1/9, not vacuous

@@ -1,0 +1,50 @@
+[
+  {
+    "p": 19,
+    "i2_Qp": 61732,
+    "i3_Qp": 137181,
+    "Qp_order": 23457780,
+    "U_exact_rational": "1411409582/1954815",
+    "U_float": 722.016959149587,
+    "U_measured_6dp": "722.016959",
+    "U_frozen_prediction_6dp": "722.016959",
+    "exact_match_6dp": true,
+    "diff_measured_minus_predicted": 1.4958698102418566e-07
+  },
+  {
+    "p": 23,
+    "i2_Qp": 133838,
+    "i3_Qp": 267675,
+    "Qp_order": 73878024,
+    "U_exact_rational": "5970847775/6156502",
+    "U_float": 969.8442029256224,
+    "U_measured_6dp": "969.844203",
+    "U_frozen_prediction_6dp": "969.844196",
+    "exact_match_6dp": false,
+    "diff_measured_minus_predicted": 6.925622415110411e-06
+  },
+  {
+    "p": 29,
+    "i2_Qp": 365836,
+    "i3_Qp": 682893,
+    "Qp_order": 297058020,
+    "U_exact_rational": "41637807258/24754835",
+    "U_float": 1682.0070607620694,
+    "U_measured_6dp": "1682.007061",
+    "U_frozen_prediction_6dp": "1682.007057",
+    "exact_match_6dp": false,
+    "diff_measured_minus_predicted": 3.7620693547069095e-06
+  },
+  {
+    "p": 31,
+    "i2_Qp": 446866,
+    "i3_Qp": 953313,
+    "Qp_order": 443290080,
+    "U_exact_rational": "71000527843/36940840",
+    "U_float": 1922.0063172088128,
+    "U_measured_6dp": "1922.006317",
+    "U_frozen_prediction_6dp": "1922.006317",
+    "exact_match_6dp": true,
+    "diff_measured_minus_predicted": 2.0881270756945014e-07
+  }
+]

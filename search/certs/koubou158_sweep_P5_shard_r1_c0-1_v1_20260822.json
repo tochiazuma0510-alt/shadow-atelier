@@ -1,0 +1,61 @@
+{
+  "schema": "shadow-atelier/koubou158-sweep-P5-shard/v1",
+  "namespace": "koubou158_sweep_*",
+  "lane": "koubou160-bsweep-v1 / koubou158-sweep-sharded-v1 (GHA)",
+  "generated_at_unix": 1787331525.5212917,
+  "shard": {
+    "roof_index": 1,
+    "corr_start": 0,
+    "corr_end": 1
+  },
+  "roof_wiring_check": {
+    "roof_a": 0,
+    "roof_b": 1,
+    "digest_a": {
+      "raw_entry_count": 80,
+      "L1_entry_count": 60,
+      "digest": "c91199e3d0467a0943e0ebeebe6eab17d41e717ebefdcc90bd66f862ae98a523"
+    },
+    "digest_b": {
+      "raw_entry_count": 72,
+      "L1_entry_count": 53,
+      "digest": "c7e69eeda360d2e7ad838d80b67a2740f5e942d9e548105ecf1cbff3733f8210"
+    },
+    "wired": true
+  },
+  "branch_results": [
+    {
+      "status": "DEAD",
+      "killer_target": "T6_hexagon_1_coface_0",
+      "n_targets_tested": 1,
+      "roof_index": 1,
+      "correction_index": 0,
+      "wall_seconds": 19.42418122291565
+    }
+  ],
+  "branch_results_full": [
+    {
+      "status": "DEAD",
+      "killer_target": "T6_hexagon_1_coface_0",
+      "n_targets_tested": 1,
+      "per_target": [
+        {
+          "target": "T6_hexagon_1_coface_0",
+          "r108": 2012,
+          "r109": 2013,
+          "NM": true,
+          "wall_seconds": 19.423526287078857
+        }
+      ],
+      "roof_index": 1,
+      "correction_index": 0,
+      "wall_seconds": 19.42418122291565
+    }
+  ],
+  "n_branches": 1,
+  "n_DEAD": 1,
+  "n_ALIVE_L1": 0,
+  "verdict": "shard roof=1 corrections=[0,1): 1 DEAD, 0 ALIVE-L1 (out of 1 branches). claim boundary: DEAD is L1/registered-108-seed-family only (design doc sec 0 correction 3); ALIVE-L1 needs L0/L2/L3 promotion (P6) before being treated as a real candidate.",
+  "claim_boundary_same_line_as_verdict": "shard roof=1 corrections=[0,1): 1 DEAD, 0 ALIVE-L1 (out of 1 branches). claim boundary: DEAD is L1/registered-108-seed-family only (design doc sec 0 correction 3); ALIVE-L1 needs L0/L2/L3 promotion (P6) before being treated as a real candidate.",
+  "wall_seconds": 19.57053542137146
+}

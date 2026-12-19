@@ -1,0 +1,1 @@
+{"E_order": 32256, "V_order": 64, "all_checks_true": true, "bijective": 432, "complete": true, "elapsed_ms": 89788, "lift_pairs": 512, "output": "search/certs/d972_phase2b_nonsplit_v1_check_20260813.json", "processed": 432, "raw_image_size": 972, "schema": "d972_phase2b_nonsplit_check_checkpoint/v1", "source_shadows": 432, "stage": "complete", "total": 432, "well_defined": 432}

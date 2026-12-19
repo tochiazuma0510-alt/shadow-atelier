@@ -1,0 +1,493 @@
+{
+ "BR1_lambda_check": "1953125/2519424",
+ "D9_order": 18,
+ "G_C2_dih_verdict": "PASS",
+ "L_dih": [
+  6,
+  7,
+  8,
+  9,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "L_dih_is_SH_power": [
+  5
+ ],
+ "L_dih_pin_i_count": 9,
+ "L_dih_pin_i_ii_count": 1,
+ "P_of_s_coeffs_ascending": [
+  256,
+  0,
+  -576,
+  0,
+  432,
+  0,
+  -120,
+  0,
+  9,
+  0
+ ],
+ "T9_coeffs_ascending": [
+  0,
+  9,
+  0,
+  -120,
+  0,
+  432,
+  0,
+  -576,
+  0,
+  256
+ ],
+ "X_geom_dih_predicted": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  1
+ ],
+ "Xbar_dih": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  1
+ ],
+ "Y_geom_dih_equals_INV": true,
+ "Y_geom_dih_predicted": [
+  1,
+  9,
+  8,
+  7,
+  6,
+  5,
+  4,
+  3,
+  2
+ ],
+ "Ybar_dih": [
+  2,
+  1,
+  9,
+  8,
+  7,
+  6,
+  5,
+  4,
+  3
+ ],
+ "c_dih_class_mod_9th": 4,
+ "c_dih_class_mod_cubes": 4,
+ "c_dih_factorisation": {
+  "2": -7
+ },
+ "c_dih_mu1": "1/128",
+ "c_dih_mu1_series_phi_over_s9": [
+  "1/128",
+  "0",
+  "9/512",
+  "0",
+  "27/1024",
+  "0",
+  "273/8192",
+  "0",
+  "315/8192",
+  "-1/32768",
+  "1377/32768",
+  "-9/65536"
+ ],
+ "c_dih_mu2": "-1/128",
+ "cycle_types": {
+  "Xbar_dih": [
+   9
+  ],
+  "Ybar_dih": [
+   2,
+   2,
+   2,
+   2,
+   1
+  ],
+  "z_dih": [
+   2,
+   2,
+   2,
+   2,
+   1
+  ]
+ },
+ "d00_L_shift_invariant_chi19": true,
+ "d00_L_shift_invariant_chi7": false,
+ "d00_at_chi1_equals_e": true,
+ "d00_closed_form_B_dir1": "d_00 = e_dih (mod 9) in ALL 12 layers -- the chi-dependence cancels because L_dih = SH^5 satisfies 10 = 1 mod 9; paper derivation: rho: j -> chi j + 5(1-chi) - e, rho^-1 Ybar_dih rho : j -> 1 - 2e - j, pi = r^a : j -> 1 - 2a - j  =>  a = e.",
+ "d00_closed_form_holds": true,
+ "d00_four_combinations_chi19": {
+  "A_dir1": [
+   0,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1
+  ],
+  "A_dir2": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "B_dir1": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "B_dir2": [
+   0,
+   8,
+   7,
+   6,
+   5,
+   4,
+   3,
+   2,
+   1
+  ]
+ },
+ "d00_table_B_dir1": {
+  "0": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "11": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "12": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "14": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "15": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "17": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "2": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "3": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "5": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "6": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "8": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "9": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "d00_with_z_as_Y_chi19": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "d9coords_selftest": {
+  "Ybar_dih": [
+   8,
+   1
+  ],
+  "r": [
+   1,
+   0
+  ],
+  "s": [
+   0,
+   1
+  ],
+  "z_dih": [
+   7,
+   1
+  ]
+ },
+ "frame_ledger_c_dih": "c_dih = (phi_dih/s^9)(P_0) with phi_dih the Belyi map whose TOTALLY RAMIFIED point sits over 0 and s = 1/x. This is the Lemma-BR c_0 frame, and it coincides with convention D's u := lim_{s->0} t/s^n because there t IS phi_dih. NOT the u_0 frame.",
+ "numerical_monodromy": {
+  "1": {
+   "c_dih": "1/128",
+   "cc_is_INV": true,
+   "complex_conjugation": [
+    1,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2
+   ],
+   "labelling_min_margin": 9307.3670118986,
+   "m_gamma_0": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    1
+   ],
+   "m_gamma_0_is_SH": true,
+   "m_gamma_1": [
+    1,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2
+   ],
+   "m_gamma_1_is_INV": true,
+   "m_gamma_1_reflection_c": [
+    0
+   ],
+   "steps": 6496,
+   "worst_swap_ratio": 0.05472014602580903
+  },
+  "2": {
+   "c_dih": "-1/128",
+   "cc_is_INV": true,
+   "complex_conjugation": [
+    1,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2
+   ],
+   "labelling_min_margin": 9307.367011772081,
+   "m_gamma_0": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    1
+   ],
+   "m_gamma_0_is_SH": true,
+   "m_gamma_1": [
+    1,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2
+   ],
+   "m_gamma_1_is_INV": true,
+   "m_gamma_1_reflection_c": [
+    0
+   ],
+   "steps": 6496,
+   "worst_swap_ratio": 0.05472014602580903
+  }
+ },
+ "passport": "([9], [2^4,1], [2^4,1])  genus 0",
+ "passport_factorisation_T9_minus_1": true,
+ "passport_factorisation_T9_plus_1": true,
+ "rho_mir_dih": [
+  2,
+  1,
+  9,
+  8,
+  7,
+  6,
+  5,
+  4,
+  3
+ ],
+ "rho_mir_dih_count_in_S9": 1,
+ "rho_mir_dih_equals_Ybar_dih": true,
+ "x_equation_gate_dir1": {
+  "0": true,
+  "2": true,
+  "3": true,
+  "5": true,
+  "6": true,
+  "8": true,
+  "9": true,
+  "11": true,
+  "12": true,
+  "14": true,
+  "15": true,
+  "17": true
+ },
+ "x_equation_gate_dir2": {
+  "0": true,
+  "2": false,
+  "3": false,
+  "5": false,
+  "6": false,
+  "8": true,
+  "9": true,
+  "11": false,
+  "12": false,
+  "14": false,
+  "15": false,
+  "17": true
+ },
+ "z_dih": [
+  3,
+  2,
+  1,
+  9,
+  8,
+  7,
+  6,
+  5,
+  4
+ ],
+ "zyx_is_id": true
+}

@@ -1,0 +1,84 @@
+{
+    "  noise floor used: 10^(-D/2), D from the production cert": [
+        -9.096275376455148,
+        18.192550752910297
+    ],
+    "KMSV hyperelliptic test: residual (rms)": 0.4802762680409025,
+    "  log10(sigma_j / sigma_1)": [
+        0,
+        -0.23,
+        -0.33,
+        -0.4,
+        -0.46,
+        -77.09
+    ],
+    "  smallest pivot norm (log10)": -76.45,
+    "N_at_R2_rel": 1.406294168591291e-20,
+    "Q|_{G=c_inf H}  coefficients [F^0..F^4]": [
+        1.5130662046709423e-18,
+        5.791955722186631,
+        2.0523965100139763,
+        1.0,
+        3.30994899404973e-24
+    ],
+    "  |N(R_1)| / max term": 1.1606467826593e-19,
+    "  ** the drop detector is inapplicable here (see DETECTOR NOTE) **": true,
+    "  ABSOLUTE criterion: kernel dim = #pivots below the floor": 0,
+    "MU-H' POSITIVE side: hyperelliptic model (1,x,x^2)": [
+        5,
+        1
+    ],
+    "  pivot norms (log10)": [
+        0.65,
+        0.43,
+        0.4,
+        0.23,
+        0.1,
+        0.01
+    ],
+    "KMSV hyperelliptic test: least-squares residual (max)": 1.2255275228653626,
+    "MU-H' verdict on our curve: NOT hyperelliptic": true,
+    "N_at_R1_rel": 1.1606467826593e-19,
+    "MU-H' discriminator has BOTH sides (fires / does not fire)": true,
+    "  (largest-gap DROP detector would have said rank)": 1,
+    "  R_1, R_2 (F-coordinates)": [
+        [
+            0.8428629538964031,
+            1.449544587760693
+        ],
+        [
+            -0.3344694213909961,
+            -3.4379780039012044
+        ]
+    ],
+    "  |N(R_2)| / max term": 1.406294168591291e-20,
+    "  sigma_min / sigma_max": 8.051664067539125e-78,
+    "  |F^4| and |F^0| (predicted 0)": [
+        3.30994899404973e-24,
+        1.5130662046709423e-18
+    ],
+    "  |Q(R_1)| / max term (sanity)": 1.8790009819246918e-19,
+    "MU-H' NEGATIVE side: our curve, Sym^2 monomials": 6,
+    "  => no y^2 + u(x)y = v(x) relation (residual is O(1))": true,
+    "  |Q(R_2)| / max term (sanity)": 3.670766030312816e-20,
+    "  the detected conic (normalised at g^2)": [
+        [
+            [
+                0,
+                2,
+                0
+            ],
+            1,
+            0
+        ],
+        [
+            [
+                1,
+                0,
+                1
+            ],
+            -1,
+            0
+        ]
+    ]
+}

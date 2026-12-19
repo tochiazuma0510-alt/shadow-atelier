@@ -1,0 +1,184 @@
+{
+  "schema": "hsp7-join-checker-fixtures/v1",
+  "checker_script": "search/probe/hsp7_mainrun/join_checker.py",
+  "checker_script_sha256": "657aeea8c7069e41769a36f846233dddcde5288bf40e0206d4cc67223ceb06e3",
+  "fixture_generator_script": "search/probe/hsp7_mainrun/join_fixtures_gen.py",
+  "fixture_generator_script_sha256": "568905143bfcbfb40a088181b7a6057da462fc48d9409f5c363a9ea94e401140",
+  "rows": [
+    {
+      "fixture": "good",
+      "fixture_path": "search/probe/hsp7_mainrun/join_fixtures/good.json",
+      "fixture_sha256": "63e484e3cf7055350c90f729c1e6d0e5ef31211d19507af552d13494e949b683",
+      "expected_verdict": "PASS",
+      "expected_reason": null,
+      "observed_verdict": "PASS",
+      "observed_reason": "complete_partition_no_conflicts",
+      "observed_detail": {
+        "total_flat_indices": 5,
+        "shard_count": 2
+      },
+      "pass": true,
+      "canonical_sort_hash": "40faff3a985b6d590b0e97470d370dbbdda305d39f7b07c41f2b488ffb1c599a"
+    },
+    {
+      "fixture": "reorder",
+      "fixture_path": "search/probe/hsp7_mainrun/join_fixtures/reorder.json",
+      "fixture_sha256": "13bb587dc02dfa049a02bc85ae41853b51754833977d396c5771026d7890b14d",
+      "expected_verdict": "PASS",
+      "expected_reason": null,
+      "observed_verdict": "PASS",
+      "observed_reason": "complete_partition_no_conflicts",
+      "observed_detail": {
+        "total_flat_indices": 5,
+        "shard_count": 2
+      },
+      "pass": true,
+      "canonical_sort_hash": "40faff3a985b6d590b0e97470d370dbbdda305d39f7b07c41f2b488ffb1c599a"
+    },
+    {
+      "fixture": "missing_shard",
+      "fixture_path": "search/probe/hsp7_mainrun/join_fixtures/missing_shard.json",
+      "fixture_sha256": "dd45b2c4cbceea816676f358a6a6df713ea7426c7d88fd4df13824811c4b0861",
+      "expected_verdict": "STOP",
+      "expected_reason": "COVERAGE_GAP",
+      "observed_verdict": "STOP",
+      "observed_reason": "COVERAGE_GAP",
+      "observed_detail": {
+        "expected_total": 5,
+        "got_covered_upto": 3,
+        "note": "coverage ends before universe.total_flat_indices -- likely a missing shard"
+      },
+      "pass": true
+    },
+    {
+      "fixture": "missing_candidate_key",
+      "fixture_path": "search/probe/hsp7_mainrun/join_fixtures/missing_candidate_key.json",
+      "fixture_sha256": "36c8d41b90df0a03edfcf2e6ab59fb82063015ae110a115b7da3dadf4a035222",
+      "expected_verdict": "STOP",
+      "expected_reason": "CANDIDATE_KEY_MISSING",
+      "observed_verdict": "STOP",
+      "observed_reason": "CANDIDATE_KEY_MISSING",
+      "observed_detail": {
+        "expected_total": 5,
+        "got_total": 4,
+        "missing_flat_indices": [
+          4
+        ]
+      },
+      "pass": true
+    },
+    {
+      "fixture": "duplicate_key",
+      "fixture_path": "search/probe/hsp7_mainrun/join_fixtures/duplicate_key.json",
+      "fixture_sha256": "397b66aa619da3fba3c6f0281de832de4a8b68d735da70772366007e36e9cf4f",
+      "expected_verdict": "STOP",
+      "expected_reason": "DUPLICATE_CANDIDATE_KEY",
+      "observed_verdict": "STOP",
+      "observed_reason": "DUPLICATE_CANDIDATE_KEY",
+      "observed_detail": {
+        "note": "same candidate key value assigned to two different flat indices",
+        "duplicated_keys_flat_indices": {
+          "(('e1', 1), ('m', 0))": [
+            1,
+            4
+          ]
+        }
+      },
+      "pass": true
+    },
+    {
+      "fixture": "overlap",
+      "fixture_path": "search/probe/hsp7_mainrun/join_fixtures/overlap.json",
+      "fixture_sha256": "8fa6586ae57d91ce5da8b317da879a87c447d82cf066f8ce9d4d1759d30bdf75",
+      "expected_verdict": "STOP",
+      "expected_reason": "INDEX_RANGE_OVERLAP",
+      "observed_verdict": "STOP",
+      "observed_reason": "INDEX_RANGE_OVERLAP",
+      "observed_detail": {
+        "shard_a": {
+          "shard_id": "shard0",
+          "range": [
+            0,
+            2
+          ]
+        },
+        "shard_b": {
+          "shard_id": "shard1",
+          "range": [
+            2,
+            4
+          ]
+        }
+      },
+      "pass": true
+    },
+    {
+      "fixture": "pcgs_endian_mismatch",
+      "fixture_path": "search/probe/hsp7_mainrun/join_fixtures/pcgs_endian_mismatch.json",
+      "fixture_sha256": "a197dbf29ab45f72d34872437b63cc797f8d8fd75a0536fc49b5e21f10c58774",
+      "expected_verdict": "STOP",
+      "expected_reason": "PCGS_ENDIAN_MISMATCH",
+      "observed_verdict": "STOP",
+      "observed_reason": "PCGS_ENDIAN_MISMATCH",
+      "observed_detail": {
+        "shard_id": "shard1",
+        "expected": {
+          "pcgs_id": "toy_pcgs_v1",
+          "endian": "big"
+        },
+        "actual": {
+          "pcgs_id": "toy_pcgs_v2_DIFFERENT",
+          "endian": "little"
+        }
+      },
+      "pass": true
+    },
+    {
+      "fixture": "same_flat_index_different_key",
+      "fixture_path": "search/probe/hsp7_mainrun/join_fixtures/same_flat_index_different_key.json",
+      "fixture_sha256": "ef8734ec2666ebae8c0ec042a27813934435a647afcd51b01492088eec2affbd",
+      "expected_verdict": "STOP",
+      "expected_reason": "FLAT_INDEX_KEY_CONFLICT",
+      "observed_verdict": "STOP",
+      "observed_reason": "FLAT_INDEX_KEY_CONFLICT",
+      "observed_detail": {
+        "flat_index": 2,
+        "shard_a": {
+          "shard_id": "shard0",
+          "key": {
+            "e1": 2,
+            "m": 0
+          }
+        },
+        "shard_b": {
+          "shard_id": "shard1",
+          "key": {
+            "e1": 9,
+            "m": 9
+          }
+        }
+      },
+      "pass": true
+    },
+    {
+      "fixture": "receipt_missing_field",
+      "fixture_path": "search/probe/hsp7_mainrun/join_fixtures/receipt_missing_field.json",
+      "fixture_sha256": "216a78e732023ece696ae1664454a22d6a7e194e959c7bc8005a5b8280a412f7",
+      "expected_verdict": "STOP",
+      "expected_reason": "RECEIPT_FIELD_MISSING",
+      "observed_verdict": "STOP",
+      "observed_reason": "RECEIPT_FIELD_MISSING",
+      "observed_detail": {
+        "shard_id": "shard1",
+        "missing_fields": [
+          "sha"
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "reorder_canonical_hash_matches_good": true,
+  "good_canonical_sort_hash": "40faff3a985b6d590b0e97470d370dbbdda305d39f7b07c41f2b488ffb1c599a",
+  "reorder_canonical_sort_hash": "40faff3a985b6d590b0e97470d370dbbdda305d39f7b07c41f2b488ffb1c599a",
+  "overall_pass": true
+}

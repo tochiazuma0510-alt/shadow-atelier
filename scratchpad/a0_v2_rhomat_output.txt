@@ -1,0 +1,4 @@
+[  15.2s] both BFS done
+[  16.0s] rank 505 reached after scanning 1628 Q0-chords (BFS order); last pivot chord vertex index 12368
+pivot chord list canonical sha256: b2f15a9ae1c885d7d3fbe270df019f3c818a19bb4f746efcac0d74b793087cd7
+[  16.0s] A0V2_RHOMAT_DONE

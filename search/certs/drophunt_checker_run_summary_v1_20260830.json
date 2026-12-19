@@ -1,0 +1,17 @@
+{
+  "schema":"drophunt-checker-run-summary/v1",
+  "lins100_search_elapsed_ms":7263,
+  "total_elapsed_ms":7263,
+  "windows":[
+{"label":"cheap1_fib2","b3_index":96,"K_ord":18,"F2":2,"F3_fib":2,"seed":"row36","evaluated":2,"expected":2,"valid":1,"elapsed_ms":1664,"receipt_path":"search/certs/drophunt_checker_receipt_cheap1_fib2_row36_v1_20260830.json","receipt_sha256":"9b1f8d46680a7b0ea3cd0e159671147e7ea794b8e0c47f01a11add4d17603d04"},
+{"label":"cheap1_fib2","b3_index":96,"K_ord":18,"F2":2,"F3_fib":2,"seed":"row71","evaluated":2,"expected":2,"valid":1,"elapsed_ms":8,"receipt_path":"search/certs/drophunt_checker_receipt_cheap1_fib2_row71_v1_20260830.json","receipt_sha256":"2780f219ead57f56298699e7918b8c31a49db8e6e33e1720457a891387db7cc7"},
+{"label":"cheap2_fib3","b3_index":12,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row36","evaluated":3,"expected":3,"valid":1,"elapsed_ms":861,"receipt_path":"search/certs/drophunt_checker_receipt_cheap2_fib3_row36_v1_20260830.json","receipt_sha256":"b7b61be24276d7eadd64bb5aacade951c5ad96c2d7efd74ba1535ad3d1dd12ef"},
+{"label":"cheap2_fib3","b3_index":12,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row71","evaluated":3,"expected":3,"valid":1,"elapsed_ms":2,"receipt_path":"search/certs/drophunt_checker_receipt_cheap2_fib3_row71_v1_20260830.json","receipt_sha256":"ec9f56a9c7075dd88c2f79a4ace5a752796d089ac1533dc8e6ee3df83f526f1b"},
+{"label":"cheap3_fib3","b3_index":18,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row36","evaluated":3,"expected":3,"valid":1,"elapsed_ms":510,"receipt_path":"search/certs/drophunt_checker_receipt_cheap3_fib3_row36_v1_20260830.json","receipt_sha256":"4a09c028a125c13e3880f55f4ce8b44a5abebedff9ca43bd7d97d6e8d9b349e6"},
+{"label":"cheap3_fib3","b3_index":18,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row71","evaluated":3,"expected":3,"valid":1,"elapsed_ms":1,"receipt_path":"search/certs/drophunt_checker_receipt_cheap3_fib3_row71_v1_20260830.json","receipt_sha256":"1d6cf205000964d265b510c71b3f7a86bde744ab55e78dcea1e90138e0de412f"},
+{"label":"L3_fib3_K2ingredient","b3_index":3,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row36","evaluated":3,"expected":3,"valid":1,"elapsed_ms":660,"receipt_path":"search/certs/drophunt_checker_receipt_L3_fib3_K2ingredient_row36_v1_20260830.json","receipt_sha256":"ef8f81646d2fd904422bf0a634635f6dec925ed702ed9deaa0275a1352d63b0c"},
+{"label":"L3_fib3_K2ingredient","b3_index":3,"K_ord":18,"F2":3,"F3_fib":3,"seed":"row71","evaluated":3,"expected":3,"valid":1,"elapsed_ms":1,"receipt_path":"search/certs/drophunt_checker_receipt_L3_fib3_K2ingredient_row71_v1_20260830.json","receipt_sha256":"b8a5844f5df44b54cdbff34f9b7b6c21b9e02fba03b67af55ae6dcf2053f9fa3"},
+{"label":"fib4_kordvalidated","b3_index":48,"K_ord":36,"F2":2,"F3_fib":4,"seed":"row36","evaluated":4,"expected":4,"valid":2,"elapsed_ms":964,"receipt_path":"search/certs/drophunt_checker_receipt_fib4_kordvalidated_row36_v1_20260830.json","receipt_sha256":"381b0e53f36407a0ba18bbb026e3bcfdc67d80ac5efe378e78be071bb26f2b61"},
+{"label":"fib4_kordvalidated","b3_index":48,"K_ord":36,"F2":2,"F3_fib":4,"seed":"row71","evaluated":4,"expected":4,"valid":2,"elapsed_ms":5,"receipt_path":"search/certs/drophunt_checker_receipt_fib4_kordvalidated_row71_v1_20260830.json","receipt_sha256":"1ed88da49cb8d8e5c11ed6d989f682e48d0662369094c453e2b725d791d6f57f"}
+  ]
+}

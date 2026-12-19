@@ -1,0 +1,700 @@
+{
+ "schema": "pilot2-ben6-e-conn/v1",
+ "part_A_group_theory": {
+  "G_order": 504,
+  "N_S9_of_G_order": 1512,
+  "index": 3,
+  "cycle_types_in_PSL28": {
+   "[1, 1, 1, 1, 1, 1, 1, 1, 1]": 1,
+   "[2, 2, 2, 2, 1]": 63,
+   "[3, 3, 3]": 56,
+   "[7, 1, 1]": 216,
+   "[9]": 168
+  },
+  "cycle_types_in_PGammaL_minus_PSL": {
+   "[3, 3, 1, 1, 1]": 168,
+   "[6, 2, 1]": 504,
+   "[9]": 336
+  },
+  "types_only_in_PSL": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   [
+    3,
+    3,
+    3
+   ],
+   [
+    7,
+    1,
+    1
+   ]
+  ],
+  "types_only_outside_PSL": [
+   [
+    3,
+    3,
+    1,
+    1,
+    1
+   ],
+   [
+    6,
+    2,
+    1
+   ]
+  ],
+  "types_in_both": [
+   [
+    9
+   ]
+  ],
+  "element_orders_PSL28": [
+   1,
+   2,
+   3,
+   7,
+   9
+  ],
+  "element_orders_PGammaL28": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   9
+  ],
+  "PGammaL_inside_A9": true
+ },
+ "setup": {
+  "chart": "X_4 = 1 ; (a,v,b) = (X1,X2,X3)/X4  -- the hyperplane X_4=0 meets X only in {P_0,R}",
+  "Q_aff": "8*a*b + 6*b**2 - 8*v**2 + 6*v - 9",
+  "C_aff": "32*a**2 + 54*b**2 - 32*v**3 - 48*v**2 - 54*v - 45",
+  "B_aff": "256*a**3 + 1152*a*v**2 + 432*a*v + 540*a + 108*b**3 + 432*b*v**2 - 648*b*v + 1539*b - 1728",
+  "k": "-3456",
+  "fibre_ideal": "< Q_aff , C_aff , k - t0*B_aff >  (= phi^{-1}(t0) in this chart)"
+ },
+ "part_B_fibre_polynomials": {
+  "3": {
+   "t0": "3",
+   "n_gens": 3,
+   "gen_var_sets": [
+    [
+     "a",
+     "v"
+    ],
+    [
+     "b",
+     "v"
+    ],
+    [
+     "v"
+    ]
+   ],
+   "shape_position": true,
+   "degree": 9,
+   "coeffs_desc": [
+    262144,
+    -44236800,
+    -79626240,
+    -338411520,
+    -323979264,
+    -661768704,
+    -279749376,
+    -427882176,
+    -68628060,
+    -77635179
+   ],
+   "irreducible_over_Q": true,
+   "squarefree": true,
+   "disc_is_square": true,
+   "disc_factorisation": "{2: 304, 3: 50, 5: 2, 37: 2, 263: 2, 503: 2}",
+   "seconds": 0.12
+  },
+  "5": {
+   "t0": "5",
+   "n_gens": 3,
+   "gen_var_sets": [
+    [
+     "a",
+     "v"
+    ],
+    [
+     "b",
+     "v"
+    ],
+    [
+     "v"
+    ]
+   ],
+   "shape_position": true,
+   "degree": 9,
+   "coeffs_desc": [
+    6553600,
+    -280166400,
+    -339148800,
+    -2060697600,
+    -1596672000,
+    -3828902400,
+    -1477958400,
+    -2401617600,
+    -376674300,
+    -299568699
+   ],
+   "irreducible_over_Q": true,
+   "squarefree": true,
+   "disc_is_square": true,
+   "disc_factorisation": "{2: 312, 3: 54, 5: 16, 19: 2, 503: 2, 743: 2}",
+   "seconds": 0.09
+  },
+  "7": {
+   "t0": "7",
+   "n_gens": 3,
+   "gen_var_sets": [
+    [
+     "a",
+     "v"
+    ],
+    [
+     "b",
+     "v"
+    ],
+    [
+     "v"
+    ]
+   ],
+   "shape_position": true,
+   "degree": 9,
+   "coeffs_desc": [
+    321126400,
+    -8410300416,
+    -5982584832,
+    -59760820224,
+    -36358834176,
+    -105729587712,
+    -36898364160,
+    -64256649408,
+    -9833705532,
+    -5827902291
+   ],
+   "irreducible_over_Q": true,
+   "squarefree": true,
+   "disc_is_square": true,
+   "disc_factorisation": "{2: 304, 3: 74, 5: 10, 7: 16, 47: 2, 541: 2, 1373147: 2}",
+   "seconds": 0.1
+  },
+  "1/5": {
+   "t0": "1/5",
+   "n_gens": 3,
+   "gen_var_sets": [
+    [
+     "a",
+     "v"
+    ],
+    [
+     "b",
+     "v"
+    ],
+    [
+     "v"
+    ]
+   ],
+   "shape_position": true,
+   "degree": 9,
+   "coeffs_desc": [
+    262144,
+    3473408,
+    15794176,
+    31342592,
+    51738624,
+    72893952,
+    38939904,
+    51409728,
+    8737956,
+    -944641683
+   ],
+   "irreducible_over_Q": true,
+   "squarefree": true,
+   "disc_is_square": true,
+   "disc_factorisation": "{2: 312, 3: 30, 5: 8, 743: 2, 1997: 2}",
+   "seconds": 0.1
+  },
+  "-2": {
+   "t0": "-2",
+   "n_gens": 3,
+   "gen_var_sets": [
+    [
+     "a",
+     "v"
+    ],
+    [
+     "b",
+     "v"
+    ],
+    [
+     "v"
+    ]
+   ],
+   "shape_position": true,
+   "degree": 9,
+   "coeffs_desc": [
+    1048576,
+    8847360,
+    53084160,
+    86261760,
+    167215104,
+    213871104,
+    122052096,
+    154944576,
+    26768880,
+    -110318841
+   ],
+   "irreducible_over_Q": true,
+   "squarefree": true,
+   "disc_is_square": true,
+   "disc_factorisation": "{2: 264, 3: 74, 5: 2, 263: 2, 1601: 2}",
+   "seconds": 0.09
+  },
+  "2": {
+   "t0": "2",
+   "n_gens": 3,
+   "gen_var_sets": [
+    [
+     "a",
+     "b",
+     "v"
+    ],
+    [
+     "b",
+     "v"
+    ],
+    [
+     "v"
+    ]
+   ],
+   "shape_position": false,
+   "degree": 4,
+   "coeffs_desc": [
+    256,
+    256,
+    864,
+    144,
+    369
+   ],
+   "irreducible_over_Q": true,
+   "squarefree": true,
+   "disc_is_square": true,
+   "disc_factorisation": "{2: 48, 3: 6}",
+   "seconds": 0.02
+  }
+ },
+ "t0_2_is_a_fixed_point_of_the_S3_action": "phi o iota = phi/(phi-1) fixes t=2; the S_3-orbit of 2 is {2,1/2,-1}",
+ "part_C_frobenius_census": {
+  "3": {
+   "prime_bound": 20000,
+   "good_primes": 2256,
+   "observed_patterns": {
+    "[2, 2, 2, 2, 1]": 101,
+    "[3, 3, 1, 1, 1]": 251,
+    "[3, 3, 3]": 84,
+    "[6, 2, 1]": 742,
+    "[7, 1, 1]": 326,
+    "[9]": 752
+   },
+   "all_observed_lie_in_PGammaL": true,
+   "n_alien": 0,
+   "alien_primes": [],
+   "n_psl_only": 511,
+   "n_outside_only": 993,
+   "n_ambiguous": 752,
+   "patterns_outside_PSL_observed": [
+    [
+     3,
+     3,
+     1,
+     1,
+     1
+    ],
+    [
+     6,
+     2,
+     1
+    ]
+   ],
+   "patterns_in_PSL_not_observed": [
+    [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "example_primes_outside_only": [
+    13,
+    29,
+    31,
+    43,
+    47,
+    59,
+    67,
+    79,
+    103,
+    131,
+    137,
+    139,
+    149,
+    151,
+    173
+   ],
+   "example_primes_psl_only": [
+    17,
+    53,
+    73,
+    109,
+    127,
+    163,
+    181,
+    197,
+    199,
+    251,
+    307,
+    379,
+    397,
+    449,
+    467
+   ],
+   "CONN2_unambiguous_primes": 1504,
+   "CONN2_consistent": 1504,
+   "CONN2_violations": 0,
+   "CONN2_violation_examples": [],
+   "CONN2_rule": "Frob_p in PSL(2,8)  <=>  p = +-1 mod 9  (i.e. p splits completely in Q(zeta_9)^+)",
+   "CONN2_rival_conductors_match_rate": {
+    "7": "854/1504",
+    "9": "1504/1504",
+    "13": "814/1503",
+    "19": "825/1504",
+    "31": "852/1503",
+    "37": "831/1504",
+    "43": "839/1503",
+    "61": "807/1504",
+    "63": "1178/1504",
+    "67": "834/1503",
+    "73": "823/1503",
+    "79": "847/1503",
+    "91": "0/0",
+    "97": "826/1504",
+    "103": "831/1503",
+    "109": "842/1503",
+    "117": "0/0",
+    "127": "829/1503"
+   }
+  },
+  "5": {
+   "prime_bound": 20000,
+   "good_primes": 2256,
+   "observed_patterns": {
+    "[1, 1, 1, 1, 1, 1, 1, 1, 1]": 1,
+    "[2, 2, 2, 2, 1]": 81,
+    "[3, 3, 1, 1, 1]": 228,
+    "[3, 3, 3]": 85,
+    "[6, 2, 1]": 780,
+    "[7, 1, 1]": 319,
+    "[9]": 762
+   },
+   "all_observed_lie_in_PGammaL": true,
+   "n_alien": 0,
+   "alien_primes": [],
+   "n_psl_only": 486,
+   "n_outside_only": 1008,
+   "n_ambiguous": 762,
+   "patterns_outside_PSL_observed": [
+    [
+     3,
+     3,
+     1,
+     1,
+     1
+    ],
+    [
+     6,
+     2,
+     1
+    ]
+   ],
+   "patterns_in_PSL_not_observed": [],
+   "example_primes_outside_only": [
+    13,
+    23,
+    29,
+    31,
+    43,
+    67,
+    79,
+    83,
+    97,
+    101,
+    103,
+    113,
+    131,
+    149,
+    157
+   ],
+   "example_primes_psl_only": [
+    37,
+    73,
+    89,
+    107,
+    109,
+    181,
+    233,
+    251,
+    271,
+    307,
+    359,
+    379,
+    397,
+    431,
+    433
+   ],
+   "CONN2_unambiguous_primes": 1494,
+   "CONN2_consistent": 1494,
+   "CONN2_violations": 0,
+   "CONN2_violation_examples": [],
+   "CONN2_rule": "Frob_p in PSL(2,8)  <=>  p = +-1 mod 9  (i.e. p splits completely in Q(zeta_9)^+)",
+   "CONN2_rival_conductors_match_rate": {
+    "7": "830/1494",
+    "9": "1494/1494",
+    "13": "835/1493",
+    "19": "805/1494",
+    "31": "861/1493",
+    "37": "847/1493",
+    "43": "839/1493",
+    "61": "832/1494",
+    "63": "1177/1494",
+    "67": "835/1493",
+    "73": "816/1493",
+    "79": "832/1493",
+    "91": "0/0",
+    "97": "842/1493",
+    "103": "826/1493",
+    "109": "828/1493",
+    "117": "0/0",
+    "127": "835/1494"
+   }
+  },
+  "7": {
+   "prime_bound": 20000,
+   "good_primes": 2256,
+   "observed_patterns": {
+    "[1, 1, 1, 1, 1, 1, 1, 1, 1]": 2,
+    "[2, 2, 2, 2, 1]": 94,
+    "[3, 3, 1, 1, 1]": 252,
+    "[3, 3, 3]": 94,
+    "[6, 2, 1]": 773,
+    "[7, 1, 1]": 301,
+    "[9]": 740
+   },
+   "all_observed_lie_in_PGammaL": true,
+   "n_alien": 0,
+   "alien_primes": [],
+   "n_psl_only": 491,
+   "n_outside_only": 1025,
+   "n_ambiguous": 740,
+   "patterns_outside_PSL_observed": [
+    [
+     3,
+     3,
+     1,
+     1,
+     1
+    ],
+    [
+     6,
+     2,
+     1
+    ]
+   ],
+   "patterns_in_PSL_not_observed": [],
+   "example_primes_outside_only": [
+    13,
+    23,
+    29,
+    31,
+    41,
+    43,
+    59,
+    97,
+    103,
+    113,
+    137,
+    139,
+    151,
+    157,
+    167
+   ],
+   "example_primes_psl_only": [
+    37,
+    53,
+    71,
+    89,
+    107,
+    109,
+    127,
+    163,
+    179,
+    181,
+    233,
+    251,
+    271,
+    359,
+    431
+   ],
+   "CONN2_unambiguous_primes": 1516,
+   "CONN2_consistent": 1516,
+   "CONN2_violations": 0,
+   "CONN2_violation_examples": [],
+   "CONN2_rule": "Frob_p in PSL(2,8)  <=>  p = +-1 mod 9  (i.e. p splits completely in Q(zeta_9)^+)",
+   "CONN2_rival_conductors_match_rate": {
+    "7": "830/1516",
+    "9": "1516/1516",
+    "13": "819/1515",
+    "19": "847/1516",
+    "31": "859/1515",
+    "37": "862/1515",
+    "43": "838/1515",
+    "61": "847/1516",
+    "63": "1195/1516",
+    "67": "846/1516",
+    "73": "821/1516",
+    "79": "840/1516",
+    "91": "0/0",
+    "97": "832/1515",
+    "103": "841/1515",
+    "109": "851/1515",
+    "117": "0/0",
+    "127": "829/1515"
+   }
+  },
+  "1/5": {
+   "prime_bound": 20000,
+   "good_primes": 2257,
+   "observed_patterns": {
+    "[1, 1, 1, 1, 1, 1, 1, 1, 1]": 1,
+    "[2, 2, 2, 2, 1]": 81,
+    "[3, 3, 1, 1, 1]": 228,
+    "[3, 3, 3]": 85,
+    "[6, 2, 1]": 780,
+    "[7, 1, 1]": 320,
+    "[9]": 762
+   },
+   "all_observed_lie_in_PGammaL": true,
+   "n_alien": 0,
+   "alien_primes": [],
+   "n_psl_only": 487,
+   "n_outside_only": 1008,
+   "n_ambiguous": 762,
+   "patterns_outside_PSL_observed": [
+    [
+     3,
+     3,
+     1,
+     1,
+     1
+    ],
+    [
+     6,
+     2,
+     1
+    ]
+   ],
+   "patterns_in_PSL_not_observed": [],
+   "example_primes_outside_only": [
+    13,
+    23,
+    29,
+    31,
+    43,
+    67,
+    79,
+    83,
+    97,
+    101,
+    103,
+    113,
+    131,
+    149,
+    157
+   ],
+   "example_primes_psl_only": [
+    19,
+    37,
+    73,
+    89,
+    107,
+    109,
+    181,
+    233,
+    251,
+    271,
+    307,
+    359,
+    379,
+    397,
+    431
+   ],
+   "CONN2_unambiguous_primes": 1495,
+   "CONN2_consistent": 1495,
+   "CONN2_violations": 0,
+   "CONN2_violation_examples": [],
+   "CONN2_rule": "Frob_p in PSL(2,8)  <=>  p = +-1 mod 9  (i.e. p splits completely in Q(zeta_9)^+)",
+   "CONN2_rival_conductors_match_rate": {
+    "7": "831/1495",
+    "9": "1495/1495",
+    "13": "834/1494",
+    "19": "805/1494",
+    "31": "861/1494",
+    "37": "846/1494",
+    "43": "839/1494",
+    "61": "832/1495",
+    "63": "1178/1495",
+    "67": "835/1494",
+    "73": "817/1494",
+    "79": "831/1494",
+    "91": "0/0",
+    "97": "844/1494",
+    "103": "826/1494",
+    "109": "829/1494",
+    "117": "0/0",
+    "127": "837/1495"
+   }
+  }
+ },
+ "orbit_consistency_t0_3_vs_minus2": {
+  "reason": "-2 = 1/(1-3) lies in the S_3-orbit of 3, and the S_3-action on X is Q-rational (lemma RAT), so the two fibre polynomials must generate the SAME splitting field",
+  "primes_compared": 543,
+  "agree": 543,
+  "disagree": 0,
+  "examples": []
+ }
+}
