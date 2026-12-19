@@ -12150,10 +12150,8 @@ single transport repair required before continuation; it does not count the
 
   \[
     \bar U=
-    \bigoplus_{6\ {
-m PB3}}Y_3
-    \oplus\bigoplus_{5\ {
-m PB4}}Y_4^{\rm cen}
+    \bigoplus_{6\ {m PB3}}Y_3
+    \oplus\bigoplus_{5\ {m PB4}}Y_4^{\rm cen}
     \oplus\mathbf F_3^2.
   \]
 
