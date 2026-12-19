@@ -10667,4 +10667,252 @@ CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH
 
 CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_PAPER_PENDING_REVIEW; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_PAPER_PENDING_REVIEW; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; verified=false; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229;
 
+### F8.362 / Delta899 — 2026-12-19　導手229の五次分離。純三次の補正を消し、五角形の余核の一類に絞る
+
+**判定。** (867.3–4) の $\ell$ はまだ構成していない。存在・非存在とも **UNKNOWN**。一方、以下の紙上証明案により、(866.3) で残っていた純三次の格子は三重交換子だけで生成され、$\Pi$ 成分で三次の変更が五次障害に与える寄与は全て消える。さらに (38)–(39) の行空間を分数体まで広げても、それだけを使う分離は不可能となる。残るのは (40) を特定の直和因子に制限した写像の像への所属問題である。§6 で分離形式が存在する場合の最小分母の判定法と構成法を与える。§7 では (895.5) の非消滅から調べるべき行をさらに絞る。
+
+$$
+ \boxed{\quad P_3^{\rm pure}=J_3,\qquad I_0=I=0,\qquad
+          \Theta(w)=0,\qquad
+          \mathcal O(w)=3\,[v/3\bmod 3M]\ \in M/9M .\quad} \tag{899.1}
+$$
+
+最後の $3$ は $M/3M\hookrightarrow M/9M$ の埋め込みである。$v/3$ は $M$ の中で取る。**$v$ の法3像が零でも、$v/3$ の法3像はまだ決まらない。**
+
+**範囲と前提。** 係数環は $\mathbf Z_3$、$N=229$、$\Pi$ は (835.1)。対象は (867.2) の標数零の円分 GTM の被覆側、一次 $w$ 固定、五次までの整性に限る。司令塔から Delta894/895 は甲乙審査・機械照合 PASS、前提パッケージ相対で独立審査済み、verified=false と伝達された。(895.8) の $I=I_0$ をこの格で使用した。Delta826 と Delta894/895 の再審査は行っていない。以下は F8.302–307、322–330 の該当する前提に相対的な新しい candidate で、独立審査・Lean 証明書はない。
+
+#### 1　純三次を整数上の閉路に送る
+
+F8.329 の記号を使う。まず $\Pi$ 条件を外したグラフ $\mathscr G$ を使い、最後に射影する。辺は $t=(a,b,c)\in\mathbf F_{229}^3$ が表す四点 $(0,a,b,c)$ の巡回順序で、平行移動、巡回、逆順、全体の符号を法とする。左端は順序を忘れた四点、右端は順序を忘れた四差
+$$
+                (a,b-a,c-b,-c)
+$$
+である。左では平行移動と全体の符号、右では全体の符号を法とする。重複を許し、多重辺を保持する。零三つ組の成分は辺一本で閉路を持たない。辺の向きは左から右へとする。
+
+辺の群を $D^\pm=D_4\times\{\pm1\}$（位数16）、安定化群を $D_t^\pm$ と書く。$F\in P_3^{\rm pure}$ の結合代数係数を $f(t)$ とする。(840.2) 第一式、同時符号、Lie の逆順対称性より $f$ は辺上一定。写像
+$$
+             C(F)_{[t]}=\frac{f(t)}{|D_t^\pm|}
+                     \quad\in\mathbf Z_3                         \tag{899.2}
+$$
+は単射であり、像は閉路に入る。実際、左の巡回三項和と右の (840.3) は、いずれも頂点のラベル付き三通りの和である。頂点の群を $S_4\times\{\pm1\}$、安定化群を $G_v^\pm$ とすれば、辺の出現回数は $|G_v^\pm|/|D_t^\pm|$。従って三項和は $|G_v^\pm|$ と接続行列の行の値との積に符号を付けたもの。**整数上で無捩れ性を用いてから**閉路を得る。法3で頂点の位数を割らない。辺の安定化群の位数は2冪である。この段で閉路が全て Lie 係数になるとの逆向きは要らない。
+
+次の六対の辺和を使う。$\sigma(a,b)=(a-b,a)$、$s(a,b)=(b,a)$ とし、第三座標を変えない。
+$$
+   C_{a,b;c}=\sum_{j=0}^5
+      \left([\sigma^j(a,b),c]-[s\sigma^j(a,b),c]\right).        \tag{899.3}
+$$
+$[p,q,r]$ は辺を表す。これは閉路であり、各項の重複も式通りに数える。以下で全閉路をこの形で生成する。
+
+#### 2　整数基底での閉路生成
+
+階数3の格子 $\Lambda$ を取り、以下この節の $a,b,c$ はその順序付き整数基底とする。格子の原始元を符号まで見たものを「線」と呼ぶ。左頂点を
+$$
+         \{a,b,c,b-a,c-a,c-b\} \quad\text{の六線}
+$$
+とし、右頂点をその中の四角形、すなわち四点の巡回順序に沿った四差の四線とする。包含が辺である。この無限グラフを $\mathscr X$ とする。左の六線から四点の配置は平行移動と同時符号まで復元できる。実際、従属な三線は四つの三角形であり、それらの置換は四点の置換で尽くされる。各線を個別に保つ線形変換の符号は三角形の関係から全て等しい。右の四線も係数が全て1の関係を持つよう向きを付ければ、共通の符号だけが残る。この四線のどの三本も整数基底である。
+
+**正定値二次形式による分割。** $\operatorname{Hom}(\Lambda,\mathbf R)$ 上の正定値形式を考える。各左頂点に六線の二乗の非負結合のうち正定値の部分を対応させる。六つの二乗は交差項を先に比較すれば一次独立である。以下に、この錐が面で貼り合い正定値領域を局所有限に覆うことを示す。
+
+* 被覆。双対格子に四元 $v_0+v_1+v_2+v_3=0$ を取り、どの三元も基底とする。形式 $Q$ の内積で $\langle v_i,v_j\rangle>0$ なら、残りを $k,l$ として $v_i$ を $-v_i$、$v_k,v_l$ を $v_k+v_i,v_l+v_i$ に替え、$v_j$ は保つ。和零と基底性は保たれ、四つの長さの二乗和は $2\langle v_i,v_j\rangle$ だけ減る。有界な格子点は有限なので停止する。$v_1,v_2,v_3$ の双対基底を $a,b,c$ とし、$a_0=0,a_1=a,a_2=b,a_3=c$ とすれば、停止時に $Q=\sum_{i<j}(-\langle v_i,v_j\rangle)(a_i-a_j)^2$。
+* 共通面。ある表示の双対格子点で座標が全て $0,1$ のものは、その法2剰余類で $Q$ を最小にする。各線の値が $0,\pm1$ で各項が最小だからである。別の表示でも同じ剰余類にその表示の $0,1$ 点がある。よって最初の全ての $0,1$ 点で、別の表示の正係数の線も絶対値が高々1となる。整数係数でこの性質を持つ非零の線は、正の係数と負の係数がそれぞれ高々一つ、かつ絶対値1であり、最初の六線に属する。従って別の表示も最初の六線で書ける。一次独立性から、正係数の線とその係数は共通である。
+* 局所有限性。正定値領域のコンパクト部分では各法2類の最小値に一様上界があり、最小固有値には正の一様下界がある。従って上記の $0,1$ 点、特に双対基底の候補は有限である。
+
+**隣接と二種類の周回。** 六線を完全グラフの六辺と見る。五線の面には一つの四角形がある。四角形の向き付き四線を $d_i$、$\sum d_i=0$ としたとき、余分な対角線の候補は $d_i+d_j$ の符号を除いた三本。このうち異なる二本を選ぶ三通りがちょうどその四角形を含む左頂点である。実際、四差を並べて部分和を取ると三通りの巡回順序でこの三対を全て実現する。従って五線の面を横切る隣接を、共通の四角形を経由する二辺に置き換えられる。逆に、異なる二左頂点が一つの四角形を共有すれば一つの対角線も共有し、隣接する。
+
+四線の余次元2の面は次の二種類である。
+
+1. 四角形。三つの左頂点を一周しても、置換後は同じ右頂点を毎回通るので辺和は零。
+2. 三角形と残りの一点へ出る一辺。三角形を $a,b,b-a$、残りの線を $c$ とする。三角形を固定して第四点を付ける場所が三通り、$c$ の向きが二通りで、六つの左頂点がある。具体的に $(a,b,c)$ の辺を通り、四差の初めの二つを交換して $(b-a,b,c)$ に移り、今度は点を交換して $(b,b-a,c)$ に移る。前半は同じ四角形、後半は同じ左頂点を保つ。前半の二左頂点は三角形、$c$、$c-b$ を共有する。一歩の変換は $\sigma^{-1}$ で、六歩で三角形の各頂点に原点を置く三通りと全体の反転による $c$ の両向きを尽くす。出る辺が $[\sigma^{-j}(a,b),c]$、次の室に入る辺が $[s\sigma^{-j-1}(a,b),c]$ なので周回の辺和は (899.3) である。
+
+正定値領域は凸である。内部の二点を結ぶ一般位置の折れ線から隣接グラフの連結性が従う。逆行を除いた閉路で右頂点を通る二辺を隣接に戻せば、各室内部と共通の五線の面の相対内部を通る折れ線で実現し、領域内で三角形分割した円板で埋められる。局所有限性により有限個の面だけを考えればよく、境界の横断を保って一般位置にずらせば、余次元3以上を避け、余次元2とは孤立点で交わる。それらの小円を抜くと五線の面の横断は対で相殺する。従って閉路の辺和は上の周回の和である。以上により $\mathscr X$ の整数閉路は (899.3) で生成される。
+
+#### 3　導手229への降下と三重交換子
+
+**商で増える閉路を処理する。** 全射 $\nu:\Lambda\to\mathbf F_{229}$ を固定し、$\Gamma=\{g\in\mathrm{GL}(\Lambda):\nu g=\nu\}$ と置く。$\Gamma\backslash\mathscr X$ は $\mathscr G$ の零以外の部分と一致する。実際、基底の値を取ると非零三つ組を全て得る。体上の行列式1の基本変形が非零ベクトル全体に推移的に作用し、各変形を整数に持ち上げられるからである。同じ値を持つ二基底の間の変換は $\Gamma$ に属する。§2 冒頭のラベルの自由度を両端と辺について取れば、ちょうど §1 の同値関係となる。
+
+商の閉路が上で閉じるとは限らない。基点 $o\in\mathscr X$ を固定し、$o$ から $g o$ までの道の射影の辺和を、(899.3) の張る部分加群を法として取る。§2 により道の選択に依存せず、道の連結と $g$ による道の移動により $\Gamma$ からこの商への加法的準同型となる。商のグラフの閉路は辺ごとに持ち上げられ、終点は基点の $\Gamma$ 軌道にある。基点への往復を挿入しても辺和は変わらない。有限グラフの閉路加群は全域木に一本ずつ辺を加える整数閉路で生成されるので、この準同型の像が商を $\mathbf Z_3$ 上生成する。
+
+ここで $\nu$ を第一座標の還元に取って行列を転置すると、第一列が $(1,0,0)^t\bmod229$ の群になる。転置の積順は可換化に影響しない。この群は群内にある基本加算行列と対角符号行列で生成される。実際、第一列を $(a,229b,229c)^t$ とし、下二行の互除法で $(a,229d,0)^t$ にする。$\gcd(a,d)=1$ なので、第三行に第一行の229倍を加え、下二行の互除法で $(a,229,0)^t$ にできる。$a\equiv1\bmod229$ より第一行に第二行の整数倍を加えて $a$ を1にし、第二行から第一行の229倍を引く。残る下二行の $\mathrm{GL}_2(\mathbf Z)$ と第一行の加算も同じ生成元で足りる。各基本加算は下二座標の一つの符号反転で逆元に共役である。よって可換化は2で消え、2が可逆な上記の商への準同型は零。これで**商でも** (899.3) が全閉路を生成する。
+
+**係数と向き。** $b_{a,b}$ を (863.3) 直前の $e(a,b)$ とする。すなわち $\sigma^j(a,b)$ の六点の指示関数の和から、交換した六点の和を引く。$x(c')=\mathbf1_{c'=c}+\mathbf1_{c'=-c}$ とする。$U_0$ は Ihara 括弧で中心なので $x$ を $x_c$ に替えても括弧は変わらない。$t=b_{a,b}$、$B(t)$ は (862.1) の二次 Lie 元。$\{B(t),x\}$ の $(p,q,r)$ 係数は
+$$
+ \begin{aligned}
+ &t(p,q)x(r)-t(q,r)x(p)
+       +t(q-p,r-p)x(p)-t(p-r,q-r)x(r)\\
+ &\quad +t(q,r)x(p-q)-t(p,q)x(r-q)
+       +t(p,r)\big(x(q-r)-x(q-p)\big).
+ \end{aligned}                                                    \tag{899.4}
+$$
+これは $[B(t),x]+\partial_{B(t)}x-\partial_x B(t)$ の展開である。$t$ の $\sigma$ 不変性と交代性、$x$ の偶性を使うと、ちょうど $t(p,q)x(r)$ を四点の $D_4$ 八通りで足したものとなる。例えば一回の巡回は $(q-p,r-p,-p)$、二回は $(r-q,-q,p-q)$ である。
+
+同時符号で不変だから (899.4) は $D^\pm$ 上の和の半分。(899.2) の分母で割ると軌道内の異なる三つ組にわたる和の半分になる。$c$ と $-c$ の寄与は $t(-p,-q)=t(p,q)$ により同じであり、$c=0$ のときも指示関数を二度数える。従って
+$$
+           C(\{B(b_{a,b}),x_c\})=C_{a,b;c}.                     \tag{899.5}
+$$
+ここでは $C$ の係数式を射影前にも用いた。安定化群がある場合も六項を重複込みで扱うので、3で割る箇所はない。
+
+(863.3) は整数係数でも指示関数の展開として成立する。$a\ne0$ なら $0,a,2a,\ldots$ の順に差を足し、$b_{a,0}=0$ から $B(b_{a,b})$ が一次二つの括弧の整数和になる。$a=0$ は交換で従う。従って $\Pi$ 射影後の各 (899.5) の原像は $J_3$ に入る。逆に $F\in P_3^{\rm pure}$ の閉路を (899.3) で表し、(899.5) の括弧に戻してから $\Pi$ を施す。$C$ は添字の単元倍と可換かつ単射なので $F\in J_3$。逆包含は F8.329 §3。これで (866.2) の階数値を使わず、整数格子として $P_3^{\rm pure}=J_3$ が従った。
+
+**五次への帰結。** (863.1) により各一次を $H$ に持ち上げられ、準同型 $B=\mathcal B_5$ は三重群交換子を殺す。三次先頭を読んで $\beta(\bar J_3)=0$。従って $I_0=0$ であり、(895.8) から $I=0$。$W(a)=3w$ の算術元を (833.3) で取り、$B(q)$ を F8.327 の通り射影しておけば
+$$
+             3 B(q)=\Pi B(q^{*3}*a^{*-1})=0
+$$
+が F8.322 の $B(H_0)$ の記述から従う。また (860.2)、(862.1) と F8.330 §3 により $\mathscr D_c k\in\overline{\Pi K_5}$ が全ての $k\in\Pi\bar K_3$ で成立する。従って (867.3) の第一行を満たすどの形式も第二行を満たす。特に $\Theta=0$ は (866.1) と $I_0=0$ だけからも従う。これで (899.1) を得る。$I=0$ は $\Pi$ 成分についての主張である。
+
+#### 4　八角形の二式は整数上で先に除ける
+
+$A=\Pi V_5$ と書く。$V_j$ は $Z,U_i$ 上の自由 Lie の次数 $j$ の整数格子。$U=\sum_i U_i$、$W_\infty=-Z-U$ と置き、$\tau_i$ は添字の平行移動、$\rho$ は $Z,W_\infty$ を交換し $U_i\mapsto U_{-i}$ とする。$D$ の (40) 成分を $P$、(39) 成分を F8.327 §1 末尾の符号で
+$$
+         F(x)=\sum_i[U_i,\tau_i x]+[W_\infty,(1-\rho)x]
+                                                               \tag{899.6}
+$$
+とする。(38) は $(1-\tau_1)(1-\rho)x=0$。以下の二点を示す。
+$$
+ \boxed{\quad \ker(F|_A)=\ker((38),(39))|_A=:L,\qquad
+       F(A)=F(A_{\mathbf Q_3})\cap V_6 .\quad}                    \tag{899.7}
+$$
+
+**平行移動。** (899.6) の和は平行移動で固定される。従って $(1-\tau_1)F(x)=[W_\infty,(1-\tau_1)(1-\rho)x]$。$\operatorname{ad}W_\infty:V_5\to V_6$ は単射で像は3飽和である。実際 $W_\infty$ を自由生成元の一つに替え、法3の自由結合代数でこの一文字と可換な斉次語の線形結合を考える。左端がその文字でない語の係数は零で、共通の左端の文字を外して可換性を繰り返し使えば同じ文字の五乗しか残らない。一文字の Lie 代数の次数5は零である。自由 Lie 格子の還元は結合代数に単射なので法3での単射、従って主張を得る。これで核の等式が従う。
+
+$x\in A_{\mathbf Q_3}$、$F(x)$ が整なら $d=(1-\rho)x$ に対し $(1-\tau_1)d$ は整。$T=N^{-1}\sum_i\tau_i$ とすれば $(1-T)d$ も整である。$T$ は $\rho$ および添字の単元倍と可換なので、$x_0=(1-T)d/2$ は $A$ に属し $(1-\rho)x_0=(1-T)d$。$x_0$ を引くと $d$ が平行移動不変な場合に帰着する。
+
+**和零の文字に対する括弧。** 文字集合を $\{Z,W_\infty,U_i\}$ とし、唯一の一次関係は文字の総和零とする。各文字 $b$ に $q_b\in V_5$ を付け、全成分への同じ元の加算を法とする。こうした組からの写像
+$$
+              (q_b)_b\longmapsto\sum_b[b,q_b]\in V_6
+$$
+は整数上全射。Jacobi で左の因子を一文字にでき、共通加算は和零で消えるからである。平行移動、$\rho$、$S_h$（$h\in H_s$）は文字を置換し、組の添字と値に同時に作用する。その群は位数 $2N\cdot76$。平行移動と $\rho$ に自明、$S_h$ に $\chi(h)$ の指標を取れる。$-1\in H_s$、$\chi(-1)=1$ であり、$\rho S_{-1}$ は両端だけの交換である。この指標で平均しても分母は3進単元なので、対応する成分の間でなお全射。
+
+この成分の組を $q_Z=0$ で正規化する。するとちょうど
+$$
+     q_{U_i}=\tau_i x,\qquad q_{W_\infty}=(1-\rho)x,\qquad
+     x\in A,\quad (1-T)(1-\rho)x=0
+$$
+となる。実際、$x=q_{U_0}$ とし、$\rho$ で移した組の $Z$ 成分を引き直せば $q_{W_\infty}=x-\rho x$ が従い、平行移動がこれを固定する。逆も代入で従う。この組の括弧が (899.6) である。従って先の $F(x-x_0)$ はこの指標成分の整な元で、整な原像がある。$x_0$ を戻して (899.7) が従う。
+
+特に $F(A)$ は $V_6$ の直和因子で、$F(A)$ から $A$ への整線形な右逆 $s_F$ を選べる。$p_L=1-s_F F$ は $A$ から $L$ への整射影。$F(u)$ は (864.1) によって整だから、(38)–(39) の有理行空間にある任意の整数線形形式は $L$ を殺し、$u$ に対し $s_F F(u)$ での値を返す。従って **分母の大きさを問わずこの二式だけからは $\ell(v)=0\bmod9$**。ここで $u$ は $M_{\mathbf Q_3}$ から $A_{\mathbf Q_3}$ に持ち上げている。持ち上げの差は $\Pi E_5$ に入る。
+
+#### 5　残る列と、原点の文字を使う部分の大きさ
+
+$R=Z+U/2$ と置く。$S_{-1}x=x$ なので $\rho$ は $x\in A$ 上で $R$ の個数による符号として働く。$x_j$ を $R$ が $j$ 個の成分とし、$L_U(t)=\sum_i[U_i,\tau_i t]$ とする。§4 の平行移動条件から $x_1,x_3$ は平行移動不変で、$x_5=0$。奇数成分の $L_U$ は $[U,x_j]$ となり (899.6) の $-U/2$ 部分と相殺する。従って $L$ 上の残りの式は
+$$
+ L_U(x_0)=0,\qquad L_U(x_2)=2[R,x_1],\qquad
+ L_U(x_4)=2[R,x_3].                                             \tag{899.8}
+$$
+逆にこの三式と奇数成分の平行移動不変性で十分。純粋な $U_i$ の部分 $L_{\rm pure}$ と残り $L_{\rm mix}$ は整数上の直和である。ここから先の $x_0$ は $R$ が零個の成分を指す。
+
+**規模の算出。** §4 の組の加群は $V_1\otimes V_5$ であり、全射の核の指標成分が $L$ である。群元 $g$ に対し $t_j=\operatorname{tr}(g^j|V_1)$ とする。次数5と6の自由 Lie の跡はそれぞれ $(t_1^5-t_5)/5$ と $(t_1^6-t_2^3-t_3^2+t_6)/6$。これはテンソル代数の級数 $1/(1-t_1 z)$ を自由 Lie の各次数の対称代数の積で書き、対数を取って係数を比較する式 $t_1^n=\sum_{d\mid n}d\,\operatorname{tr}(g^{n/d}|V_d)$ から従う。群の位数に3,5が入らないので置換表現から一つの自明表現を引いた $V_1$ について $t_3=t_5=t_1,\ t_6=t_2$。従って核の跡は
+$$
+       f(t_1)+g_0(t_2),\qquad f(t)=(t^6-t^2)/30,\quad
+                  g_0(t)=(t^3-t)/6 .
+$$
+$U_i$ へのアフィン置換の固定点数に両端交換の符号 $\pm1$ を足すと $t_1$、置換の二乗の固定点数に1を足すと $t_2$。純部分では両端を除いて $U_i$ だけで同じ括弧の全射を使う（組の共通加算を法とせず、$q_{U_i}=\tau_i x_0$ のみ）。このとき二つの跡は固定点数そのものである。$n=229$ とし、恒等、非自明な平行移動、倍率 $-1$、それ以外で分け、最後の倍率集合での指標和が $-2$ となることから
+$$
+ \begin{aligned}
+ \operatorname{rank} A
+  &= (230^5-230-2^5+2)/(5\cdot76)=1\,693\,774\,473,\\
+ \operatorname{rank} L
+  &=\frac{f(n+1)+f(n-1)+2g_0(n+1)
+     +n(f(2)+2g_0(n+1))-2n(f(2)+2g_0(2))}{2n\cdot76}
+       =276\,317\,820,\\
+ \operatorname{rank} L_{\rm pure}
+  &=\frac{f(n)+(1+n)g_0(n)}{n\cdot76}=276\,238\,464,\qquad
+ \operatorname{rank} L_{\rm mix}=79\,356 .
+ \end{aligned}                                                   \tag{899.9}
+$$
+
+F8.302 の表で純部分に (40) を施すと第四糸の自由核の $Y_i,T_i$ だけが残る。実際、第1と第5因子の $X$ のみの項は相殺し、残る $X_i$ の作用は F8.304 §1 の $L_i$ で $Y,T$ 部分を保つ。従って第四糸の原点文字 $W$ を一つ以上含む出力だけを取る射影 $p_W$ は $p_W P(L_{\rm pure})=0$ を満たす。$W$ は $W_\infty$ と別の出力文字である。**この出力に限ると、五次の入力は79,356列で足りる。** 全出力についての縮小ではない。
+
+#### 6　分離形式の構成と失敗を同じ有限の問題で扱う
+
+$Y_P$ を (40) の出力格子とする。$u$ を §4 同様に代表で書く。$D u$ の整性と (899.7) により、次は全て整数格子のデータになる。
+$$
+    A_P=P|_L,\qquad b_P=P u-Ps_F F(u)\in Y_P,\qquad
+                    \delta=[b_P]\in Y_P/A_P L .                \tag{899.10}
+$$
+$b_P$ について右逆を替えた差は $A_P L$ に入る。$u$ に $\Pi E_5$ を足しても値は変わらず、整な元を足した差も $A_P L$ に入る。$q$ の変更には §3 の $I=0$ を使う。$3u\in A$ となる代表が取れるので $3b_P\in A_P L$。また $b_P\in A_P L$ なら $p_L u$ から整な原像を引いたものは (38)–(40) の有理核に入り、逆も成立する。よって
+$$
+ \boxed{\quad 3\delta=0,\quad
+   \exists\ell\ \text{(867.3–4)}
+     \ \Longleftrightarrow\ \delta\ne0
+     \ \Longleftrightarrow\ b_P\notin A_P L .\quad}              \tag{899.11}
+$$
+
+**入力を作る際の指定。** $b_P$ のために $u$ 自体の五次係数は不要である。F8.327 §1 の $h$ における二つの残差、すなわち (864.1) の六次と混合五角形の五次を、左辺を右辺で割る向きで取り、負号を付ける。これが $F(u),Pu$ である。射影前の元を使うなら二つの残差を出力側でも $\Pi$ 射影する。(899.6) と (40) は添字の単元倍と可換である。(38) 単独の $\tau_1$ をそのまま単元倍と可換と置く必要はない。
+
+四次までの入力も次のように有限の方程式で指定できる。F8.307 §1 と同じ、通常側零の斉次 (38)–(40) 解を同じ先頭のフィルター付き元に持ち上げる前提を次数3,4で使う。
+
+1. (834.2–3) で二次までを固定し、自由群の整な三次・四次の補正を右にこの順に掛ける。共通商 $m h=1$、通常側1の混合五角形と (844.2) の八角形を四次まで課し、(864.1) は五次まで課す。最後の式では五次の未知係数の寄与が F8.327 §1 と同じく平行移動の差の和として相殺する。
+2. 二つの補正の出現が合計二回以上の項は六次以上である。従って固定した自由群の基本交換子を使い、関係の両辺を切断した群環で比較すれば三次・四次の指数に関する一次方程式になる。被覆純組紐側でも F8.296 §3 の分裂と次数を保つ作用を使う。整解の存在は F8.307 の $q_-$ による。
+3. この整解を任意に取れる理由を記す。$q_-$ との差を三次で読むと、通常側零、八角形の三次、(864.1) の四次、混合五角形の三次から、差は次数3の斉次 (38)–(40) を満たす。一般に次数 $j$ からの差 $d$ に対する (864.1) の $j+1$ 次は (899.6) である。F8.327 §1 の計算で、差の共役に必要なのは共役者の一次だけであり、差同士の積は次数 $2j$ 以上なので、$j+1$ 次までの切断で消える。従ってこの三次差を有理な $G_{\ge3}$ で合わせられる。次に四次の差に同じ議論を施して $G_{\ge4}$ で合わせる。途中の四次の整性は要求しない。これで指定した整解の四次までは実際に $H$ の元から来る。任意の有限解が全段で整に延びるとは言っていない。
+
+**分母を一段ずつ上げる。** $r\ge1$ に対し
+$$
+     b_P\in A_P L+3^r Y_P                                      \tag{899.12}
+$$
+を調べる。最初に失敗する $r$ があれば、線形形式 $y\in Y_P^*$ を
+$$
+       y A_P\equiv0\bmod3^r,\qquad
+       y b_P\equiv 3^{r-1}\bmod3^r
+$$
+と取れる。実際、有限加群 $Y_P/(A_P L+3^rY_P)$ で $b_P$ の類は位数3である。非零の巡回座標を一つ選び、その位数 $3^d$ の因子を $3^{r-d}$ 倍で $\mathbf Z/3^r$ に埋め、単元倍で向きを合わせ、自由格子上に引き戻して持ち上げればよい。すると
+$$
+ \boxed{\qquad \ell=3^{-r} yP p_L,\qquad
+        \ell(v)=9\cdot3^{-r}y b_P\equiv3\bmod9 .\qquad}          \tag{899.13}
+$$
+$yA_P$ の整除により $\ell$ は整数線形形式。$p_L=1-s_FF$ より (39) と (40) の有理行の組合せである（$s_F$ は必要なら出力全体へ延長する）。(867.3) 第二行は $I=0$ により自動。逆に $3^r\ell$ が $D$ の整な行の組合せなら $L$ 上で $3^r\ell=yA_P$ となる。$\ell(v)=9\ell(s_F F(u))+9\cdot3^{-r}y b_P$ の第一項は9の倍数なので、$\ell(v)=3\bmod9$ より同じ $y b_P$ の合同が必要である。従って (899.12) が初めて失敗する $r$ は、**元の $D$ の行で書く場合も最小の分母指数**である。全段で成功すれば像の閉性から $\delta=0$。有限の停止上限には $A_P$ の非零基本因子の最大3進付値を使える。像零の場合は $3b_P=0$ から $b_P=0$。
+
+特に $r=1$ は $b_P\bmod3$ が $\operatorname{im}\bar A_P$ の外にあるかだけで決まる。補正を個別に代入する必要はない。(899.12) が $r=1$ で成立しても、$\delta$ がより大きな巡回因子の中で3の倍数となっている可能性は残る。例えば整数環上で $A_P=(9), b_P=3$ なら最小指数は2である。これは精度の説明用であり、導手229の値ではない。
+
+**原点を含む出力からの試行。** 最初に (899.12) を $(p_W b_P,p_W P|_{L_{\rm mix}})$ で行える。この小さい方で失敗すれば $y$ を $p_W$ と合成して (899.13) に入れられる。逆に全精度で小さい方が解けた場合も、そこで止めず $z\in L_{\rm mix}$ を一つの整解、$K_{\rm mix}=\ker(p_W P|_{L_{\rm mix}})$ とする。$p_0=1-p_W$ で
+$$
+        p_0(b_P-Pz)\ \in\
+           p_0P(L_{\rm pure})+p_0P(K_{\rm mix})                 \tag{899.14}
+$$
+が残りの必要十分条件である。これは全体の整解と $z$ の差を取った式で、混合成分の核を落とすと過剰な障害を作る。
+
+#### 7　原点文字が三つ以上の行は消える
+
+(895.5) の非消滅をもう一度使うと、小さい方の判定からも不要な行を除ける。$p_{\ge3W}$ を第四糸の自由核で $W$ を三つ以上含む成分への射影とする。この節の結論は
+$$
+        \boxed{\quad p_{\ge3W}P(L)=0,\qquad
+                       p_{\ge3W} b_P=0 .\quad}                  \tag{899.15}
+$$
+
+**四次モーメント。** 一次 $3w$ の算術元 $a$ を (895.5) のものに取る。$j\ne0$ で $m^{(d)}_j(a)=\int_{s\equiv j\bmod N}s_3^d\,d\mu_a(s)$ とし、$m^{(d)}$ は列を表す。$d=2$ は (895.4)。$d=4$ も同様に $z^t u_j z^{-t}$ の $Z^\ell U_j$ 係数 $\binom t\ell$、$0\le\ell\le4$ に $(j+Nt)^4$ の二項基底での係数を掛けて足す。$U_i$ を一つだけ見るので $*$ に関して加法的である。法 $N$ で1、3進成分 $\lambda_3$ の算術共役で $\lambda_3^5$ 倍になる。実際 (832.2) の前後の語はこの商で消え、指数 $j+Nt$ は3進側で $\lambda_3$ 倍、周回係数も $\lambda_3$ 倍。$\binom t\ell$ の $t=0,\ldots,4$ での値は単三角行列なので、これで切断した全入力を扱える。
+
+(828.4) により単元側の質量は各 $j$ で $3(w_j-w_{j/3})$。従って $m^{(4)}_j(a)\equiv0\bmod3$。さらに全ての $s_3\in\mathbf Z_3$ に対し
+$$
+      s_3^4\equiv2s_3^2-\mathbf1_{3\nmid s_3}\pmod9
+$$
+である。単元のときは $(s_3^2-1)^2\equiv0$、非単元のときは両辺零。単元側の質量の $\chi$ 加重和は $\chi(3)=1$ により厳密に零。従って
+$$
+   \sum_{j\ne0}\chi(j)m^{(4)}_j(a)/3
+             \equiv 2m(a)/3\ne0\pmod3                          \tag{899.16}
+$$
+が (895.5) から従う。和は全非零添字。$\Pi$ を施しても値は同じである。ゆえに $c=\Pi m^{(4)}(a)/3$ は階数3の $\Pi$ 一次格子を添字3倍の作用 $S$ で生成する。実際、(833.1) の正則加群でこの和は増大写像の単元倍であり、法3の群環は $\mathbf F_3[S]/(S-1)^3$。従って $c,Sc,S^2c$ は法3で基底、整数上でも基底。
+
+**五次先頭への移動。** F8.308 の $J,T_4,P_-$（ここでの $T_4$ は指標4の共役）で
+$$
+ a'=P_-(a),\quad a_3=P_-(T_4 a'*(a')^{*(-4)}),\quad
+ a_5=P_-(T_4 a_3*a_3^{*(-64)})
+$$
+を取る。全て整である。一次を消して対合で偶数の先頭を消し、次に三次を消して同じ操作を行うので $a_5$ は五次以上。$P_-$ は $m^{(4)}$ を保つ（$J$ は $(-1)^5$ 倍）。従って $a_5$ の五次先頭の $\Pi$ 射影における $\operatorname{ad}(Z)^4 U_j$ の係数列は
+$$
+  \frac{(4^5-4)(4^5-4^3)}{4!N^4}\,\Pi m^{(4)}(a)
+       =\frac{1020\cdot960\cdot3}{24N^4}\,c .                   \tag{899.17}
+$$
+分母は $\binom t4$ の係数が $4!N^4$ で、低次が全て零だからである。右辺のスカラーの3進付値は2。$S$ は算術共役で先頭に実現できるので、$\Pi K_5$ のこの係数の像は階数3の格子の9倍を含む。整係数での全射は結論しない。
+
+**行の消滅。** $x\in L$ の $x_4$ は $\operatorname{ad}(R)^4 U_j$ の線形結合で、係数は上の $Z$ による係数と同じ。(899.17) により分数体上で $x_4$ を一致させる $k\in\Pi E_5$ がある。(899.8) と $\operatorname{ad}R$ の単射性により $x_3$ も一致する。$x-k$ の各項には $Z$ が高々二つしかない。F8.302 の表と F8.304 §1 の自由核の作用で、$X_i$ の作用は $W$ の個数を増やさず、$A_2,A_3+X_\Sigma$ の作用は高々一つ増やす。従って (40) の出力に $W$ は高々二つ。$Pk=0$ なので (899.15) の第一式が従い、$b_P=Pp_Lu$ より第二式も従う。ここで分数体を使ったのは恒等的な行の消滅を示すためだけで、整数像の所属を分数体で代用していない。
+
+以上より §6 の $p_W$ で行う計算は $W$ が一つまたは二つの行だけで足りる。純部分を含む全問題では $W$ が零個の行も (899.14) に残す。
+
+**到達点。** 新たに消したのは純三次の全補正、$B(q)$ が射影後に位数9を持つ可能性、および八角形二式単独による分離である。残る未決点は (899.10) の五角形の一類が零かどうか。原点を含む出力での (899.12) も具体的な値は未算出であり、$\ell$ の存在も非存在も宣言しない。$L(T^1)=0$、一次 $w$ の五次整化、真の副有限 GT への延長、井原予想全体には新しい判定を出さない。
+
+**独立審査で優先する箇所。** §2 の余次元2の周回の尽くし方、§3 の商での閉路と (899.5) の安定化群の重み、§4 の共通加算を除いた組の指標成分、§6 の低次整解と標数零の元の比較、§7 の (899.16–17)。§§1–3 の純三次生成は §§4–7 の消去や数値的な階数に依存しない。
+
+**v220 内進捗**　CLOSED の追加なし。ADVANCED は (899.1)、(899.7)、(899.11–15) の紙上候補。一次 $w$ の五次障害の値と全段は未決。UNCHANGED は前提パッケージ相対の972屋根決着、A0 actual **0/1**、2,016 → 54,432 の **1/6**、grade 2 NOT_DECIDED、rank 2,602 / generation 9,307（限定8条）、A1 **4/4**、A2 **2/3**、A3 **3/3**、A4 **1/3**。compact A5 以降、B・C・W・F の完了数は据置。新規 GHA・対応 run ID なし。Delta899 の独立照合・Lean 証明書なし。
+
+CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; verified=false
+
 AUDIT_163_VERDICT: 条件付き
