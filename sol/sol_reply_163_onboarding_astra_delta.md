@@ -11887,4 +11887,1463 @@ sizes('012345',True)
 
 CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; DELTA900=W_ONE_TWO_SATURATED_RANK40023_PAPER_SYMBOLIC_PURE_RESIDUAL_UNKNOWN; DELTA899_REVIEW=PASS_PACKAGE_RELATIVE; DELTA901=FIFTH_YYTTT_INSERTION_C3_REDUCTION_PAPER_SYMBOLIC_GLOBAL_MEMBERSHIP_UNKNOWN; verified=false
 
+### F8.365 / Delta902 — 2026-12-19　導手229。四次整解の全係数と、五次の所属判定に使う右辺・列の生成、8,751行の原像
+
+**到達点。** 四次の Magnus 係数 $230^4=2\,798\,410\,000$ 個を法81で計算した。五次の整な延長を固定し、五角形の五次および八角形からの六次の**実際の残差**を、任意の指定行で数値として出せるようにした。以下の (902.6) は (901.12) と法3で同値な、消去前の座標による所属判定。付録に数値入力の再生成、列の転置生成、制限した二つの行集合の法3原像、再代入用コードを収録する。
+
+**全域は UNKNOWN。** $\bar\gamma$ を (901.12) の基底で全て展開していない。全域を満たす原像も、全列を消す分離汎関数も未取得。従って $\delta=0$ の成否、(867.3–4) の $\ell$ の存在とも未決。例えば §6 の大きい方の原像にも範囲外で不一致の行がある。特定の原像の不一致では非所属は言えない。
+
+**格。** 司令塔より Delta900 の審査は PASS、前提パッケージ相対、verified=false との伝達。Delta901 は司令塔側で審査中。本便では (863.1–2)、F8.307 の標数零の持ち上げ・対合、Delta899–901 を前提とする。以下は紙上の論証と同一著者による計算の **candidate、独立審査前、verified=false**。計算量のため、全行での結論と抽出した行での照合を区別する。
+
+#### 1　入力と符号
+
+$N=229$。添字は $0,\ldots,228$。被覆自由群の生成元 $z=x^N,u_i=x^iyx^{-i}$ に $1+Z,1+U_i$ を代入する。$Z$ の番号は229。積は左から書き、交換子は $aba^{-1}b^{-1}$、Lie 括弧は $ab-ba$。$*$ は $gE_g(t)$ の順。関係の残差は左辺掛ける右辺の逆。低次が一致しているとき最初の差は左辺の係数から右辺の係数を引く。**解く側の右辺にはさらに負号**を付ける。
+
+一次には次を使う。
+$$
+  v=U_8+U_{-8}-U_1-U_{-1},\qquad W(g)=8Nv,\qquad
+  \Pi v=2w,\qquad 16N\in\mathbf Z_3^\times .                    \tag{902.1}
+$$
+実際 $8^{76}=1,\ \chi(8)=-1$（法229）。$H_s$ の76元の平均で (833.1) の符号になる。得た残差には出力で $\Pi/(16N)$ を施す。理由は、各 $s\in H_s$ について法229で $s$、3進成分1の算術共役で動かした元を $\chi(s)/(76\cdot16N)$ 乗して $*$ 積を取れば一次は $w$、四次までの整性も保つため。五次の中心差に対する共役は $S_s$、F8.322 の $B$ は加法的、さらに (899.1) で $I=0$。従ってこうして得た代表は指定された類を表す。$w$ そのものを一次とする語の四次係数を線形平均してはいない。
+
+#### 2　三次の整数原像
+
+(834.2–3) を $4Nv$ に適用し、$U_0,\ldots,U_{228},Z$ の順で取った語を $h_0$ とする。$\kappa$ は $x,y$ の同時逆転。$g E_g(\kappa h_0)=h_0$ を順次解き、$\kappa(g)=g^{*-1}$ も照合する。二次までは $s_N(8Nv)$。実際 $\kappa$ は下記の $J$ と可換に取れ、(832.3) の一意性と同一直線上の $*$ 積による。通常側 $m$ は $z\mapsto z,\ u_i\mapsto z^{i/N}u_0z^{-i/N}$ で評価する。三次の像は
+$$
+ (12320/229)[Z,[Z,U_0]]-1678112[U_0,[Z,U_0]] .
+$$
+これを引き $m g=1$ とした。$U_i$ を単に $U_0$ に置換するとこの値が変わる。
+
+**五角形を計算する作用。** 基底側を $A=x_{12},B=x_{23},\Delta=A x_{13}B$、第四糸の核を $c=x_{14}x_{24},Y=x_{24},T=x_{34}$ とする。この節では $Q=c^N,Y_i=c^{-i}Yc^i,T_i=c^{-i}Tc^i$ を群生成元にも使う。$Y_{i+N}=Q^{-1}Y_iQ$、$T$ も同様。基底の左共役で $A$ は $c,T$ を固定し $Y\mapsto Y_1$。$B$ は $x_{14}$ を固定し $Y,T$ 上で $\operatorname{Ad}((YT)^{-1})$。$\Delta$ は核上で $\operatorname{Ad}((cT)^{-1})$。いずれも三本・四本の全捻りの中心性と交わらない対の可換性による。
+
+五つの $(X,Y')$ は $(A,BY),(A^{-1}\Delta,T),(B,T),(\Delta B^{-1},YT),(A,B)$ の順。符号は $+,+,-,-,-$。核の群環に核は左乗算、基底は共役で作用させ、1で読む。第5因子の作用は1を固定、第3因子は $m=1$ の範囲で消える。五次の第3因子の先頭は $X_0,T_0$ だけからでき $\Pi$ が消す。第1因子の $u_i$ は $T^{-1}Y_iT$ の左乗算の後ろに $A^iBA^{-i}$ の作用が付く。$BcB^{-1}=cD_0,\ D_j=Y_j^{-1}T_j^{-1}Y_jT_j$ より $c^k$ での末尾は $D_{k-1}\cdots D_0$、負の $k$ は逆向き。この式から付録の slots と三次切断の diffgen を得る。特に $Q$ への作用の二次差は $+\sum_j[Y_{i+j},T_j]$。第2、第4の $u_i$ は $T_i$、$Y_iT_i$ を順に $T_0^{-1}\cdots T_{i-1}^{-1}$ で共役したもの。$z$ は第1で $A^N$、第2・第4ではここで使う核の部分群上で $\Delta^N$ として扱える。第4の $B$ は $YT$ と $\Delta$ の両方と可換である。
+
+上記の $g$ から $R=N(P(g))_{[3]}$ を計算した。二次以下は零、三次は同時反転不変で非零4,667,560語。補正を (841.2–3) の $a,b,f$ で書き、$64R+D_3(a,b,f)=0$ を**整数**で解く。$g$ に加える量は $(a,b,f)/(64N)$。$L_{pq}=R[Y_pQT_q],M_{pq}=R[Y_pT_qQ]$ とする。$a=0$ での $b$ は
+$$
+ (p,q;u,v')\longmapsto(p-q,p;-v'-L_{pq}-M_{pq},u+v'+L_{pq})
+$$
+を零から三回回し、得た第一座標に $64/2$ を掛ける。$a$ による増分は (841.2)。$Q$ の一次は $W+\sum Y_i$ なので $YYT$ の $R$ に $L_{pr}-L_{qr}-M_{qr}$ を足す。$E$ は (841.3) の**最初の式**を使う。等間隔での三項和が3で割れるように $a$ を選び、$a_0=64\cdot12320$ で元の $ZZU_0$ を零に戻し、$\pm1$ の同じ増分で総和を零にした。
+
+$YTT$ 式の回転差を各軌道内で積分し、残る定数を F8.305 の二部グラフで解いた。軌道の大きさを $s_e$、一頂点内でのその辺の重複度を $d_e$ とすると $s_e/d_e$ はその頂点で共通。行をこれで掛け、未知数は $s_e$ 倍にして森の葉から決める。除算の余りは全て検査。辺767,050、頂点520,260、連結成分2。$a,b,f$ の非零座標は順に9、5,293、2,455,394。$N^3=12\,008\,989$ 三つ組全部で (840.2)、(841.3) と Lie 条件、全二つ組で $W$ 二式を再代入した。
+
+**標数零の解と比較できる理由。** (863.1) の標数零の構成で一次 $8N(U_1+U_{-1}-2U_0)$ を取り、添字8倍・3進成分1の算術共役と元との商を取る。$U$ 一文字の商では共役は添字だけを動かし（F8.358 のモーメント計算）、添字零の列が消える。通常側は一次、二次が零で、三次はこの共役で動かず商で消える。$J$ と $\kappa$ の反対成分を順に取ると一次は $8Nv$、二次は (832.3)、$ZZU_0$ は零、通常側も三次まで1。この比較では標数零なので、$\log_*$ に移して二つの可換な対合に対する $(-1,-1)$ 成分を取り指数で戻せばよい。
+
+この解と計算した三次の差は偶な $D_3$ 核で、$m=0,\ a_0=\sum a_i=0$。F8.305 §2 の非自明な偶指標で $a$ を全て合わせられる。残る差は (841.2) により純三次で、偶性と (840.2) 第一式で (38–39) を満たす（F8.307 §1）。従ってこの三次は $G$ 内で実現可能。特定の $\Pi$ 成分だけの核を全体に適用していない。
+
+#### 3　四次を決める共役者の三次を復元する
+
+F8.307 の対合を $\alpha=(\lambda,b)$ と書く。$\lambda_3=-1,\ \lambda\bmod N=1$、$b_{[1]}$ は (834.1) の $B$。ここでは $\kappa$ と可換なものを使う。一次の像で $B_i=1/2-i/N\ (i>0), B_0=0$ は $\kappa$ で固定され、二つの対合が可換。算術像を指標と被覆の全有限切断に写した群で、この四元群の逆像から持ち上げる。一次までの核は副3群なので各有限商で補群があり、共役で既存の $\kappa$ を含ませられる（有限群の Schur–Zassenhaus と Sylow 共役）。コンパクト性で全切断で同時に選べる。通常側では $\kappa$ と同じ指標の対合が $\kappa$ と可換なので積が副3群内で位数2以下、従って $m b=1$。
+
+$\Phi_{\lambda,b}(x)=x^\lambda,\ \Phi_{\lambda,b}(y)=b^{-1}y^{\lambda_3}b$ と書く。$b\Phi_{\lambda,b}(b)=1$ の二次で $b_{[2]}$ は一意。$U$ が一つの成分は次の閉式で取る。$r(x)=y^{-1}x^{-1},\ r(y)=y$、$D=(xy)^N=u_1\cdots u_{N-1}zu_0$ として
+$$
+ b x^\lambda b^{-1} y^{-1}=y\,r(b)(xy)^\lambda r(b)^{-1} y^{-1},
+ \qquad
+ (b x^\lambda b^{-1} y^{-1})^N=y\,r(b)D^{-1} r(b)^{-1}y^{-1}.      \tag{902.2}
+$$
+実際 $m_\lambda=(\lambda-1)/2,\ z_0=y^{-1}x^{-1}, C=b(z_0,x)$ として三項は
+$Cz_0^{m_\lambda}r(b)^{-1}y^{m_\lambda} b x^{m_\lambda}=1$。
+$x,y$ を交換した式は $y r(b) z_0^{m_\lambda+1}C^{-1} x^{m_\lambda+1} b^{-1} y^{m_\lambda}=1$。$C$ を消し、$y$ の指数で $(m_\lambda)_3=-1$ を使う。
+
+$U$ 一つの商では $\tau=\operatorname{Ad}(x)$ を使い $\kappa b=b$ から $r(b)=-b$（加法記法）。第一式を $x^\lambda$ で右から割り、$(xy)^\lambda x^{-\lambda}$ の一次を $\tau(1-\tau^\lambda)/(1-\tau)$ と読む。よって
+$$
+  2b=\frac{1}{1-\tau^\lambda}-\frac{1}{1-\tau^{-1}},\qquad
+  \sum_{d\ge0} b[Z^dU_j]z'^d
+       =\frac{(1+z')^{1-2j/N}-1}{2z'}\quad(0<j<N).              \tag{902.3}
+$$
+これは $U_0$ を巡回生成元に、$\tau^N=1+z'$ とした式。両分母を $1-(1+z')^{-1}$ に通分すれば添字零は零で、負の冪は消える。$z'$ は形式変数である。
+
+**一個の $Z$。** Magnus 余積の混合項から $b[Z U_j U_i]-b[U_i U_j Z]=B_i b[Z U_j]-[i=j] b[Z U_i]$、三位置の和は零。まず末尾 $Z$ を零として §2 の五角形で $Y_pQT_q,Y_pT_qQ$ を読み、$[U_i,[Z,U_j]]$ で補正する。これが alp.py の wres と六回の漸化式。ここでの $b$ は偶とは限らない。法81で見つけた解が整解に戻ることが必要である。実在する $\alpha$ との差は斉次で、二つの初期値 $(u,v')$ の移動は $(-v',u+v')$、交換は $(v',u)$。六回で恒等、三回で $-I$。$(0,0)$ では係数は零、それ以外の添字対の安定化群は位数1か2（非自明な回転の固定点は原点のみ）。従って安定化群の平均で法81の差を整な斉次解に持ち上げられる。
+
+**純三次。** (902.2) 第二式の $ZU_iU_jU_k$ と $\kappa b=b$ の $U_iU_jU_k$ で、純三次の未知係数と同時反転の係数の差および和が決まる。前者の左引く右では未知分が $f(i,j,k)-f(-i,-j,-k)$、後者では和。2は単元。付録 ac.cpp は次の計算を展開している。$\epsilon=\pm1$、$A$ を順に §2 の語または $b$ とする。左辺を
+$$
+ A z^\epsilon\left(\prod_{i=1}^N
+ \tau^{\lambda(i-N)}(A^{-1}y^\epsilon A)\right) A^{-1}
+$$
+と書く。$\epsilon=1$ では $\lambda=1$。$Z$ 無しの係数を $a$、先頭だけが $Z$ の係数から先頭を取ったものを $b'$ とすれば、積は $(a,b')(c,d)=(ac,b'c+d)$。右辺で $D$ の $Z$ の位置は $u_0$ の**前**である。$ZU_iU_jU_k$ 全行で差零、三文字の余積も両入力で照合した。
+
+**自由に選んだ混合項が使える根拠。** 実際の $\alpha$ からの三次差を $x=\sum b_{ij}[U_i,[Z,U_j]]+f$ とする（この段落だけの $b_{ij},f$）。$b$ は上記二つの移動式で奇。$f$ も $\kappa$ により奇。$R=Z+\sum U_i/2$ として $x=x_1+x_0$ と分ける。$x_1$ は $Z$ を $R$ に置き換えた二文字の項。$ZU_iU_jU_k$ の式は (899.6) の符号違いであり、$2x_0[i,j,k]=b_{j-k,i-k}$ となる。実際左辺の変化は $\epsilon$ 倍の平行移動された括弧の和と $Z$ との括弧、右辺の変化も $\epsilon$ 倍である。従って
+$$
+ 2f(i,j,k)=b_{j-k,i-k}+b_{i,k}+b_{k,i}-b_{i,j}-b_{k,j}.          \tag{902.4}
+$$
+この $x$ は (38–40) の斉次解である。確認の詳細を残す。
+
+* $x_0$ は平行移動不変で、$\rho x_1=x_1,\rho x_0=-x_0$。従って (38)。$L_U(x_1)=2[R,x_0]$ は先頭 $R$ では上の式、内側 $U_iRU_jU_k$ では $b_{k-i,j-i}+b_{i-k,j-k}+b_{j-k,i-k}=0$。逆順で残りも尽き (39)。
+* $b(A,B)=u,\ b(B,A)=v'$ と置けば $b(A-B,A)=-v',\ b(A,A-B)=u+v',\ b(-B,A-B)=-u-v',\ b(A-B,-B)=u$。これと奇性で (902.4) の逆順差・巡回和は零。具体的に $x_0$ の巡回和には対 $(j-k,i-k)$ の三つの回転が、逆順差には交換と回転が入る。$x_1$ は括弧の和なので $f$ も Lie 元である。
+* (840.2) 第一式に $2f$ を入れると $2(b_{pq}-b_{pr}-b_{rp})$、第二式は $-2G(p,q,r)$（(841.3) で $a=0$）。いずれも直前の六値で同じ対の項を集めるだけで、重複添字でも同じ。これで (40)。通常側は奇性で零。
+
+F8.307 §1 により $x$ は標数零で $G_{\ge3}$ に上がる。$J$ の三次作用は $-I$ なので、その半分を先頭とする元で元の対合を共役すると共役者の語を三次でちょうど $x$ だけ変えられる。通常側を自明に保つ。新しい対合の語は三次まで整で十分である。四次以上まで整な算術共役者を新たに作ったとは主張しない。
+
+#### 4　四次整解と五次の整な延長
+
+$g$ を §2 の補正後の語とする。$g$ の四次を $J(g)=g^{*-1}$ で決める。$C=gE_g(b)$ とおけば
+$$
+              C\,\Phi_{\lambda,C}(g)=b.                          \tag{902.5}
+$$
+左辺で $g_{[4]}$ の係数は2、$b_{[4]}$ は右と消し合う。三次まで左辺と右辺の一致を確認し、四次は両未知を零にして得た差の $-1/2$ を取った。これは F8.307 §2 の $P_-$ による四次と一致する。二次まで $J$ が逆元に送り、三次の差は $J^2=1$ で消える。$P_-$ はそこまで変えず、四次の解は一意である。よって四次まで整で、通常側は四次まで1。以後 $h$ はこの四次を持つ語。
+
+コードでは $\Phi_{\lambda,C}(u_i)$ を $(\tau_i C\ z^{2i/N})^{-1}u_i^{-1}(\tau_i C\ z^{2i/N})$ として展開する。$E_g$ では指数補正零、$u_i$ の符号は正。出力を連続する非空ブロックに切り、各ブロックを出した入力文字で縮約する。法81で $\binom{t}{3}$ を計算する際は指数を法243まで取る。指数を法81で止めた試作では四次に27の倍数の不一致があり、この段で訂正した。
+
+| $Z$ の個数 | 四次で法81非零 | 法3非零 |
+|---:|---:|---:|
+|0|1,361,384,381|826,406,001|
+|1|12,052,046|7,510,668|
+|2|30,523|22,817|
+|3|31|25|
+|4|0|0|
+
+一文字対三文字、二文字対二文字の Magnus 余積をそれぞれ全 $230^4$ 語で照合し不一致零。
+
+**五次。** 何らかの整な群の延長の五次を $t$ とする。通常のテンソル代数の原始文字余積に対する左入れ子 Dynkin 作用素を $D_5=S*Y$（反転符号付き antipode と次数作用素の畳込み）とする。$t-D_5(t)/5$ で五次を固定する。引くのは整な Lie 元である。$D_5$ は Lie 元上で5倍なので選択によらない。具体的に出力 $w=uv$, $1\le|u|\le4$ について
+$$
+ h[w]=-\tfrac15\sum_{w=uv}(-1)^{|u|}|v|\left(
+ h[u^{\rm rev}]h[v]-\sum_{\rm 合併あり}h[s]\right).
+$$
+内側は $u^{\rm rev},v$ を順序を保って混ぜ、同じ文字を左右から一つずつ取って一文字にする操作を一度以上行ったもの。重複度を残す。実際 $D_5(t)$ の空な左因子が $5t$、それ以外は通常のシャッフル和を Magnus 余積で書き直したもの。六次係数は (864.1) の差で消える。従って法3の自由な低次解を持ち上げたものを右辺に用いていない。
+
+#### 5　全域の行・列・右辺と証明書の形式
+
+$R_F(h)$ を (864.1) の六次差、$R_P(h)$ を §2 の五角形の五次差とする。$p_2$ はちょうど二つの $W$ を含む行、$J$ は (901.1) の $YYTTT$。ここからは $J$ を対合には使わない。本便の判定用行列と数値右辺は
+$$
+ \boxed{
+   Mx=(F x,\ p_2 P x,\ JP x),\qquad
+   d=-\frac{\Pi}{16N}(R_F(h),\ p_2 R_P(h),\ JR_P(h)).
+ }                                                               \tag{902.6}
+$$
+第3因子は $\Pi$ が消すので、付録の射影前の五角形の値では第3因子を省いた。$M$ の入力は $A=\Pi V_5$。**$d$ は $b_P$ や $\bar\gamma$ とは座標が異なる。** (902.6) はその二段の消去を線形系に含めている。
+
+**同値性。** $F$ の式を整数上で合わせる一つの解を $s_F d_F$ とする。(899.7) の飽和性で法 $3^r$ の任意の解はこれと $L$ の元の和に合同。残りの右辺は (899.10) の $p_2 b_P,J b_P$ となる。$p_2 P|_L$ は (900.2)、(900.8) で飽和し、核は (900.11) と (899.15) から $L_{\rm pure}\oplus K_{\rm mix}$。従って同様に $z$ を整数上で引けて、$W$ 一個の式も自動的に合う。残るのは $Jb_0$ の式である。(901.1–2,8–9) より
+$$
+ d\in M A+3^rY\iff\gamma\in\operatorname{im}A_*+3^r\mathcal Q .     \tag{902.7}
+$$
+$Y$ は下記の語係数の座標格子。Lie 格子はテンソル内で飽和（Lyndon 基底の単三角性）、$W$ の個数は直和分解である。特に $r=1$ のとき (901.12) の三段全てと同値。$s_F$ や $z$ の数値を知らずに、右辺を法3で任意に取り直した箇所はない。非零の混合列を一律に除いていない。
+
+**番号と列生成。** 入力と $F$ 出力の文字は $0,\ldots,228=U$ の添字、229が $Z$。五角形の文字は $Y_i=i,T_i=N+i,W=458$。各行集合ごとに添字を同時に $s\in H_s$ 倍し、辞書順最小の代表を採る。$s$ 倍で係数は $\chi(s)$ 倍。全添字が零なら非自明指標で消え、それ以外は自由軌道。整数上で次の冗長列を使用する。
+
+* 列は五文字 $a$ の代表ごとに $\Pi[a_1,[a_2,[a_3,[a_4,a_5]]]]$。$(230^5-2^5)/76=8\,468\,872\,368$ 列。零列も許す。Jacobi で整に張るため整数核の不適切な還元がない。
+* 行 F は六文字、$(230^6-2^6)/76=1\,947\,840\,644\,736$ 行。行 W は $W$ の二位置と残り三文字に $Y,T$ が両方ある全て、$10\cdot6(N^3-1)/76=9\,480\,780$ 行。残りの三文字が全て $Y$ または全て $T$ となる行は、§2 で他方を1にすれば射影後に両側が一致する。行 P は $Y_aY_bT_cT_dT_e$、$(N^5-1)/76=8\,286\,360\,423$ 行。合計1,956,136,485,939行。領域の列挙順は付録 domain、座標は種別と語で指定する。
+* F は (899.6)。W、P は §2 で $Q$ の一次を $W+\sum Y_i$ に置換。転置では指定された $Y_i$ それぞれについてそのままの場合と $Q$ から来た場合を足す。次数5の列では5回とも一段だけ下げる作用を使う。最後に右入れ子括弧の転置を掛け、各入力語を代表にまとめて符号を付け、76で割る。付録 row の exact=True は76を掛けた整数行を返す。射影前の小文字 $h$ に同じ切断で一列の Lie 語を足す差分によっても照合できる。
+* 残差を読むときは一段以上下がる全ての作用を使う。第1挿入の $u_i-1$ の候補は、現れる $Y_p$ の $p$ と $Y_p,T_q$ の対の $p-q$。左乗算の非定数部には $Y_i$ がある。共役の変化には $Y_p,T_{p-i}$ の対があり、$D_j$ に由来するものも同様。入力文字のうち出力に無い可能性があるのは $Q$（その像に $D_j$ の積がある）で、これも slots で残した。第2、第4は移した中心文字の添字に限る。このため全語の配列を置かずに残差を引ける。付録 rhs は (902.6) の一座標を $0,\ldots,80$ で返す。
+
+**既知整元での符号照合。** $c$ を $(1,2,3,4,6)$ の右入れ子にその同時反転を加えた元とする。$F c$ の $(0,1,2,3,4,6)$ は $+1$（第一括弧の左積のみ）。$P c$ の $Y_1Y_2T_3T_4T_6$ は $-1$（第4挿入のみ）。付録の control ではこの同時反転対を足した語を入れ、実際に $1,80$ を得た。さらに $Z$ が0、1、2、4個の既知の基本交換子を $h$ に足した残差の変化と、単位元からの変化を照合した。乱数種229902で四次の五角形、五次の (864.1)、五次の二種類の余積を各1,024例照合。不一致零。これらは抽出照合である。
+
+|行|語|射影前の左引く右|$d$ 法81|法81非零列数|
+|---|---|---:|---:|---:|
+|F|0,1,2,3,4,5|34|65|470|
+|F|1,3,221,9,229,229|43|50|142|
+|W|458,458,3,233,234|53|42|46|
+|P|1,2,232,233,234|56|9|368|
+|P|16,2,232,229,236|56|27|384|
+|P|1,1,230,230,230|76|10|22|
+
+**全域証明書の受入条件。** 正の場合は上記の入力五文字代表から非零 trit への有限辞書 $x$ を提出し、全行で $Mx=d\bmod3$ を照合。負の場合は種別・出力語代表から非零 trit への辞書 $y$ を提出し、各行の有限個の非零列を足して $yM=0,\ yd=1\bmod3$ を照合する。付録 positive と negative に実装した。負の場合は $\ell=yM/3$ を $A$ 上で読む（$M$ は (902.6) の写像）。生成列での整除により整で、$\ell(9u)=3\bmod9$。正の場合は法3の所属までで、$\delta=0$ には (901.13–15) の条件が残る。
+
+#### 6　行集合を明示した原像証明書
+
+上記の全列を保ち、行だけを次の二通りに制限した。添字は文字の種類を除いた値を指す。$a$ は $H_s$ の非零軌道の代表 $1,3,5$ の全て。$Z,W$ は自由に使える。
+
+|許す添字|行|法81で現れる列|法3階数|有理階数|法3原像の非零係数|
+|---|---:|---:|---:|---:|---:|
+|各行で $0,a$|3,348|810|147|147|62|
+|各行で $0,a,-a$|8,751|5,250|720|720|422|
+
+第2集合の選んだ独立行は F 402、W 144、P 174。非零列数は行集合での和集合。法3で選んだ行の独立性に加え、76倍の整数行を有理数で掃き、残り全行がその張る部分にあることを確認した。選んだ小行列の行列式は3進単元なので従属係数は3進整数。$d$ は (902.6) の有理像に入るため、独立行で合わせれば全ての従属行も合う。従属行の右辺を改めて数値評価したという意味ではない。
+
+**証明書の所在と復号。** 付録 sector.py の SMALL、PIV は選んだ行の $d\bmod81$ を一バイトずつ十六進で格納した。行選択順は法81での非零数、同数は sector の順。消去で最小の非零列をピボットとし、採用行の順に並べた。第1集合は check 内の各11桁の先頭10桁を一文字一バイトの十六進、末尾を非零 trit とする。第2集合の CERT は720個のピボット列を辞書順に並べた trit 列。両方とも他の列は零。独立行で原像を再代入し、残差零。既録の値を使わない既定実行で四次整解からこの全ピボット右辺も再現した。
+
+**境界。** いずれの原像でも F の $(1,3,221,9,229,229)$ は左辺0、右辺2（法3）。この行を含めて解く際には、先の部分系の核を動かせる。現在の未決点は、異なる非零添字を併せ持つ行を含め、これらの自由度を一度に合わせられるかである。消去前の全行を逐次評価するのは実用的でない。次の計算では (901.8) の二つの整な消去を数値化し、六差の局所表を通した列に戻すことが課題である。今回の原像は (901.12) 全域の原像としては使えない。
+
+#### 付録　再現コード
+
+Mac arm64、Python 3.12.16 標準ライブラリと clang++。リポジトリ外の空ディレクトリを使う。標準実行は四次の全ファイル約2.8 GBと中間ファイルを作り、二つの限定問題の独立行の残差を再生成する。並列数は四次8、右辺5。法81の中間データは各一バイト。in3、lift3 のみ little-endian 符号付き64ビット。lowq は $U_i,ZU_i,ZZU_i$ の順の三列、$U_iU_j,U_iZU_j,ZU_iU_j$ の順の三表、次に $U_iU_jU_k$。low と alpha3 は共役者の同じ形式を三表の直後で分割した。各表は辞書順。四次は先頭文字ごとのファイルを番号順に連結する。再現後に生成先で Python から residual.rhs('P',(1,2,232,233,234)) と residual.row('P',(1,2,232,233,234)) を呼べる。
+
+~~~sh
+reply="$PWD/sol/sol_reply_163_onboarding_astra_delta.md"
+dir=$(mktemp -d)
+awk '/^# BEGIN DELTA902$/{a=1} a{print} /^# END DELTA902$/{exit}' "$reply" > "$dir/run.sh"
+(cd "$dir" && PYTHON="$HOME/.local/bin/python3.12" sh run.sh)
+~~~
+
+|対象|SHA-256|
+|---|---|
+|in3|baa98de70f4cd7507ca1498c74d52c564f06dbe679eadf44a78e97092fa23461|
+|lift3|16049663b73125cacc8ca234887b487c86cd90d8bf6abaa743585edd823dd876|
+|lowq|0e353fa85229378770a160d3d12af8709f8f8e6d3e8810e832f016a42092125d|
+|low|485f3e048bf5475173ad155b6a9a2ec459cf03a0a48dea877fa0b337e4be1c39|
+|alpha3|640707c94a777eb8026179d0e5845a2c3510b48cc8564e8c40be54474fb7c35c|
+|四次連結|b697b46b3303cf3aca50fa0dafc1169ad0aacbdccba6585b0df85b087b8f8562|
+
+~~~sh
+# BEGIN DELTA902
+set -eu
+cat > build.py <<'END902'
+# Python 3.12, ordinary and star products read left to right.
+from collections import Counter
+from functools import lru_cache
+from fractions import Fraction as F
+N=229
+Z=N
+Q=2*N
+one={():1}
+def add(A,B,v=1):
+    if not v:return
+    for k,n in B.items():
+        if n:
+            A[k]=A.get(k,0)+v*n
+            if not A[k]:del A[k]
+def mul(A,B,d=3):
+    C={}
+    L=[[(b,n) for b,n in B.items() if len(b)<=i] for i in range(d+1)]
+    for a,m in A.items():
+        if len(a)<=d:
+            for b,n in L[d-len(a)]:
+                k=a+b
+                C[k]=C.get(k,0)+m*n
+    return {k:v for k,v in C.items() if v}
+def prod(*aa,d=3):
+    u=one
+    for v in aa:u=mul(u,v,d)
+    return u
+def cut(A,d):
+    return {w:v for w,v in A.items() if len(w)<=d}
+def part(A,d):
+    return {w:v for w,v in A.items() if len(w)==d}
+def aug(A):
+    A=A.copy()
+    A.pop((),None)
+    return A
+def inv(A,d=3):
+    X=aug(A)
+    acc=one.copy()
+    v=one
+    for k in range(1,d+1):
+        v=mul(v,X,d)
+        add(acc,v,(-1)**k)
+    return acc
+def gen(i,n=1,d=3):
+    a=1
+    out={():1}
+    for j in range(1,d+1):
+        a=a*(n+1-j)//j if type(n)==int else a*(n+1-j)/j
+        if a:out[(i,)*j]=a
+    return out
+def conj(g,h,d=3):
+    return prod(g,h,inv(g,d),d=d)
+def comm(x,y):
+    return prod(x,y,inv(x),inv(y))
+def subst(A,im,d):
+    B={}
+    for w,v in A.items():
+        if len(w)<=d:
+            add(B,prod(*(im(i,d+1-len(w)) for i in w),d=d),v)
+    return B
+def counts(A):
+    return [len(part(A,j)) for j in range(4)]
+def h0():
+    w={8:4*N,N-8:4*N,1:-4*N,N-1:-4*N}
+    B={i:F(1,2)-F(i,N) for i in range(1,N)}
+    r=Counter()
+    def wedge(i,j,m):
+        if i!=j:r[min(i,j),max(i,j)]+=m if i<j else -m
+    for i,m in w.items():
+        for j,n in B.items():
+            wedge((i+j)%N,i,-m*n/2)
+            wedge(j,i,m*n/2)
+            wedge(j,(i+j)%N,-m*n/2)
+        wedge(Z,i,-F(i*m,N))
+        for j,n in w.items():
+            wedge(i,(i+j)%N,F(m*n,2))
+            if i<j:wedge(i,j,-F(m*n,2))
+    a=prod(*(gen(i,w[i]) for i in sorted(w)))
+    c={}
+    for (i,j),v in r.items():
+        assert int(v)==v
+        if v:add(c,aug(comm(gen(i),gen(j))),int(v))
+    c[()]=1
+    return mul(a,c)
+def shift(A,k,d):
+    def im(i,m):
+        if i==Z:return {(Z,):1}
+        e,r=divmod(i+k,N)
+        return aug(conj(gen(Z,e,m),gen(r),m))
+    return subst(A,im,d)
+def kact(A,g,d):
+    # E_g kappa(A)
+    @lru_cache(None)
+    def im(i,m):
+        if i==Z:return aug(gen(Z,-1,m))
+        if m==1:return {((-i)%N,):-1}
+        e,r=divmod(-i,N)
+        b=shift(cut(g,m-1),-i,m-1)
+        y=conj(gen(Z,e,m),gen(r,-1,m),m)
+        return aug(conj(inv(b,m),y,m))
+    return subst(A,im,d)
+def seed():
+    a=h0()
+    print('h0',counts(a))
+    g=one
+    for k in range(1,4):
+        g=mul(cut(a,k),inv(kact(cut(a,k),g,k),k),k)
+        print('seed',counts(g))
+    assert mul(g,kact(a,g,3))==a
+    assert mul(g,kact(g,g,3))==one
+    m=Counter()
+    for w,v in g.items():m[tuple(int(i==Z) for i in w)]+=v
+    print('base',[(k,v) for k,v in m.items() if v])
+    return g
+def prefix(i,d):
+    # (T_{i-1} ... T_0)^-1 through d
+    return {():1,**{(p+N,):-1 for p in range(i)},**({(p+N,q+N):1 for p in range(i) for q in range(p,i)} if d>=2 else {})}
+@lru_cache(None)
+def ini(s,i,m):
+    if m==1:
+        return {(i,):1} if s==1 else {(i+N,):1} if s==2 else {(i,):1,(i+N,):1}
+    if s==1:return conj(gen(N,-1),{(i,):1},m)
+    p=prefix(i,m-1)
+    w=gen(i+N) if s==2 else mul(gen(i),gen(i+N))
+    return prod(p,aug(w),inv(p,m-1),d=m)
+def shift2(s,x):
+    # (Z acting) Delta^N or A^N or A^-N Delta^N, linear correction
+    if s==1:
+        return {(Q,):-1} if x<N else {}
+    p={(j+N,):-1 for j in range(N)}
+    if s==4 or x>=N:p[(Q,)]=-1
+    return p
+@lru_cache(None)
+def diffgen(s,i,x,m):
+    # action minus identity on a single letter
+    if i==Z:
+        if m==3:
+            if s==1:
+                pp=gen(Q,-1,2) if x<N else one
+            else:
+                assert x>=N or s==4
+                pp=mul(prefix(N,2),gen(Q,-1,2),2)
+            A=prod(pp,{(x,):1},inv(pp,2),d=3)
+            add(A,{(x,):1},-1)
+            return A
+        p=shift2(s,x)
+        A=mul(p,{(x,):1},m)
+        add(A,mul({(x,):1},p,m),-1)
+        return A
+    assert s==1
+    if x==Q:
+        assert m==2
+        return {w:v for r in range(N) for w,v in [(((i+r)%N,N+r),1),((N+r,(i+r)%N),-1)]}
+    if x<N:
+        k=x-i
+        g=gen(N+k%N,-1,m-1)
+        if k<0 and m==3:
+            add(g,{(Q,N+k%N):-1,(N+k%N,Q):1})
+    else:
+        k=x-N
+        g=mul(gen(N+k,-1),gen((k+i)%N,-1),m-1)
+        if k+i>=N and m==3:
+            add(g,{(Q,(k+i)%N):1,((k+i)%N,Q):-1})
+    if m==3:
+        for j in range(min(k,0),max(k,0)):
+            y,b=(j+i)%N,j%N+N
+            add(g,{(y,b):1,(b,y):-1},-1 if k>=0 else 1)
+    A=conj(g,{(x,):1},m)
+    add(A,{(x,):1},-1)
+    return A
+def op(s,i,A,m):
+    B={}
+    if i!=Z:
+        for w,v in A.items():
+            if len(w)>=m:continue
+            for p,n in ini(s,i,m-len(w)).items():add(B,{p+w:n*v})
+        if s!=1:return B
+    for w,v in A.items():
+        if not w or len(w)>=m:continue
+        for j,x in enumerate(w):
+            for u,n in diffgen(s,i,x,m+1-len(w)).items():
+                add(B,{w[:j]+u+w[j+1:]:n*v})
+    if s==1 and m==3 and i!=Z:
+        for w,v in A.items():
+            if len(w)==1:
+                for u,n in diffgen(s,i,w[0],2).items():
+                    add(B,{(i,)+u:n*v})
+    return B
+def evaluate(s,g,arg):
+    A={}
+    for w,v in g.items():
+        B=arg if len(w)==0 else cutarg[len(w)]
+        for j in range(len(w)-1,-1,-1):
+            B=op(s,w[j],B,3-j)
+        add(A,B,v)
+    return A
+def pent(g):
+    global cutarg
+    cutarg=[one]*4
+    t=evaluate(2,g,one)
+    A=evaluate(4,g,one)
+    cutarg=[cut(t,3-j) for j in range(4)]
+    B=evaluate(1,g,t)
+    add(B,A,-1)
+    return B
+def forget(g):
+    @lru_cache(None)
+    def im(i,m):
+        if i==Z:return {(Z,):1}
+        return aug(conj(gen(Z,F(i,N),m),gen(0),m))
+    return subst(g,im,3)
+def normal():
+    g=seed()
+    A=aug(forget(g))
+    print('m',A)
+    assert not cut(A,2)
+    add(g,{w:int(v) if int(v)==v else v for w,v in A.items()},-1)
+    assert forget(g)==one
+    return g
+def rev(w):
+    return tuple((-i)%N+(i//N)*N for i in w)
+def run():
+    g=normal()
+    R=pent(g)
+    assert all(int(N*v)==N*v for v in R.values())
+    for k in R:R[k]=int(N*R[k])
+    print('P',counts(R))
+    print('first',list(cut(R,2).items())[:10])
+    print('symm',sum(R.get(rev(k))!=v for k,v in R.items()))
+    print('types',Counter(tuple(i//N for i in w) for w in R))
+    return g,R
+from array import array
+def export(g,R):
+    assert not cut(R,2) and all(R.get(rev(k))==v for k,v in R.items())
+    assert all(0 in [i//N for i in k] and 1 in [i//N for i in k] for k in R)
+    L=array('q',[0])*(N*N); M=L[:]
+    y=array('q',[0])*(N**3)
+    u=y[:]
+    for (p,q,r),v in R.items():
+        if p<N and N<=r<Q:
+            if q==Q:L[p*N+r-N]=v
+            elif q<N:u[(p*N+q)*N+r-N]=v
+            else:y[(p*N+q-N)*N+r-N]=v
+        if p<N and r==Q:M[p*N+q-N]=v
+    with open('in3','wb') as out:
+        for A in (L,M,y,u):A.tofile(out)
+    print('R',len(R),sum(v%3!=0 for v in R.values()))
+def outq(g):
+    from array import array
+    ar=array('q')
+    with open('lift3','rb') as fp:ar.fromfile(fp,N+N*N+N**3)
+    def C(i,j):return ar[N+i*N+j]
+    def val(w):
+        x=g.get(w,0)
+        return (int(x*N*64)*pow(64*N,-1,81))%81
+    def plus(w,c):return (val(w)+c*pow(64*N,-1,81))%81
+    with open('lowq','wb') as out:
+        for f in [lambda i:val((i,)),lambda i:val((Z,i)),lambda i:plus((Z,Z,i),ar[i])]:
+            out.write(bytes(f(i) for i in range(N)))
+        for f in [lambda i,j:val((i,j)),lambda i,j:plus((i,Z,j),C(i,j)+C(j,i)),lambda i,j:plus((Z,i,j),-C(j,i))]:
+            out.write(bytes(f(i,j) for i in range(N) for j in range(N)))
+        F=bytearray((v%81)*pow(64*N,-1,81)%81 for v in ar[N+N*N:])
+        for w,v in g.items():
+            if len(w)==3 and max(w)<N:
+                i,j,k=w;t=(i*N+j)*N+k
+                F[t]=(F[t]+val(w))%81
+        out.write(F)
+if __name__=="__main__":
+    import sys
+    if sys.argv[1]=="in":export(*run())
+    else:outq(normal())
+END902
+cat > sol3.cpp <<'END902'
+#include <algorithm>
+#include <cassert>
+#include <cstdio>
+#include <vector>
+#include <cstring>
+#include <numeric>
+using namespace std;
+using I=long long;
+constexpr int N=229,T=N*N*N,H=64;
+I L[N][N], M[N][N], a[N], b[N][N], y[T], u[T], d[T];
+int id[T];
+int sub(int p,int q){return p>=q?p-q:p-q+N;}
+int ix(int p,int q,int r){return (p*N+q)*N+r;}
+template<class A> void read3(A& v,FILE* h){assert(fread(&v,sizeof v,1,h)==1);}
+template<class A> void write3(A& v,FILE* h){assert(fwrite(&v,sizeof v,1,h)==1);}
+I G(int p,int q,int r){
+    int j=sub(q,r);
+    return -a[p]+2*a[q]-b[j][q]+b[j][p]-b[p][sub(p,r)]+b[p][j]-b[p][q]+b[p][r]+b[r][p]-b[r][q];
+}
+I rhs(int p,int q,int r){
+    return H*(u[ix(p,q,r)]+L[p][r]-L[q][r]-M[q][r])+G(p,q,r);
+}
+void fit(){
+    FILE* in=fopen("in3","rb");assert(in);
+    read3(L,in);read3(M,in);read3(y,in);read3(u,in);fclose(in);
+    for(int i=0;i<N;i++)for(int j=0;j<N;j++){
+        int p=i,q=j;
+        I x=0,z=0;
+        for(int s=0;s<3;s++){
+            I t=-z-L[p][q]-M[p][q];
+            z=x+z+L[p][q];x=t;
+            int k=sub(p,q);q=p;p=k;
+        }
+        b[i][j]=x*(H/2);
+    }
+    for(int i=0;i<N;i++){
+        int p=3*i%N;
+        I val=rhs(p,2*i%N,i)+a[p]-2*a[2*i%N];
+        assert(val%(H/2)==0);
+        a[p]=(-val/(H/2)%3+4)%3*(H/2)-H/2;
+    }
+    assert((a[0]-H*12320)%3==0);a[0]=H*12320;
+    I sa=accumulate(a,a+N,0LL);
+    printf("sum a %lld a0 %lld\n",sa,a[0]);assert(sa%3==0);a[1]-=sa/2;a[N-1]-=sa/2;
+
+    I sb=0;
+    for(int p=0;p<N;p++)for(int q=0;q<N;q++){
+        b[p][q]+=a[q]+(a[sub(p,q)]-a[p])/2;
+        sb+=b[p][q];
+    }
+    printf("sum b %lld\n",sb);assert(sb==0);
+    for(int p=0;p<N;p++)for(int q=0;q<N;q++){
+        assert(b[p][q]+b[q][p]-b[p][sub(p,q)]-a[p]==-H*L[p][q]);
+        assert(b[sub(p,q)][p]-b[p][q]+b[p][sub(p,q)]-a[p]==-H*M[p][q]);
+        for(int r=0;r<N;r++){
+            int t=ix(p,q,r);
+            y[t]=H*y[t]-a[p]-b[p][q]+b[p][r]+b[r][p];
+            u[t]=rhs(p,q,r);
+        }
+    }
+}
+struct Edge {int sz=0,e[2]={-1,-1}; I val=0;};
+struct Vertex {int deg=0,sum=0; I rhs;};
+vector<Edge> edges;
+vector<Vertex> nodes;
+void orbits(){
+    fill(id,id+T,-1);
+    for(int t=0;t<T;t++)if(id[t]<0){
+        int w[16]={t},cnt=1,e=edges.size();
+        id[t]=e;
+        auto visit=[&](int i,I v){
+            if(id[i]<0){assert(cnt<16);w[cnt++]=i;id[i]=e;d[i]=v;}
+            else assert(id[i]==e && d[i]==v);
+        };
+        for(int j=0;j<cnt;j++){
+            int i=w[j],p=i/N/N,q=i/N%N,r=i%N;
+            visit(ix(sub(p,q),sub(p,r),p),d[i]-y[i]);
+            visit(ix(r,q,p),d[i]);
+            visit(ix(sub(0,p),sub(0,q),sub(0,r)),d[i]);
+        }
+        Edge z;z.sz=cnt;edges.push_back(z);
+    }
+    printf("edges %zu\n",edges.size());
+}
+void row(int side,int i,int j,int k,I rhs){
+    int e[3]={id[i],id[j],id[k]};
+    if(e[0]>e[1])swap(e[0],e[1]);
+    if(e[1]>e[2])swap(e[1],e[2]);
+    if(e[0]>e[1])swap(e[0],e[1]);
+    int m=1+(e[0]==e[1])+(e[0]==e[2]);
+    I v=(rhs-d[i]-d[j]-d[k])*edges[e[0]].sz;
+    assert(v%m==0);v/=m;
+    int n=edges[e[0]].e[side];
+    if(n<0){
+        Vertex a;a.rhs=v;n=nodes.size();
+        for(int l=0;l<3;l++)if(!l||e[l]!=e[l-1]){
+            int& z=edges[e[l]].e[side];assert(z<0);z=n;
+            a.deg++;a.sum^=e[l];
+        }
+        nodes.push_back(a);
+    }else assert(v==nodes[n].rhs && edges[e[1]].e[side]==n && edges[e[2]].e[side]==n);
+}
+void rows(bool check){
+    for(int p=0;p<N;p++)for(int q=0;q<N;q++)for(int r=0;r<N;r++){
+        int i=ix(p,q,r),j=ix(q,r,p),k=ix(r,p,q),l=ix(sub(q,r),sub(p,r),p),m=ix(p,q,sub(q,r));
+        if(!check){
+            row(0,i,j,k,0);row(1,i,l,m,u[i]);
+        }else{
+            assert(d[i]+d[j]+d[k]==0);
+            assert(d[i]+d[l]+d[m]==u[i]);
+            assert(d[i]-d[ix(sub(p,q),sub(p,r),p)]==y[i]);
+            assert(d[i]==d[ix(r,q,p)] && d[i]==d[ix(sub(0,p),sub(0,q),sub(0,r))]);
+        }
+    }
+}
+void solve(){
+    printf("vertices %zu\n",nodes.size());
+    vector<int> parent(nodes.size()),leaves;
+    iota(parent.begin(),parent.end(),0);
+    auto root=[&](int i){
+        while(parent[i]!=i){parent[i]=parent[parent[i]];i=parent[i];}
+        return i;
+    };
+    int comp=nodes.size();
+    for(int i=0;i<(int)edges.size();i++){
+        Edge& e=edges[i];
+        int p=root(e.e[0]),q=root(e.e[1]);
+        if(p!=q){parent[p]=q;comp--;continue;}
+        for(int n:e.e){nodes[n].deg--;nodes[n].sum^=i;}
+    }
+    printf("components %d\n",comp);
+    for(int n=0;n<(int)nodes.size();n++)if(nodes[n].deg==1)leaves.push_back(n);
+    while(!leaves.empty()){
+        int n=leaves.back();leaves.pop_back();
+        if(!nodes[n].deg)continue;
+        int i=nodes[n].sum;
+        Edge& e=edges[i];e.val=nodes[n].rhs;
+        for(int k:e.e){
+            Vertex& w=nodes[k];w.rhs-=e.val;w.sum^=i;
+            if(--w.deg==1)leaves.push_back(k);
+        }
+    }
+    for(auto& w:nodes)assert(!w.deg&&!w.rhs);
+    for(auto& e:edges){assert(e.val%e.sz==0);e.val/=e.sz;}
+    for(int i=0;i<T;i++)d[i]+=edges[id[i]].val;
+}
+template<class A> void stats(A& v){
+    const auto* data=reinterpret_cast<const unsigned char*>(&v);int nz=0,n3=0; I mx=0;
+    for(size_t i=0;i<sizeof v/8;i++){I t;std::memcpy(&t,data+8*i,8);nz+=t!=0;n3+=t%3!=0;mx=max(mx,t<0?-t:t);}
+    printf("%d %d %lld\n",nz,n3,mx);
+}
+int main(){
+    setbuf(stdout,nullptr);fit();orbits();rows(false);solve();rows(true);
+    stats(a);stats(b);stats(d);
+    FILE* h=fopen("lift3","wb");assert(h);
+    write3(a,h);write3(b,h);write3(d,h);fclose(h);
+}
+END902
+cat > alp.py <<'END902'
+from itertools import chain, product
+from fractions import Fraction as F
+N=229
+mod=81
+def r(t):
+    if type(t) is int:return t%mod
+    return t.numerator*pow(t.denominator,-1,mod)%mod
+def mat():return [[0]*N for _ in range(N)]
+def wres(v,z,a,c,b,h):
+    L,M=mat(),mat()
+    for i in range(N):
+        L[i][0]+=z[i]
+        for j in range(N):
+            k=(j-i)%N
+            m=(i+j)%N
+            L[i][j]-=z[i]+a[i]
+            M[i][j]-=z[i]*(j<=i)+a[i]
+            if j<i:
+                L[j][k]+=c[i][j]
+                M[j][k]-=c[i][j]
+            if i+j>=N:L[m][j]-=v[i]*v[j]
+            L[i][j]-=v[i]*z[j]
+            M[i][j]+=v[i]*z[j]
+            M[m][j]-=v[i]*z[j]
+            L[i][j]+=z[i]*v[j]
+            L[m][j]-=z[i]*v[j]
+            M[j][k]+=b[i][j]
+            M[i][j]-=b[i][j]+h[i][j]
+            L[i][j]+=b[i][j]
+            L[j][k]+=h[i][j]
+    return [[[r(s) for s in row] for row in table] for table in (L,M)]
+def alpha():
+    w=[F(1)-F(2*i,N) if i else F(0) for i in range(N)]
+    v=[r(t/2) for t in w]
+    z=[r(t*(t-1)/4) for t in w]
+    a=[r(t*(t-1)*(t-2)/12) for t in w]
+    c,b,h=mat(),mat(),mat()
+    for i in range(N):
+        for j in range(N):
+            c[i][j]=r((v[i]*v[j]-v[i]*(i==j)-v[j]*v[(i-j)%N]+v[i]*v[(j-i)%N])*41)
+            h[i][j]=r(v[j]*z[i]-(i==j)*z[i])
+            b[i][j]=r(-h[i][j])
+    L,M=wres(v,z,a,c,b,h)
+    # add x_ij [Ui,[Z,Uj]]
+    x=mat();seen=set()
+    for i in range(N):
+        for j in range(N):
+            if (i,j) in seen:continue
+            p,q=i,j
+            eq={}
+            # solve the six affine equations including stabilizers
+            for s,t in chain(product(range(3), repeat=2),product(range(mod),repeat=2)):
+                u,f=s,t
+                E={}
+                ok=True
+                for m in range(6):
+                    for key,val in [((p,q),u),((q,p),f)]:
+                        if E.setdefault(key,val)!=val:ok=False
+                    u,f=r(-f-L[p][q]-M[p][q]),r(u+f+L[p][q])
+                    p,q=(p-q)%N,p
+                if ok and (u,f)==(s,t):eq=E;break
+            assert eq,(i,j)
+            seen.update(eq)
+            for (s,t),y in eq.items():x[s][t]=y
+    for i in range(N):
+        for j in range(N):
+            b[i][j]=r(b[i][j]+x[i][j]+x[j][i])
+            h[i][j]=r(h[i][j]-x[j][i])
+    assert not any(s for table in wres(v,z,a,c,b,h) for row in table for s in row)
+    with open('low','wb') as out:
+        for T in [[v,z,a],c,b,h]:
+            for row in T:out.write(bytes(row))
+    print('alpha',[(sum(i!=0 for row in T for i in row),r(sum(map(sum,T)))) for T in [[v],[z],[a],c,b,h]])
+
+alpha()
+END902
+cat > ac.cpp <<'END902'
+#include <cstdio>
+#include <cassert>
+#include <initializer_list>
+using namespace std;
+constexpr int N=229,M=81,T=N*N*N;
+using B=unsigned char;
+B v[N],z[N],a[N],c[N][N],b[N][N],h[N][N],f[N][N][N];
+int D,E,ni;
+int red(int i){return (i%M+M)%M;}
+int sub(int i,int j){return (i-j+N)%N;}
+int neg(int i){return sub(0,i);}
+int pos(int i){return i?i:N;}
+int mix(int i,int j){return red(h[j][i]-v[i]*z[j]+(i==j)*z[i]);}
+int carry(int p,int i){return red((D-1)*pos(p)*ni-D+(sub(i,p)+pos(p)>=N));}
+int G2(int i,int j,int start=0){
+    return (pos(i)>start)*(E*(i==j)+D*v[sub(j,i)]+(pos(j)>pos(i)))-(pos(j)>start)*D*v[sub(i,j)];
+}
+int G3(int i,int j,int k){
+    int u=sub(i,j),w=sub(k,j),s=sub(i,k),t=sub(j,k);
+    int g=D*(c[sub(j,i)][sub(k,i)]+v[s]*v[t]-c[s][t]-v[u]*v[w])
+          +E*((i==j)*v[w]-(j==k)*v[u]-(i==j&&j==k));
+    return g+D*G2(j,k,pos(i))
+           +D*((pos(k)>pos(i))*(E*(i==j)+D*v[sub(j,i)])-(pos(k)>pos(j))*D*v[sub(i,j)]);
+}
+int bg1(int i){return D*carry(i,i);}
+int bg2(int p,int i,int j){
+    return -D*(j==p)*(z[sub(i,p)]+carry(p,i)*v[sub(i,p)])+carry(p,p)*(i==p)*(D*v[sub(j,p)]+E*(j==p));
+}
+int BG2(int i,int j){
+    return bg2(i,i,j)+(j!=i)*bg2(j,i,j)+bg1(i)*D*(pos(j)>pos(i));
+}
+int BG3(int i,int j,int k){
+    int x=0;
+
+    int s=sub(i,k),t=sub(j,k);
+    x-=D*(h[s][t]+carry(k,i)*c[s][t]);
+    x-=(z[sub(i,j)]+carry(j,i)*v[sub(i,j)])*(E*(j==k)+D*v[sub(k,j)]);
+    x+=(z[s]+carry(k,i)*v[s])*D*v[t];
+    x+=carry(i,i)*(D*c[sub(j,i)][sub(k,i)]+E*((i==j)*v[sub(k,i)]-(i==j&&j==k)));
+    x+=D*((pos(k)>pos(i))*bg2(i,i,j)+(j!=i&&pos(k)>pos(j))*bg2(j,i,j));
+    return x+bg1(i)*G2(j,k,pos(i));
+}
+int ar1[N],ar2[N][N],br1[N],br2[N][N],L1[N],L2[N][N],C1[N],C2[N][N],Y1[N],Y2[N][N];
+int p2(int i,int j){return E?(pos(i)>=pos(j)):(pos(i)<pos(j));}
+int p3(int i,int j,int k){return D*E*p2(i,j)*p2(j,k);}
+int ar3(int i,int j,int k){
+    int l=pos(i),m=pos(j),n=pos(k),I=neg(i),J=neg(j),K=neg(k);
+    return (l>=m&&m>n)*v[K]-(l>m&&m<n)*v[J]+(l<m&&m<n)*v[I]
+           +(l<m)*c[I][K]-(l>m)*c[J][K]+(m<n)*c[I][J]-(m>n)*c[I][K]
+           +(l>=m)*z[K]-(m>=n)*z[I]
+           -(m<n)*z[J]+(m>n)*z[K]+(l<m)*z[I]-(l>m)*z[J]
+           +f[I][J][K]-h[J][K]-b[I][K]-mix(I,J)+a[K]-2*a[J]-z[J]+a[I]+z[I];
+}
+void lower(){
+    for(int i=0;i<N;i++){
+        int I=neg(i);
+        ar1[i]=v[I];br1[i]=red(-(i!=0)*v[I]-z[I]);
+        C1[i]=red(1+bg1(i));
+        L1[i]=red(C1[i]-D*v[i]);Y1[i]=red(ar1[i]+E*(i==0));
+        assert(red(L1[i]+D*Y1[i]-(E?(i!=0):(i==0)))==0);
+    }
+    for(int i=0;i<N;i++)for(int j=0;j<N;j++){
+        int I=neg(i),J=neg(j),l=pos(i),m=pos(j);
+        ar2[i][j]=red((l<m)*v[I]-(l>m)*v[J]+c[I][J]-z[J]+z[I]);
+        br2[i][j]=red((l>m)*(i!=0)*v[J]-(l<m)*v[I]-(i!=0)*c[I][J]+(i!=0)*z[J]
+                       -(l<m)*z[I]+(l>m)*z[J]-(i!=0)*z[I]-h[I][J]-2*a[I]-z[I]+a[J]);
+        C2[i][j]=red(D*G2(i,j)+D*z[i]+BG2(i,j));
+        L2[i][j]=red(C2[i][j]-D*c[i][j]-L1[i]*v[j]);
+        Y2[i][j]=red(ar2[i][j]+E*(i==0)*ar1[j]);
+        assert(red(L2[i][j]+L1[i]*Y1[j]+D*Y2[i][j]-D*E*(i!=0)*p2(i,j)-D*br1[i])==0);
+    }
+}
+int delta(int i,int j,int k){
+    int C3=D*G3(i,j,k)+z[i]*G2(j,k)+D*h[i][j]+BG3(i,j,k);
+    int L3=C3-D*f[i][j][k]-L1[i]*c[j][k]-L2[i][j]*v[k];
+    int Y3=ar3(i,j,k)+E*(i==0)*ar2[j][k];
+    return red(L3+L2[i][j]*Y1[k]+L1[i]*Y2[j][k]+D*Y3-D*E*(i!=0)*p3(i,j,k)-br1[i]*p2(j,k)-D*br2[i][j]);
+}
+template<class A>void readA(A& u,FILE* fp){assert(fread(&u,sizeof u,1,fp)==1);}
+void run(int sign){
+    E=sign<0;D=sign;
+    FILE* fp=fopen(E?"low":"lowq","rb");assert(fp);
+    readA(v,fp);readA(z,fp);readA(a,fp);readA(c,fp);readA(b,fp);readA(h,fp);
+    if(!E)readA(f,fp);else for(auto& u:f)for(auto& v:u)for(auto& x:v)x=0;fclose(fp);
+    lower();
+    int cnt=0,nz=0;
+    for(int i=0;i<N;i++)for(int j=0;j<N;j++)for(int k=0;k<N;k++){
+        int I=neg(i),J=neg(j),K=neg(k);
+        if(E && (i*N+j)*N+k<=(I*N+J)*N+K){
+            int w=delta(i,j,k);
+            int s=-(i==j&&j==k)*v[I]-((i==j)+(j==k))*c[I][K];
+            f[i][j][k]=red((s-w)*41);f[I][J][K]=red((s+w)*41);
+        }
+        int u=delta(i,j,k);
+        if(u && ++cnt<6)printf("err %d %d %d %d\n",i,j,k,u);
+        nz+=f[i][j][k]%3!=0;
+    }
+    printf("sign %d err %d nz %d\n",D,cnt,nz);
+    assert(!cnt);
+    for(int i=0;i<N;i++)for(int j=0;j<N;j++)for(int k=0;k<N;k++)
+        assert(!red(f[i][j][k]+f[j][i][k]+f[j][k][i]+(i==j)*c[j][k]+(i==k)*c[j][k]-v[i]*c[j][k]));
+    if(E){fp=fopen("alpha3","wb");assert(fp);assert(fwrite(f,1,T,fp)==T);fclose(fp);}
+}
+int main(){setbuf(stdout,nullptr);while(red(ni*N)!=1)ni++;run(1);run(-1);}
+END902
+cat > h.cpp <<'END902'
+#include <cstdio>
+#include <cassert>
+#include <thread>
+#include <vector>
+#include <atomic>
+#include <array>
+#include <initializer_list>
+using namespace std;
+using B=unsigned char;
+constexpr int n=230,N=229,Z=229,M=81,T=n*n*n;
+int r(int u){return (u%M+M)%M;}
+int bin(int x,int d){
+    if(!d)return 1;
+    if(d==1)return r(x);
+    if(d==2)return r(x*(x-1)*41);
+    assert(d==3);return r(x*(x-1)*(x-2)/6);
+}
+struct A {B x[n],y[n][n],z[n][n][n];} g,b,c,e,p,ci,gi;
+int invN,expo[n];
+void input(A& a,const char* name,bool alpha){
+    FILE* fp=fopen(name,"rb");assert(fp);
+    assert(fread(a.x,1,N,fp)==N);
+    B t[N],u[N];
+    assert(fread(t,1,N,fp)==N&&fread(u,1,N,fp)==N);
+    for(int i=0;i<N;i++){
+        a.y[Z][i]=t[i];a.y[i][Z]=r(-t[i]);
+        a.z[Z][Z][i]=u[i];a.z[Z][i][Z]=r(-2*u[i]-t[i]);a.z[i][Z][Z]=r(u[i]+t[i]);
+    }
+    for(int i=0;i<N;i++)assert(fread(a.y[i],1,N,fp)==N);
+    for(int i=0;i<N;i++)assert(fread(a.z[i][Z],1,N,fp)==N);
+    for(int i=0;i<N;i++)assert(fread(a.z[Z][i],1,N,fp)==N);
+    if(alpha){fclose(fp);fp=fopen("alpha3","rb");assert(fp);}
+    for(int i=0;i<N;i++)for(int j=0;j<N;j++){
+        a.z[i][j][Z]=r(a.z[Z][j][i]-a.x[i]*t[j]+(i==j)*t[i]);
+        assert(fread(a.z[i][j],1,N,fp)==N);
+    }
+    fclose(fp);
+}
+void inverse(const A& a,A& v){
+    for(int i=0;i<n;i++)v.x[i]=r(-a.x[i]);
+    for(int i=0;i<n;i++)for(int j=0;j<n;j++){
+        v.y[i][j]=r(-a.y[i][j]-a.x[i]*v.x[j]);
+        for(int k=0;k<n;k++)v.z[i][j][k]=0;
+    }
+    for(int i=0;i<n;i++)for(int j=0;j<n;j++)for(int k=0;k<n;k++)
+        v.z[i][j][k]=r(-a.z[i][j][k]-a.x[i]*v.y[j][k]-a.y[i][j]*v.x[k]);
+}
+inline int sh(int i,int s){return i==Z?Z:i-s+N*(i<s);}
+int tr(const A& a,int s,const int* w,int d,int L,int R){
+    // Z^L tau_s(a) Z^R
+    if(s==Z)return d==0;
+    int slots[4]={L,0,0,0},ind[3],k=0;
+    for(int i=0;i<d;i++)if(w[i]!=Z){
+        int u=w[i]<s;
+        slots[k]+=u;ind[k++]=sh(w[i],s);slots[k]-=u;
+    }
+    slots[k]+=R;
+    if(!k)return bin(L+R,d);
+    if(k==d)return k==1?a.x[ind[0]]:k==2?a.y[ind[0]][ind[1]]:a.z[ind[0]][ind[1]][ind[2]];
+    if(k==2){
+        int m=w[0]==Z?0:w[1]==Z?1:2;
+        int i=ind[0],j=ind[1];
+        return r(slots[m]*a.y[i][j]+(m==0?a.z[Z][i][j]:m==1?a.z[i][Z][j]:a.z[i][j][Z]));
+    }
+    int i=ind[0],l=0;
+    while(w[l]==Z)l++;
+    int h=d-l-1;
+    int v=bin(slots[0],l)*bin(slots[1],h)*a.x[i];
+    if(l)v+=bin(slots[0],l-1)*bin(slots[1],h)*a.y[Z][i];
+    if(h)v+=bin(slots[0],l)*bin(slots[1],h-1)*a.y[i][Z];
+    if(d==3)v+=l==0?a.z[i][Z][Z]:l==1?a.z[Z][i][Z]:a.z[Z][Z][i];
+    return r(v);
+}
+struct Map {
+    const A *src,*a,*ai;
+    int sign;
+    B two[n][n][2],three[n][n][n][3];
+    int coef(const int* w,int d,int j)const{
+        int i=w[j],v=0,l=sign>0?0:expo[i];
+        int left=tr(*ai,i,w,j,l,0);
+        if(!left)return 0;
+        int m=j;
+        do{
+            v+=((m-j)%2?1:sign)*tr(*a,i,w+m+1,d-1-m,0,-l);
+            m++;
+        }while(sign<0&&m<d&&w[m]==i);
+        return r(v*left);
+    }
+    void init(const A& x,const A& t,const A& ti,int s,A& out){
+        src=&x;a=&t;ai=&ti;sign=s;
+        for(int i=0;i<n;i++){
+            out.x[i]=r(s*x.x[i]);
+            for(int j=0;j<n;j++){
+                int w[]={i,j};
+                int v=x.y[i][j];
+                for(int l=0;l<2;l++)v+=x.x[w[l]]*(two[i][j][l]=coef(w,2,l));
+                out.y[i][j]=r(v);
+            }
+        }
+        for(int i=0;i<n;i++)for(int j=0;j<n;j++)for(int k=0;k<n;k++){
+            int w[]={i,j,k};
+            int v=s*x.z[i][j][k];
+            for(int l=0;l<3;l++)v+=x.x[w[l]]*(three[i][j][k][l]=coef(w,3,l));
+            for(int l=0;l<2;l++)v+=s*(x.y[w[l]][k]*two[i][j][l]+x.y[i][w[l+1]]*two[j][k][l]);
+            out.z[i][j][k]=r(v);
+        }
+    }
+    inline int fourth(int i,int j,int k,int l)const{
+        const A& x=*src;
+        int w[]={i,j,k,l};
+        int v=0;
+        for(int h=0;h<4;h++)if(x.x[w[h]])v+=x.x[w[h]]*coef(w,4,h);
+        for(int h=0;h<3;h++)v+=sign*(x.y[w[h]][l]*three[i][j][k][h]+x.y[i][w[h+1]]*three[j][k][l][h]);
+        for(int h=0;h<2;h++){
+            v+=x.z[w[h]][k][l]*two[i][j][h]+x.z[i][w[h+1]][l]*two[j][k][h]+x.z[i][j][w[h+2]]*two[k][l][h];
+            for(int f=0;f<2;f++)v+=two[i][j][h]*two[k][l][f]*x.y[w[h]][w[f+2]];
+        }
+        return v;
+    }
+} egb,pcg;
+void times(const A& x,const A& y,A& u){
+    for(int i=0;i<n;i++){
+        u.x[i]=r(x.x[i]+y.x[i]);
+        for(int j=0;j<n;j++){
+            u.y[i][j]=r(x.y[i][j]+y.y[i][j]+x.x[i]*y.x[j]);
+            for(int k=0;k<n;k++)u.z[i][j][k]=r(x.z[i][j][k]+y.z[i][j][k]+x.x[i]*y.y[j][k]+x.y[i][j]*y.x[k]);
+        }
+    }
+}
+int cross(const A& x,const A& y,int i,int j,int k,int l){
+    return x.x[i]*y.z[j][k][l]+x.y[i][j]*y.y[k][l]+x.z[i][j][k]*y.x[l];
+}
+A tmp;
+atomic<int> cursor{0};
+void worker(){
+    vector<B> buf(T);
+    for(;;){
+        int i=cursor++;if(i>=n)return;
+        int ix=0;
+        for(int j=0;j<n;j++)for(int k=0;k<n;k++)for(int l=0;l<n;l++){
+            int v=egb.fourth(i,j,k,l)+pcg.fourth(i,j,k,l)+cross(g,e,i,j,k,l)+cross(c,p,i,j,k,l);
+            buf[ix++]=r(-41*r(v));
+        }
+        char name[20];snprintf(name,sizeof name,"h4-%03d",i);FILE* out=fopen(name,"wb");assert(out);
+        assert(fwrite(buf.data(),1,T,out)==T);fclose(out);
+    }
+}
+int main(){
+    while((N*invN)%243!=1)invN++;
+    for(int i=0;i<N;i++)expo[i]=(-2*i*invN)%243;
+    input(g,"lowq",false);input(b,"low",true);
+    inverse(g,gi);egb.init(b,g,gi,1,e);
+    times(g,e,c);inverse(c,ci);pcg.init(g,c,ci,-1,p);
+    times(c,p,tmp);
+    for(int i=0;i<n;i++){
+        assert(tmp.x[i]==b.x[i]);
+        for(int j=0;j<n;j++){
+            assert(tmp.y[i][j]==b.y[i][j]);
+            for(int k=0;k<n;k++)assert(tmp.z[i][j][k]==b.z[i][j][k]);
+        }
+    }
+    puts("star3 OK");fflush(stdout);
+    vector<thread> pool;
+    for(int i=0;i<8;i++)pool.emplace_back(worker);
+    for(auto& t:pool)t.join();return 0;
+}
+END902
+cat > check4.cpp <<'END902'
+#include <algorithm>
+#define main build_main
+#include "h.cpp"
+#undef main
+B (*tab[n])[n][n];
+int main(){
+    input(g,"lowq",false);
+    for(int i=0;i<n;i++){
+        char name[20];snprintf(name,sizeof name,"h4-%03d",i);FILE* in=fopen(name,"rb");assert(in);
+        tab[i]=new B[n][n][n];assert(fread(tab[i],1,T,in)==T);fclose(in);
+    }
+    long long nz[5]={},nm[5]={},checks=0;
+    for(int i=0;i<n;i++)for(int j=0;j<n;j++)for(int k=0;k<n;k++)for(int l=0;l<n;l++){
+        int x=tab[i][j][k][l],d=(i==Z)+(j==Z)+(k==Z)+(l==Z);
+        nz[d]+=(x!=0);nm[d]+=(x%3!=0);
+        if(i<=j && j<=k && k<=l){
+            int w[]={i,j,k,l};
+            do{
+                int a=w[0],b=w[1],c=w[2],d=w[3];
+                int t=tab[a][b][c][d]+tab[b][a][c][d]+tab[b][c][a][d]+tab[b][c][d][a]+((a==b)+(a==c)+(a==d))*g.z[b][c][d];
+                if(r(t-g.x[a]*g.z[b][c][d])){
+                    printf("err %d %d %d %d %d\n",a,b,c,d,r(t-g.x[a]*g.z[b][c][d]));return 1;
+                }
+                int s=tab[a][b][c][d]+tab[a][c][b][d]+tab[a][c][d][b]+tab[c][a][b][d]+tab[c][a][d][b]+tab[c][d][a][b];
+                s+=(a==c)*(g.z[a][b][d]+g.z[a][d][b])+(b==d)*(g.z[a][c][d]+g.z[c][a][d]);
+                s+=(a==d)*g.z[c][a][b]+(b==c)*g.z[a][b][d]+(a==c&&b==d)*g.y[a][b];
+                assert(!r(s-g.y[a][b]*g.y[c][d]));
+                checks++;
+            }while(next_permutation(w,w+4));
+        }
+    }
+    printf("checks %lld\n",checks);
+    for(int i=0;i<5;i++)printf("Z %d %lld %lld\n",i,nz[i],nm[i]);
+}
+END902
+cat > residual.py <<'END902'
+from functools import lru_cache
+from itertools import product
+import mmap,sys
+from collections import Counter
+N=229;Z=N;Q=2*N;n=N+1;mod=81
+cache=lru_cache(300000)
+q=open("lowq","rb").read()
+def mapped(i):
+    with open("h4-%03d"%i,"rb") as f:return mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
+h4=[mapped(i) for i in range(n)]
+def v(i):return q[i]
+def z(i):return q[N+i]
+def a(i):return q[2*N+i]
+def U(d,i,j):return q[3*N+(d*N+i)*N+j]
+def at(w):
+    if not w:return 1
+    if len(w)==1:return 0 if w[0]==Z else v(w[0])
+    if len(w)==2:
+        i,j=w
+        if i==j==Z:return 0
+        return z(j) if i==Z else -z(i) if j==Z else U(0,i,j)
+    if len(w)==4:
+        i,j,k,l=w
+        return h4[i][(j*n+k)*n+l]
+    assert len(w)==3
+    i,j,k=w
+    if i==j==k==Z:return 0
+    if i==j==Z:return a(k)
+    if i==k==Z:return -2*a(j)-z(j)
+    if j==k==Z:return a(i)+z(i)
+    if i==Z:return U(2,j,k)
+    if j==Z:return U(1,i,k)
+    if k==Z:return U(2,j,i)-v(i)*z(j)+(i==j)*z(i)
+    return q[3*N+3*N*N+(i*N+j)*N+k]
+@cache
+def shuf(u,v):
+    if not u or not v:return ((u+v,0),)
+    t=[((u[0],)+s,m) for s,m in shuf(u[1:],v)]
+    t.extend(((v[0],)+s,m) for s,m in shuf(u,v[1:]))
+    if u[0]==v[0]:t.extend(((v[0],)+s,m+1) for s,m in shuf(u[1:],v[1:]))
+    return tuple(t)
+@cache
+def h(w):
+    if len(w)<5:return at(w)%mod
+    if len(w)>5:return 0
+    t=0
+    for i in range(1,5):
+        u=w[:i][::-1];v=w[i:]
+        b=at(u)*at(v)
+        if max(u+v)==Z or len(set(w))<5:
+            b-=sum(at(k) for k,m in shuf(u,v) if m)
+        t+=(-1)**i*(5-i)*b
+    return -t*pow(5,-1,mod)%mod
+def invword(t):return tuple((k,-s) for k,s in t[::-1])
+def reduceword(t,letters):
+    return tuple((k,s) for k,s in t if k in letters)
+def join(*t):return sum(t,())
+@cache
+def coef(t,w):
+    if not w:return 1
+    c=[1]+[0]*len(w)
+    for i,s in t:
+        for j in (range(len(w),0,-1) if s==1 else range(1,len(w)+1)):
+            if i==w[j-1]:c[j]+=s*c[j-1]
+    return c[-1]
+def subwords(w):
+    return {w[i:j] for i in range(len(w)) for j in range(i+1,len(w)+1)}
+def delta(t,w):
+    return coef(t,w) if w else 0
+def conj(t,b):return t+b+invword(t)
+def letter(i,s=1):return ((i,s),)
+def translate(i,k,Q):
+    return conj(letter(Q,-(k//N)) if k//N else (),letter(i+k%N))
+def slots(s,i,A):
+    y=lambda j:reduceword(translate(0,j,Q),A) if j%N in A else ()
+    t=lambda j:reduceword(translate(N,j,Q),A) if N+j%N in A else ()
+    z=reduceword(letter(Q),A)
+    def pre(k):return tuple((j,-1) for j in sorted(A) if N<=j<N+k)
+    if i==Z:
+        p=pre(N)+invword(z)
+        return (),{j:conj((invword(z) if j<N else ()) if s==1 else p,letter(j)) for j in A}
+    if s!=1:
+        return conj(pre(i),t(i) if s==2 else y(i)+t(i)),None
+    def D(j):
+        u=y(i+j);v=t(j)
+        return invword(u)+invword(v)+u+v
+    def B(k):
+        c=join(*(D(j) for j in sorted(((a-N if k>=0 else a-Q) for a in A if N<=a<Q),reverse=True)
+                 if min(0,k)<=j<max(0,k) and (j+i)%N in A))
+        return c if k>=0 else invword(c)
+    out={Q:z+B(N)}
+    for j in A:
+        if j==Q:continue
+        k=j-i if j<N else j-N
+        p=invword(B(k))+invword(t(k))+(invword(y(i+k)) if j>=N else ())
+        out[j]=conj(p,letter(j))
+    return conj(invword(t(0)),y(i)),out
+def pull(w,pre,images):
+    # words for the substitution, indexed by the coefficient functional
+    @lru_cache(None)
+    def preimages(a):
+        if not a:return {():1}
+        if images is None:return {a:1}
+        out=Counter()
+        for j in range(1,len(a)+1):
+            for x,t in images.items():
+                c=delta(t,a[:j])
+                if c:
+                    for u,b in preimages(a[j:]).items():out[(x,)+u]+=b*c
+        return out
+    out=Counter()
+    for j in range(len(w)+1):
+        c=coef(pre,w[:j])
+        if c:
+            for u,b in preimages(w[j:]).items():out[u]+=c*b
+    return out
+@cache
+def step(s,w):
+    A=set(w)
+    Y=[i for i in A if i<N];T=[i-N for i in A if N<=i<Q]
+    I={Z,*Y} if s==1 else {Z,*T} if s==2 else {Z,*Y,*T}
+    if s==1:I.update((i-j)%N for i in Y for j in T)
+    out=[]
+    for i in sorted(I):
+        C=pull(w,*slots(s,i,A));C[w]-=1
+        for u,b in C.items():
+            if b:
+                assert len(u)<len(w)
+                out.append((i,u,b))
+    return out
+def pent(w,H=h):
+    @lru_cache(None)
+    def apply(s,w,p):
+        x=H(p)*(apply(2,w,()) if s==1 else int(not w))
+        for i,t,b in step(s,w):x+=b*apply(s,t,p+(i,))
+        return x%mod
+    # mixed rows only
+    return (apply(1,w,())-apply(4,w,()))%mod
+def pmix(w,H=h):
+    return sum(pent(u,H) for u in product(*[(i,Q) if i<N else (i,) for i in w]))%mod
+def octa(w,H=h):
+    A=set(w)
+    ss=sorted(subwords(w),key=len)
+    def signed(i,k=1):return letter(i,k) if i in A else ()
+    def shift(i):return conj(signed(Z,-1) if i<0 else (),signed(i%N))
+    def concat(a,b):
+        d={():1}
+        for t in ss:d[t]=sum(a[t[:j]]*b[t[j:]] for j in range(len(t)+1))%mod
+        return d
+    def inverse(a):
+        d={():1}
+        for t in ss:d[t]=-sum(a[t[:j]]*d[t[j:]] for j in range(1,len(t)+1))%mod
+        return d
+    def imp(w):return {t:coef(w,t) for t in [(),*ss]}
+    def subst(u):
+        d={():1}
+        for t in ss:
+            d[t]=0 if t==w else sum(c*H(x) for x,c in pull(t,(),u).items())%mod
+        return d
+    D=join(*(signed(i) for i in sorted(A) if 0<i<Z),signed(Z),signed(0))
+    RH={Z:invword(D)}
+    for j in A-{Z}:
+        i=(-j)%N
+        p=join(*(invword(shift(-k)) for k in range(i)))
+        RH[i]=conj(p,shift(-i))
+    R=subst(RH)
+    a={t:(H(t) if t!=w else 0) for t in [(),*ss]}
+    L=concat(a,imp(signed(Z)))
+    for i in sorted(A-{Z},key=lambda j:j or N):
+        k=i-N if i else 0
+        X={Z:signed(Z)}
+        for j in A-{Z}:
+            t=(j-k)%N;X[t]=shift(t+k)
+        s=subst(X)
+        L=concat(L,concat(inverse(s),concat(imp(shift(k)),s)))
+    return (concat(concat(L,inverse(a)),R)[w]-concat(R,imp(D))[w])%mod
+
+units=[s for s in range(1,N) if pow(s,76,N)==1]
+def chi(s):return 1 if pow(s,114,N)==1 else -1
+def scale(w,s):
+    return tuple(i//N*N+(i%N*s)%N for i in w)
+def project(func,w):
+    return pow(76,-1,mod)*sum(chi(s)*func(scale(w,s)) for s in units)%mod
+def bracket(w):
+    t=Counter({w[-1:]:1})
+    for i in w[-2::-1]:
+        d=Counter()
+        for k,c in t.items():
+            d[(i,)+k]+=c;d[k+(i,)]-=c
+        t=Counter({k:c for k,c in d.items() if c})
+    return t
+def residual(kind,w,H=h):
+    if kind=='F':return octa(w,H)
+    if kind=='P':return pmix(w,H)
+    if kind=='W':return pmix(w,H)
+    raise ValueError(kind)
+def rhs(kind,w):
+    return -project(lambda u:residual(kind,u),w)%mod*pow(16*N,-1,mod)%mod
+def entry(kind,w,col):
+    t=bracket(col)
+    def A(u):
+        return int(not u)+t[u]
+    return project(lambda u:residual(kind,u,A),w)
+def control():
+    def D(w):
+        return (int(not w)+sum(c*int(w==k) for k,c in t.items()))%mod
+    def aug(w):return (h(w)+t[w])%mod
+    # Ky = bracket with one Z, a pure one and repeated letters
+    for col in [(1,2,3,4,5),(Z,2,3,4,5),(Z,Z,3,4,5),(Z,Z,Z,Z,5)]:
+        t=bracket(col)
+        for k in [(0,)+col,col+(0,),col+(Z,)]:
+            val=octa(k,D)
+            assert (octa(k,aug)-octa(k)-val)%mod==0
+        for k in [(1,2,N+3,N+4,N+5),(Q,2,N+3,N+4,N+5),(Q,Q,3,N+4,N+5)]:
+            val=pent(k,D)
+            assert (pent(k,aug)-pent(k)-val)%mod==0
+    col=(1,2,3,4,6);t=bracket(col);t.update(bracket(scale(col,-1)))
+    assert octa((0,)+col,D)==1
+    assert pent((1,2,N+3,N+4,N+6),D)==mod-1
+    print("known",octa((0,)+col,D),pent((1,2,N+3,N+4,N+6),D))
+@cache
+def canonical(w):
+    if all(i%N==0 for i in w):return w,0
+    u,s=min((scale(w,i),chi(i)) for i in units)
+    return u,s
+def inc(d,k,c):
+    if c:d[k]=d.get(k,0)+c
+def fdual(w):
+    d={}
+    for sign,i,t in [(1,w[0],w[1:]),(-1,w[-1],w[:-1])]:
+        if i!=Z:inc(d,tuple((j-i)%N if j!=Z else Z for j in t),sign)
+        inc(d,t,-sign)
+        for k in product(*[(Z,) if j==Z else (Z,-j%N) for j in t]):
+            inc(d,k,sign*(-1)**k.count(Z))
+    return d
+@cache
+def linear(s,w):
+    if not w:return {():1}
+    d={}
+    for i,t,b0 in step(s,w):
+        if len(t)==len(w)-1:
+            for k,c in linear(s,t).items():inc(d,(i,)+k,b0*c)
+    return d
+def pdual(w):
+    d={}
+    for u in product(*[(i,Q) if i<N else (i,) for i in w]):
+        for s in (1,2,4):
+            for k,c in linear(s,u).items():inc(d,k,-c if s==4 else c)
+    return d
+@cache
+def adstar(w):
+    if len(w)==1:return {w:1}
+    d={}
+    for i,t,e in ((w[0],w[1:],1),(w[-1],w[:-1],-1)):
+        for k,c in adstar(t).items():inc(d,(i,)+k,e*c)
+    return d
+def row(kind,w,exact=False):
+    d=fdual(w) if kind=='F' else pdual(w)
+    C={}
+    for k,c in d.items():
+        if c:
+            for t,b in adstar(k).items():
+                u,s=canonical(t)
+                inc(C,u,s*b*c)
+    if exact:return {u:c for u,c in C.items() if c}
+    return {u:r*pow(76,-1,mod)%mod for u,r in C.items() if r%mod}
+def fixture():
+    inputs=[('F',(0,1,2,3,4,5)),('F',(1,3,221,9,Z,Z)),('W',(Q,Q,3,N+4,N+5)),('P',(1,2,N+3,N+4,N+5)),('P',(16,2,N+3,N,N+7)),('P',(1,1,N+1,N+1,N+1))]
+    rows=[];sol={}
+    for k,w in inputs:
+        y=rhs(k,w);d=row(k,w);rows.append((d,y))
+        print(k,w,residual(k,w),y,len(d))
+        if d:
+            u=min(d);assert entry(k,w,u)==d[u],(u,d[u],entry(k,w,u))
+    for i,(d,y) in enumerate(rows):
+        t=(y-sum(c*sol.get(a,0) for a,c in d.items()))%mod
+        if not t:continue
+        a=min((a for a,c in d.items() if c%3 and all(a not in W for W,_ in rows[:i])),default=None)
+        assert a is not None
+        sol[a]=(sol.get(a,0)+t*pow(d[a],-1,mod))%mod
+    print(sol)
+    print("differences",[(sum(c*sol.get(a,0) for a,c in d.items())-y)%mod for d,y in rows])
+from random import Random
+def audit(cnt=1024):
+    rng=Random(229902)
+    I=[0,1,2,3,7,8,9,16,21,221,228]
+    for _ in range(cnt):
+        def char():return rng.choice(I) if rng.randrange(2) else rng.randrange(N)
+        w=[char(),N+char(),rng.choice([char(),N+char(),Q]),rng.choice([char(),N+char(),Q])]
+        rng.shuffle(w)
+        assert not pent(tuple(w)),w
+        w=tuple(Z if rng.randrange(4)==0 else char() for i in range(5))
+        assert not octa(w),w
+        for i in [1,2]:
+            assert (sum(h(t) for t,m in shuf(w[:i],w[i:]))-h(w[:i])*h(w[i:]))%mod==0
+    print("lower checks",cnt)
+END902
+cat > sector.py <<'END902'
+from residual import *
+import itertools
+def sector(both=True):
+    reps=sorted({canonical((i,))[0][0] for i in range(1,N)})
+    for a in reps:
+        vals=(0,a,N-a) if both else (0,a)
+        for w in product(vals+(Z,),repeat=6):
+            if next((i for i in w if i%N),0)==a:yield 'F',w
+        for w in product(vals,repeat=5):
+            if next((i for i in w if i%N),0)==a:yield 'P',w[:2]+tuple(i+N for i in w[2:])
+        for slots in itertools.combinations(range(5),2):
+            for signs in product((0,1),repeat=3):
+                if len(set(signs))==1:continue
+                for w in product(vals,repeat=3):
+                    if next((i for i in w if i%N),0)==a:
+                        u=iter(i+j*N for i,j in zip(w,signs))
+                        yield 'W',tuple(Q if j in slots else next(u) for j in range(5))
+def plus(x,y,t,m):
+    for u,v in y.items():
+        w=(x.get(u,0)+t*v)%m
+        if w:x[u]=w
+        else:x.pop(u,None)
+def tri(R,m):
+    L={}
+    for i in sorted(range(len(R)),key=lambda j:(len(R[j]),j)):
+        u={k:v%m for k,v in R[i].items() if v%m};d={i:1}
+        while u:
+            k=min(u)
+            if k in L:
+                x,y=L[k];t=-u[k];plus(u,x,t,m);plus(d,y,t,m)
+            else:
+                t=pow(u[k],-1,m)
+                L[k]=({j:v*t%m for j,v in u.items()},{j:v*t%m for j,v in d.items()});break
+        else:yield i,d
+    return L
+def reduce3(R):
+    t=tri(R,3);deps=[]
+    while True:
+        try:deps.append(next(t))
+        except StopIteration as stop:return stop.value,deps
+def table(both):
+    A=list(sector(both));R=[row(k,w) for k,w in A]
+    L,dep=reduce3(R)
+    print(len(A),len(L),len(dep),len(set(u for d in R for u in d)),sum(map(len,R)))
+    print(Counter(k for c,d in L.values() for k in [A[next(iter(d))][0]]))
+    return A,R,L,dep
+from fractions import Fraction
+def task(arg):return rhs(*arg)
+def work(both=True,jobs=5,recompute=True):
+    import multiprocessing
+    A,R,L,dep=table(both)
+    U=[row(k,w,True) for k,w in A]
+    piv=[next(iter(d)) for c,d in L.values()]
+    D={}
+    for i in piv+[j for j,_ in dep]:
+        u={k:Fraction(v) for k,v in U[i].items()}
+        while u:
+            k=min(u)
+            if k not in D:
+                assert i in piv
+                D[k]={j:v/u[k] for j,v in u.items()}
+                break
+            t=-u[k]
+            for j,v in D[k].items():
+                z=u.get(j,0)+t*v
+                if z:u[j]=z
+                else:u.pop(j,None)
+        else:assert i not in piv
+    print("rational",len(D))
+    packed=bytes.fromhex(PIV if both else SMALL)
+    assert len(packed)==len(piv)
+    V=dict(zip(piv,packed))
+    if recompute:
+        with multiprocessing.get_context("spawn").Pool(jobs) as pool:
+            assert packed==bytes(pool.map(task,[A[i] for i in piv],chunksize=2))
+    ans={}
+    for k in sorted(L,reverse=True):
+        u,d=L[k]
+        ans[k]=(sum(c*V[i] for i,c in d.items())-sum(c*ans.get(j,0) for j,c in u.items()))%3
+    assert all((sum(ans.get(j,0)*v for j,v in R[i].items())-V[i])%3==0 for i in piv)
+    if both:
+        assert ''.join(str(ans[k]) for k in sorted(L))==CERT
+        print("nested nonzero",sum(v!=0 for v in ans.values()))
+    else:check(A,R,V,ans,piv)
+    return {a:t for a,t in ans.items() if t}
+
+PIV="00340021000043463c4700002e232d091e33150c00000000174726331f3d0000002f0b46473d14141e472800000000000503040a2a290000002309080348470a0624161c150f32260a46263506000000000000000000000a392f333c1e000000222f1e0a364f373c00000000410c0d333033000000001f1b1621454f1d00332131444f0110000000000000000050451b3e0f383b11282f0c121f00354f0000000000000000331c1f342c4d00241c4e33320000000000000b064d393c14142331230000000000241b0c060003072e000000004325020139000000000f0b004501082d15063d0a1d0200000000000837143900441446000000001d32001d2539100a050247000000000d01223400000838003a352028013c0000002f200d25474600443d3116473e170f454d4f390c1500000000000035214e290000330f4c483e0e000000494e3e0f3c321411004f0d143d0000313c2e32241f3413412124465000000000000a403d382f073d310f492247000000000000000f383300004d38002d1e243b1a014d3a000000002924054534491d3e00000000224b3c194610264d172f47490000000000003e47041e353e0b1e2224050e00000000000021253b1248164137180a00000000000e2e001a42251b351b0e38000000003b16141d00002a224d173730354d0e24094c000000000000203a471816240139081a00000000004b4e064a0e36300e000000003f1503433a113e1e2e1d34442d37360500000000000000004c134e470f3d0000001d42001c0342490000102c0027364e0e05342722000000362a320046360a1048251b08000000000b2c00162500383d333400002241002a0016092c002c133a4a0000231437240046173b00141f400d330003291f494229301e00004d283a1f1146022d360100462e460a3600292b2f2e2d00474d3d1e233416140f2c00204a1a261527163c4e2b4a12002e2b00050d3b013619411e3405252f4029032a2540061a0c"
+SMALL="00000043463c4700002e232d1e3315000000174726331f3d0000000b46473d141e472800000000050a000347320a00000a392f333c1e0000000a3c00413300001d00100000502800332c003300000b06141400002419003d000043020100000001083d0a00000814001400001d32001d100a4700000134003a28002129003e0e004a48290a0000370900501d001b42003f2900"
+CERT="000111100201212011110212211200112011001110000000122210012020211010012202010021122111222210012112111101011121222002012200122220211012212202012102111101000010000210021100022200200110000202000201120010101011120211112121221211211000110212012220120121102100221100222022101000100000022012120102110121022112012102202110121221022002200020222100002021021021222120002212010221211100002100200212222012101202200022102222211202122202122101200102102200210102220100220021201212110102211000220100220110001201022222200102002000110001002111200002120000000022212212002110200001112000020200021001000022000000012120000020010100200021212212000000000002221110000001001210202120011020002100000010011222202100010200111112212101012010000100000000"
+def check(A,R,V,ans,piv):
+    assert bytes(V.values()).hex()=="00000043463c4700002e232d1e3315000000174726331f3d0000000b46473d141e472800000000050a000347320a00000a392f333c1e0000000a3c00413300001d00100000502800332c003300000b06141400002419003d000043020100000001083d0a00000814001400001d32001d100a4700000134003a28002129003e0e004a48290a0000370900501d001b42003f2900"
+    expected={tuple(bytes.fromhex(s[:10])):int(s[-1]) for s in "00000000012 00000001e51 00000003e51 00000100012 00000100e42 00000100e51 00000101e52 00000300032 00000300e51 0000e501e52 00010100011 00010101e52 0001e500e51 0001e501e51 00030000e51 00030003e51 000300e2e52 00030300031 00030300e52 00030303e52 0003e500e52 0003e503e52 00e50001e52 01000000011 01000000e41 01000001e51 010000e4e52 01000100012 01000100e41 01000100e51 01000101e52 0100e400e52 0100e500e51 01010101e51 01e4e500e51 01e5e500e51 03000000032 03000000e22 03000003e52 030000e2e52 03000300031 03000300e21 03000303e51 0300e200e21 0300e500e51 0300e5e2e52 03030000e51 03030003e52 03030300e51 0303e500e51 03e2e500e52 03e50003e52 e5000001e51 e5000003e51 e5000100e52 e5000300e52 e5000303e52 e500e501e52 e5010001e52 e501e500e52 e501e501e52 e503e503e51".split()}
+    assert expected=={k:v for k,v in ans.items() if v}
+    for k,w in [('F',(0,1,2,3,4,5)),('F',(1,3,221,9,Z,Z)),('P',(1,2,N+3,N+4,N+5))]:
+        print('outside',k,w,sum(expected.get(j,0)*v for j,v in row(k,w).items())%3,rhs(k,w)%3)
+
+def domain():
+    # All canonical rows. This iterator is not used by the small tests.
+    for w in product(range(n),repeat=6):
+        if canonical(w)==(w,1):yield 'F',w
+    for a in product(range(N),repeat=3):
+        if canonical(a)!=(a,1):continue
+        for slots in itertools.combinations(range(5),2):
+            for signs in product((0,1),repeat=3):
+                if len(set(signs))==1:continue
+                u=iter(i+j*N for i,j in zip(a,signs))
+                yield 'W',tuple(Q if j in slots else next(u) for j in range(5))
+    for a in product(range(N),repeat=5):
+        if canonical(a)==(a,1):yield 'P',a[:2]+tuple(i+N for i in a[2:])
+def wellformed(k,w):
+    if k=='F':return len(w)==6 and all(0<=i<=Z for i in w)
+    if k=='W':return len(w)==5 and w.count(Q)==2 and all(0<=i<=Q for i in w) and any(i<N for i in w) and any(N<=i<Q for i in w)
+    return k=='P' and len(w)==5 and all(0<=i<N for i in w[:2]) and all(N<=i<Q for i in w[2:])
+def negative(y):
+    # keys (kind,canonical output tuple), nonzero trits
+    C={};t=0
+    for (k,w),v in y.items():
+        assert wellformed(k,w) and canonical(w)==(w,1) and v in (1,2)
+        plus(C,row(k,w),v,3)
+        t+=v*rhs(k,w)
+    return not C and t%3==1
+def positive(x,rows=None):
+    for a,v in x.items():
+        assert len(a)==5 and all(0<=i<=Z for i in a) and canonical(a)==(a,1) and v in (1,2)
+    for k,w in (domain() if rows is None else rows):
+        if (sum(x.get(u,0)*c for u,c in row(k,w).items())-rhs(k,w))%3:
+            return False,(k,w)
+    return True,None
+
+if __name__=="__main__":
+    for both in (False,True):
+        x=work(both,recompute='--stored' not in sys.argv)
+        print("outside test",positive(x,[('F',(1,3,221,9,Z,Z)),('P',(1,2,N+3,N+4,N+5)),('F',(0,1,2,3,4,5))]))
+END902
+py=${PYTHON:-python3}
+"$py" -c 'import sys,array; assert sys.byteorder=="little" and array.array("q").itemsize==8 and __debug__'
+for t in sol3 ac h check4; do
+    clang++ -std=c++17 -O3 -ftrapv "$t.cpp" -o "$t"
+done
+"$py" -u build.py in
+./sol3
+"$py" build.py lift
+"$py" alp.py
+./ac
+./h
+./check4
+shasum -a 256 in3 lift3 lowq low alpha3
+cat h4-??? | shasum -a 256
+"$py" -u -c 'from residual import *;control();fixture();audit()'
+"$py" -u sector.py "$@"
+# END DELTA902
+~~~
+
 AUDIT_163_VERDICT: 条件付き
