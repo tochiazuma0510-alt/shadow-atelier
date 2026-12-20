@@ -27621,6 +27621,8 @@ fi
 # END DELTA904S
 ~~~
 
+**再現用の版。** F8.371 と DELTA904S の収録 commit は 21bc4b8f748242ded8c8049f123062f1c284796f。返書から再抽出して実行版とのバイト一致を照合。
+
 **記帳。** astra/delta904-lift-20261220、基点 0405d729f7dc943c1b83063bd8201afd5a8961f7。ローカルのみ。新規 GHA・run ID なし。
 
 **v220 内進捗**　CLOSED の追加なし。ADVANCED は総和21の局所法3所属、法9への補正証明書、例外次元の全域上界。UNCHANGED は (901.12) 全域、δ、ℓ が UNKNOWN、A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数。前提パッケージ相対の candidate、独立審査前、verified=false。
