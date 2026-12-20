@@ -42368,6 +42368,8 @@ fi
 # END DELTA904T
 ~~~
 
+**再現用の版。** F8.372 と DELTA904T の収録 commit は c719ffa540c5176e8226b188df745e6aad4211d2。返書からの再抽出で実行版とのバイト一致、全11段の表と出力の一致を照合。
+
 **記帳。** astra/delta904-union-20261220、基点 1af0e87206249df6fbd44180c739cc8d25db9fec。ローカルのみ。新規 GHA・run ID なし。
 
 **v220 内進捗**　CLOSED の追加なし。ADVANCED は合併1,674,263座標での局所法3所属、段間写像と混合像の交わりによる3本の同定。UNCHANGED は (901.12) 全域、δ、ℓ が UNKNOWN、A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数。前提パッケージ相対の candidate、独立審査前、verified=false。
