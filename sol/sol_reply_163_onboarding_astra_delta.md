@@ -13352,4 +13352,786 @@ cat h4-??? | shasum -a 256
 
 CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; DELTA900=W_ONE_TWO_SATURATED_RANK40023_PAPER_SYMBOLIC_PURE_RESIDUAL_UNKNOWN; DELTA899_REVIEW=PASS_PACKAGE_RELATIVE; DELTA901=FIFTH_YYTTT_INSERTION_C3_REDUCTION_PAPER_SYMBOLIC_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA900_REVIEW=PASS_PACKAGE_RELATIVE; DELTA902=CLASS4_DENSE_MOD81_RESIDUAL_ORACLE_8751_ROWS_CANDIDATE_GLOBAL_MEMBERSHIP_UNKNOWN; verified=false
 
+### F8.366 / Delta903 — 2026-12-20　全域判定の入力凍結、部分原像の再現、最初の不一致
+
+**中間記録。** 基点 4fbd185083f7a43f788e705aa74eb82a6ed94922。Delta902 の (902.6) を使う。前提パッケージおよび Delta901–902 相対の candidate、同一著者の計算、verified=false。全域の $x,w$ はこの時点で未取得。部分原像ごとの不一致を分離と読まない。
+
+#### 1　入力と照合範囲の凍結
+
+返書163を基点からバイト列で読む。列と証明書の仕様は12003–12054行、四次と五次延長は11976–12002行、コードは BEGIN DELTA902 から END DELTA902 まで。付録の freeze.sha256 に各切片・生成器・照合器・事前範囲の SHA-256 を列挙した。基点の返書は ae3077ced33fae4f7849f577589b289288beb1bcc7d2488caf672dd34ff2b97b。実行中の返書を入力にしない。法81の $d$ は左引く右の残差に $-\Pi/(16N)$ を掛けたもの。入力列は76で割った指標射影付き右入れ子。法3では $76=1$。残差は一貫して $Mx-d$。分離汎関数 $w$ は一次入力と区別して $w_{\rm sep}$ と書く。
+
+$H=\{s:s^{76}=1\}\subset\mathbf F_{229}^\times$、$\sigma=3^{19}=134\bmod229$。添字は文字番号を229で割った余り。行・列とも先頭の非零添字を $H$ 倍で最小化する。全添字零は捨てる。$a\in\{1,3,5\}$。Delta902 の小範囲 $S_0$ は行内の添字が $0,a$、大範囲 $S_1$ は $0,a,-a$ に限られる全行。文字の種類には (902.6) の指定だけを課す。対応する原像を $x_0,x_1$ とする。
+
+追加した範囲は以下の和集合。重複は代表ごとに一回。順序は Delta902 の domain() と同じ F、W、P の順で、F、P は辞書順、W は非 W 三添字、W の二位置、Y/T の三種類ビットの順。ここでの「全数」は凍結した和集合 $E$ に限る。
+
+- $S_1$ に加え、F の先頭4文字が0の全行、全種別で非零添字の位置がちょうど二つの全行。
+- P の六点（重心零）または六差の**多重集合**が $\sigma$ で固定される全順序。二つの三元軌道の和、または一つと零三個で尽くす。$H$ 商で各40型。Delta902 の既報の範囲外三行も加えた。
+- $E$ の外の残差総数は未測定。全域は1,956,136,485,939行。$E$ の順序の最初の不一致までには全域から抜けた行がないことを別に確認した。
+
+#### 2　再現とカバレッジ
+
+Mac mini arm64、12 CPU、32 GiB、Python 3.12.16 標準ライブラリ、Apple clang++ 21.0.0、C++17、-O3 -ftrapv。基点からのクリーン実行は171.64秒、time -l の最大 RSS 2,817,540,096バイト（プロセス単位、並列合計ではない）。四次8スレッド、右辺5プロセス。in3、lift3、lowq、low、alpha3、四次連結の6ハッシュは F8.365 付録と全一致。四次2,798,410,000語、既知整元 $+1,-1$（法81の1,80）、四種各1,024例、147行・720行の法81ピボット値と両原像を再現した。
+
+新たに、三角行列での Magnus 語係数、各挿入の転置による群作用、独立に書いた次数付き随伴作用を使って、従属行も含め $E$ の全右辺を計算した。engine.cpp は隣接上対角に目標語を置く。F では各代入後の生成元行列の厳密上三角部分を入力語の順に掛ける。五次までの $h$ を使い六次は相殺させる。W、P では一回の作用で目標語の長さが減る全ての場合を足す。matrix.cpp は線形化した列専用で、1番は $Y$ の左乗算、隣接 $YT,TY$、$[Y,W+\sum Y]$、2番と4番の $Z$ は右括弧の相手が $W+\sum Y+\sum T$ なので両端だけを使う。$H$ 代表へ戻したテンソル係数と原像を縮約した。基点と低次データ・式を共有するため独立審査扱いにしない。
+
+基点のピボット右辺867個（重複込み）も全て一致。新コードでの F 12.36秒、W・P 198.38秒、原像二本の作用0.86秒、最大 RSS 順に2,842,918,912、3,217,506,304、33,783,808バイト。F では負の添字移動時の $z$ 共役の境界、W では $B(W)=[W,\sum Y_i]$ を試作時に直した。$BQ=0$ でも $BW$ は零でない。以下は修正後の値。
+
+**混合と例外。** W は $p_2$ の行。第一種の二つの部分原像には $Z$ 入りの列を含めた。$K_{\rm mix}$ の39,333列を消去後の基底で直接照合したという意味はない。P のうち、点または差が固定多重集合となる53,022行を全て入れた。点・差とも片側あたり一般26,640、負の対360、三つ二重90、零三個120。非自明な三元軌道の組を $H$ で割った37,1,1,1型を全て含む。Delta901 の原コードも9.46秒で再実行し、局所核と局所像の $(1,t,t^2)$ 階数から $n_1=r_0-2r_1+r_2,\ n_2=r_1-2r_2$ を合計して、核の長さ1が114、像の長さ1が40、長さ2が38。これは行の軌道数とは別である。例外の局所ブロックを作る全ての P 行を対象としたが、(901.12) の Jordan 座標に変換した三段の残差は未測定。F,W は消去前の式で例外ブロックへの帰属を割り当てない。
+
+#### 3　不一致と最初の一行
+
+$E$ は353,292行。$S_0$ は F/W/P が1,995/1,260/93、$S_1$ は6,048/2,340/363。いずれも範囲内全行で残差零。以下、各範囲を引いた後の値。
+
+|原像|段|照合行|0|1|2|不一致|
+|---|---|---:|---:|---:|---:|---:|
+|小|F|166775|70822|48322|47631|95953|
+|小|W|123120|46804|38953|37363|76316|
+|小|P|60049|20316|19682|20051|39733|
+|小|計|349944|137942|106957|105045|212002|
+|大|F|162722|68052|47599|47071|94670|
+|大|W|122040|46682|38477|36881|75358|
+|大|P|59779|20176|19642|19961|39603|
+|大|計|344541|134910|105718|103913|209631|
+
+P の例外に関わる行の不一致は小35,309、大35,321。内訳は次の表と付録生成物 summary に示す。型の左が重心零の点、右が六差。generic は非対の異なる三元軌道、paired は負の対、aabbcc は同じ軌道二つ、000abc は零三個、- は非固定。列は原像番号、範囲、型、総数、0,1,2の頻度、不一致。summary は非零添字の位置数別も含む。
+
+~~~text
+0 out P.-.- 7027 2603 2199 2225 4424
+0 out P.-.000abc 108 30 34 44 78
+0 out P.-.aabbcc 72 24 32 16 48
+0 out P.-.generic 25308 8499 8325 8484 16809
+0 out P.-.paired 324 100 122 102 224
+0 out P.000abc.- 108 33 39 36 75
+0 out P.000abc.paired 12 4 3 5 8
+0 out P.aabbcc.- 54 22 14 18 32
+0 out P.aabbcc.000abc 12 3 7 2 9
+0 out P.aabbcc.aabbcc 6 6 0 0 0
+0 out P.aabbcc.paired 18 5 5 8 13
+0 out P.generic.- 25308 8430 8324 8554 16878
+0 out P.generic.aabbcc 12 2 5 5 10
+0 out P.generic.generic 1320 434 452 434 886
+0 out P.paired.- 342 116 115 111 226
+0 out P.paired.generic 12 3 4 5 9
+0 out P.paired.paired 6 2 2 2 4
+1 out P.-.- 6757 2475 2133 2149 4282
+1 out P.-.000abc 108 31 32 45 77
+1 out P.-.aabbcc 72 23 31 18 49
+1 out P.-.generic 25308 8475 8367 8466 16833
+1 out P.-.paired 324 104 116 104 220
+1 out P.000abc.- 108 35 38 35 73
+1 out P.000abc.paired 12 4 4 4 8
+1 out P.aabbcc.- 54 23 9 22 31
+1 out P.aabbcc.000abc 12 1 5 6 11
+1 out P.aabbcc.aabbcc 6 2 0 4 4
+1 out P.aabbcc.paired 18 4 8 6 14
+1 out P.generic.- 25308 8443 8324 8541 16865
+1 out P.generic.aabbcc 12 2 3 7 10
+1 out P.generic.generic 1320 433 451 436 887
+1 out P.paired.- 342 116 115 111 226
+1 out P.paired.generic 12 3 4 5 9
+1 out P.paired.paired 6 2 2 2 4
+~~~
+
+**最小行の単独再計算。** 全域順で1始まり7行目、$F[U_0U_0U_0U_0U_1U_3]$。先行六行は先頭4個が $U_0$ で末尾二添字が順に $(0,1),(0,3),(0,5),(1,0),(1,1),(1,2)$。$d\bmod81$ は順に 51,0,0,69,70,70、両原像で左辺法3が 0,0,0,0,1,1。第7行では $H$ の各倍率で F 残差を読み、非零の $(s,\chi(s),R_F)$ は
+$$
+ (1,+,51),(4,+,63),(8,-,19),(114,-,69),(115,-,69),
+ (221,-,66),(225,+,6),(228,+,4).
+$$
+和は $-99$。$(76\cdot16N)^{-1}=52\bmod81$ なので右辺は $99\cdot52=45=0\bmod3$（45は法81での代表）。左辺は両方で以下の九項だけ。各列は一文字一バイトの十六進五文字（e5 は $Z$）、次に入力係数、行係数を十進で示す。
+
+~~~text
+00000001e5 1 1
+00000003e5 1 1
+00000300e5 1 1
+00030000e5 1 1
+0003e500e5 2 2
+0300e500e5 1 2
+e5000003e5 1 2
+e5000300e5 2 2
+e500e501e5 2 2
+~~~
+
+従って左辺は $4+4+2+2+4+4=20=2\bmod3$。この行自体は左辺の列が非零であり、分離汎関数ではない。
+
+#### 再現バンドル A
+
+リポジトリのルートから次を実行する。新規の空ディレクトリ内で動作し、前便の一時ファイルは不要。PYTHON は必要に応じて Python 3.12 の絶対パスで置く。stage1 は1行1座標、data.bin は同順の法81の1バイト列、err は1行ごとに小・大の残差二桁。x0,x1 は五文字をビッグエンディアンで詰めた十進の列番号と係数。ハッシュは末尾の manifest で照合する。
+
+~~~sh
+repo=$PWD
+work=$(mktemp -d)
+file=sol/sol_reply_163_onboarding_astra_delta.md
+awk '/^# BEGIN DELTA903A$/{p=1} p{print} /^# END DELTA903A$/{exit}' "$file" >"$work/A.sh"
+(cd "$work" && REPO="$repo" PYTHON="$HOME/.local/bin/python3.12" sh A.sh)
+~~~
+
+~~~sh
+# BEGIN DELTA903A
+set -eu
+export LC_ALL=C
+py=${PYTHON:-python3}
+export PYTHON="$py"
+base=4fbd185083f7a43f788e705aa74eb82a6ed94922
+git -C "${REPO:?set REPO to repository path}" show "$base:sol/sol_reply_163_onboarding_astra_delta.md" >source
+awk '/^# BEGIN DELTA902$/{a=1} a{print} /^# END DELTA902$/{exit}' source >run.sh
+for n in 900 901; do
+    awk "/^# BEGIN DELTA$n/{a=1} a{print} /^# END DELTA$n/{exit}" source >"d$n.py"
+done
+sed -n '12003,12054p' source >spec
+sed -n '11976,12002p' source >rhs_spec
+sed '/^py=${PYTHON/,$d' run.sh >extract
+sh extract
+cat > freeze.txt <<'END903'
+base=4fbd185083f7a43f788e705aa74eb82a6ed94922
+raw coordinates Delta902 (902.6) F,W,P before elimination
+S0,S1 = sector(False),sector(True)
+out: all F with prefix 0^4; all rows with two nonzero positions (F other positions 0 or Z; W other 0; P other 0); three previous probes; P difference multisets fixed by S up to H, also centered-point analogues. Canonical rows without duplicates. Min by domain(). Global mismatch totals outside this scan unknown. Subsequent iterations use further rows without changing the initial scan.
+END903
+cat > freeze.sha256 <<'END903'
+243e0b7bb1b5573a0aba2248c713eb224a87324a7c084077981b7bd19beaf29f  freeze.txt
+ae3077ced33fae4f7849f577589b289288beb1bcc7d2488caf672dd34ff2b97b  source
+fe9e35f3ac38a087c80c7d815840bd158b9c73662b6da16d39ed93f531ef774f  run.sh
+f63e3cc0722bb8185694d8804572a56efef7a552863776d09961c42c4421da25  spec
+9e5e0b187529dd95baedb1c528c66daaa5543cff7185507e1d27a101b340e10a  rhs_spec
+39e743d1c48ed2a8583bae6e258d9f1b590ee122586dc4fa64ebf3f44344f060  d900.py
+04fcebba183dcf2b4ec10409f8146e849106297d2c0248fa2b525cf8b475b96f  d901.py
+59a50a892de85abcaf9a45a3e06ea1f61b422c412189970396ab3cd1f472c486  ac.cpp
+84669b5d4bee72b63fe3ac32355fd15c18aac1683309a0c1174b9428b2cd8d30  check4.cpp
+55aae6ce388b744f5c5f0c02db38cd2bb3c318f3d4d9f8e11cde89eaa8cf2c17  h.cpp
+c8c22d1feddb4e8c4c22c94a61c9561ad6d0a31c90aca4259e34f4bfd3e98e7d  sol3.cpp
+5dcb4d8695913aa2f252787db8482981f181b6ef289e0a637bea928a935d93ff  build.py
+bdbf6cd9a077a9e58895424ee02a0abcdf2c0a4d2e875b41fd71ff0a722a484c  alp.py
+045d7147d2f4a8f3662a0209405268ebdcfa3b007a3e16a2bed1d9e354a9ec14  sector.py
+9cbcdd981b01b627186aae0f0664d22182181d7d988549f749cb18628e8df507  residual.py
+END903
+cat > universe.py <<'END903'
+import os, sys, time, hashlib, struct, itertools, collections
+from itertools import combinations, product, permutations
+N=229; Z=229; Q=458; S=pow(3,19,N)
+H=tuple(s for s in range(1,N) if pow(s,76,N)==1)
+def chi(s):return 1 if pow(s,114,N)==1 else -1
+def move(w,s):return tuple(a//N*N+a%N*s%N for a in w)
+factor=[0]+[min(H,key=lambda i:i*j%N) for j in range(1,N)]
+def scale(w):return factor[next((i%N for i in w if i%N),0)]
+def canon(w):return move(w,scale(w))
+reps=[j for j in range(1,N) if factor[j]==1]
+def lift(t):return tuple(i+N*(j>=2) for j,i in enumerate(t))
+def six(w):
+    p=(0,)+tuple(i%N for i in w)
+    b=sum(p)*pow(6,-1,N)%N
+    return tuple((i-b)%N for i in p),tuple((i-j)%N for i,j in zip(p[1:]+(0,),p))
+def fixed(v):return sorted(v)==sorted(i*S%N for i in v)
+def typ(v):
+    if not fixed(v):return '-'
+    if 0 in v:return '000abc'
+    if len(set(v))==3:return 'aabbcc'
+    if (-v[0])%N in v:return 'paired'
+    return 'generic'
+def special():
+    u=(1,S,S*S%N)
+    mults=set()
+    for b in range(N):
+        v=u+tuple(i*b%N for i in u)
+        mults.add(min(tuple(sorted(move(v,h))) for h in H))
+    assert len(mults)==40
+    for v in sorted(mults):
+        for p in sorted(set(permutations(v))):
+            yield canon(lift([(i-p[0])%N for i in p[1:]]))
+            yield canon(lift([sum(p[:i])%N for i in range(1,6)]))
+def words(k,vals):
+    if k=='F':yield from product((*vals,Z),repeat=6)
+    elif k=='P':
+        for a in product(vals,repeat=5):yield lift(a)
+    else:
+        for a in product(vals,repeat=3):
+            for slots in combinations(range(5),2):
+                for signs in product((0,1),repeat=3):
+                    if len(set(signs))==1:continue
+                    u=iter(i+j*N for i,j in zip(a,signs))
+                    yield tuple(Q if j in slots else next(u) for j in range(5))
+def subset(w):
+    a=[v%N for v in w if v%N]
+    return 0 if len(set(a))==1 else 1 if all(i in (a[0],N-a[0]) for i in a) else 2
+def sector(k,ext=1):
+    for a in reps:
+        for w in words(k,(0,a,N-a) if ext else (0,a)):
+            if scale(w)==1:yield w
+def two(k):
+    for w in words(k,(0,1)):
+        J=[i for i,j in enumerate(w) if j%N==1]
+        if len(J)!=2:continue
+        u=list(w)
+        for a in reps:
+            u[J[0]]=w[J[0]]-1+a
+            for b in range(1,N):
+                u[J[1]]=w[J[1]]-1+b
+                yield tuple(u)
+def key(item):
+    k,w=item
+    if k!='W':return ('FWP'.index(k),w)
+    return (1,tuple(i%N for i in w if i!=Q),tuple(j for j,i in enumerate(w) if i==Q),tuple(i//N for i in w if i!=Q))
+def rows():
+    out={(k,w) for k in 'FWP' for w in itertools.chain(sector(k),two(k))}
+    out.update(('P',w) for w in special())
+    out.update([('F',(1,3,221,9,Z,Z)),('F',(0,1,2,3,4,5)),('P',(1,2,N+3,N+4,N+5))])
+    for a in product(range(N+1),repeat=2):
+        if scale(a)==1:assert ('F',(0,0,0,0)+a) in out
+    return sorted(out,key=key)
+def write(name,R):
+    with open(name,'w') as f:
+        for k,w in R:print(k,*w,file=f)
+    print(name,len(R),collections.Counter((k,subset(w)) for k,w in R),hashlib.sha256(open(name,'rb').read()).hexdigest(),flush=True)
+def read(name):
+    with open(name) as f:
+        for line in f:
+            k,*a=line.split()
+            yield k,tuple(map(int,a))
+if __name__=='__main__':
+    L=rows()
+    write('stage1',L)
+    print(collections.Counter((typ(p),typ(d)) for k,w in L if k=='P' for p,d in [six(w)]))
+END903
+cat > reference.py <<'END903'
+from universe import *
+import residual as r,sector as old
+def pack(w):return int.from_bytes(bytes(w),'big')
+def unpack(k):return tuple(k.to_bytes(5,'big'))
+def tensor(x):
+    y=collections.Counter()
+    for w,c in x.items():
+        for u,h in r.bracket(w).items():
+            k=scale(u);y[canon(u)]+=c*h*chi(k)
+    return {w:c%3 for w,c in y.items() if c%3}
+def save(fn,x):
+    with open(fn,'w') as f:
+        for w,c in sorted(x.items()):print(pack(w),c,file=f)
+    print(fn,len(x),hashlib.sha256(open(fn,'rb').read()).hexdigest(),flush=True)
+def load(fn):
+    return {unpack(int(w)):int(c) for w,c in (u.split() for u in open(fn))}
+def certs():
+    for both in [False,True]:
+        A=list(old.sector(both));R=[r.row(*k) for k in A]
+        L,_=old.reduce3(R)
+        piv=[next(iter(d)) for c,d in L.values()]
+        data=bytes.fromhex(old.PIV if both else old.SMALL)
+        V=dict(zip(piv,data));x={}
+        for k in sorted(L,reverse=True):
+            u,d=L[k]
+            x[k]=(sum(c*V[i] for i,c in d.items())-sum(c*x.get(j,0) for j,c in u.items()))%3
+        if both:assert ''.join(str(x[k]) for k in sorted(L))==old.CERT
+        else:old.check(A,R,V,x,piv)
+        x={w:c for w,c in x.items() if c}
+        name='x'+str(int(both));save(name,x);save(name+'t',tensor(x))
+        with open(name+'piv','w') as f:
+            for i in piv:print(A[i][0],*A[i][1],V[i],file=f)
+if __name__=='__main__':certs()
+END903
+cat > counts.py <<'END903'
+from universe import *
+from collections import Counter
+def hist(names,values,detail):
+    counts=Counter()
+    for i,(item,v) in enumerate(zip(names,values,strict=True)):
+        k,w=item
+        t=subset(w)
+        typ1=typ2='.'
+        if k=='P':typ1,typ2=map(typ,six(w))
+        for j,x in enumerate(v.strip()):
+            if t<=j:assert x=='0',(i,k,w,x)
+            for attr in ['all',k,k+'-'+str(sum(i%N!=0 for i in w)),k+'.'+typ1+'.'+typ2]:
+                counts[j,('in' if t<=j else 'out'),attr,x]+=1
+    with open(detail,'w') as g:
+        for j,scope,attr in sorted(set(k[:3] for k in counts)):
+            z=[counts[j,scope,attr,str(c)] for c in range(3)]
+            print(j,scope,attr,sum(z),*z,sum(z[1:]),file=g)
+            if attr in ['all','F','P','W']:print(j,scope,attr,sum(z),*z,sum(z[1:]))
+def piv(rows,b):
+    for n in [0,1]:
+        cnt=Counter()
+        for line in open('x%dpiv'%n):
+            k,*v=line.split()
+            w=tuple(map(int,v[:-1]))
+            assert b[rows[(k,w)]]==int(v[-1]),(k,w,v[-1],b[rows[(k,w)]])
+            cnt[k]+=1
+        print('pivots',n,cnt)
+if __name__=='__main__':
+    L=list(read('stage1'));b=open('data.bin','rb').read()
+    assert len(L)==len(b)==len(set(L))
+    piv({u:j for j,u in enumerate(L)},b)
+    hist(L,open('err'), 'summary')
+    for j in (0,1):
+        i=next(i for i,u in enumerate(open('err')) if u[j]!='0')
+        print("first",j,i+1,L[i],b[i])
+    print('SHA',[(s,hashlib.sha256(open(s,'rb').read()).hexdigest()) for s in ('stage1','data.bin','err','summary')])
+END903
+cat > engine.cpp <<'END903'
+#include <algorithm>
+#include <cmath>
+#include <fstream>
+#include <iostream>
+#include <cstring>
+#include <unordered_map>
+#include <chrono>
+#define main old902
+#include "h.cpp"
+#undef main
+constexpr int Q=458;
+using U=uint64_t;
+B* tab[n];
+using Row=array<int,6>;
+int direct(const int* w,int l){
+    switch(l){
+        case 0:return 1;
+        case 1:return g.x[w[0]];
+        case 2:return g.y[w[0]][w[1]];
+        case 3:return g.z[w[0]][w[1]][w[2]];
+        case 4:return tab[w[0]][(w[1]*n+w[2])*n+w[3]];
+        default:abort();
+    }
+}
+int merges(const int* w,int i,int j,int* u,int l){
+    if(i<0 || j==5){
+        while(i>=0)u[l++]=w[i--];
+        while(j<5)u[l++]=w[j++];
+        return l<5?direct(u,l):0;
+    }
+    u[l]=w[i];
+    int m=merges(w,i-1,j,u,l+1);
+    if(w[i]==w[j])m+=merges(w,i-1,j+1,u,l+1);
+    u[l]=w[j];
+    return m+merges(w,i,j+1,u,l+1);
+}
+struct Item {U key=0;int val;};
+thread_local vector<Item> memo(1<<17);
+int get(const int* w,int l){
+    if(l<5)return direct(w,l);
+    assert(l==5);
+    U k=1;for(int i=0;i<5;i++)k=k*256+w[i];
+    auto& e=memo[(k*11400714819323198485ULL)>>(64-17)];
+    if(e.key==k)return e.val;
+    int rev[5]={w[4],w[3],w[2],w[1],w[0]},buf[5],v=0;
+    for(int i=1;i<5;i++){
+        int a=direct(rev+5-i,i)*direct(w+i,5-i)-merges(w,i-1,i,buf,0);
+        v+=(i%2?-1:1)*(5-i)*a;
+    }
+    e.key=k;return e.val=r(16*v); // -1/5 mod 81
+}
+struct Mat {
+    int x[7][7]={};
+    Mat(int d=0){if(d)for(int i=0;i<=6;i++)x[i][i]=1;}
+    Mat operator*(const Mat& a)const{
+        Mat b;
+        for(int i=0;i<=6;i++)for(int j=i;j<=6;j++){
+            int v=0;for(int k=i;k<=j;k++)v+=x[i][k]*a.x[k][j];
+            b.x[i][j]=v%81;
+        }
+        return b;
+    }
+    Mat inverse()const{
+        Mat b(1);
+        for(int j=1;j<=6;j++)for(int i=j-1;i>=0;i--){
+            int v=0;for(int k=i+1;k<=j;k++)v-=x[i][k]*b.x[k][j];
+            b.x[i][j]=v%81;
+        }
+        return b;
+    }
+};
+struct Sub{
+    int buf[6],ind[7],nlet=0;Mat a[7],out;
+    void add(int j,const Mat& m){ind[nlet]=j;a[nlet++]=m;}
+    void rec(int i,int j,int len,int v){
+        if(j>i)out.x[i][j]=(out.x[i][j]+v*get(buf,len))%81;
+        if(j==6||len==5)return;
+        for(int l=0;l<nlet;l++){
+            buf[len]=ind[l];
+            for(int k=j+1;k<=6;k++){
+                if(i==0&&k==6)continue;
+                int b=a[l].x[j][k];
+                if(b)rec(i,k,len+1,(v*b)%81);
+            }
+        }
+    }
+    Mat eval(){
+        out=Mat(1);
+        for(int i=0;i<6;i++)rec(i,i,0,1);
+        return out;
+    }
+};
+int oct(const int* w){
+    int v[6],m=0;
+    for(int j=0;j<6;j++)if(w[j]<N)v[m++]=w[j];
+    sort(v,v+m,[](int i,int j){return (i?i:N)<(j?j:N);});
+    m=unique(v,v+m)-v;
+    auto gen=[&](int i){Mat a(1);for(int j=0;j<6;j++)if(w[j]==i)a.x[j][j+1]=1;return a;};
+    Mat z=gen(Z),zi=z.inverse(),a(1),d(1),y[6],ys[6];
+    Sub sub;
+    for(int l=0;l<m;l++){
+        y[l]=gen(v[l]);ys[l]=zi*y[l]*z;
+        if(v[l])d=d*y[l];
+    }
+    d=d*z*gen(0);
+    sub.add(Z,d.inverse());
+    Mat p(1);
+    if(m&&v[m-1]==0){sub.add(0,y[m-1]);p=y[m-1].inverse();}
+    for(int l=m-1;l>=0;l--)if(v[l]){
+        Mat s=p*ys[l]*p.inverse();
+        sub.add(N-v[l],s);
+        p=p*ys[l].inverse();
+    }
+    Mat R=sub.eval();
+    for(int i=0;i<6;i++)for(int j=i+1;j<=6;j++)if(j-i!=6)a.x[i][j]=get(w+i,j-i);
+    Mat L=a*z;
+    for(int l=0;l<m;l++){
+        int i=v[l];
+        sub.nlet=0;sub.add(Z,z);
+        for(int k=0;k<m;k++)sub.add((v[k]-i+N)%N,(i && v[k]>=i)?ys[k]:y[k]);
+        Mat b=sub.eval();
+        L=L*b.inverse()*(i?ys[l]:y[l])*b;
+    }
+    return r((L*a.inverse()*R).x[0][6]-(R*d).x[0][6]);
+}
+using Word=array<int,5>;
+struct Term{Word w;int d,i,c;};
+struct Slot{U key=0;vector<Term> t;};
+thread_local vector<Slot> scache(1<<15);
+U enc(int s,const int* w,int d){
+    U h=s;for(int j=0;j<d;j++)h=h*512+w[j]+1;return h;
+}
+U hashkey(U v){v^=v>>28;v*=0x9e3779b97f4a7c15ULL;return v^(v>>32);}
+struct Op{
+    int d,a[8],m=0;const int* w;
+    int q[6][6][8],letter[6][6][8],sz[6][6];Word buf{};
+    Mat id=Mat(1),zero;
+    Mat gen(int i)const{
+        Mat t(1);
+        for(int j=0;j<d;j++)if(w[j]==i)t.x[j][j+1]=1;
+        return t;
+    }
+    void add(int i,const Mat& t){
+        for(int j=0;j<d;j++)for(int k=j+1;k<=d;k++)if(t.x[j][k]){
+            int z=sz[j][k]++;q[j][k][z]=t.x[j][k];letter[j][k][z]=i;
+        }
+    }
+    void expand(int k,int l,int v,int i,vector<Term>& out){
+        if(k==d){if(l<d&&v)out.push_back({buf,l,i,v});return;}
+        for(int p=k+1;p<=d;p++)for(int j=0;j<sz[k][p];j++){
+            buf[l]=letter[k][p][j];expand(p,l+1,v*q[k][p][j]%81,i,out);
+        }
+    }
+    void build(int s,vector<Term>& out){
+        for(int j=0;j<d;j++)if(find(a,a+m,w[j])==a+m)a[m++]=w[j];
+        sort(a,a+m);
+        int opts[32]={Z},cnt=1;
+        auto opt=[&](int i){if(find(opts,opts+cnt,i)==opts+cnt)opts[cnt++]=i;};
+        for(int j=0;j<m;j++){
+            if(a[j]<N&&s!=2)opt(a[j]);
+            if(a[j]>=N&&a[j]<Q&&s!=1)opt(a[j]-N);
+            if(s==1&&a[j]<N)for(int k=0;k<m;k++)if(a[k]>=N&&a[k]<Q)opt((a[j]-a[k]+Q)%N);
+        }
+        Mat z=gen(Q),zi=z.inverse();
+        auto has=[&](int j){return find(a,a+m,j)!=a+m;};
+        auto letterAt=[&](int base,int j){
+            int v=(j+N)%N+base;
+            if(!has(v))return id;
+            Mat t=gen(v);return j<0?z*t*zi:j>=N?zi*t*z:t;
+        };
+        for(int ii=0;ii<cnt;ii++){
+            int i=opts[ii];
+            Mat pre(1);
+            if(s!=1)for(int j=0;j<m;j++)if(a[j]>=N&&a[j]<N+i)pre=pre*gen(a[j]).inverse();
+            if(i==Z){
+                if(d==1)continue;
+                if(s==1){
+                    if(!has(Q))continue;
+                    for(int j=0;j<m;j++)if(a[j]<N)add(a[j],zi*gen(a[j])*z);else add(a[j],gen(a[j]));
+                }else{
+                    pre=pre*zi;Mat pi=pre.inverse();
+                    for(int j=0;j<m;j++)add(a[j],pre*gen(a[j])*pi);
+                }
+                expand(0,0,1,i,out);
+            }else if(s!=1){
+                Mat g=pre*(s==2?id:gen(i))*gen(i+N)*pre.inverse();
+                for(int j=1;j<=d;j++)if(g.x[0][j]){
+                    Word v{};copy(w+j,w+d,v.begin());out.push_back({v,d-j,i,g.x[0][j]});
+                }
+            }else{
+                auto tail=[&](int k){
+                    Mat t(1);
+                    for(int j=m-1;j>=0;j--){
+                        if(a[j]<N||a[j]>=Q)continue;
+                        int l=a[j]-(k>=0?N:Q);
+                        if(l<min(k,0)||l>=max(k,0)||!has((l+i+N)%N))continue;
+                        Mat Y=letterAt(0,i+l),T=letterAt(N,l);
+                        t=t*Y.inverse()*T.inverse()*Y*T;
+                    }
+                    return k>=0?t:t.inverse();
+                };
+                for(int j=0;j<m;j++)if(a[j]!=Q){
+                    int k=a[j]<N?a[j]-i:a[j]-N;
+                    Mat p=tail(k).inverse()*letterAt(N,k).inverse();
+                    if(a[j]>=N)p=p*letterAt(0,i+k).inverse();
+                    add(a[j],p*gen(a[j])*p.inverse());
+                }
+                add(Q,z*tail(N));
+                Mat g=gen(N).inverse()*gen(i)*gen(N);
+                for(int j=0;j<=d;j++)if(g.x[0][j])expand(j,0,g.x[0][j],i,out);
+            }
+            if(s==1||i==Z)memset(sz,0,sizeof sz);
+        }
+    }
+    Op(const int* v,int l):d(l),w(v){memset(sz,0,sizeof sz);}
+};
+struct Parts{
+    Word p{};
+    int apply(int s,const int* w,int d,int l){
+        if(!d)return get(p.data(),l);
+        int v=0;
+        if(s==1){
+            int t=get(p.data(),l);
+            if(t){
+                auto b=p;v=t*apply(2,w,d,0);p=b;
+            }
+        }
+        U k=enc(s,w,d);
+        auto& sl=scache[hashkey(k)&32767];
+        if(sl.key!=k){sl.t.clear();Op(w,d).build(s,sl.t);sl.key=k;}
+        // Recursion can evict entries. Keep current list alive.
+        vector<Term> hold;hold.swap(sl.t);sl.key=0;
+        for(const auto& t:hold){
+            p[l]=t.i;v+=t.c*apply(s,t.w.data(),t.d,l+1);
+        }
+        sl.t.swap(hold);sl.key=k;return v%81;
+    }
+    int expand(int* w,int start){
+        for(int j=start;j<5;j++)if(w[j]<N){
+            int v=expand(w,j+1),a=w[j];w[j]=Q;v+=expand(w,j+1);w[j]=a;
+            return v;
+        }
+        return apply(1,w,5,0)-apply(4,w,5,0);
+    }
+};
+int pmix(int* w){Parts a;return a.expand(w,0);}
+int main(int argc,char** argv){
+    assert(argc>=4);
+    input(g,"lowq",false);
+    for(int i=0;i<n;i++){
+        char name[20];snprintf(name,sizeof name,"h4-%03d",i);
+        auto f=fopen(name,"rb");assert(f);tab[i]=new B[T];assert(fread(tab[i],1,T,f)==T);fclose(f);
+    }
+    vector<pair<int,int>> units;
+    for(int i=1;i<N;i++){
+        int v=1;for(int j=0;j<76;j++)v=v*i%N;
+        if(v!=1)continue;
+        for(int j=0;j<38;j++)v=v*i%N;
+        units.emplace_back(i,v==1?1:-1);
+    }
+    assert(units.size()==76);
+    int den=1;while(r(76*16*N*den)!=1)den++;
+    vector<Row> rows;ifstream s(argv[1]);assert(s);char c;
+    while(s>>c){
+        Row w;w.fill(-1);
+        for(int i=0;i<(c=='F'?6:5);i++)s>>w[i];
+        rows.push_back(w);
+    }
+    vector<B> results(rows.size(),255);
+    int jobs=atoi(argv[3]);auto start=chrono::steady_clock::now();
+    vector<thread> threads;
+    for(int j=0;j<jobs;j++)threads.emplace_back([&](){
+        while(true){
+            int idx=cursor.fetch_add(8);if(idx>=int(rows.size()))return;
+            for(int l=idx;l<min(idx+8,int(rows.size()));l++){
+                auto& u=rows[l];int total=0;bool F=u[5]>=0;
+                for(auto [i,sign]:units){
+                    int w[6];for(int k=0;k<5+F;k++)w[k]=u[k]/N*N+(u[k]%N*i)%N;
+                    total+=sign*(F?oct(w):pmix(w));
+                }
+                results[l]=r(-den*r(total));
+            }
+            if(idx%8000==0)fprintf(stderr,"at %d %.3f\n",idx,chrono::duration<double>(chrono::steady_clock::now()-start).count());
+        }
+    });
+    for(auto& th:threads)th.join();
+    ofstream out(argv[2],ios::binary);out.write((const char*)results.data(),results.size());assert(out);
+    fprintf(stderr,"total %zu %.3f\n",rows.size(),chrono::duration<double>(chrono::steady_clock::now()-start).count());
+}
+END903
+cat > matrix.cpp <<'END903'
+#include <algorithm>
+#include <array>
+#include <cassert>
+#include <iostream>
+#include <fstream>
+#include <vector>
+#include <unordered_map>
+#include <map>
+#include <set>
+#include <chrono>
+#include <tuple>
+#include <cstdint>
+#include <numeric>
+using namespace std;
+using K=uint64_t;
+using Word=array<int,6>;
+using Dict=unordered_map<K,int>;
+constexpr int N=229,Z=N,Q=N*2;
+int factor[N],signs[N];
+int powr(int i,int s){int v=1;while(s--)v=v*i%N;return v;}
+void init(){
+    for(int i=1;i<N;i++){
+        int m=N;
+        for(int j=1;j<N;j++)if(powr(j,76)==1 && i*j%N<m){
+            m=i*j%N;factor[i]=j;signs[i]=powr(j,114)==1?1:-1;
+        }
+    }
+}
+int tr(int n){return (n%3+3)%3;}
+struct Eq{char type;Word w;int id;int rhs;};
+vector<Eq> read(const char* file,const char* bin){
+    ifstream f(file),b(bin,ios::binary);assert(f&&b);
+    vector<Eq> ret;Eq e;
+    while(f>>e.type){
+        e.w.fill(0);
+        for(int i=0;i<5+(e.type=='F');i++)f>>e.w[i];
+        e.id=ret.size();e.rhs=b.get();assert(e.rhs>=0&&e.rhs<=80);
+        ret.push_back(e);
+    }
+    assert(b.get()==-1);return ret;
+}
+K pack(const Word& w){K v=0;for(int i=0;i<5;i++)v=v*256+w[i];return v;}
+Word unpack(K k){Word w{};for(int i=4;i>=0;i--){w[i]=k%256;k/=256;}return w;}
+void insert(const int* src,int v,Dict& out){
+    int i=0;while(i<5&&src[i]%N==0)i++;
+    if(i==5)return;
+    int m=factor[src[i]];
+    K k=0;for(int j=0;j<5;j++)k=k*256+(src[j]==Z?Z:src[j]*m%N);
+    out[k]+=signs[src[i]]*v;
+}
+struct Transform{
+    int buf[6]{};Dict terms;
+    void F(Word w){
+        for(int side=0;side<2;side++){
+            int sign=side?-1:1;int i=w[5*side],*u=&w[1-side];
+            if(i!=Z){
+                for(int j=0;j<5;j++)buf[j]=u[j]==Z?Z:(u[j]-i+N)%N;
+                insert(buf,sign,terms);
+            }
+            insert(u,-sign,terms);
+            int allowed=0;
+            for(int j=0;j<5;j++)if(u[j]!=Z)allowed|=1<<j;
+            for(int m=allowed;;m=(m-1)&allowed){
+                for(int j=0;j<5;j++)buf[j]=(m>>j)&1?(N-u[j])%N:Z;
+                insert(buf,(__builtin_popcount(m)%2?sign:-sign),terms);
+                if(!m)break;
+            }
+        }
+    }
+    void P(int s,Word w,int d,int v){
+        if(!d){insert(buf,v,terms);return;}
+        auto step=[&](int i,int j,int a){
+            buf[5-d]=i;
+            Word u=w;for(int l=j;l<d-1;l++)u[l]=w[l+1];
+            P(s,u,d-1,v*a);
+        };
+        if(w[0]<Q && (s==4||(s==1&&w[0]<N)||(s==2&&w[0]>=N)))step(w[0]%N,0,1);
+        if(d==1)return;
+        if(s!=1){step(Z,d-1,1);step(Z,0,-1);return;}
+        for(int j=0;j+1<d;j++){
+            int a=w[j],b=w[j+1];
+            if(a<Q&&b<Q&&a/N!=b/N){
+                int i=(a<N?a-b+Q:b-a+Q)%N;
+                step(i,j+1,1);step(i,j,-1);
+            }
+            if((a<N||a==Q)&&(b<N||b==Q))step(Z,j+1,1);
+            if((b<N||b==Q)&&(a<N||a==Q))step(Z,j,-1);
+        }
+    }
+    void bracket(int l,int h,K k,int v,Dict& out){
+        if(l==h){auto u=unpack(256*k+buf[l]);insert(u.data(),v,out);return;}
+        bracket(l+1,h,256*k+buf[l],v,out);
+        bracket(l,h-1,256*k+buf[h],-v,out);
+    }
+    void tensor(const Eq& e){
+        terms.clear();
+        if(e.type=='F')F(e.w);else{P(1,e.w,5,1);P(2,e.w,5,1);P(4,e.w,5,-1);}
+    }
+    Dict row(const Eq& e){
+        tensor(e);Dict out;
+        for(auto [k,v]:terms)if(v){
+            auto w=unpack(k);copy(w.begin(),w.end(),buf);bracket(0,4,0,v,out);
+        }
+        return out;
+    }
+};
+int main(int argc,char** argv){
+    init();auto eq=read(argv[1],argv[2]);Transform t;
+    if(argc==3){
+        for(auto& e:eq){
+            auto row=t.row(e);
+            for(auto [k,v]:row)if(v)cout<<k<<' '<<v<<' ';
+            cout<<'\n';
+        }
+        return 0;
+    }
+    vector<Dict> vec;
+    for(int i=3;i<argc;i++){
+        ifstream f(argv[i]);assert(f);
+        Dict x;K k;int v;
+        while(f>>k>>v)x[k]=v;
+        vec.push_back(x);
+    }
+    for(auto& e:eq){
+        t.tensor(e);
+        for(auto& x:vec){
+            int v=0;
+            for(auto [k,c]:t.terms)if(c&&x.count(k))v+=c*x.at(k);
+            cout<<char('0'+tr(v-e.rhs));
+        }
+        cout<<'\n';
+    }
+}
+END903
+cat > stage1.sha256 <<'END903'
+f25acaa0a18987aa940ee3eac4d50ed7050d717f8b98cdb87727764fdf2c16ab  stage1
+b858e0233b754771c4e28bc9657279cd9c8751185593a16237f547f3d09b19d4  data.bin
+aef07438ccc6cd53c410b480b89a34e95f481b55a7f7cb85d98a66bd0c860735  err
+463175aaaf54f99c8239567d1abbc4ddce00e53257a965d9dc2a07c2627a8546  summary
+8b85998812458f7045150448f0bb07a03024876aea2599deae24b3e899ac74a3  x0
+cb237f814102e6d3c8f05dcb7ab4daf6d85ce286da358e7c1e92a36cab46cbf6  x1
+5e6f7945735e3d32132bb0137cce3246d24801a6282fc7412b0abe19ec93bb1a  x0t
+934854083fdd0aae401905150e1ca504b74bfc4977826ae40a0eb68e393a49ac  x1t
+3715f2108abd18cce0728db21eecf2bb6a38e21dbbf63b2046bd2f17b6315964  x0piv
+7dea40f0e88fba61e38c9a33a4bede664aa12dd3a438adc7afb70583a26c528f  x1piv
+09e317387593c35debb77b9f3b26a3c31221a19f346ff951ce5197dd90e6f0b5  universe.py
+a680063238b03e7c4a1fec5dc02ca2e753362d1510808ab709b6d4c234439d81  counts.py
+97b2deb38f266c22463d93e430f078b8765e5d0fda6a6fdbb8201e18d3a8122e  reference.py
+81e542a4bc3fd61ed25edd2f3ca3defc0fa7c231b0ff171f4fb89a34f9be63a1  engine.cpp
+a0ce9d10b671a71cbc20d398f8351cb1d8cc9bbe40b5280d127834bdc1e63de2  matrix.cpp
+END903
+shasum -a 256 -c freeze.sha256
+mkdir replay
+(cd replay && /usr/bin/time -l sh ../run.sh >log 2>resources)
+ln -s replay/lowq lowq
+for i in replay/h4-???; do ln -s "$i" .; done
+/usr/bin/time -l "$py" d901.py >r901 2>t901
+"$py" -u universe.py
+"$py" -u reference.py
+clang++ -std=c++17 -O3 -ftrapv engine.cpp -o engine
+clang++ -std=c++17 -O3 -ftrapv matrix.cpp -o matrix
+grep '^F' stage1 >front
+grep -v '^F' stage1 >rest
+/usr/bin/time -l ./engine front F.bin 8 2>ft
+/usr/bin/time -l ./engine rest WP.bin 8 2>wt
+cat F.bin WP.bin >data.bin
+/usr/bin/time -l ./matrix stage1 data.bin x0t x1t >err 2>mt
+"$py" -u counts.py
+shasum -a 256 -c stage1.sha256
+# END DELTA903A
+~~~
+
+**記帳。** 作業ブランチ `astra/delta903-20261220`、基点 `4fbd185083f7a43f788e705aa74eb82a6ed94922`。ローカル実行のみ。新規 GHA・run ID なし。
+
+**v220 内進捗**　CLOSED の追加なし。ADVANCED は部分原像の再現と明示範囲での範囲外分布。全域、δ、ℓ は UNKNOWN。UNCHANGED は A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数据置。前提パッケージ相対の candidate、独立審査前、verified=false。
+
+CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; DELTA900=W_ONE_TWO_SATURATED_RANK40023_PAPER_SYMBOLIC_PURE_RESIDUAL_UNKNOWN; DELTA899_REVIEW=PASS_PACKAGE_RELATIVE; DELTA901=FIFTH_YYTTT_INSERTION_C3_REDUCTION_PAPER_SYMBOLIC_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA900_REVIEW=PASS_PACKAGE_RELATIVE; DELTA902=CLASS4_DENSE_MOD81_RESIDUAL_ORACLE_8751_ROWS_CANDIDATE_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA903A=FROZEN_353292_ROWS_TWO_PARTIAL_REPLAYS_GLOBAL_UNKNOWN; verified=false
+
 AUDIT_163_VERDICT: 条件付き
