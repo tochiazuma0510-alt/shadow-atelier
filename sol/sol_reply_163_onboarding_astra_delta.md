@@ -18852,6 +18852,8 @@ PIN
 # END DELTA904W
 ~~~
 
+**再現用の版。** 返書163 F8.369 と DELTA904W の収録 commit は b9b5961194065c91d5f4402292b9b92beecd24da。収録した付録は計測版とバイト一致。返書から再抽出した簡易版も再実行した。
+
 **記帳。** astra/delta904-w-control-20261220、基点 c33da682c7e93d6f0bd82a9ff717ecf9c42aea51。ローカル実行のみ。新規 GHA・run ID なし。
 
 **v220 内進捗**　CLOSED の追加なし。ADVANCED は W 二文字の符号と対照、入力の切り出し、Z 二文字の列生成。UNCHANGED は (901.12) 全域・δ・ℓ UNKNOWN、A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数。前提パッケージ相対の candidate、独立審査前、verified=false。

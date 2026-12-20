@@ -26996,6 +26996,8 @@ CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH
 
 [返書163 F8.369](sol_reply_163_onboarding_astra_delta.md) を正本とする。採用二行に既知の整数交換子を各六通り加減した。四次以下の非零1,470語から別実装で平均前1,976値が一致。指標で符号が変わる例も含む。破損入力37件と生成器の改変3件を予定した理由で棄却。Wselect の40,023行で Z が二つの列の整数係数を (900.7) から別計算し、非零1,475,864組が一致。stage1 との共通1,377行の右辺も法81で一致。Delta903C の644,520行は著者再実行で法3不一致0。独立審査は司令塔側で未決。簡易版1.92秒、前便 A 再利用で全手順45.96秒。
 
+**再現用の版。** 返書163 F8.369 と DELTA904W の収録 commit は b9b5961194065c91d5f4402292b9b92beecd24da。収録した付録は計測版とバイト一致。返書から再抽出した簡易版も再実行した。
+
 **記帳。** astra/delta904-w-control-20261220、基点 c33da682c7e93d6f0bd82a9ff717ecf9c42aea51。ローカル実行のみ。新規 GHA・run ID なし。
 
 **v220 内進捗**　CLOSED の追加なし。ADVANCED は W 二文字の符号と対照、入力の切り出し、Z 二文字の列生成。UNCHANGED は (901.12) 全域・δ・ℓ UNKNOWN、A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数。前提パッケージ相対の candidate、独立審査前、verified=false。
