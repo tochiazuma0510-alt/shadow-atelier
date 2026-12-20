@@ -77712,6 +77712,8 @@ fi
 # END DELTA904V
 ~~~
 
+**再現用の版。** F8.373 と DELTA904V の収録 commit は 40ed5b4888d70d70984fe5f0a41a4461f0c2489c。返書から再抽出したコードのバイト一致と45段の表を照合。
+
 **記帳。** astra/delta904-orbits-20261220、基点 6dafc078ca20996cf126f31a37960f479acf0554。ローカルのみ。新規 GHA・run ID なし。
 
 **v220 内進捗**　CLOSED の追加なし。ADVANCED は二型追加の局所法3所属、位数3作用と45段の消滅・新生の測定。UNCHANGED は (901.12) 全域、δ、ℓ が UNKNOWN、A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数。前提パッケージ相対の candidate、独立審査前、verified=false。
