@@ -26996,6 +26996,8 @@ CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH
 
 [返書163 F8.370](sol_reply_163_onboarding_astra_delta.md) を正本とする。$3\gamma$ が整数像に入ることから、法9へ持ち上がる法3の行関係を除外できる (904.6)。点と差の局所消去を16,783ブロックに同時適用。商370,232行で純階数349,536、混合追加41、残る20,655本中20,652本は持ち上がる。例外3本を元の F/W/P 行へ戻し、全列で零、右辺との内積も各零。右辺は F 187,505、W 696、P 2,188行を評価。射影での存在は双対による。全域の残り414,013,917座標、全域原像と分離は未取得。四次入力再利用の再実行210.08秒。
 
+**再現用の版。** F8.370 と DELTA904R の収録 commit は f8e16fb0ac3c35a7ceed84aee2abb3d02f7fe261。返書から再抽出して実行版とのバイト一致を照合。
+
 **記帳。** astra/delta904-local-20261220、基点 c33da682c7e93d6f0bd82a9ff717ecf9c42aea51。ローカルのみ。新規 GHA・run ID なし。
 
 **v220 内進捗**　CLOSED の追加なし。ADVANCED は行関係の法9持ち上げ、合併範囲の法3所属と再現用証明書。UNCHANGED は (901.12) 全域、δ、ℓ が UNKNOWN、A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数。前提パッケージ相対の candidate、独立審査前、verified=false。

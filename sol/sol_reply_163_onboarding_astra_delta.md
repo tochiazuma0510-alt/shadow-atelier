@@ -20071,6 +20071,8 @@ done
 # END DELTA904R
 ~~~
 
+**再現用の版。** F8.370 と DELTA904R の収録 commit は f8e16fb0ac3c35a7ceed84aee2abb3d02f7fe261。返書から再抽出して実行版とのバイト一致を照合。
+
 **記帳。** astra/delta904-local-20261220、基点 c33da682c7e93d6f0bd82a9ff717ecf9c42aea51。ローカルのみ。新規 GHA・run ID なし。
 
 **v220 内進捗**　CLOSED の追加なし。ADVANCED は行関係の法9持ち上げ、合併範囲の法3所属と再現用証明書。UNCHANGED は (901.12) 全域、δ、ℓ が UNKNOWN、A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数。前提パッケージ相対の candidate、独立審査前、verified=false。
