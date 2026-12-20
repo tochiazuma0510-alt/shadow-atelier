@@ -16205,6 +16205,8 @@ clang++ -std=c++17 -O3 -ftrapv matrix.cpp -o matrix
 # END DELTA903C
 ~~~
 
+**再現用の版。** 返書163 F8.366–367 と A/B/C の収録 commit は 92ff1c62e0e30aa72f0a4531803f8d903c0424f5。この版の C を空のディレクトリで再実行し、9.86秒で原像・テンソル係数とも主実行とバイト一致。A/B の各処理は分けて実行し、収録コードと入出力の SHA-256 を照合。
+
 **記帳。** astra/delta903-20261220、基点 4fbd185083f7a43f788e705aa74eb82a6ed94922、中間 a96bbc8a50aa7f2758fb18e8603a62d33ba1001c。ローカル実行のみ。新規 GHA・run ID なし。
 
 **v220 内進捗**　CLOSED の追加なし。ADVANCED は部分原像を644,520行まで拡張、混合核の整生成の証明案、三次形式の手順0。全域、δ、ℓ は UNKNOWN。UNCHANGED は A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数据置。前提パッケージ相対の candidate、独立審査前、verified=false。
