@@ -18188,6 +18188,8 @@ shasum -a 256 -c output904.sha256
 # END DELTA904
 ~~~
 
+**再現用の版。** 返書163 F8.368 と L・Q・本体の収録 commit は 218126b67298e2a199bdea27a01e6a174be59d65。収録した付録のバイト一致、L の三つの負の対照と Q の31,983行再代入を照合。
+
 **記帳。** astra/delta904-20261220、基点 6581923701f3ab2f44e0340e7f11e627bc245540。ローカル実行のみ。新規 GHA・run ID なし。
 
 **v220 内進捗**　CLOSED の追加なし。ADVANCED は整数消去の数値化、70ブロックの制限原像、四つの R の三係数の必要条件。(901.12) 全域、δ、ℓ は UNKNOWN。UNCHANGED は A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数据置。前提パッケージ相対の candidate、独立審査前、verified=false。
