@@ -16213,4 +16213,1985 @@ clang++ -std=c++17 -O3 -ftrapv matrix.cpp -o matrix
 
 CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; DELTA900=W_ONE_TWO_SATURATED_RANK40023_PAPER_SYMBOLIC_PURE_RESIDUAL_UNKNOWN; DELTA899_REVIEW=PASS_PACKAGE_RELATIVE; DELTA901=FIFTH_YYTTT_INSERTION_C3_REDUCTION_PAPER_SYMBOLIC_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA900_REVIEW=PASS_PACKAGE_RELATIVE; DELTA902=CLASS4_DENSE_MOD81_RESIDUAL_ORACLE_8751_ROWS_CANDIDATE_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA903A=FROZEN_353292_ROWS_TWO_PARTIAL_REPLAYS_GLOBAL_UNKNOWN; DELTA903B=644520_ROWS_RANK241823_PARTIAL_CANDIDATE_GLOBAL_UNKNOWN_CUBIC_STEP0; verified=false
 
+### F8.368 / Delta904 — 2026-12-20　(901.8) の整数消去、四つの R の必要値、70ブロックの部分原像
+
+**結論。** 前提パッケージと Delta899–903 の使用箇所に相対的な candidate。独立審査前、verified=false。**全域の (901.12)、$\delta$ の消滅、(867.3–4) の $\ell$ の存在はいずれも UNKNOWN**。全域原像も分離汎関数も未取得。以下の法81の所属は明記した行制限に限る。全域の法3所属が判明した場合にも (901.13–15) の条件が残る。
+
+一方、全域の法3原像に対する必要条件を得た。$x$ は (902.6) の整補正、$a_i(x)$ はその結合代数係数 $[Z^4 U_i]x$（角括弧はここでは係数抽出）。$R=Z+\sum U_i/2$ で四つの $R$ を持つ項の $\operatorname{ad}(R)^4 U_i$ 係数に等しい。
+$$
+ \boxed{\quad Mx=d\bmod3\ \Longrightarrow\
+      (a_1(x),a_3(x),a_5(x))=(2,0,0)\bmod3.\quad}                 \tag{904.1}
+$$
+したがってこの三座標は代入してよい。全域の解があれば必ず $X_4\ne0$ である。後述の中間消去では、まず $X_4=0$ にして F と W を合わせ、P に移るとき三自由度を全て戻した。
+
+#### 1　見積もりと全域の型の計数
+
+基点 astra/delta903-20261220 の 6581923701f3ab2f44e0340e7f11e627bc245540 を使用。実行前の見積もりは、消去前の1,956,136,485,939行から (901.10) の414,384,149座標へ約4,721倍（3.67桁）。列は右入れ子の冗長表示8,468,872,368本から276,277,797次元。出力の縮小率をそのまま速度比とはしなかった。
+
+**全域の計数。** $H=\{h\in\mathbf F_{229}^{\times}:h^{76}=1\}$、$\chi(h)=h^{114}\in\{\pm1\}$。六点を重心零にした多重集合と、総和零の六差の多重集合は同じ型表を使える。零だけの組を捨てる。重複度の分割を $\lambda$、異なる値の数を $r$、重複度 $j$ が現れる回数を $m_j$ とする。$H$ で割る前の多重集合数は
+$$
+  \frac{\prod_{i=1}^{r-1}(229-i)}{\prod_j m_j!}.
+$$
+相異なる値を置き、平行移動229通りから重心零を一つ選ぶためである。非零値が高々六つなので、$H$ の安定化群の位数は1,2,4のいずれか。$-1$ 固定は符号対三つ（零対を含む）の多重集合を115種から取る。位数4は $(0,0,a,-a,107a,-107a)$、$107^2=-1,\chi(107)=-1$。零二つを忘れると落ちる型である。位数別に自明12,278,136、位数2が6,844、位数4が3、計12,284,983ブロック。位数4の三つは型表で照合した。今回の数値右辺の点側2,275ブロックには含まれていない。
+
+各型について巡回・逆順・安定化群でまとめ、指標符号を付ける。六差 $q$ の $q_1$（0始まり）を抜いて残る巡回五文字の五つの隙間に挿入する。重複を残した行列を $I$ とし、表示上先頭を $q_0$ と固定する。$\mathcal D$ がその列、$\mathcal R$ は核、$\mathcal Q$ は像の座標。点側は同じ計算で核 $\mathcal L$ を得る。法81で単元のピボットを選び、全自由列の核ベクトルを全行へ戻した。census.py の型別集計は
+$$
+  (\operatorname{rank}\mathcal D,\operatorname{rank}\mathcal L,
+    \operatorname{rank}\mathcal Q)=(690622613,276238464,414384149)
+$$
+と一致。整数核の還元を正当化するのは (901.2) である。位数3の添字作用 $\sigma=134$ の固定多重集合と $H$ の安定化群とは別物である。
+
+**右辺評価の上限見積もり。** §3 の点側の各多重集合で安定化群の平均前に使う六次自由 Lie の独立係数は
+$$
+  r_6(\lambda)=\frac16\sum_{b\mid\gcd(\lambda)}
+       \mu(b)\frac{(6/b)!}{\prod_i(\lambda_i/b)!}.
+$$
+多重次数別の Witt 公式である。$H$ 商の多重集合ごとにこれを足すと $p=1,381,449,928$。先頭 $U_0$ の純入力の一行から、$Z=R-U/2$ により残り五文字が全て U の F 原行を必要とするのは、先頭を $U_0,Z$ とした高々二通り。残り五文字中に Z がある行は、先頭二択で全て数える。§2 の $F_2$ の独立行および $x_1$ 復元もこの後者に含まれる。別に $F_4$ 復元の10,368行を過大に加える。重複行を再利用し、P は各 $I$ の独立行だけを読む場合、
+$$
+ \begin{aligned}
+ F&\le2p+2((230^5-2^5)-(229^5-1))/76+10368=3,127,934,114,\\
+ F+W+P&\le3,127,934,114+40,023+414,384,149=3,542,358,286 .
+ \end{aligned}                                                     \tag{904.2}
+$$
+ここで独立行からの復元は、消去後の右辺が有理像に入り $I$ が3飽和という前提を使う。抽出試験・代入試験分を含まない。F で約623倍、全体で約552倍（2.74桁）の評価回数の節約を見込める。これは実行時間の保証ではない。今回の最大の追加分の速度で素直に換算すると、上限個数の F だけで約28万秒、P だけで約90万秒。全ブロック間の消去時間はさらに別。全域の反復部 $138128011\times92092561$ の密な2ビット表は約3.18 PB。今回の混合転置の保存法を全出力へ機械的に延ばすだけでも $414384149\times39333$ バイト、約16.3 TB。全域計算を終えたとの主張にはしない。
+
+#### 2　F と W を整数上で消す
+
+文字、右入れ子、行番号の規約は F8.365 §5。独立に読めるよう要点を記す。$N=229$、$U_i=i,\ Z=229$、五角形では $Y_i=i,\ T_i=229+i,\ W=458$。添字は229での剰余。$H$ で先頭非零添字を1,3,5のいずれかに最小化し、倍率の $\chi$ を掛ける。全添字零は捨てる。$\Pi=76^{-1}\sum_{h\in H}\chi(h)S_h$。F は (899.6) の六文字全係数、W はちょうど二つの W と Y,T の双方を含む五文字、P は $YYTTT$。$J$ はこの最後の係数抽出。入力は $\Pi$ を掛けた五文字の右入れ子すべてで、実際の Lie 係数を数値化するときは既に射影された係数を使う。
+
+$h$ は一次 $8N(U_8+U_{-8}-U_1-U_{-1})$ の四次整解を五次まで整に延長したもの。基点固定の A の中の (902.6) により群式の**左引く右**の差を $R_F(h),R_P(h)$ として
+$$
+ Mx=(Fx,p_2Px,JPx),\qquad
+ d=-\Pi(R_F(h),p_2 R_P(h),JR_P(h))/(16N),\quad
+ \text{残差}=Mx-d.
+$$
+$a_i$ と $d$ はこの標準化で読む。全ての数値特解は法81。ここでいう整数消去とは $\mathbf Z_3$ で単元だけを割る操作を法81まで実行した意味で、数値の法81一致だけから無限精度の一致を帰結しない。
+
+$X_j$ は $x$ の R が $j$ 個の部分、$F_j$ は同様に読み替えた $d_F$。六文字中の各 $U_i$ の位置で元の $U_i$ または係数 $-1/2$ の Z を選び、R の位置は元の Z とする。$S_{-1}x=x$ と (899.6) から偶数段では厳密に
+$$
+ F_0=L_U X_0,\qquad F_j=L_U X_j-2[R,X_{j-1}]\quad(j=2,4),
+ \qquad L_U X=\sum_i[U_i,\tau_i X].
+$$
+奇数段の右辺を勝手に零にした箇所はない。これらの式で特解を選べる理由は以下の階数と既知の有理解の存在にある。
+
+1. F のみの特解では $X_4=0$ と置ける。(901.11) 直後の $L_{43}$ の射影全射による。$F_4=-2[R,X_3]$ を解く。一般に $D=L_U X_j-F_j$ とすれば、語 $w$ で $X_{j-1}(w)=D(Rw)/2+\mathbf1_{w_5=R}X_{j-1}(R w_1\cdots w_4)$（添字1始まり）。末尾の R が尽きるまで適用する。$F_4$ の全10,350行で戻し代入した。
+2. $X_2$ を $E_{a,i}E_{b,j}E_{c,k}$、$E_{a,i}=\operatorname{ad}(R)^i U_a,\ i+j+k=2$ で表す。添字三つ組は158,013代表、指数は200,020,002,110,101,011の順で948,078座標。逆順対称と巡回三項和零を課し316,026座標が残る。これが整な Lie 条件なのは (900.4) と同じ三文字の議論で、指数も含む三文字は全部同じにはならない。
+3. $F_2$ のうち $U_0 R^i U_p R^j U_q R^k U_r$ だけを候補にする。両端が U なので $[R,X_1]$ が消える。尾五文字の $X_2$ から、末字を除く五文字の U 添字を $-r$ だけ動かした $X_2$ を引く。236,673個の単元ピボットを得た。残り79,353は (900.9) の $L_{21}$ の階数に一致する。実際、その射影は同次核に含まれ、$X_1$ は上の漸化式で一意。したがって分数体上で同次核がちょうど一致する。選ばれた部分行列が単元なので、全ての自由座標を整に選べる。分数体で一つの特解と比較すれば、未採用の式と残る奇数段にも適合する。$X_1$ は必要な語ごとに上の漸化式で復元する。
+4. W での $X_0,X_1$ の寄与は零。$X_3$ の寄与を引き、四差 $(p,q-p,r-q,-r)$ の多重集合を $H$ でまとめた6,847ブロックで、$Y_p W^iY_q W^jT_r W^k$ から局所独立行を選ぶ。全体を連結後も40,023行全てに単元ピボットがあった。これが全階数であることは (900.7–9) による。最初の948,078座標からは39,330自由座標が残る。$X_4=0$ のままで W を合わせられるのは (900.2),(900.8) による。W 一つの式も (900.11) と前提で復元される。
+5. 混合核の転置にはこの39,330自由座標のほかに $a_1,a_3,a_5$ を加える。各 $a_i$ は $X_4$ に対応する射影済み係数を1とし、同次漸化式で $X_3$ を求める。W 二つの出力を打ち消す $X_2$ を同じ単元消去で取り、$X_1$ を復元。$X_0$ は零。これで $K_{\rm mix}$ の整パラメータ全39,333個を扱う。転置と順方向は同じ列順を使用するが、一方は係数を逆伝播、他方は原像を後退代入してから $R=Z+U/2$ に戻す。三本の各単位方向と、残りの各自由番号 $i$ に $(i^2\bmod157)\bmod81$ を置く一例で、各1,631座標の一致および F/W の704行の消滅を照合した。
+
+#### 3　実際の $\gamma$ と点側の原像
+
+**純特解の整数消去。** 多重集合の異なる順序 $u=(u_0,\ldots,u_5)$ を取り、$u_0$ を除く五文字の右入れ子を、先頭ラベル $u_0$ に付ける。$u_0$ を全てから引いて純係数を読む。各列を結合代数で展開した値を $f(u)$ とすると、$F_0$ 行は $f(u)-f(u_5,u_0,\ldots,u_4)$。これらは文字と Lie 五次の括弧の多重次数成分である。全射性は Jacobi で一文字を外に出すことから従う。重心零で平行移動を除いた段階では六文字の自由 Lie が標的である。section.cpp では実際に $r_6(\lambda)$ 本の単元ピボットを取れた型だけを使い、自由座標零で局所原像を作り、多重集合の $H$ 安定化群で指標平均した。各多重集合の特解は独立に選べる。万能の座標表を作らず、$JP$ の転置から要求された集合を計算する。
+
+**商の座標。** この特解と §2 の混合特解を足したものを $x^*$ とし、$l=JPx^*$、$d_P$ は $d$ の最後の成分。$Jb_0=d_P-l$ なので (901.8) の符号で
+$$
+ I\gamma_{\rm rep}=l-d_P,\qquad IC_{\rm rep}(k)=-JPk,\qquad
+ I g+IC_{\rm rep}(k)=l-d_P.                                      \tag{904.3}
+$$
+ここで $I$ は挿入和、$\gamma_{\rm rep},C_{\rm rep}$ は $\mathcal D$ での代表。$I$ の単元独立行を順に取り、各右辺をその部分行で解き、核の自由変数は零。これが $\iota^{-1}$ の一つの数値実装である。点側では同じ型表の全自由変数を残し、選択した各差順序から部分和で六点に戻す。点の重心を引き、倍率の符号と巡回・逆順を反映して**同じ点座標には同じ変数**を割り当てる。混合列は $-JP$ を同じ独立行で読む。この出力座標は (901.8) の $\mathcal Q$ であり、(901.12) の Jordan 基底へ各数値を移したものではない。
+
+**二つの範囲。** 先に六差の非零10重複型を各一例、さらに $u=(1,134,94)$ に対し $(u,bu)$、$b=0,1,-1,2$ の四例を取り、各々で全順序を読む。次いで $(u,bu)$ の $b$ を法229全体に広げ、$H$ 商で固定される全40型を入れ、最初の範囲を $\sigma$ で閉じた。全70ブロック。固定40型は27,210行で、固定の判定は**差の多重集合**に対するもの。点側の固定ブロック全てを試したわけではない。順序を含む仕様は scope.py / expand.py。数値の等号は以下全て法81で、法3の欄は還元後。
+
+|範囲|P 行|点ブロック|純特解のピボット|商の行|点核の変数（実際に出る数）|純部分の法3階数|
+|---|---:|---:|---:|---:|---:|---:|
+|14|2,881|248|22,950|159|4,505（701）|158|
+|70|31,983|2,275|243,082|1,631|48,408（8,007）|1,628|
+
+|範囲|特解のみの不一致 法3 / 法81|純の単元ピボットだけ、自由変数零 法3 / 法81|最終 法3 / 法81|追加 F / P の秒|局所消去・再代入の秒|
+|---|---:|---:|---:|---:|---:|
+|14|1,986 / 2,851|0 / 5|0 / 0|33.32 / 6.08|0.21 + 0.03 / 21.38|
+|70|20,958 / 31,508|5 / 15|0 / 0|255.19 / 6.89|1.69 + 0.11 / 170.01|
+
+点側の補正は14ブロックで非零158、70ブロックで非零1,607。最初は係数3の式を3で割って法27で解き、混合補正を零とできた。これを一般の整数特解の取り方としない。次の範囲では前回の解を固定せず、混合の三方向も動かした。前回の候補を拡張範囲にそのまま戻した際の件数は表に含めない。
+
+**純部分が足りない三行と混合三方向。** 残る三つの関係は、$a=1,3,5$ の
+$$
+ 40\,YYTTT(a,0,a,0,a)+YYTTT(a,0,a,0,-a)
+$$
+である。各位置は添字で表した。純部分に掛けた結果は二変数の差の3倍、混合39,330列にも全て3の倍数。独立行の組と非零係数は large/defects に出す。右辺と、残る三方向の係数は順に
+$$
+ b=\begin{pmatrix}54\\18\\80\end{pmatrix},
+ \qquad B=\begin{pmatrix}60&10&0\\0&60&10\\10&0&24\end{pmatrix}
+ \pmod {81}.                                                     \tag{904.4}
+$$
+従って純だけではこの特解からの所属は法3でも不成立。$B$ は法3で置換行列。残りの自由変数を零とし $B^{-1}b=(35,6,63)^t\bmod81$ とした上で純ピボットを解き直すと全行で一致した。**この法81の三つの値は選択**であり、強制されると主張するのは法3の (904.1) だけである。三つの関係は純部分上独立な法3の行関係で、全1,631行中の純階数との差を尽くす。したがってこの出力射影に限り、混合追加後は1,631行全てに単元ピボットを取れる。この範囲で分離汎関数は得られない。
+
+**何が残るか。** (904.1) により全域の法3でも、$x^*$ を上の規約で取り、右辺からこの三方向の所定の像を引けば、混合の残り39,330自由度と純276,238,464自由度だけでよい。未照合の商座標は $414,384,149-1,631=414,382,518$ 個。局所の解を各々得ても共通の点変数を通じて整合させる必要がある。次は差の各局所行を保持する代わりに、同じ点変数を消す短い行関係を集め、(904.1) の代入後の混合転置だけを通すのが候補となる。
+
+#### 4　消去を使わない (904.1) の証明書と符号の照合
+
+**短い証明書。** 下の L は、F 78行・W 5行・P 2行を使う。各行は重み1または2、種別、文字番号、右端の三数が添字を $1,3,5$ 倍して再正規化したときの $d\bmod81$（符号はまだ掛けない）。倍率を $s$ とし、再正規化倍率を $h$ とすれば重みに $\chi(h)$ を掛ける。これで得る行ベクトルを $w_s$ とすると、
+$$
+ w_s M=-a_{\operatorname{can}(3s)},\qquad
+ (w_1 d,w_3 d,w_5 d)=(0,0,1)\bmod3 .                             \tag{904.5}
+$$
+$3,9,15$ の代表は $3,5,1$ で正規化符号は全て正。実際 L は各行を五文字テンソルへ転置し、先頭または末尾を外す括弧の転置で全ての右入れ子列へ戻す。$Z^4 U_{\operatorname{can}(3s)}$ の転置を足すと辞書の全係数が法3で零。列の射影で76を割る操作は法3では恒等である。$Mx=d$ を代入して (904.1) が従う。**$w_sM$ が零ではない**ので $w_s$ は非所属を示す分離汎関数には使えない。右辺の再計算と別実装の転置照合は short.py で行った。L は収録済み右辺での自己完結した照合である。発見時には、幅3の整数区間に零を含め、その添字から作る F,W と上記の P 二行、係数抽出一行で消去した。探索範囲を正しさの前提にはしない。
+
+**符号の通し試験。** 五次延長の次数5に $+16N c$ または $-16N c$ を加える。$c$ は表示した五文字の未射影右入れ子。元の群式を四次整解から計算し直し、射影・負号・正規化後の $d^\pm$ を取る。一方、単位元への代入と転置の双方から $m=M(\Pi c)$ を取る。$d^++m=d=d^--m$ を数値で確認し、元の文字に展開した補正を再代入した。70ブロック実行から抜粋する。
+
+|行|$c$|$d$|$m$|$d^+$|$d^-$|
+|---|---|---:|---:|---:|---:|
+|F(229,3,61,229,229,229)|(3,229,229,61,229)|35|49|67|3|
+|W(3,458,445,282,440)|(3,21,179,16,229)|28|16|12|44|
+|P(0,0,229,232,285)|(0,0,0,3,56)|55|65|71|39|
+
+この P ではさらに実際の純補正 $g$ を $+16N g$ として五次延長に入れると右辺は71で、純補正を除いた候補の左辺と一致した。符号の負の対照は各種の $-d,d+1,d^+-m,d^-+m$ と P での純補正方向の反転の計13件。全件を同じ照合関数で棄却。L でも一行の削除、重みの変更、右辺一個の改変を全て棄却した。
+
+**範囲の重なり。** 乱数種904の F 512行と W 192行（W 一個と二個が各96）は両範囲で全て一致した。F の204試行は係数復元のために読んだ原行と重なる。外部照合分は F 308、W 192の計500試行で、全704を完全に別の試行とは数えない。P の全31,983行では C++ による係数表を文字番号で復号し、Python の別経路の転置で $JP(x^*+k+g)=d_P$ を照合した。四次入力・仮定・一部の表を共有し、独立審査には数えない。
+
+#### 5　成果物と再現
+
+ブランチ astra/delta904-20261220、基点 6581923701f3ab2f44e0340e7f11e627bc245540。リポジトリ直下から実行する。Python 3.12.16 標準ライブラリ、Apple clang++ 21.0.0、C++17、-O3 -ftrapv、Mac mini arm64、12 CPU、32 GiB。A は基点の返書から取り出し、その内部で 4fbd185083f7a43f788e705aa74eb82a6ed94922 の四次解生成器を読む。基点以前の二つの Git オブジェクトを含む履歴が必要。L と Q は各々そのままコピーしても実行できる。
+
+~~~sh
+set -eu
+export REPO=$PWD
+export PYTHON="$HOME/.local/bin/python3.12"
+file="$REPO/sol/sol_reply_163_onboarding_astra_delta.md"
+run=$(mktemp -d)
+cd "$run"
+for tag in DELTA904L DELTA904Q DELTA904; do
+    awk -v tag="$tag" '$0=="# BEGIN "tag{p=1}p{print}$0=="# END "tag{exit}' "$file" >"$tag"
+done
+shasum -a 256 DELTA904L DELTA904Q DELTA904
+"$PYTHON" -I DELTA904L
+"$PYTHON" -I DELTA904Q
+mkdir full
+(cd full && sh ../DELTA904)
+~~~
+
+|バンドル|内容|SHA-256|
+|---|---|---|
+|L|必要条件 (904.5) の全列と収録した右辺|80d9cd78e362930d6cc502d9cdeabfa20450a76838ee515a06c4c482a955327a|
+|Q|70ブロックの数値原像と (904.3) の再代入|fa0cc5cf0b8cf9278958fc6b3db96d52734a6ee74d7d36067b13b14a9cc96bba|
+|本体|右辺生成、整数消去、負の対照、短い証明書の探索・照合|518162a42418e06a234715d144574c8329a0c2adb848d4f60ac2c0886a9428d9|
+
+- L は0.29秒、Q は1.57秒。Q は Base64 と XZ で圧縮した $d_P,l$（各31,983バイト）、独立行順の $-JP$ の末尾三列（4,893バイト）、純補正の JSON を順に読む。各数値は法81。Q ではこの三列を $I$ の独立行から復元し、全順序で照合する。L/Q は保存した係数自体の生成を省く。全工程の標準設定では省略せず、元の語から作り直す。
+- 本体の code904.sha256 はコード15件、output904.sha256 は出力54件を固定する。Fselect, high, Fmore は元の F 語、Wselect は W 語、Pscope は P 語。法81の右辺を同順に各1バイトで記録する。X2 は辞書順の三つ組代表ごとに上記六指数、X3 は非零五文字と係数。kmix は転置列順。mixed は1,631行×39,333列の行優先1バイト列（非零5,723,528項）。大きい範囲の large/gamma は各多重集合、採用行の局所番号、$I$ の原像の非零項。large/reduced は行番号、右辺、点基底の列と値。large/g81 は点多重集合・局所自由番号・値、large/k4 は三自由度、他の混合自由座標は零。全番号は0始まり。large/Zcoords は五文字をビッグエンディアン整数にした番号と特解の必要なテンソル係数、large/KZ0–2 はその同じ順の三方向。大きい範囲の g81 は SHA-256 2a9810f635036c4a97071e967c297c952870bbd7acd4f52a31b39e0f22148dfc。
+- 時間は実測の壁時計で、各処理を一つずつ計測した。初回は前便の四次係数を再利用。F の484,196行26.76秒、高次10,368行0.87秒、W の40,023行22.27秒、照合用704行0.57秒。独立行選定2.29秒、混合求解2.99秒。点特解用に読み足した F は417,135行と2,812,346行。P は14ブロックから2,881行とその後の新規3,171行を数値化し、残りには前便の凍結値を再利用。点と混合の係数表の組立て0.58秒と4.58秒。混合転置4.16秒、順方向3.93秒。85行の三倍率の右辺・整数転置の別計算65.99秒。右辺生成8スレッド、消去は1スレッド、最大 RSS は右辺3,212,492,800バイト、混合求解368,672,768バイト、拡張範囲の別経路再代入688,832,512バイト（各プロセス単位）。四次の初期生成時間は F8.366 §2。
+- 最終の本体を空の場所に展開し、INPUT903 に前便の A 実行ディレクトリ、CACHE904 に初回の法81原行の生成先を指定した再実行は285.00秒、最大 RSS 2,856,468,480バイト、出力54件が一致した。二つの変数は任意で、指定する場合は絶対パス。上の無指定の一括実行を通しで計時したものではない。コンパイル時には名称を変えて使わない旧 main の戻り値と、探索器の move の名前空間に警告あり。
+
+##### L　85行の証明書
+
+~~~python
+# BEGIN DELTA904L
+from itertools import product
+from collections import Counter
+from functools import lru_cache
+N=229
+Z=N
+W=2*N
+def move(w,h):
+    return tuple(i//N*N+i%N*h%N for i in w)
+H=[h for h in range(1,N) if pow(h,76,N)==1]
+def ch(h):return 1 if pow(h,114,N)==1 else -1
+hs=[0]+[min(H,key=lambda h:i*h%N) for i in range(1,N)]
+def canon(w):
+    h=hs[next((i%N for i in w if i%N),0)]
+    return (move(w,h),ch(h)) if h else (w,0)
+def F(w):
+    for i,a,s in [(w[0],w[1:],1),(w[-1],w[:-1],-1)]:
+        if i!=Z:yield tuple((x-i)%N if x!=Z else Z for x in a),s
+        yield a,-s
+        for b in product(*(((Z,) if j==Z else (Z,-j%N)) for j in a)):
+            yield b,s*(-1)**b.count(Z)
+@lru_cache(None)
+def contract(t,w):
+    if not w:return {():1}
+    v=Counter()
+    def part(i,j,c):
+        for u,d in contract(t,w[:j]+w[j+1:]).items():v[(i,)+u]+=c*d
+    if w[0]<W and (t==4 or w[0]//N==t-1):part(w[0]%N,0,1)
+    if len(w)>1:
+        if t!=1:
+            part(Z,len(w)-1,1);part(Z,0,-1)
+        else:
+            for j,(a,b) in enumerate(zip(w,w[1:])):
+                if a<W and b<W and a//N!=b//N:i=(min(a,b)-max(a,b))%N
+                elif (a<N or a==W) and (b<N or b==W):i=Z
+                else:continue
+                part(i,j+1,1);part(i,j,-1)
+    return dict(v)
+def P(w):
+    for t in [1,2,4]:
+        for u,a in contract(t,w).items():yield u,(-a if t==4 else a)
+def ad(w):
+    if len(w)==1:yield w,1
+    else:
+        for u,c in ad(w[1:]):yield (w[0],)+u,c
+        for u,c in ad(w[:-1]):yield (w[-1],)+u,-c
+def check(data):
+    for j,(a,x,b) in enumerate([(1,3,0),(3,5,0),(5,1,2)]):
+        q=Counter();rhs=0
+        def add(u,c):
+            for t,r in ad(u):
+                k,s=canon(t);q[k]+=r*s*c
+        add((Z,Z,Z,Z,x),1)
+        for l in data:
+            c,t,*w=l.split()
+            y,h=canon(move(tuple(map(int,w[:-3])),a))
+            v=int(c)*h
+            for u,r in (F(y) if t=='F' else P(y)):add(u,v*r)
+            rhs+=v*int(w[-3+j])
+        assert not any(i%3 for i in q.values()) and (rhs+b)%3==0
+        print('coefficient',x,b)
+if __name__=='__main__':
+    assert __debug__
+    data="""2 F 0 0 0 1 229 0 18 1 0
+2 F 0 0 0 1 229 229 26 41 0
+2 F 0 0 1 0 0 229 19 70 0
+1 F 0 0 1 1 229 229 8 0 0
+1 F 0 0 1 228 229 229 55 68 0
+2 F 0 0 1 229 1 0 78 29 0
+2 F 0 0 1 229 228 0 44 65 0
+2 F 0 0 1 229 229 1 65 51 0
+1 F 0 0 229 1 229 229 21 30 0
+2 F 0 0 229 229 0 1 53 41 0
+1 F 0 1 1 2 229 229 38 20 0
+1 F 0 1 1 228 229 229 51 72 0
+1 F 0 1 1 229 1 1 41 70 0
+2 F 0 1 1 229 2 229 77 59 0
+2 F 0 1 1 229 228 229 49 25 0
+1 F 0 1 2 2 1 229 40 6 0
+2 F 0 1 228 1 228 229 22 77 0
+1 F 0 1 228 228 229 229 32 60 0
+1 F 0 1 228 229 1 0 0 78 0
+2 F 0 1 228 229 1 229 15 62 0
+2 F 0 1 229 0 228 229 13 34 0
+2 F 0 1 229 0 229 228 13 9 0
+2 F 0 1 229 227 228 229 8 1 69
+1 F 0 1 229 228 0 229 20 56 0
+1 F 0 1 229 229 0 2 20 70 0
+1 F 0 1 229 229 0 115 28 72 0
+2 F 0 1 229 229 1 229 46 30 0
+2 F 0 1 229 229 2 0 65 21 0
+2 F 0 229 0 1 229 1 19 20 0
+2 F 0 229 1 0 229 228 23 52 0
+2 F 0 229 1 0 229 229 80 30 0
+2 F 0 229 1 1 0 229 8 10 0
+1 F 0 229 1 1 2 229 55 8 0
+1 F 0 229 1 1 115 229 60 78 0
+2 F 0 229 1 2 1 229 32 10 0
+1 F 0 229 1 2 229 0 65 51 0
+1 F 0 229 1 114 115 229 74 36 67
+1 F 0 229 1 115 114 229 62 15 11
+2 F 0 229 1 227 228 229 41 12 22
+1 F 0 229 1 228 0 229 45 29 0
+2 F 0 229 1 228 1 229 64 49 0
+2 F 0 229 1 229 0 114 61 43 70
+2 F 0 229 1 229 0 228 38 15 0
+1 F 0 229 229 0 0 1 75 41 0
+2 F 0 229 229 1 0 2 62 25 0
+2 F 0 229 229 1 0 115 74 78 0
+1 F 0 229 229 229 1 229 67 60 0
+1 F 1 0 0 1 0 229 59 71 0
+1 F 1 0 0 229 229 2 9 55 0
+1 F 1 0 0 229 229 227 40 23 30
+1 F 1 0 0 229 229 228 34 54 0
+2 F 1 0 2 229 229 1 17 2 0
+2 F 1 0 115 115 229 1 65 70 0
+2 F 1 0 115 229 229 1 80 38 0
+1 F 1 0 228 228 229 1 31 36 0
+2 F 1 0 228 229 229 2 61 50 70
+2 F 1 0 229 0 228 229 8 56 0
+2 F 1 0 229 0 229 227 58 3 33
+2 F 1 1 1 229 229 1 48 51 0
+2 F 1 1 228 1 1 229 17 46 0
+2 F 1 1 228 228 1 228 35 64 0
+2 F 1 1 229 228 228 1 51 25 0
+1 F 1 1 229 228 228 229 13 51 0
+2 F 1 115 229 229 229 229 54 6 0
+1 F 1 228 229 1 228 229 15 11 0
+2 F 1 228 229 228 228 229 21 2 0
+2 F 1 228 229 228 229 1 27 38 0
+1 F 1 229 0 0 229 2 32 72 0
+2 F 1 229 1 228 229 1 37 60 0
+1 F 1 229 3 229 229 229 55 23 17
+2 F 1 229 115 229 229 229 70 33 0
+1 F 1 229 228 227 228 229 40 73 36
+1 F 1 229 228 229 229 229 8 33 0
+1 F 1 229 229 2 229 229 66 60 0
+2 F 1 229 229 3 229 229 66 21 0
+2 F 1 229 229 114 229 229 78 0 66
+1 F 1 229 229 116 229 229 66 21 0
+2 F 1 229 229 229 228 229 52 33 0
+2 W 458 0 0 458 230 23 51 0
+2 W 458 458 229 1 1 20 71 0
+2 W 1 1 231 458 458 30 73 0
+1 W 458 1 1 458 344 50 23 0
+1 W 458 230 2 3 458 52 49 0
+1 P 1 0 230 229 230 80 29 0
+1 P 1 0 230 229 457 20 44 32""".splitlines()
+    assert len(data)==85
+    check(data)
+    for t in (data[1:],[data[0].replace('2 F','1 F')]+data[1:],[data[0].rsplit(' ',1)[0]+' '+str(int(data[0].split()[-1])+1)]+data[1:]):
+        try:check(t)
+        except AssertionError:continue
+        raise RuntimeError('negative accepted')
+    print('three controls rejected')
+# END DELTA904L
+~~~
+
+##### Q　制限した商での原像
+
+~~~python
+# BEGIN DELTA904Q
+import os, sys, time, hashlib, struct, itertools, collections
+from itertools import combinations, product, permutations
+N=229; Z=229; Q=458; S=pow(3,19,N)
+H=tuple(s for s in range(1,N) if pow(s,76,N)==1)
+def chi(s):return 1 if pow(s,114,N)==1 else -1
+def move(w,s):return tuple(a//N*N+a%N*s%N for a in w)
+factor=[0]+[min(H,key=lambda i:i*j%N) for j in range(1,N)]
+def scale(w):return factor[next((i%N for i in w if i%N),0)]
+def canon(w):return move(w,scale(w))
+reps=[j for j in range(1,N) if factor[j]==1]
+def lift(t):return tuple(i+N*(j>=2) for j,i in enumerate(t))
+def six(w):
+    p=(0,)+tuple(i%N for i in w)
+    b=sum(p)*pow(6,-1,N)%N
+    return tuple((i-b)%N for i in p),tuple((i-j)%N for i,j in zip(p[1:]+(0,),p))
+def fixed(v):return sorted(v)==sorted(i*S%N for i in v)
+def typ(v):
+    if not fixed(v):return '-'
+    if 0 in v:return '000abc'
+    if len(set(v))==3:return 'aabbcc'
+    if (-v[0])%N in v:return 'paired'
+    return 'generic'
+from collections import Counter
+def rotations(u):
+    for a in [u,u[::-1]]:
+        for i in range(6):yield a[i:]+a[:i]
+def ore(m):
+    a=tuple(sorted(m));return min(tuple(sorted(move(a,i))) for i in H)
+def path(d):return tuple(sum(d[:i])%N for i in range(1,6))
+def samples():
+    u=(1,S,S*S%N)
+    seq=[u+tuple(b*i%N for i in u) for b in (0,1,-1,2)]
+    for v in ((0,0,0,0,0,1),(0,0,0,0,1,1),(0,0,0,0,1,3),(0,0,0,1,1,1),(0,0,0,1,1,3),(0,0,0,1,3,5),(0,0,1,1,3,3),(0,0,1,1,3,5),(0,0,1,3,5,12),(0,1,3,5,12,47)):
+        t=sum(v)*pow(6,-1,N)%N
+        seq.append(tuple((k-t)%N for k in v))
+    return list(dict.fromkeys(ore(m) for m in seq))
+def pwords(m):
+    return sorted({canon(lift(path(d))) for d in permutations(m)})
+from pathlib import Path
+def large():
+    u=(1,S,S*S%N)
+    fixedm={ore(u+tuple(b*i%N for i in u)) for b in range(N)}
+    assert len(fixedm)==40
+    seq=samples()+sorted(fixedm-set(samples()))
+    # Also close the first test set under the order three action.
+    for m in samples():
+        for x in [S,S*S%N]:
+            z=ore(move(m,x))
+            if z not in seq:seq.append(z)
+    return seq
+from functools import lru_cache
+import json
+M=81
+def plus(u,v,k):
+    for j,a in v.items():
+        b=(u.get(j,0)+k*a)%M
+        if b:u[j]=b
+        else:u.pop(j,None)
+def dot(u,v):return sum(i*v.get(k,0) for k,i in u.items())%M
+def gauss(rows):
+    # Free coordinates are zero for the section; use only unit pivots.
+    B={};pick=[];by={}
+    for i,(row,b) in enumerate(rows):
+        u=row.copy()
+        while True:
+            p=next((p for p in u if p in B),None)
+            if p==None:break
+            t,q=B[p];c=u[p];plus(u,t,-c);b=(b-c*q)%M
+        z=next((p for p in sorted(u) if u[p]%3),None)
+        if z==None:continue
+        c=pow(u[z],-1,M)
+        B[z]=({p:a*c%M for p,a in u.items()},b*c%M)
+        pick.append(i);by[z]=i
+    val={}
+    for k,(u,b) in reversed(B.items()):
+        val[k]=(b-dot(u,val))%M
+    bad=[i for i,(u,b) in enumerate(rows) if (dot(u,val)-b)%M]
+    return B,pick,val,bad
+def positions(q):
+    a=q[:1]+q[2:]
+    return [a[:i]+q[1:2]+a[i:] for i in range(1,6)]
+def di(u):return min(rotations(u))
+@lru_cache(None)
+def template(t,st):
+    def d(u):
+        p=[(di(tuple(s[i] for i in u)),c) for s,c in st]
+        a,c=min(p)
+        assert all(y==c for x,y in p if x==a)
+        return a,c
+    order=sorted(set(permutations(t)))
+    lab={w:d(w) for w in order}
+    I=[]
+    for q in order:
+        u={}
+        for w in positions(q):
+            k,c=lab[w];plus(u,{k:1},c)
+        I.append((u,0))
+    D=sorted(set(k for k,c in lab.values()))
+    B,pick,_,bad=gauss(I);assert not bad
+    free=[k for k in D if k not in B]
+    G={k:{j:1} for j,k in enumerate(free)}
+    for k,(u,b) in reversed(B.items()):
+        p={}
+        for i,c in u.items():
+            if i!=k:plus(p,G[i],-c)
+        G[k]=p
+    for u,b in I:
+        p={}
+        for i,c in u.items():plus(p,G[i],c)
+        assert not p
+    return lab,G,len(free)
+@lru_cache(None)
+def point(m):
+    v=sorted(set(m));idx={x:i for i,x in enumerate(v)}
+    st=tuple((tuple(idx[x*h%N] for x in v),chi(h)) for h in (1,N-1,107,122) if tuple(sorted(u*h%N for u in m))==m)
+    return idx,template(tuple(idx[i] for i in m),st)
+@lru_cache(None)
+def rep(v):
+    a,h=min((tuple(sorted(move(v,h))),h) for h in H);return a,h
+@lru_cache(None)
+def tag(y):
+    m,h=rep(tuple(sorted(y)))
+    idx,(lab,G,n)=point(m)
+    w=tuple(idx[i*h%N] for i in y)
+    k,c=lab[w];return m,k,chi(h)*c
+@lru_cache(None)
+def dist(g):
+    return six(path(g))[0]
+@lru_cache(None)
+def pure(g):
+    m,j,c=tag(dist(g));_,(_,G,n)=point(m)
+    return {(m,i):a*c%M for i,a in G[j].items()}
+def insert(d):
+    u={};z={}
+    for g in positions(d):
+        m,k,c=tag(g);plus(u,{k:1},c);plus(z,pure(g),1)
+    return u,z
+def real(w):return tuple(x%N for x in w)
+import base64,hashlib,lzma
+buf=lzma.decompress(base64.b64decode("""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"""))
+assert hashlib.sha256(buf).hexdigest()=="0f31c87496e6d49fd4bdaf18b0326ca9c54a931a43d8fc5b8143b6fd792988fb"
+n=31983
+d,l=buf[:n],buf[n:2*n]
+z=buf[2*n:2*n+3*1631]
+k4=[35,6,63]
+X={(tuple(u),i):v for u,i,v in json.loads(buf[2*n+3*1631:])}
+off=c=diffs=0
+for m in large():
+    names=pwords(m)
+    I=[];V=[]
+    for j,w in enumerate(names):
+        u,t=insert(six(real(w))[1])
+        I.append((u,(l[off+j]-d[off+j])%81));V.append(dot(t,X))
+    _,pick,_,bad=gauss(I)
+    assert not bad
+    U=[]
+    for j in pick:
+        val=sum(k*b for k,b in zip(k4,z[c*3:c*3+3]))%81
+        U.append((I[j][0],val));c+=1
+    _,_,k,bad=gauss(U);assert not bad
+    for j,(u,b) in enumerate(I):diffs+=int((dot(u,k)+V[j]-b)%81!=0)
+    off+=len(I)
+print('rows',off,'compressed',c,'mixed',k4,'pure coefficients',len(X),'mismatches',diffs)
+assert (off,c,len(X),diffs)==(31983,1631,1607,0)
+# END DELTA904Q
+~~~
+
+##### 本体　生成と照合
+
+~~~sh
+# BEGIN DELTA904
+set -eu
+export LC_ALL=C
+py=${PYTHON:-python3}
+export PYTHON="$py"
+"$py" -c 'import sys;assert __debug__ and sys.version_info[:2]==(3,12)'
+base=6581923701f3ab2f44e0340e7f11e627bc245540
+git -C "${REPO:?}" show "$base:sol/sol_reply_163_onboarding_astra_delta.md" >source903
+awk '/^# BEGIN DELTA903A$/{p=1}p{print}/^# END DELTA903A$/{exit}' source903 >A.sh
+echo '3d73060e2f008559814b285d609dd36eb57c7c2ead8b228748d5cfed5a399fd5  A.sh' | shasum -a 256 -c -
+awk '/^cat > bits.cpp /{p=1;next}p&&/^END903$/{exit}p{print}' source903 >bits.cpp
+if test -z "${INPUT903:-}"; then
+    mkdir a
+    (cd a && sh ../A.sh)
+    INPUT903="$PWD/a"
+fi
+(cd "$INPUT903" && shasum -a 256 -c freeze.sha256 && shasum -a 256 -c stage1.sha256)
+for i in lowq engine engine.cpp h.cpp matrix.cpp universe.py reference.py sector.py residual.py stage1 data.bin h4-???; do
+    for file in "$INPUT903"/$i;do ln -s "$file" .;done
+done
+cat > select.cpp <<'END903'
+#define main unused903
+#include "matrix.cpp"
+#undef main
+#include <functional>
+#include <sstream>
+#include <iomanip>
+using A=array<int,3>;using L=map<int,int>;
+const int m=81;
+int mod(int v){return (v%m+m)%m;}
+int inv(int u){assert(u%3);int a=1;while(mod(a*u)!=1)++a;return a;}
+void inc(L& r,int i,int a){if(!a)return;int v=mod(r[i]+a);if(v)r[i]=v;else r.erase(i);}
+void ax(L& r,const L& s,int a){for(auto [i,c]:s)inc(r,i,a*c);}
+A ex[6]={{2,0,0},{0,2,0},{0,0,2},{1,1,0},{1,0,1},{0,1,1}};
+int exid(A a){int j=0;while(j<6&&a!=ex[j])j++;assert(j<6);return j;}
+int first(A a){for(int i:a)if(i)return i;return 0;}
+int raw(A a){return (a[0]*N+a[1])*N+a[2];}
+A norm(A a){int s=factor[first(a)];for(int& i:a)i=i*s%N;return a;}
+vector<A> all;vector<int> id(N*N*N,-1);
+void init2(){
+    init();
+    for(int i=0;i<N;i++)for(int j=0;j<N;j++)for(int k=0;k<N;k++){
+        A t={i,j,k};if(factor[first(t)]!=1)continue;
+        id[raw(t)]=all.size();all.push_back(t);
+    }
+    assert(all.size()==158013);
+}
+void put(L& r,A a,A e,int v){
+    if(!first(a))return;
+    int j=id[raw(norm(a))];assert(j>=0);
+    inc(r,6*j+exid(e),signs[first(a)]*v);
+}
+using Five=array<int,5>;
+vector<pair<A,int>> pattern[32];
+void patterns(){
+    for(auto e:ex)for(int i=0;i<=e[0];i++)for(int j=0;j<=e[1];j++)for(int k=0;k<=e[2];k++){
+        A b={i,j,k};int pos=0,v=1,mask=0;
+        for(int l=0;l<3;l++){
+            for(int h=0;h<e[l]-b[l];h++)mask|=1<<pos++;
+            ++pos;
+            for(int h=0;h<b[l];h++)mask|=1<<pos++;
+            if(b[l]==1)v*=-e[l];
+        }
+        pattern[mask].emplace_back(e,v);
+    }
+}
+void shape(L& r,const int* w,int v,int shift=0){
+    A a{};int z=0,j=0;
+    for(int l=0;l<5;l++)if(w[l]==Z)z|=1<<l;else{if(j==3)return;a[j++]=(w[l]-shift+N)%N;}
+    if(j!=3)return;
+    for(auto [e,c]:pattern[z])put(r,a,e,v*c);
+}
+struct Elim{
+    vector<L> piv;vector<int> y;vector<int> sequence;vector<int> when=vector<int>(6*158013,10000000);
+    int rank=0;
+    Elim():piv(6*158013),y(piv.size()){}
+    int reduce(L& u,int b){
+        for(;;){
+            int k=-1,st=10000000;
+            for(auto [i,c]:u)if(when[i]<st){st=when[i];k=i;}
+            if(k<0)break;
+            int c=u.at(k);ax(u,piv[k],-c);b=mod(b-c*y[k]);
+        }
+        return b;
+    }
+    bool add(L u,int b=0){
+        b=reduce(u,b);
+        int i=-1;for(auto [k,c]:u)if(c%3){i=k;break;}
+        if(i<0){assert(u.empty()&&!b);return false;}
+        when[i]=sequence.size();sequence.push_back(i);int v=inv(u.at(i));
+        for(auto& z:u)z.second=mod(z.second*v);
+        piv[i]=std::move(u);y[i]=mod(b*v);rank++;return true;
+    }
+
+};
+int pivot(L& u,int& b){
+    for(auto [i,c]:u)if(c%3){
+        int v=inv(c);for(auto& z:u)z.second=mod(z.second*v);
+        b=mod(b*v);return i;
+    }
+    return -1;
+}
+struct Select{
+    map<int,pair<L,int>> basis;
+    bool add(L u,int b=0){
+        for(auto& [i,t]:basis)if(u.count(i)){
+            int c=u.at(i);ax(u,t.first,-c);b=mod(b-c*t.second);
+        }
+        int i=pivot(u,b);if(i<0)return false;
+        // RREF on the small difference block.
+        for(auto& [k,t]:basis)if(t.first.count(i)){
+            int c=t.first.at(i);ax(t.first,u,-c);t.second=mod(t.second-c*b);
+        }
+        basis.emplace(i,make_pair(std::move(u),b));return true;
+    }
+};
+int nF=0,nW=0;
+using SS=vector<int>;
+long long encode(const Word& a){long long k=0;for(int i:a)k=k*256+i;return k;}
+map<long long,int> fvals;map<Five,int> wvals;
+bool solve=false;
+ofstream req;
+int atR(Word a){
+    int ans=0;
+    for(unsigned b=0;b<64;b++){
+        Word w=a;int v=1,i=0;bool ok=true;
+        for(int j=0;j<6;j++){
+            if((b>>j)&1){if(a[j]==Z){ok=false;break;}w[j]=Z;v=mod(-41*v);}
+            if(!i&&w[j]!=Z)i=w[j];
+        }
+        if(!ok||!i)continue;
+        for(int& j:w)if(j!=Z)j=j*factor[i]%N;
+        auto key=encode(w);
+        if(solve){ans=mod(ans+v*signs[i]*fvals.at(key));continue;}
+        if(fvals.emplace(key,0).second){
+            req<<"F";for(int j:w)req<<' '<<j;req<<'\n';
+        }
+    }
+    return ans;
+}
+int frow(Word w){
+    return atR(w);
+}
+void lie(Elim& e){
+    for(auto a:all)for(auto b:ex){
+        L x;put(x,a,b,1);put(x,{a[2],a[1],a[0]},{b[2],b[1],b[0]},-1);e.add(x);
+        x.clear();put(x,a,b,1);put(x,{a[1],a[2],a[0]},{b[1],b[2],b[0]},1);put(x,{a[2],a[0],a[1]},{b[2],b[0],b[1]},1);e.add(x);
+    }
+    cout<<"Lie "<<e.rank<<" remain "<<e.piv.size()-e.rank<<endl;
+}
+Word fword(A a,A e){
+    Word w{};int j=1;
+    for(int l=0;l<3;l++){
+        for(int h=0;h<e[l];h++)w[j++]=Z;
+        w[j++]=a[l];
+    }
+    return w;
+}
+void F2(Elim& e){
+    for(auto a:all)for(auto b:ex){
+        Word w=fword(a,b);
+        L x;shape(x,w.data()+1,1);shape(x,w.data(),-1,w[5]);
+        e.reduce(x,0);
+        if(none_of(x.begin(),x.end(),[](auto t){return t.second%3;}))continue;
+        int d=frow(w);
+        // During replay reduce the full row and RHS together.
+        if(solve){x.clear();shape(x,w.data()+1,1);shape(x,w.data(),-1,w[5]);}
+        if(e.add(x,d))nF++;
+    }
+    cout<<"F independent "<<nF<<" remain "<<e.piv.size()-e.rank<<" requests "<<fvals.size()<<endl;
+}
+bool firstDiff(A a){
+    array<int,4> d{a[0],(a[1]-a[0]+N)%N,(a[2]-a[1]+N)%N,(N-a[2])%N};
+    sort(d.begin(),d.end());
+    do{
+        A b={d[0],(d[0]+d[1])%N,(N-d[3])%N};
+        if(norm(b)<a)return false;
+    }while(next_permutation(d.begin(),d.end()));
+    return true;
+}
+Word ww(A a,A b){
+    Word w{};int j=0;
+    for(int i=0;i<3;i++){
+        w[j++]=a[i]+(i==2?N:0);
+        for(int h=0;h<b[i];h++)w[j++]=Q;
+    }
+    return w;
+}
+Transform trf;
+void W2(Elim& e){
+    int blocks=0;long long terms=0;
+    ofstream out("Wselect");
+    for(auto a:all)if(firstDiff(a)){
+        blocks++;
+        Select block;
+        for(auto b:ex){
+            auto w=ww(a,b);Eq z{'W',w,0,0};trf.tensor(z);
+            L t;
+            for(auto [k,c]:trf.terms)if(c)shape(t,unpack(k).data(),c);
+            e.reduce(t,0);
+            if(block.add(t)){
+                nW++;terms+=t.size();
+                out<<"W";for(int j=0;j<5;j++)out<<" "<<w[j];out<<"\n";
+            }
+        }
+    }
+    cout<<"W blocks "<<blocks<<" selected "<<nW<<" terms "<<terms<<endl;
+}
+#ifndef SELECT_LIBRARY
+int main(){
+    init2();patterns();Elim e;req.open("Fselect");lie(e);F2(e);W2(e);
+}
+#endif
+END903
+cat > joint.cpp <<'END903'
+#define SELECT_LIBRARY
+#include "select.cpp"
+#undef main
+#include <queue>
+struct RowW{L u;int y;};
+using Priority=tuple<long long,int,int,int,int>;
+struct Joint{
+    vector<RowW> ws;
+    vector<pair<int,int>> out;
+    vector<set<int>> hits;
+    vector<bool> alive;
+    priority_queue<Priority,vector<Priority>,greater<Priority>> pq;
+    long long ops=0,nn=0;
+    void initW(){
+        hits.resize(6*158013+3);alive.resize(ws.size(),true);
+        for(int i=0;i<(int)ws.size();i++)for(auto [c,v]:ws[i].u)hits[c].insert(i);
+        for(int c=0;c<(int)hits.size();c++)if(!hits[c].empty())offer(c);
+    }
+    Priority best(int c){
+        int len=100000000,j=-1,n=hits[c].size();
+        for(int i:hits[c])if((int)ws[i].u.size()<len&&ws[i].u.at(c)%3){len=ws[i].u.size();j=i;}
+        return {1LL*(len-1)*(n-1),n,len,c,j};
+    }
+    void offer(int c){
+        if(c>=6*158013)return;
+        auto t=best(c);
+        if(get<4>(t)>=0)pq.push(t);
+    }
+    void sweep(){
+        initW();
+        while(!pq.empty()){
+            auto t=pq.top();pq.pop();
+            auto [cost,n,len,c,j]=t;
+            if(!alive[j]||!hits[c].size()||best(c)!=t)continue;
+            auto& a=ws[j];int v=inv(a.u.at(c));
+            for(auto& [k,u]:a.u)u=mod(u*v);
+            a.y=mod(a.y*v);
+            out.emplace_back(j,c);alive[j]=false;
+            nn+=a.u.size();
+            for(auto [k,u]:a.u)hits[k].erase(j);
+            set<int> dirty;
+            for(auto [k,u]:a.u)dirty.insert(k);
+            auto use=hits[c];
+            for(int i:use){
+                auto& b=ws[i];int l=-b.u.at(c);ops+=b.u.size()+a.u.size();
+                for(auto [k,u]:b.u){hits[k].erase(i);dirty.insert(k);}
+                ax(b.u,a.u,l);b.y=mod(b.y+l*a.y);
+                for(auto [k,u]:b.u){hits[k].insert(i);dirty.insert(k);}
+            }
+            for(int col:dirty)offer(col);
+            if(out.size()%5000==0)cerr<<out.size()<<" terms "<<nn<<" ops "<<ops<<" queue "<<pq.size()<<endl;
+        }
+        cout<<"W rank "<<out.size()<<" / "<<ws.size()<<" terms "<<nn<<" ops "<<ops<<endl;
+        assert(out.size()==ws.size());
+    }
+};
+int x3(const int* w){
+    Word h;h[0]=Z;copy(w,w+5,h.begin()+1);
+    int v=0;assert(count(w,w+5,Z)==3);
+    while(true){
+        v=mod(v-41*atR(h));
+        if(h[5]!=Z)break;
+        rotate(h.begin()+1,h.end()-1,h.end());
+    }
+    return v;
+}
+int x3Z(Word w){
+    int z=count(w.begin(),w.begin()+5,Z);
+    if(z==3)return x3(w.data());
+    if(z>3)return 0;
+    assert(z==2);
+    int v=0;
+    for(int i=0;i<5;i++)if(w[i]!=Z){
+        int a=w[i];w[i]=Z;v+=x3(w.data());w[i]=a;
+    }
+    return mod(v*41);
+}
+void loadf(const char* name,const char* bin){
+    for(auto& a:read(name,bin)){
+        auto x=encode(a.w);
+        if(fvals.count(x))assert(fvals.at(x)==a.rhs);
+        fvals[x]=a.rhs;
+    }
+}
+vector<int> values;
+int val(const L& u){int n=0;for(auto [k,c]:u)n=mod(n+values[k]*c);return n;}
+#ifndef JOINT_LIBRARY
+int main(){
+    init2();patterns();solve=true;
+    loadf("Fselect","Fvalues");loadf("high","Hvalues");
+    Elim e;lie(e);F2(e);Joint j;
+    vector<RowW> rawW;
+    for(auto& q:read("Wselect","Wvalues")){
+        trf.tensor(q);L t;int b=q.rhs;
+        for(auto [k,c]:trf.terms)if(c){
+            Word w=unpack(k);shape(t,w.data(),c);
+            b=mod(b-c*x3Z(w));
+        }
+        rawW.push_back({t,b});b=e.reduce(t,b);
+        j.ws.push_back({t,b});
+    }
+    j.sweep();
+    values.resize(e.piv.size());
+    reverse(j.out.begin(),j.out.end());
+    for(auto [i,c]:j.out)values[c]=mod(j.ws[i].y-val(j.ws[i].u));
+    reverse(e.sequence.begin(),e.sequence.end());
+    for(int c:e.sequence)values[c]=mod(e.y[c]-val(e.piv[c]));
+    for(int c:e.sequence)assert(e.y[c]==val(e.piv[c]));
+    for(auto& w:rawW)assert(w.y==val(w.u));
+    ofstream x("X2",ios::binary);
+    for(int v:values)x.put(v);
+    ofstream h("X3");
+    int nz=0;
+    for(auto a:read("high","Hvalues"))if(a.w[0]==Z&&count(a.w.begin(),a.w.end(),Z)==4){
+        int v=x3(a.w.data()+1);if(v){for(int i=1;i<=5;i++)h<<a.w[i]<<' ';h<<v<<'\n';nz++;}
+    }
+    int cnt=0;
+    for(auto a:read("high","Hvalues"))if(count(a.w.begin(),a.w.end(),Z)==4){
+        auto w=a.w.data();
+        int f=2*((w[5]==Z?x3(w):0)-(w[0]==Z?x3(w+1):0));
+        assert(mod(f-atR(a.w))==0);cnt++;
+    }
+    cout<<"rank "<<e.rank+j.out.size()<<" free "<<values.size()-e.rank-j.out.size()<<" x2nz "<<count_if(values.begin(),values.end(),[](int v){return v!=0;})<<" x3nz "<<nz<<" R4 "<<cnt<<endl;
+}
+#endif
+END903
+cat > section.cpp <<'END903'
+#define JOINT_LIBRARY
+#include "joint.cpp"
+struct Basis{
+    vector<Word> v;
+    map<Word,int> id;
+    vector<L> brackets,elim,op;
+    vector<int> cols,chosen;
+    void init(Word u){
+        do{id[u]=v.size();v.push_back(u);}while(next_permutation(u.begin(),u.end()));
+        int n=v.size();brackets.resize(n);elim.resize(n);op.resize(n);
+        for(int i=0;i<n;i++)for(int mask=0;mask<16;mask++){
+            Word a=v[i];int l=1,h=5;
+            for(int j=1;j<5;j++)a[mask>>(j-1)&1?l++:h--]=v[i][j];
+            a[l]=v[i][5];
+            inc(brackets[id.at(a)],i,(__builtin_popcount(mask)&1)?-1:1);
+        }
+        for(int i=0;i<n;i++){
+            L a=brackets[i];auto w=v[i];rotate(w.begin(),w.end()-1,w.end());
+            ax(a,brackets[id.at(w)],-1);L o;
+            for(int j:cols)if(a.count(j)){
+                int c=-a.at(j);ax(a,elim[j],c);ax(o,op[j],c);
+            }
+            int f=-1;for(auto [j,c]:a)if(c%3){f=j;break;}
+            if(f<0)continue;
+            int b=inv(a.at(f));inc(o,chosen.size(),1);
+            for(auto& z:a)z.second=mod(b*z.second);
+            for(auto& z:o)z.second=mod(b*z.second);
+            cols.push_back(f);chosen.push_back(i);elim[f]=a;op[f]=o;
+        }
+        map<int,int> mult;for(int i:u)mult[i]++;
+        int r=0,fac[]={1,1,2,6,24,120,720};
+        for(int d:{1,2,3,6}){
+            int term=fac[6/d];
+            for(auto [j,h]:mult)if(h%d)term=0;else term/=fac[h/d];
+            r+=(d==2||d==3)?-term:term;
+        }
+        assert(6*(int)cols.size()==r);
+        cout<<"basis ";for(int z:u)cout<<z;cout<<" "<<n<<" "<<cols.size()<<endl;
+    }
+    vector<int> section(const vector<int>& b){
+        vector<int>x(v.size()),t(v.size());
+        for(int j=int(cols.size())-1;j>=0;j--){
+            int c=cols[j];int rhs=0;
+            for(auto [i,h]:op[c])rhs+=b[i]*h;
+            for(auto [i,h]:elim[c])rhs-=x[i]*h;
+            x[c]=mod(rhs);
+        }
+        for(int j=0;j<(int)v.size();j++)for(auto [i,h]:brackets[j])t[j]=mod(t[j]+h*x[i]);
+        for(int j=0;j<(int)chosen.size();j++){
+            int k=chosen[j];auto w=v[k];rotate(w.begin(),w.end()-1,w.end());
+            assert(mod(t[k]-t[id.at(w)])==b[j]);
+        }
+        return t;
+    }
+};
+map<Word,Basis> bases;
+map<Word,vector<int>> pure;
+vector<int> H;
+long long np=0;ofstream points;
+int x0(const int* a){
+    Word w{};copy(a,a+5,w.begin()+1);
+    int mean=accumulate(w.begin(),w.end(),0)*powr(6,N-2)%N;
+    for(int& j:w)j=(j-mean+N)%N;
+    vector<pair<Word,int>> vv;Word key;key.fill(N);
+    for(int h:H){
+        Word s=w;for(int& j:s)j=j*h%N;
+        auto u=s;sort(u.begin(),u.end());
+        if(u<key){key=u;vv.clear();}
+        if(u==key)vv.push_back({s,signs[h]});
+    }
+    if(!key[5])return 0;
+    assert(vv.size()==1||vv.size()==2||vv.size()==4);
+    // signs[h] is the character of the normalizer of h, hence chi(h) on H.
+    Word pat;int k=0;vector<int> labels;
+    for(int j=0;j<6;j++){
+        if(!j||key[j]!=key[j-1])labels.push_back(key[j]);
+        pat[j]=labels.size()-1;
+    }
+    auto& b=bases[pat];if(b.v.empty())b.init(pat);
+    auto& x=pure[key];
+    if(x.empty()){
+        vector<int> d;
+        for(int i:b.chosen){
+            auto u=b.v[i];int f=labels[u[0]];
+            for(int& j:u)j=(labels[j]-f+N)%N;
+            d.push_back(atR(u));np++;
+        }
+        x=b.section(d);
+        for(int s:key)points<<s<<" ";for(int s:x)points<<s<<" ";points<<"\n";
+    }
+    int v=0;
+    for(auto [s,h]:vv){
+        for(int& j:s)j=lower_bound(labels.begin(),labels.end(),j)-labels.begin();
+        v+=h*x[b.id.at(s)];
+    }
+    return mod(v*inv(vv.size()));
+}
+int x2(const int* a,int shift=0){L u;shape(u,a,1,shift);return val(u);}
+int x1(const int* a){
+    Word h;h[0]=Z;copy(a,a+5,h.begin()+1);
+    int v=0;
+    for(;;){
+        v=mod(v-41*atR(h));
+        if(h[5]!=Z)return mod(v-41*x2(h.data(),h[5]));
+        rotate(h.begin()+1,h.end()-1,h.end());
+    }
+}
+unordered_map<K,int> zcache;
+int coeff(K key){
+    if(zcache.count(key))return zcache.at(key);
+    auto w=unpack(key);int z=count(w.begin(),w.begin()+5,Z);
+    int v=0;
+    for(int mask=0;mask<32;mask++){
+        int j=z+__builtin_popcount(mask);if(j>=4)continue;
+        auto u=w;int c=1;
+        for(int s=0;s<5;s++)if((mask>>s)&1){
+            if(u[s]==Z){c=0;break;}
+            u[s]=Z;c=mod(c*41);
+        }
+        if(c){
+            int a=j==0?x0(u.data()):j==1?x1(u.data()):j==2?x2(u.data()):x3(u.data());
+            v=mod(v+c*a);
+        }
+    }
+    return zcache[key]=v;
+}
+void applyset(string s){
+    ofstream out(s+".left",ios::binary);
+    auto v=read(s.c_str(),(s+".bin").c_str());
+    map<char,int> cnt,fail;
+    for(auto& q:v){
+        trf.tensor(q);
+        int left=0;
+        for(auto [k,c]:trf.terms)if(c)left=mod(left+c*coeff(k));
+        out.put(left);cnt[q.type]++;
+        if(solve&&left!=q.rhs){
+            if(fail[q.type]++<3){
+                cout<<"difference "<<q.type<<" ";
+                for(int i:q.w)cout<<i<<" ";cout<<"rhs "<<q.rhs<<" left "<<left<<endl;
+            }
+        }
+    }
+    for(auto [c,j]:cnt)cout<<c<<" rows "<<j<<" mismatches "<<(solve?fail[c]:-1)<<endl;
+    cout<<"points "<<pure.size()<<" piv "<<np<<" tensor "<<zcache.size()<<" F "<<fvals.size()<<endl;
+}
+int main(int argc,char** argv){
+    init2();patterns();solve=argc>1;
+    for(int i=1;i<N;i++)if(powr(i,76)==1)H.push_back(i);
+    loadf("Fselect","Fvalues");loadf("high","Hvalues");
+    if(solve)loadf("Fmore","Mvalues");else req.open("Fmore");
+    ifstream x("X2",ios::binary);assert(x);values.resize(6*all.size());
+    for(int& v:values){v=x.get();assert(v>=0&&v<81);}
+    points.open("points");
+    applyset("hold");applyset("Pscope");
+    ofstream out("Zcoords");
+    for(auto [k,c]:map<K,int>(zcache.begin(),zcache.end()))out<<k<<" "<<c<<"\n";
+}
+END903
+cat > trans.cpp <<'END903'
+#define JOINT_LIBRARY
+#include "joint.cpp"
+const int LAST=6*158013;
+void four(L& z,const int* w,int v,int shift=0){
+    int t=0;while(t<5&&w[t]==Z)t++;
+    assert(t<5);
+    int a=(w[t]-shift+N)%N;
+    if(!a)return;
+    int r=a*factor[a]%N;
+    int b[5]={1,-4,6,-4,1};
+    inc(z,LAST+(r-1)/2,v*b[t]*signs[a]);
+}
+void odd(L& z,const int* w,int v,int d){
+    Word u;u[0]=Z;copy(w,w+5,u.begin()+1);
+    while(u[5]==Z)rotate(u.begin()+1,u.end()-1,u.end());
+    if(d==1)shape(z,u.data(),mod(-41*v),u[5]);
+    else four(z,u.data(),mod(-41*v),u[5]);
+}
+L transpose(Eq q){
+    L t;trf.tensor(q);
+    for(auto [k,c]:trf.terms)if(c){
+        Word w=unpack(k);int n=count(w.begin(),w.begin()+5,Z);
+        for(int mask=0;mask<32;mask++){
+            int j=n+__builtin_popcount(mask);if(!j||j>4)continue;
+            auto u=w;int v=c;
+            for(int i=0;i<5;i++)if((mask>>i)&1){
+                if(w[i]==Z){v=0;break;}
+                u[i]=Z;v=mod(v*41);
+            }
+            if(!v)continue;
+            if(j==2)shape(t,u.data(),v);
+            else if(j==4)four(t,u.data(),v);
+            else odd(t,u.data(),v,j);
+        }
+    }
+    return t;
+}
+int main(){
+    init2();patterns();Elim e;lie(e);F2(e);Joint j;
+    e.when.resize(LAST+3,10000000);
+    for(auto& q:read("Wselect","Wvalues")){
+        L t=transpose(q);e.reduce(t,0);j.ws.push_back({t,0});
+    }
+    j.sweep();
+    vector<int> index(LAST+3,-1);
+    for(auto [id,c]:j.out)index[c]=id;
+    vector<int> freecols;
+    ofstream free("kmix");
+    int cnt=0;
+    for(int i=0;i<LAST+3;i++)if(e.when[i]==10000000&&index[i]<0){
+        if(i<LAST){auto a=all[i/6];free<<i<<" "<<a[0]<<" "<<a[1]<<" "<<a[2]<<" "<<i%6<<"\n";}
+        else free<<i<<" L43 "<<1+2*(i-LAST)<<"\n";
+        freecols.push_back(i);cnt++;
+    }
+    assert(cnt==39333);
+    ofstream out("mixed",ios::binary);long long n=0;int maxz=0;
+    vector<int> z(LAST+3);
+    vector<char> buf;
+    for(auto& q:read("selected","zeros")){
+        auto t=transpose(q);
+        e.reduce(t,0);
+        for(auto [k,v]:t)z[k]=v;
+        for(auto [id,c]:j.out)if(z[c]){
+            int a=z[c];
+            for(auto [k,v]:j.ws[id].u)z[k]=mod(z[k]-v*a);
+            assert(!z[c]);
+        }
+        int nx=0;buf.clear();
+        for(auto k:freecols){
+            if(z[k])nx++;
+            buf.push_back(mod(-z[k]));z[k]=0;
+        }
+        n+=nx;maxz=max(maxz,nx);out.write(buf.data(),buf.size());
+    }
+    cout<<"mixed rows terms "<<n<<" max "<<maxz<<endl;
+}
+END903
+cat > forward.cpp <<'END903'
+#define JOINT_LIBRARY
+#include "joint.cpp"
+const int L0=948078;
+int h4(const int* a,int b,int shift=0){
+    int i=0;while(i<5&&a[i]==Z)i++;assert(i<5);
+    int t=(a[i]+N-shift)%N;
+    if(!t||factor[t]*t%N!=2*b+1)return 0;
+    int p=1;for(int j=0;j<i;j++)p=-p*(4-j)/(j+1);
+    return p*signs[t];
+}
+int oddpart(const int* w,int b,int j){
+    Word u;u[0]=Z;copy(w,w+5,u.begin()+1);
+    while(u[5]==Z)rotate(u.begin()+1,u.end()-1,u.end());
+    int k=0;
+    if(j==1){L t;shape(t,u.data(),1,u[5]);k=val(t);}
+    else k=h4(u.data(),b,u[5]);
+    return mod(-41*k);
+}
+int high(Word& u,int b,int j){
+    return j==4?h4(u.data(),b):oddpart(u.data(),b,j);
+}
+int restore(Word w,int off,int j,int b,bool top){
+    if(j>4)return 0;
+    int v=0;
+    if(!top&&j==2){L t;shape(t,w.data(),1);v=val(t);}
+    if((!top&&j==1)||(j>=3&&b<3))v=high(w,b,j);
+    for(int i=off;i<5;i++)if(w[i]!=Z){
+        int p=w[i];w[i]=Z;v+=41*restore(w,i+1,j+1,b,top);w[i]=p;
+    }
+    return mod(v);
+}
+int main(){
+    init2();patterns();Elim e;lie(e);F2(e);Joint j;
+    for(auto& q:read("Wselect","Wvalues")){
+        trf.tensor(q);L t;int h[3]={};
+        for(auto [k,c]:trf.terms)if(c){
+            auto w=unpack(k);shape(t,w.data(),c);
+            int d=count(w.begin(),w.begin()+5,Z);
+            assert(d>=2);
+            for(int a=0;a<3;a++)h[a]+=c*restore(w,0,d,a,true);
+        }
+        e.reduce(t,0);
+        for(int a=0;a<3;a++)inc(t,L0+a,h[a]);
+        j.ws.push_back({t,0});
+    }
+    j.sweep();
+    reverse(j.out.begin(),j.out.end());
+    reverse(e.sequence.begin(),e.sequence.end());
+    vector<int> cols;ifstream f("kmix");string row;
+    while(getline(f,row)){istringstream s(row);int i;s>>i;cols.push_back(i);}
+    assert(cols.size()==39333);
+    auto r=read("selected","zeros");auto h=read("hold","hold.bin");
+    for(int b=0;b<4;b++){
+        ifstream g("mixed",ios::binary);
+        values.assign(L0+3,0);
+        if(b<3)values[L0+b]=1;
+        else for(int u:cols)if(u<L0)values[u]=(1LL*u*u%157)%81;
+        for(auto [i,c]:j.out){assert(values[c]==0);values[c]=mod(-val(j.ws[i].u));}
+        for(int c:e.sequence){assert(values[c]==0);values[c]=mod(-val(e.piv[c]));}
+        unordered_map<K,int> table;
+        auto image=[&](Eq q){
+            int v=0;trf.tensor(q);
+            for(auto [k,c]:trf.terms)if(c){
+                if(!table.count(k)){
+                    auto w=unpack(k);int d=count(w.begin(),w.begin()+5,Z);
+                    table[k]=restore(w,0,d,b,false);
+                }
+                v=mod(v+c*table.at(k));
+            }
+            return v;
+        };
+        for(auto& q:h)assert(!image(q));
+        for(auto& q:r){
+            int v=image(q);
+            for(auto k:cols){
+                int a=g.get();assert(a>=0&&a<81);
+                v=mod(v+a*values[k]);
+            }
+            assert(v==0);
+        }
+        if(b<3){
+            ifstream in("large/Zcoords");K key;int value;
+            ofstream out("large/KZ"+to_string(b),ios::binary);
+            while(in>>key>>value){
+                auto w=unpack(key);int d=count(w.begin(),w.begin()+5,Z);
+                out.put(restore(w,0,d,b,false));
+            }
+        }
+        cout<<"forward "<<b<<" holds "<<h.size()<<" images "<<r.size()<<endl;
+    }
+}
+END903
+cat > high.py <<'END903'
+from universe import *
+L=set()
+for pos in combinations(range(6),2):
+    for i,j in product(range(N),repeat=2):
+        if scale((i,j))!=1:continue
+        w=[Z]*6;w[pos[0]]=i;w[pos[1]]=j
+        L.add(tuple(w))
+for i,j in product(range(6),reps):
+    w=[Z]*6;w[i]=j;L.add(tuple(w))
+write('high',[('F',w) for w in sorted(L)])
+END903
+cat > scope.py <<'END903'
+from universe import *
+from collections import Counter
+def rotations(u):
+    for a in [u,u[::-1]]:
+        for i in range(6):yield a[i:]+a[:i]
+def ore(m):
+    a=tuple(sorted(m));return min(tuple(sorted(move(a,i))) for i in H)
+def path(d):return tuple(sum(d[:i])%N for i in range(1,6))
+def samples():
+    u=(1,S,S*S%N)
+    seq=[u+tuple(b*i%N for i in u) for b in (0,1,-1,2)]
+    for v in ((0,0,0,0,0,1),(0,0,0,0,1,1),(0,0,0,0,1,3),(0,0,0,1,1,1),(0,0,0,1,1,3),(0,0,0,1,3,5),(0,0,1,1,3,3),(0,0,1,1,3,5),(0,0,1,3,5,12),(0,1,3,5,12,47)):
+        t=sum(v)*pow(6,-1,N)%N
+        seq.append(tuple((k-t)%N for k in v))
+    return list(dict.fromkeys(ore(m) for m in seq))
+def pwords(m):
+    return sorted({canon(lift(path(d))) for d in permutations(m)})
+if __name__=='__main__':
+    seq=samples()
+    for k,m in enumerate(seq):
+        P=pwords(m)
+        print(k,m,typ(m),len(P))
+    U=[('P',w) for m in seq for w in pwords(m)]
+    assert len(U)==len(set(U))
+    write('Pscope',U)
+    import random
+    rng=random.Random(904)
+    rows=[]
+    for n in [2,3,4,5]:
+        for t in range(128):
+            a=[Z]*(6-n)+[rng.randrange(N) for i in range(n)]
+            rng.shuffle(a);rows.append(('F',canon(tuple(a))))
+    for n in (1,2):
+        for t in range(96):
+            a=[Q]*n+[rng.randrange(N),rng.randrange(N,Q)]+[rng.randrange(Q) for j in range(3-n)]
+            rng.shuffle(a);rows.append(('W',canon(tuple(a))))
+    write('hold',rows)
+END903
+cat > expand.py <<'END903'
+from scope import *
+from pathlib import Path
+def large():
+    u=(1,S,S*S%N)
+    fixedm={ore(u+tuple(b*i%N for i in u)) for b in range(N)}
+    assert len(fixedm)==40
+    seq=samples()+sorted(fixedm-set(samples()))
+    # Also close the first test set under the order three action.
+    for m in samples():
+        for x in [S,S*S%N]:
+            z=ore(move(m,x))
+            if z not in seq:seq.append(z)
+    return seq
+def reuse(new,parts,old):
+    D={}
+    for rows,path in old:
+        for w,d in zip(read(rows),Path(path).read_bytes(),strict=True):
+            if w in D:assert D[w]==d
+            D[w]=d
+    missing=[]
+    for a in read(new):
+        if a not in D:missing.append(a)
+    write(parts,missing)
+def merge(new,parts,old,out):
+    D={}
+    for rows,path in old+[(parts,parts+'.bin')]:
+        for w,d in zip(read(rows),Path(path).read_bytes(),strict=True):
+            if w in D:assert D[w]==d
+            D[w]=d
+    Path(out).write_bytes(bytes(D[a] for a in read(new)))
+if __name__=='__main__':
+    if sys.argv[1]=='rows':
+        seq=large()
+        P=[('P',w) for m in seq for w in pwords(m)]
+        assert len(P)==len(set(P))
+        print('multi',len(seq),'fixed',sum(len(pwords(m)) for m in seq if fixed(m)))
+        write('Pscope',P)
+    else:
+        p=[('../Pscope','../Pscope.bin'),('../stage1','../data.bin')]
+        f=[('../Fmore','../Mvalues')]
+        if sys.argv[1]=='split':
+            reuse('Pscope','Pnew',p);reuse('Fmore','Fnew',f)
+        if sys.argv[1]=='join':
+            merge('Pscope','Pnew',p,'Pscope.bin');merge('Fmore','Fnew',f,'Mvalues')
+END903
+cat > local904.py <<'END903'
+from scope import *
+from functools import lru_cache
+import json
+M=81
+def plus(u,v,k):
+    for j,a in v.items():
+        b=(u.get(j,0)+k*a)%M
+        if b:u[j]=b
+        else:u.pop(j,None)
+def dot(u,v):return sum(i*v.get(k,0) for k,i in u.items())%M
+def gauss(rows):
+    # Free coordinates are zero for the section; use only unit pivots.
+    B={};pick=[];by={}
+    for i,(row,b) in enumerate(rows):
+        u=row.copy()
+        while True:
+            p=next((p for p in u if p in B),None)
+            if p==None:break
+            t,q=B[p];c=u[p];plus(u,t,-c);b=(b-c*q)%M
+        z=next((p for p in sorted(u) if u[p]%3),None)
+        if z==None:continue
+        c=pow(u[z],-1,M)
+        B[z]=({p:a*c%M for p,a in u.items()},b*c%M)
+        pick.append(i);by[z]=i
+    val={}
+    for k,(u,b) in reversed(B.items()):
+        val[k]=(b-dot(u,val))%M
+    bad=[i for i,(u,b) in enumerate(rows) if (dot(u,val)-b)%M]
+    return B,pick,val,bad
+def positions(q):
+    a=q[:1]+q[2:]
+    return [a[:i]+q[1:2]+a[i:] for i in range(1,6)]
+def di(u):return min(rotations(u))
+@lru_cache(None)
+def template(t,st):
+    def d(u):
+        p=[(di(tuple(s[i] for i in u)),c) for s,c in st]
+        a,c=min(p)
+        assert all(y==c for x,y in p if x==a)
+        return a,c
+    order=sorted(set(permutations(t)))
+    lab={w:d(w) for w in order}
+    I=[]
+    for q in order:
+        u={}
+        for w in positions(q):
+            k,c=lab[w];plus(u,{k:1},c)
+        I.append((u,0))
+    D=sorted(set(k for k,c in lab.values()))
+    B,pick,_,bad=gauss(I);assert not bad
+    free=[k for k in D if k not in B]
+    G={k:{j:1} for j,k in enumerate(free)}
+    for k,(u,b) in reversed(B.items()):
+        p={}
+        for i,c in u.items():
+            if i!=k:plus(p,G[i],-c)
+        G[k]=p
+    for u,b in I:
+        p={}
+        for i,c in u.items():plus(p,G[i],c)
+        assert not p
+    return lab,G,len(free)
+@lru_cache(None)
+def point(m):
+    v=sorted(set(m));idx={x:i for i,x in enumerate(v)}
+    st=tuple((tuple(idx[x*h%N] for x in v),chi(h)) for h in (1,N-1,107,122) if tuple(sorted(u*h%N for u in m))==m)
+    return idx,template(tuple(idx[i] for i in m),st)
+@lru_cache(None)
+def rep(v):
+    a,h=min((tuple(sorted(move(v,h))),h) for h in H);return a,h
+@lru_cache(None)
+def tag(y):
+    m,h=rep(tuple(sorted(y)))
+    idx,(lab,G,n)=point(m)
+    w=tuple(idx[i*h%N] for i in y)
+    k,c=lab[w];return m,k,chi(h)*c
+@lru_cache(None)
+def dist(g):
+    return six(path(g))[0]
+@lru_cache(None)
+def pure(g):
+    m,j,c=tag(dist(g));_,(_,G,n)=point(m)
+    return {(m,i):a*c%M for i,a in G[j].items()}
+def insert(d):
+    u={};z={}
+    for g in positions(d):
+        m,k,c=tag(g);plus(u,{k:1},c);plus(z,pure(g),1)
+    return u,z
+def real(w):return tuple(x%N for x in w)
+def arrays():
+    a=[w for k,w in read('Pscope')]
+    l=open('Pscope.left','rb').read();d=open('Pscope.bin','rb').read()
+    assert len(a)==len(l)==len(d)
+    return a,l,d
+def dump(name,x):open(name,'w').write(json.dumps(x,separators=(',',':'))+'\n')
+def run():
+    a,l,d=arrays();gamma=[];A=[];subs=[];X={};allrows=[]
+    print('residual before',Counter((i-j)%3 for i,j in zip(l,d)))
+    off=0
+    import expand
+    for i,m in enumerate(expand.large() if len(sys.argv)>1 else samples()):
+        names=pwords(m);n=len(names);assert names==a[off:off+n]
+        I=[];S=[]
+        for j,w in enumerate(names):
+            diff=six(real(w))[1]
+            u,z=insert(diff)
+            v=(l[off+j]-d[off+j])%M
+            I.append((u,v));S.append((z,v))
+        B,pick,val,bad=gauss(I)
+        print('diff',i,n,len(B),len(bad),sum(x!=0 for x in val.values()),flush=True)
+        assert not bad
+        gamma.append([m,pick,[[k,y] for k,y in sorted(val.items()) if y]])
+        A.extend(S[j] for j in pick);subs.extend(off+j for j in pick);allrows.extend(S)
+        off+=n
+    dump('gamma',gamma)
+    B,pick,val,bad=gauss(A)
+    points=sorted({tag(dist(g))[0] for w in a for g in positions(six(real(w))[1])})
+    rank=sum(point(p)[1][2] for p in points)
+    print('point blocks',len(points),'rank',rank,'touched',len(set().union(*(set(u) for u,b in A))))
+    print('compressed',len(A),sum(len(u) for u,b in A),'rank',len(B),'bad',len(bad))
+    print('bad3',sum((dot(u,val)-b)%3!=0 for u,b in A))
+    print('all',len(allrows),Counter((dot(u,val)-b)%M for u,b in allrows).most_common(6))
+    dump('g',[[m,i,v] for (m,i),v in sorted(val.items()) if v])
+    dump('reduced',[[j,b,[[m,i,v] for (m,i),v in sorted(u.items())]] for j,(u,b) in zip(subs,A)])
+    print('g nonzero',sum(v!=0 for v in val.values()))
+if __name__=='__main__':run()
+END903
+cat > keys.py <<'END903'
+from local904 import *
+def select(scope):
+    sel=[]
+    A=[]
+    for m in scope:
+        names=pwords(m)
+        I=[];S=[]
+        for w in names:
+            diff=six(real(w))[1]
+            u,z=insert(diff)
+            I.append((u,0));S.append((z,0))
+        B,pick,val,bad=gauss(I);assert not bad
+        A.extend(S[i] for i in pick);sel.extend(('P',names[i]) for i in pick)
+    write('selected',sel)
+    open('zeros','wb').write(bytes(len(sel)))
+    print('rank pure',len(gauss(A)[0]))
+if __name__=='__main__':
+    from expand import large
+    select(large())
+END903
+cat > smith.py <<'END903'
+from local904 import *
+import os
+from pathlib import Path
+root=Path('..') if Path('../kmix').exists() else Path('.')
+def fix():
+    a,l,d=arrays()
+    A=json.load(open('reduced'));B={};deps=[]
+    sel=list(read(root/'selected'))
+    C=(root/'mixed').read_bytes()
+    assert len(C)==39333*len(sel)
+    for n,(j,b,row) in enumerate(A):
+        assert sel[n]==('P',a[j])
+        t={n:1};u={(tuple(m),i):v for m,i,v in row}
+        while True:
+            c=next((x for x in u if x in B),None)
+            if c==None:break
+            v=u[c];r,h,w=B[c];plus(u,r,-v);plus(t,w,-v);b=(b-v*h)%M
+        p=next((x for x in sorted(u) if u[x]%3),None)
+        if p==None:deps.append(n);continue
+        v=pow(u[p],-1,M);B[p]={x:i*v%M for x,i in u.items()},v*b%M,{x:i*v%M for x,i in t.items()}
+    X={};ob=[]; proof=[]
+    for n in deps:
+        j,b,row=A[n];u={(tuple(m),i):v for m,i,v in row};t={n:1}
+        while True:
+            c=next((x for x in u if x in B),None)
+            if c==None:break
+            v=u[c];r,h,w=B[c];plus(u,r,-v);plus(t,w,-v);b=(b-v*h)%M
+        y=[sum(v*C[i*39333+k] for i,v in t.items())%M for k in range(39333)]
+        print('relation',n,[(A[i][0],v) for i,v in sorted(t.items())], 'b',b,'pure',sorted(u.items()),'mix',sum(i%3!=0 for i in y),sum(i!=0 for i in y),'last',y[-3:])
+        assert all(i%3==0 for i in u.values()) and all(i%3==0 for i in y[:-3])
+        ob.append((dict(enumerate(y[-3:])),b))
+        proof.append([n,sorted(t.items()),[[m,i,v] for (m,i),v in sorted(u.items())],b,[[i,v] for i,v in enumerate(y) if v]])
+    # Keep the x4 section zero on the smaller scope, then allow the three lifts jointly.
+    if len(deps)==1:
+        assert b%3==0
+        p=next(x for x in sorted(u) if u[x]%9)
+        X[p]=b//3*pow(u[p]//3,-1,27)%27
+        k4=[0,0,0]
+    else:
+        D,_,k,bad=gauss(ob);assert len(D)==3 and not bad
+        k4=[k[i] for i in range(3)]
+    dump('defects',proof)
+    dump('k4',k4);print('four R',k4)
+    def adjust(n):
+        return sum(v*u for v,u in zip(C[(n+1)*39333-3:(n+1)*39333],k4))%81
+    for k,(u,b,t) in reversed(B.items()):
+        X[k]=(b-sum(w*adjust(i) for i,w in t.items())-dot(u,X))%81
+    dump('g81',[[m,i,v] for (m,i),v in sorted(X.items()) if v])
+    print('pure unit rank',len(B),'mixed lifts',len(deps),'solution nz',sum(i!=0 for i in X.values()))
+    assert all((dot({(tuple(m),i):v for m,i,v in row},X)+adjust(n)-b)%81==0 for n,(j,b,row) in enumerate(A))
+    print('compressed OK',len(A))
+if __name__=='__main__':fix()
+END903
+cat > controls.py <<'END903'
+from local904 import *
+from reference import r,load
+from pathlib import Path
+def pure_function():
+    X={(tuple(m),j):a for m,j,a in json.load(open('g81'))}
+    @lru_cache(None)
+    def pure0(w):
+        if Z in w:return 0
+        m,j,c=tag(six(w)[0]);return c*sum(n*X.get((m,i),0) for i,n in point(m)[1][1][j].items())%81
+    return pure0
+def controls():
+    x=load('Zcoords');g=pure_function()
+    k4=json.load(open('k4'))
+    if any(k4):
+        for j,t in enumerate(k4):
+            buf=Path('KZ'+str(j)).read_bytes();assert len(buf)==len(x)
+            for i,c in zip(x,buf):x[i]=(x[i]+t*c)%81
+    def readx(w):
+        if not scale(w):return 0
+        return x[canon(w)]*chi(scale(w))+g(w)
+    def check(kind,w,v):
+        row=r.fdual(w) if kind=='F' else r.pdual(w)
+        vrow=collections.Counter()
+        for a,c in row.items():
+            if c and scale(a):vrow[canon(a)]+=chi(scale(a))*c
+        lhs=sum(c*readx(a) for a,c in vrow.items() if c)%81
+        if lhs!=v:raise ValueError((kind,w,lhs,v))
+        return sum(c*x[a] for a,c in vrow.items() if c)%81
+    def reject(func):
+        try:func()
+        except ValueError:return
+        raise AssertionError('negative control accepted')
+    cases={}
+    for name in ('hold','Pscope'):
+        raw=Path(name+'.bin').read_bytes()
+        left=Path(name+'.left').read_bytes()
+        cnt=collections.Counter()
+        for i,((k,w),d,h) in enumerate(zip(read(name),raw,left,strict=True)):
+            h=check(k,w,d);cnt[k]+=1
+            if k not in cases and d%3 and (k!='P' or (h-d)%3):
+                cases[k]=w,d,h
+            if i%1024==1023:r.linear.cache_clear()
+        print(name,sorted(cnt.items()),flush=True)
+    for k,(w,d,h) in cases.items():
+        if k=='P':reject(lambda:check(k,w,(2*h-d)%81))
+        reject(lambda:check(k,w,-d%81))
+        reject(lambda:check(k,w,(d+1)%81))
+        assert r.rhs(k,w)==d
+        C=r.row(k,w)
+        col=next(i for i in sorted(C) if C[i]%3)
+        c=r.bracket(col);a=C[col]
+        assert a==r.entry(k,w,col)
+        def image(sign):
+            def shifted(t):return (r.h(t)+sign*16*N*c.get(t,0))%81
+            return -r.project(lambda u:r.residual(k,u,shifted),w)*pow(16*N,-1,81)%81
+        p=image(1);q=image(-1)
+        # The left-hand solution moves by the opposite correction.
+        check(k,w,(p+a)%81);check(k,w,(q-a)%81)
+        reject(lambda:check(k,w,(p-a)%81))
+        reject(lambda:check(k,w,(q+a)%81))
+        print(k,w,'rhs',d,'old left',h,'col',col,'entry',a,'shifted',p,q,'negatives rejected',4+int(k=='P'),flush=True)
+    assert len(cases)==3
+    # Perturb by the actual pure integral correction. This checks the sign in (901.8).
+    w,d,h=cases['P']
+    def shifted(t):return (r.h(t)+(16*N*g(t) if len(t)==5 else 0))%81
+    b=-r.project(lambda u:r.pmix(u,shifted),w)*pow(16*N,-1,81)%81
+    assert b==h and b%3!=d%3
+    print('corrected h RHS',b)
+if __name__=='__main__':controls()
+END903
+cat > capture.py <<'END903'
+from universe import *
+R=set()
+for a in range(-3,1):
+    V=tuple(x%N for x in range(a,a+4))
+    for k in 'FW':
+        for w in words(k,V):
+            if not scale(w):continue
+            R.add((k,canon(w)))
+for w in [(1,0,230,229,230),(1,0,230,229,457)]:R.add(('P',w))
+write('orig',sorted(R,key=key))
+open('empty','wb').write(bytes(len(R)))
+b=open('bits.cpp').read().split('bool fixed(')[0].rsplit('};',1)[0].replace('t.row(e)','rows(e)')
+open('capture.cpp','w').write(b+'''
+    Dict rows(const Eq& e){
+        if(e.type!='X')return t.row(e);
+        Dict d;int y[5]={Z,Z,Z,Z,3};
+        copy(y,y+5,t.buf);t.bracket(0,4,0,1,d);return d;
+    }
+};
+int main(){
+    init();auto A=read("orig","empty");
+    A.push_back({'X',{},(int)A.size(),1});
+    Sys s;
+    vector<tuple<int,int,int>> order;
+    for(auto& e:A){
+        int n=0;
+        for(auto [k,v]:s.rows(e))if(tr(v)){n++;s.degree[k]++;}
+        int j=e.type=='F'?0:e.type=='W'?1:e.type=='P'?2:3;
+        order.emplace_back(j,n,e.id);
+    }
+    s.setup();sort(order.begin(),order.end());
+    for(auto [j,n,i]:order)if(!s.feed(A[i])){
+        cout<<"found "<<i<<" "<<s.pv.size()<<endl;return 0;
+    }
+    cout<<"no relation "<<s.pv.size()<<endl;return 1;
+}
+''')
+END903
+cat > short.py <<'END903'
+from reference import *
+from pathlib import Path
+from collections import Counter
+import subprocess
+def capture():
+    base=list(read("orig"))
+    out={}
+    for i,h in (map(int,line.split()) for line in open("dual")):
+        if i==len(base):assert h==1
+        else:out[base[i]]=h
+    with open("w85","w") as f:
+        for k,w in sorted(out,key=key):print(out[k,w],k,*w,file=f)
+def verify(recompute):
+    Y=[]
+    for line in open("w85"):
+        c,k,*u=line.split();Y.append((int(c),k,tuple(map(int,u))))
+    assert len(Y)==85
+    print(Counter(k for a,k,u in Y))
+    rows=[];weights=[];z=[]
+    for j in (1,3,5):
+        coord=(Z,Z,Z,Z,j*3)
+        t=canon(coord);s=chi(scale(coord))
+        v=Counter()
+        for a,k,u in Y:
+            w=move(u,j);c=a*chi(scale(w))%3;w=canon(w)
+            for l,d in r.row(k,w,True).items():v[l]+=c*d
+            rows.append((k,w));weights.append(c)
+        for l,d in r.adstar(t).items():
+            h,g=r.canonical(l);v[h]+=s*g*d
+        assert not any(i%3 for i in v.values())
+        c,k,u=Y[0];assert any(b%3 for b in r.row(k,u,True).values())
+        print(j,'target',t[-1],s,'support',len(v),'dual OK')
+        z.append((t[-1],s))
+    write('raw85',rows)
+    if recompute:subprocess.run(['./engine','raw85','raw85.bin','8'],check=True)
+    rhs=Path("raw85.bin").read_bytes();assert len(rhs)==255
+    for j,(a,s) in enumerate(z):
+        start=j*85
+        b=sum(weights[i]*rhs[i] for i in range(start,start+85))%3
+        print(a,'wd',b,'required',(-s*b)%3,flush=True)
+        assert -s*b%3=={1:2,3:0,5:0}[a]
+    if recompute:
+        for i,(k,w) in enumerate(rows):assert r.rhs(k,w)==rhs[i],(i,k,w)
+        print("independent raw 255 OK")
+if __name__=='__main__':
+    if len(sys.argv)>1:capture()
+    verify(len(sys.argv)>1)
+END903
+cat > census.py <<'END903'
+from local904 import *
+from math import factorial,prod,comb
+def partition(total,cap=6):
+    if not total:yield ()
+    for j in range(1,min(total,cap)+1):
+        for v in partition(total-j,j):yield (j,)+v
+def divide(a,b):
+    assert a%b==0;return a//b
+def wt(u):
+    v=0
+    for d,c in [(1,1),(2,-1),(3,-1),(6,1)]:
+        if all(i%d==0 for i in u):v+=c*divide(factorial(6//d),prod(factorial(i//d) for i in u))
+    return divide(v,6)
+def generic(u):
+    t=sum(((i,)*n for i,n in enumerate(u)),())
+    return template(t,((tuple(range(len(u))),1),))
+def symmetric():
+    p=Counter()
+    for v in itertools.combinations_with_replacement(range(115),3):
+        if not v[-1]:continue
+        a=tuple(sorted(v+tuple(-i%N for i in v)))
+        k=tuple(sorted(Counter(a).values(),reverse=True));s=4 if sorted(move(a,107))==list(a) else 2
+        p[k,s]+=1
+        if p[k,s]==1:yield k,s,a
+    globals()['sym']=p
+T=Counter()
+def block(u,s,n,tab):
+    lab,G,l=tab
+    print(''.join(map(str,u)),s,n,len(G),l,len(G)-l,wt(u))
+    T['blocks']+=n;T['D']+=n*len(G);T['L']+=n*l;T['Q']+=n*(len(G)-l);T['p']+=n*wt(u)
+cases=list(symmetric())
+for u in partition(6):
+    if len(u)==1:continue
+    p=divide(prod(N-i for i in range(1,len(u))),prod(factorial(i) for i in Counter(u).values()))
+    k=divide(p-sym[u,2]-sym[u,4],76)
+    block(u,1,k,generic(u))
+    for v,s,a in cases:
+        if v==u:block(u,s,divide(sym[u,s]*s,76),point(a)[1])
+print(T)
+assert (T['D'],T['L'],T['Q'])==(690622613,276238464,414384149)
+f=2*T['p']+2*((230**5-32)//76-(229**5-1)//76)+10368
+print('upper',f,1947840644736/f, f+40023+T['Q'],1956136485939/(f+40023+T['Q']))
+END903
+cat > code904.sha256 <<'END903'
+5cc1b913be856bbeb3e448b2d2077319dd6b2eee0bee5e71c19650fc30bb0be1  select.cpp
+576c93127a5fa37fc0c37cb89f1b3a86a02c76050a38c665df255eb382e74c5a  joint.cpp
+a341dc68411dcac54af2850aab904de4815c0ee7b995703df35dbe8b0faa81d4  section.cpp
+6fcf471bc62ed4f62452a7f3605cf2e371a21c060f22a9c45898c2c9d0242485  trans.cpp
+54044f7df6fd81b053cc85bc8d482246e0d0281aec8bbc7f9e4ecf51d3d539f7  forward.cpp
+279d260f8b51335eb683fb5952be91ec0011ed78834017ebbaf9fab9b274d61f  high.py
+d849cd0253d0572729bf6d0b97df981e75fe92bced69f1d8f91be51bfb14811e  scope.py
+a5c5a15a5bbc5327439a90fe1d63ca5b97a4924c83bac2bfa51ce75df99146eb  expand.py
+7751c1a066b123084d7637b243e8a6907ed26f20bb2bd5cd52e156b7b7447771  local904.py
+445e26b0b99f63d106634a4eeabe18cc38bf5bd31b277be3119d3d1cf5bb0366  keys.py
+2bb738efb5ddc7f8cfd8d4ed0b3e424c4eeadcb2008adc7801dffc689626a95e  smith.py
+7f5ed2e01eaddeae73012cfcd61af7b2510e301e466486f7a147742cbfbc5957  controls.py
+194d6b2803517659a9135b6ef2dd86ba799328eec7ba356b9184816bdf6d036c  capture.py
+6cde8bf7a644f1396bd5ceeb2349adc01d0280d164065b32b76e11355e7e0862  short.py
+7d2403c92935ef9d6e98f3c0924e4205b5697a6d3450c7f179471d7c1813ce56  census.py
+END903
+cat > output904.sha256 <<'END903'
+ef93ef63ef70003a1073adcceba1a985d37432933e4b803f59a519e19269a8e6  Fselect
+47cc1effaa6483ab42500ace2629745e9e5591b71493a4f4a16333fe01ee553b  Fvalues
+31336a2ce2a913741cbe9737b7e38ece8762d8b7ace0bb9faa0b78732e1a1748  Wselect
+c9e00fcd46b9d50d63e1600dfaae4a275d069ee66451b900850b4150c7b900b9  Wvalues
+f728b82775a1e2b77ac0d7c2a8028dda85fd556613c3bcace85a2f94b635c645  high
+81727fdc8b7dffb496107923e2691b3a40aff6870327767ebdb1c1d7a7d8ea70  Hvalues
+14c91e29ec01b19c658b90fd2945b85a6fc0e9e4ec5f67c751e26cda59c1b3b2  X2
+6ba92e0d15d55cc49eb77ad46eb0072df9a9a8d350226e1c9df939741eaf4038  X3
+15613eff59351d909922b1bd242e8949cf3be3e88363ae6c47216477a749e899  hold
+83c811684b93f4f7968784dfa3f0578058ab99a54353fe8cec1cc854ac182512  hold.bin
+030da90a0eb724a4b1e3444e42d003ac415d15517743a34c7d1a1281e5b2fdc6  Pscope
+5dde6ef8108feec09019f3a2e726692c350adc6a7d5f70f96e39ad4fb83d43dc  Pscope.bin
+398d2c9c67554896ccc2b0b0b0ea09e1ca69ec6acfb87806730851c4642c1d66  Fmore
+993ea1f5de83245128b754a4b5fa947e788fae1ebac06ca65783a365360207c6  Mvalues
+7f806aa0189b141efe7ec97fe90922885d211c3aff696b2859edfdb197f31bf2  Pscope.left
+83c811684b93f4f7968784dfa3f0578058ab99a54353fe8cec1cc854ac182512  hold.left
+c65ae82a03f5c313850d0249a1e723dac7c5bbbfdc0459951e1699460d333ada  points
+9dd3c8424d802e2306db52205c243a6def79139a672d60678af6209f13cb4176  Zcoords
+ef3c79a0b4a57fec2e8e774e6db2d9fae04e8cbb12a92056eda4897a0d8d4a9f  gamma
+07e99b1d2666b3fa08def2733169d1cea8bfb56081b5261bd61d9009a4f24af4  reduced
+78b630c28cc93134e7fb487ccacb7743af5fe2a89745a274051644797d8d9599  g
+672bcc7f506d9cd917dfa57afd002117c9cdb555d20e5b24c7d0d4d2cf1b6f39  selected
+b98fd05d1d81ab9ae9917945688566858a04a49d14e68e7cad8e057660ac934a  zeros
+9c7eb14e0b0a82b41f91a40cd7f10a394044514d9d25fab8be8bce043feb0a4a  mixed
+0ea2b878ad2d9766fc5c5fbc1badfa5b4096721696b8fb3e2e7fbfb7692d91d6  kmix
+fc7ea3ecd9fed8f4aeecdc15dc680994519beef810f88cfb070f07e3d4b5313f  large/Pscope
+11181650e1fe340602dab17637c5cbfc37a8633801683e4790f4919fb0192ae3  large/Pscope.bin
+e9ec0a1ee4124f46841afb64f0ce99a250c1a65423cf43239ce18d7898c5b47f  large/Fmore
+ed4d6fef0f134dd1cdb4b2004b486acc2a01e079179948ccc276d8a4f4524656  large/Mvalues
+a4cca89d0eb7eff4236626f20847f6dba040a62a085a135206405fbd3161394f  large/Fnew
+82a3342846499938e454c4751b36decf1713d4025a7bc651cd0336afa4ef7ea9  large/Fnew.bin
+d33c008da38910fa85b665b57e24c89fa562a889c1127b279e2d80602c465c39  large/Pnew
+d45d10786f91e2988c3a8b75fcdd9a8f521374cfa696d7ee59d04db41c61db83  large/Pnew.bin
+0377a4bfd0a3b78ebc8a57c883413c348f9bf60348f5bf7edefd844e4ef62992  large/Pscope.left
+83c811684b93f4f7968784dfa3f0578058ab99a54353fe8cec1cc854ac182512  large/hold.left
+47d89d55da10c9c39e99621427d465f7836290b2099f6d56cacc9c30026c5ad0  large/points
+b4a8bd35d17141133162788dda3785471a6a2b395e974fbf9fc02ef4c112c770  large/Zcoords
+f80cc60feb523b1beeb0184813017218d00c874e39131d44f8a86aa22771a01f  large/KZ0
+eb70bffa2207d88ea3d371ad063b8da69802e6ed6a95bd1de81c2b112ae45fd2  large/KZ1
+7533781b1a0da8b1b1daa2348f6f4d015a8c24fdd38e87e1e70289e066783cf4  large/KZ2
+e12d6a422340cf739ccfd819b9973b17dd8a07303c159f1020653ce2b6d51a44  large/gamma
+de3d4ae3605a1aa46fb26f284f79d7f117d30e2e8a8af582e89bc1b34a745caf  large/reduced
+1304f33176b5f449c53b932de6a6b0c89aef6508abea4826ba1c63b39e112bc8  large/g
+2a9810f635036c4a97071e967c297c952870bbd7acd4f52a31b39e0f22148dfc  large/g81
+b872fadc281bd9c7bfa1eb7b36a012f4e3f503bee01e19f37e3b8c17a6fb1188  large/k4
+6b93c78e8642ad1aea0c58f073d1b5c095b02a0e13921bc3a2e223cf0e1b3282  large/defects
+ed5b3e12ac8c5a1c21ad14a31195a5c97bee70c3a31a50822f17daddd38131f0  large/lc
+509defe6974dbdd65340727e5c489d9c07bec3ba0f709ae68b50b73036d1ba46  w85
+2949021660468774cd55eedb2225c628dcfacb46983a6a7582e93019a13f9ad8  raw85
+3b1de6f0038da2431f84e8e6c3919d8cafa5ed2e084b83d0f1d20a666fa96528  raw85.bin
+2eae5e4ffe123ad65a448ee964598645a9b95b3732eaa58002e485e290ab2adb  cen
+c09e30afc99664f4d8d51be283ef0d942a63224cc71c84d39a94e91f71a11516  g81
+2b464d5242f0e8aef2514bc8989808bb10c6cdfa3abc89063aa144ebc749ccf8  k4
+5e3cd9e01a6e501121ecacbad010236b9d970518ee71313b7c2378acd8ae4d23  defects
+END903
+shasum -a 256 -c code904.sha256
+timed(){
+    label=$1
+    shift
+    /usr/bin/time -l "$@" >"$label.log" 2>"$label.time"
+    tail -4 "$label.log"
+}
+rhs(){
+    if test -n "${CACHE904:-}";then
+        cp "$CACHE904/$2" "$2"
+    else
+        timed "$1" ./engine "$1" "$2" 8
+    fi
+}
+for p in select joint section trans forward; do
+    clang++ -std=c++17 -O3 -ftrapv "$p.cpp" -o "$p"
+done
+timed census "$py" census.py
+cp census.log cen
+timed pick ./select
+"$py" high.py
+"$py" scope.py
+rhs Fselect Fvalues
+rhs Wselect Wvalues
+rhs high Hvalues
+rhs hold hold.bin
+rhs Pscope Pscope.bin
+timed joint ./joint
+timed plan ./section
+rhs Fmore Mvalues
+timed evaluate ./section solve
+timed local "$py" local904.py
+timed keys "$py" keys.py
+timed trans ./trans
+timed smith "$py" smith.py
+timed smallcheck "$py" controls.py
+mkdir large
+for i in Fselect Fvalues high Hvalues X2 hold hold.bin section universe.py scope.py expand.py local904.py reference.py sector.py residual.py lowq h4-??? smith.py controls.py;do ln -s "../$i" "large/$i";done
+(cd large
+"$py" expand.py rows
+"$py" -c 'open("Pscope.bin","wb").write(bytes(sum(1 for i in open("Pscope"))))'
+timed plan ./section
+"$py" expand.py split)
+rhs large/Pnew large/Pnew.bin
+rhs large/Fnew large/Fnew.bin
+(cd large
+"$py" expand.py join
+timed evaluate ./section solve
+timed local "$py" local904.py large
+timed smith "$py" smith.py)
+timed forward ./forward
+(cd large && timed check "$py" controls.py && cp check.log lc)
+"$py" capture.py
+clang++ -std=c++17 -O3 -ftrapv capture.cpp -o capture
+timed capture ./capture
+timed short "$py" short.py full
+shasum -a 256 -c output904.sha256
+# END DELTA904
+~~~
+
+**記帳。** astra/delta904-20261220、基点 6581923701f3ab2f44e0340e7f11e627bc245540。ローカル実行のみ。新規 GHA・run ID なし。
+
+**v220 内進捗**　CLOSED の追加なし。ADVANCED は整数消去の数値化、70ブロックの制限原像、四つの R の三係数の必要条件。(901.12) 全域、δ、ℓ は UNKNOWN。UNCHANGED は A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数据置。前提パッケージ相対の candidate、独立審査前、verified=false。
+
+CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; DELTA900=W_ONE_TWO_SATURATED_RANK40023_PAPER_SYMBOLIC_PURE_RESIDUAL_UNKNOWN; DELTA899_REVIEW=PASS_PACKAGE_RELATIVE; DELTA901=FIFTH_YYTTT_INSERTION_C3_REDUCTION_PAPER_SYMBOLIC_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA900_REVIEW=PASS_PACKAGE_RELATIVE; DELTA902=CLASS4_DENSE_MOD81_RESIDUAL_ORACLE_8751_ROWS_CANDIDATE_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA903A=FROZEN_353292_ROWS_TWO_PARTIAL_REPLAYS_GLOBAL_UNKNOWN; DELTA903B=644520_ROWS_RANK241823_PARTIAL_CANDIDATE_GLOBAL_UNKNOWN_CUBIC_STEP0; DELTA904=R4_NECESSARY_200_P70_MOD81_PARTIAL_GLOBAL_UNKNOWN; verified=false
+
 AUDIT_163_VERDICT: 条件付き
