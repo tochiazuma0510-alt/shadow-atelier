@@ -18196,4 +18196,666 @@ shasum -a 256 -c output904.sha256
 
 CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; DELTA900=W_ONE_TWO_SATURATED_RANK40023_PAPER_SYMBOLIC_PURE_RESIDUAL_UNKNOWN; DELTA899_REVIEW=PASS_PACKAGE_RELATIVE; DELTA901=FIFTH_YYTTT_INSERTION_C3_REDUCTION_PAPER_SYMBOLIC_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA900_REVIEW=PASS_PACKAGE_RELATIVE; DELTA902=CLASS4_DENSE_MOD81_RESIDUAL_ORACLE_8751_ROWS_CANDIDATE_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA903A=FROZEN_353292_ROWS_TWO_PARTIAL_REPLAYS_GLOBAL_UNKNOWN; DELTA903B=644520_ROWS_RANK241823_PARTIAL_CANDIDATE_GLOBAL_UNKNOWN_CUBIC_STEP0; DELTA904=R4_NECESSARY_200_P70_MOD81_PARTIAL_GLOBAL_UNKNOWN; verified=false
 
+### F8.369 / Delta904 補遺 — 2026-12-20　W が二つの実採用行で五次補正の向きを固定する
+
+**結論。** F8.368 §4 の例の W は一文字だった。今回は (902.6) の $p_2$ で実際に採用した二行で、既知の整数交換子を入れる前後を指標平均前から追った。正号の補正で右辺は $d-m$、負号で $d+m$。逆にすると二行とも落ちる。採用した40,023行では Z が二つの全列の整数係数を別式でも計算し、不一致0。これは符号と実装についての著者側の照合。全域の原像 $x$ も分離汎関数 $w$ も追加取得なし。(901.12) 全域・$\delta$・$\ell$ は UNKNOWN。
+
+**正本と範囲。** 返書163の F8.368 までを c33da682c7e93d6f0bd82a9ff717ecf9c42aea51 に凍結。新規の正本はこの節の DELTA904W（形式 astra-w2/1）だけに置く。既存の二つの証明書ディレクトリには複製しない。先のブランチは変更しない。五次の延長と群作用は F8.365 §2,4,5、符号と数値は下の二経路で固定した。参照する Delta903A/C、Delta904 の select.cpp と出力のハッシュは付録内に記した。
+
+#### 1　単独で読める二行と対照
+
+$N=229$。入力は $U_0,\ldots,U_{228},Z$ の順に0から229。行は $Y_i=i,T_j=N+j,W=458$ とする。$H=\{s:1\le s<N,\ s^{76}=1\bmod N\}$ の昇順、$\chi(s)=s^{114}\bmod N$ を符号で使う。$s$ は添字を同時に掛け、Z と W を固定する。$c(u)=[u_0,[u_1,[u_2,[u_3,u_4]]]]$、$[a,b]=ab-ba$。既存の四次までの整解を F8.365 の方法で五次へ延長したものを $h$ とする。$R_s$ は $s$ 倍した行での五角形の左辺引く右辺。F8.365 同様、射影で消える第3因子を省いている。以下の「平均前」はこの規約での値。
+
+$$
+ d=-52\sum_{s\in H}\chi(s)R_s,\quad
+ A=\sum_{s\in H}\chi(s)C_s,\quad m=16 A,\quad
+ R_s^\pm=R_s\pm19 C_s,\quad d^\pm=d\mp m\pmod{81}.
+$$
+
+$C_s$ は平均前の交換子寄与で整数。$16N\equiv19,\ 76^{-1}\equiv16,\ (76\cdot16N)^{-1}\equiv52$。五次だけに $\pm16N c(u)$ を加えると、長さ5の差ではこの増分は一次でしか現れない。右辺に負号を付けるのは $R(h)+16N Mx=0$ を射影して解くためである。整数行は分母76を払った $A$、正規化列は $m$。符号を式の両側で同時に変えても通る試験を避けるため、以下では $C_s$ も別に定める。
+
+行は $Y_pY_qT_rWW$。表の番号はファイル先頭を1とする。各行で $u=(Z,Z,p,q,r)$ の場合を示す。数の添字は U を表す。
+
+|$(p,q,r)$|Wselect|Delta903 stage1|$d$|$A$|$m$|$d^+$|$d^-$|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|$(0,1,3)$|16|169185|35|−1|65|51|19|
+|$(1,2,5)$|1082|—|40|−1|65|56|24|
+
+**手で固定できる負号。** この語は $\operatorname{ad}(Z)^2[U_p,[U_q,U_r]]$。後述の $f$ には $(u+v+w)^2$ が掛かる。末尾 WW を取るには $(u,v,w)=(0,0,1)$ とする。(900.7) 第2行の最初の二項は変数和が零。最後の項は負号付きで、$pqr$ の係数が $+1$。$H$ 倍して $pqr,prq,qrp,rqp$ のどれかになるのは両例とも $s=1$ の $pqr$ のみ。従って $C_1=-1$、他は零。これだけでも $m$ と $d^\pm-d$ が決まる。
+
+各行に次の六語を順に入れた。順に元の語、末尾交換、三項中の第2・第1項を拾う語、対照用の零寄与、指標反転。添字の差は法229。
+
+|語|非零の $(s,C_s)$|$A$|$m$|
+|---|---|---:|---:|
+|$Z,Z,p,q,r$|$(1,-1)$|−1|65|
+|$Z,Z,p,r,q$|$(1,+1)$|1|16|
+|$p,q,Z,Z,q-r$|$(1,-1)$|−1|65|
+|$q-r,p-r,Z,Z,p$|$(1,-1)$|−1|65|
+|$Z,Z,p,q,r+1$|なし|0|0|
+|$Z,Z,8p,8q,8r$|$(8,-1)$|1|16|
+
+$8\in H,\chi(8)=-1$。正しく末尾を交換した記録も受理すべきである。語を据え置いて値だけ交換した記録は棄却すべきである。
+
+#### 2　Z が二つの全列を作る別式
+
+行は $Y_p W^i Y_q W^j T_r W^k$、$i+j+k=2$。三つの U の添字列 $a,b,c$ を固定し、入力の結合語 $Z^\alpha U_a Z^\beta U_b Z^\gamma U_c Z^\eta$ の係数を $z_0^\alpha z_1^\beta z_2^\gamma z_3^\eta$ に付けた多項式を $g_{abc}$ とする。$\operatorname{ad}(Z)^n U_a$ は隣り合う隙間の変数の差の $n$ 乗を掛ける。Jacobi で Z を各 U に寄せられるので、二つの Z を含む Lie 語では
+$$
+ f_{abc}(u,v,w)=g_{abc}(u+v+w,v+w,w,0).
+$$
+ここで必要なのは (900.6–7) の最高次の作用。$R=Z+\sum U_i/2$ からは Z だけが二つの W に届く。出力で $[A,W]$ は後ろの隙間引く前の隙間なので、先頭の隙間を零とすれば $(u,v,w)=(x,y-x,z-y)$。(900.7) の YYT から次の $x^iy^jz^k$ 係数を読む。
+$$
+ -g_{q-r,p-r,p}(y,x,z,0)
+ -g_{p,q,q-r}(y,y-x,y-z,0)
+ -g_{p,q,r}(z,z-x,z-y,0).
+$$
+
+実装は二つの Z の隙間を重複込みの非減少対で走査する。最後の隙間の変数は零。得た結合語の先頭を外すと正、末尾を外すと負として4段たどり、最後の1文字を付けると右入れ子の列と整数係数になる。入力語を $H$ 倍して辞書順最小にする倍率の $\chi$ を掛けて加える。全添字零は消す。これで各行について全ての非零列が出る。辞書の等号で余分な列も検出する。
+
+|$(i,j,k)$|200|020|002|110|101|011|合計|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|採用行数|6,847|6,756|6,582|6,847|6,578|6,413|40,023|
+
+Delta903 の matrix.cpp が出す整数行を Z 二個の列に制限したものと、上の式の非零1,475,864組が一致。行番号（0始まり）と非零数を各 uint32、列を辞書順に5バイト、係数を int32、全てビッグエンディアンで連結した SHA-256 は 3c3acdb7ef884444c8a5119174ba075f750993a9344efbf784f977646fdb3db0。個々の行は元の行であり、F 消去後の行の項数とは異なる。W 全9,480,780行のうち Wselect にない行、また Z が二個以外の列にはこの一致を外挿しない。
+
+#### 3　四次以下の入力から再計算する経路
+
+- **生成側。** make.py は F8.365 の residual.py を呼ぶ。$h$ の五次へ各 $\pm16N c$ を加え、pmix で群作用を再評価する。これと独立に単位元に $c$ を足した entry、整数転置 row、無補正の rhs を収録する。anchor.json の根は schema と rows の二キー。各行は [行語, $d$, $R[76]$, 列表, 試験表]。列表は [五つの文字, 整数係数] の辞書順で各34件、試験表は上記順の [$u$, $A$, $m$, $d^+$, $d^-$, $R^+[76]$, $R^-[76]$]。平均前の数と法81の数は0から80。
+- **別実装。** tiny.py は residual.py を読まない。$s$ 倍した添字を改めて $p,q,r$ と書く。$Y_p,Y_q,T_r,Q$ だけを残し、他の群生成元を1とする。$Q$ は F8.365 の $c^N$。出力汎関数は $(Y_p\text{ または }Q)(Y_q\text{ または }Q)T_r QQ$ の四語の係数和。$Q$ 以外の文字が $Y_p,Y_q,T_r$ の順の部分列である長さ0から5の126語だけを使う。各 $Y,T$ の像は自身の共役で、Magnus の非定数項は必ず自身を含む。したがってこの順序に反した語や重複した語からは戻れない。Q の像には YT からの増分も残す。
+- **作用行列。** 各群文字 $a$ と逆は $1+a,\sum_{j=0}^5(-a)^j$。群語を掛けて切断する。第 $b$ 挿入で入力文字 $i$ に対応する群作用を左乗算 $P$ と置換 $\varphi$ で書き、各基底語 $v$ を列とする行列 $D_{b,i}v=P\,\varphi(v)-v$ を作る。置換では群文字の像から1を引いて使う。各 $D$ は次数を真に上げる。$S_b=\sum h[i_1\cdots i_t]D_{b,i_1}\cdots D_{b,i_t}$ を空語込みでとり、出力汎関数で $(S_1 S_2-S_4)1$ を読む。$t=5$ のときの係数も記録する。長さ5の変化では残りの作用は恒等なので、この係数に交換子の16項を掛ければ両向きの値を得る。
+
+二行に限った置換も記す。$\operatorname{Ad}(a)b=aba^{-1}$。整数添字は $Y_{j+N}=Q^{-1}Y_j Q$、T も同様。全倍率で $r\ne0$ なので $T_0=1$。$z$ では $P=1$、第1で Y を $Q^{-1}$ で共役、第2・第4では全てを $T_r^{-1}Q^{-1}$ で共役する。$u_i$ の第2・第4は置換が恒等、$P$ はそれぞれ $T_i,Y_iT_i$ を、$i>r$ のときだけ $T_r^{-1}$ で共役したもの。
+
+第1の $u_i$ は $P=Y_i$。$i$ は $p,q,p-r,q-r$ の剰余だけ。$D=Y_{i+r}^{-1}T_r^{-1}Y_{i+r}T_r$、$B(k)$ は $k>r$ で $D$、$k\le r-N$ で $Q D^{-1} Q^{-1}$、他で1。これは F8.365 §2 の積で $T_r$ とその周期移動だけが残るためである。置換は
+$$
+ Y_j\mapsto\operatorname{Ad}(B(j-i)^{-1}T_{j-i}^{-1})Y_j,\quad
+ T_r\mapsto\operatorname{Ad}(T_r^{-1}Y_{i+r}^{-1})T_r,\quad Q\mapsto QD.
+$$
+五次の復元には F8.365 §4 の式を使う。一文字ずつ左右いずれかから取り、同字なら双方から同時に取る分岐も足す。合併のある語だけに絞り重複を数える。
+
+**入力の圧縮。** 長さ0から4までに参照した16,355語を辞書順に並べ、語長、各文字、法81係数を各1バイトで連結した90,776バイトの SHA-256 は 729401a2e4a2b188fe274a2f400df27b2dd912de8f1461dbdc4edbe210eb3dc8。付録の lower.b64 は非零1,470語だけをこの書式で zlib 圧縮して Base64 化したもの。簡易版も零を戻した全参照列のハッシュ一致を要求する。両経路で参照列がバイト一致し、平均前の $2\cdot76\cdot(1+2\cdot6)=1,976$ 値も一致。簡易版は切り出した入力を前提とし、四次整解の構成自体は再実行しない。
+
+#### 4　対照、遺産の採否、再現範囲
+
+**対照。** check.py は別式から入力語と全34列を作り直し、平均前の全成分、正規化、両方向を調べる。neg.py は正しい2入力を受理し、破損37入力を予定した理由で棄却した。語を変えずに符号を変えた例、零と非零の偽装、平均忘れ、指標忘れ、語・列欠落、真偽値や重複キーを含む。$\chi(1)+\chi(2)=0$ を使い、平均後だけなら通る二成分改変も含む。さらに生成器のソースの右辺負号を除去、第4因子を正号に変更、entry の76除算を除去した3版を個別実行した。順に rhs、support、average で棄却。生成器の異常終了は合格にならない。照合器は通常と Python の -O の双方で同じ結果。正例は終了0と所定の標準出力、負例は終了2と所定の理由全文を要求する。
+
+**遺産。** 5b52d105f79e7a9f6f8356c66192b36bf2261662 で参照。導手229用の数式とデータは返書163のものを使った。
+
+|参照した実装|採否|
+|---|---|
+|d972_r07_a0 の quotient_weighted_colgen、batch_lazy_owner、actual_tau_free_rank_ladder、dual_anchored_rank99|六つの隙間型を先に計算し、必要な行だけ疎辞書で列生成。行順の固定と再代入を分け、既知の二行を固定。旧探索の階数・双対解は不使用。|
+|torsweep_k12_v2_saturate、v3_hnf_kernel|整数核を更新するなら列変換を併記する設計を参照。今回は核を変更せず、分母を払った整数行をそのまま比較。飽和についての新主張なし。|
+|d972_b4_u_magnus4_functional と checker|群語からの生成、独立の係数抽出、固定した試験の三つに分離。|
+|Ybar_signflip_BONUS、F1_falsepositive・F2a_truepositive、drophunt_mutant_tests、diag_canary_fixture、check-cli-fail-closed|正しい反転対、誤った反転対、値を先に決めた例、入力と生成器の個別改変、終了理由まで含む判定に移植。|
+|mb-search、d972-dovetail-v2|入力一覧と版の一致を実行条件に使用。ローカル実行のみ。スケジュールや workflow の操作なし。|
+
+**再現。** リポジトリのルートで次を実行する。簡易版は標準ライブラリのみで、展開後の W.sh 単体でも実行可能。full は macOS、Git の履歴と clang++ が必要。INPUT903 に前便 A の出力の絶対パスを指定すれば四次までを再利用する。未指定では A から作る。いずれも新しい一時ディレクトリで実行する。
+
+~~~sh
+export REPO="$PWD"
+export PYTHON="$HOME/.local/bin/python3.12"
+src="$REPO/sol/sol_reply_163_onboarding_astra_delta.md"
+work=$(mktemp -d)
+cd "$work"
+awk '/^# BEGIN DELTA904W$/{p=1}p{print}/^# END DELTA904W$/{exit}' "$src" >W.sh
+echo 'ff051bb6b335f33fc014e75aad029d2015766eb44a4be3005d991cf8530eb186  W.sh' | shasum -a 256 -c -
+sh W.sh
+mkdir full
+(cd full && sh ../W.sh full)
+~~~
+
+**実測。** Apple M6 arm64、32 GiB、Python 3.12.16、Apple clang 21.0.0、C++17 -O3 -ftrapv。簡易版1.92秒、最大 RSS 51,593,216バイト。full は A を再利用し、Wselect と右辺は再生成して45.96秒、最大 RSS 3,212,984,320バイト。右辺は8スレッド。A の新規生成を含む通算ではない。旧 main を別名で取り込んだ未使用関数に戻り値の警告が1件ある。A は入力一覧二つのハッシュと各項目、lowq、h4-000 から h4-229 を順に連結したハッシュで固定した。
+
+**第9波との区別。** Delta903C 単独の著者再実行は9.93秒、最大 RSS 339,083,264バイト。stage1 の353,292行、extra5 の135,384行、extra6 の155,844行は法3で各不一致0。範囲外の test と after は別集計。stage1 と Wselect に共通する1,377行は右辺が法81で全て一致。これで独立審査側の再実行を代替しない。司令塔からの第9波報告は未決、FAIL なし、100/101一致。未一致の1件の原因や全仕様の第三者実装可能性はこの補遺だけでは確定しない。
+
+##### W　符号の照合と対照の実行用付録
+
+~~~sh
+# BEGIN DELTA904W
+set -eu
+export LC_ALL=C
+py=${PYTHON:-python3}
+export PYTHON="$py"
+"$py" -c 'import sys;sys.exit(0 if __debug__ and sys.version_info>=(3,10) else 1)'
+case ${1:-quick} in quick|full) ;; *) exit 2 ;; esac
+mkdir W2
+cd W2
+cat > formula.py <<'END903'
+# Independent form of the two-Z part of (900.7).
+from itertools import product
+from collections import Counter
+from functools import lru_cache
+N=229
+H=tuple(i for i in range(1,N) if pow(i,76,N)==1)
+def chi(i):return 1 if pow(i,114,N)==1 else -1
+S=[0]+[min(H,key=lambda h:i*h%N) for i in range(1,N)]
+def norm(w):
+    h=S[next((i%N for i in w if i%N),0)]
+    return (tuple(N if i==N else i*h%N for i in w),chi(h)) if h else (w,0)
+def need(x,msg):
+    if not x:raise ValueError(msg)
+def shifts(p,q,r):
+    return (((q-r)%N,(p-r)%N,p),(p,q,(q-r)%N),(p,q,r))
+# The only contributing input gaps are 0,1,2 (gap 3 has weight zero).
+weights=(((0,1,0),(1,0,0),(0,0,1)),
+         ((0,1,0),(-1,1,0),(0,1,-1)),
+         ((0,0,1),(-1,0,1),(0,-1,1)))
+@lru_cache(None)
+def templates(e):
+    out=Counter()
+    for s,F in enumerate(weights):
+        for a in range(3):
+            for b in range(a,3):
+                c=-sum(F[a][i]*F[b][j] for i,j in product(range(3),repeat=2)
+                       if tuple((i==k)+(j==k) for k in range(3))==e)
+                if c==0:continue
+                w=tuple(x for k in range(3) for x in (3,)*((a==k)+(b==k))+(k,))
+                for h in range(16):
+                    l=list(w);v=c;t=[]
+                    for i in range(4):
+                        if h>>i&1:v=-v;t.append(l.pop())
+                        else:t.append(l.pop(0))
+                    out[s,tuple(t+l)]+=v
+    return [(s,t,c) for (s,t),c in out.items() if c]
+def formula(p,q,r,e=(0,0,2)):
+    triples=shifts(p,q,r)
+    v=Counter()
+    for s,t,c in templates(e):
+        a=triples[s]+(N,)
+        u,z=norm(tuple(a[i] for i in t))
+        v[u]+=z*c
+    return {u:z for u,z in v.items() if z}
+END903
+cat > tiny.py <<'END903'
+# Forward group operators on words whose non-Q letters increase strictly.
+import sys,hashlib,itertools
+from functools import cache
+from collections import defaultdict
+from pathlib import Path
+N=229
+A,B,T,Q=(1,),(2,),(3,),(4,)
+one={():1}
+def inv(w):return tuple(-i for i in w[::-1])
+def Ad(w,b):return w+b+inv(w)
+def allowed(w):
+    y=[i for i in w if i!=4]
+    return len(w)<=5 and all(i<j for i,j in zip(y,y[1:]))
+basis=[w for n in range(6) for w in itertools.product(range(1,5),repeat=n) if allowed(w)]
+@cache
+def cat(a,b):return a+b if allowed(a+b) else None
+def mul(x,y):
+    t=defaultdict(int)
+    for u,c in x.items():
+        for v,d in y.items():
+            w=cat(u,v)
+            if w is not None:t[w]+=c*d
+    return {w:c%81 for w,c in t.items() if c%81}
+@cache
+def expand(w):
+    if not w:return one
+    i=abs(w[-1])
+    y={():1,(i,):1} if w[-1]>0 else {(i,)*k:(-1)**k for k in range(6)}
+    return mul(expand(w[:-1]),y)
+@cache
+def matrix(pre,img):
+    # Columns are pre * subst(v) - v. Store the transpose for coefficient extraction.
+    out=defaultdict(list);F={():expand(pre)}
+    letters=[{w:c for w,c in expand(z).items() if w} for z in img]
+    for v in basis:
+        if v:F[v]=mul(F[v[:-1]],letters[v[-1]-1])
+        for w,c in F[v].items():
+            if w==v:
+                if c!=1:raise ValueError('diagonal')
+            else:
+                if len(w)<=len(v):raise ValueError('filtration')
+                out[w].append((v,c))
+        if v not in F[v]:raise ValueError('missing diagonal')
+    return dict(out)
+def operators(p,q,r,s):
+    labels=(A,B,T,Q)
+    def Y(j):
+        return Ad((-4,)*(j//N),{p:A,q:B}.get(j%N,()))
+    if s!=1:
+        yield N,matrix((),tuple(Ad((-3,-4),z) for z in labels))
+        for i in ({r} if s==2 else {p,q,r}):
+            yield i,matrix(Ad((-3,) if r<i else (),Y(i)+(T if i==r else ())),labels)
+        return
+    yield N,matrix((),(Ad((-4,),A),Ad((-4,),B),T,Q))
+    for i in {p,q,(p-r)%N,(q-r)%N}:
+        y=Y(i+r)
+        D=inv(y)+inv(T)+y+T if y else ()
+        def prefix(k):
+            if k>r:return D
+            if k<=r-N:return Ad(Q,inv(D))
+            return ()
+        def onY(j,z):
+            k=j-i
+            e=T if k==r else Ad(Q,T) if k==r-N else ()
+            return Ad(inv(prefix(k))+inv(e),z)
+        imgs=(onY(p,A),onY(q,B),Ad(inv(T)+inv(y),T),Q+D)
+        yield i,matrix(Y(i),imgs)
+@cache
+def merges(a,b):
+    if not a or not b:return (a+b,)
+    L=[a[:1]+w for w in merges(a[1:],b)]+[b[:1]+w for w in merges(a,b[1:])]
+    if a[0]==b[0]:L.extend(a[:1]+w for w in merges(a[1:],b[1:]))
+    return tuple(L)
+@cache
+def coeff(w):
+    if len(w)<5:
+        used.add(w)
+        return lower(w)
+    t=0
+    for i in range(1,5):
+        a,b=w[:i][::-1],w[i:]
+        t+=(-1)**i*len(b)*(coeff(a)*coeff(b)-sum(coeff(k) for k in merges(a,b) if len(k)<5))
+    return -pow(5,-1,81)*t%81
+def raw(p,q,r):
+    top=defaultdict(int)
+    def act(s,row):
+        maps=list(operators(p,q,r,s))
+        total=defaultdict(int)
+        def dfs(w,f):
+            if len(w)==5:top[w]+=(1 if s!=4 else -1)*f.get((),0)
+            k=coeff(w)
+            for a,c in f.items():total[a]+=k*c
+            for i,m in maps:
+                g=defaultdict(int)
+                for a,c in f.items():
+                    for v,b in m.get(a,()):g[v]+=b*c
+                if g:dfs(w+(i,),{v:c%81 for v,c in g.items() if c%81})
+        dfs((),row)
+        return {v:c%81 for v,c in total.items() if c%81}
+    row={(a,b,3,4,4):1 for a in (1,4) for b in (2,4)}
+    b=(act(2,act(1,row)).get((),0)-act(4,row).get((),0))%81
+    return b,top
+import json,base64,zlib
+used=set()
+sparse={}
+def lower(w):return sparse.get(w,0)
+def linear(top,u):
+    total=0
+    for I in range(16):
+        left=tuple(u[j] for j in range(4) if I>>j&1)
+        right=tuple(u[j] for j in range(3,-1,-1) if not I>>j&1)
+        total+=(-1)**len(right)*top.get(left+u[4:]+right,0)
+    return total
+def run():
+    data=iter(zlib.decompress(base64.b64decode(Path('lower.b64').read_bytes())))
+    for l in data:
+        w=tuple(next(data) for _ in range(l));a=next(data)
+        if l>4 or w in sparse or not 0<a<81:raise ValueError('lower')
+        sparse[w]=a
+    rows=json.loads(Path('anchor.json').read_text())['rows']
+    for w,d,base,cols,tests in rows:
+        p,q,r=w[0],w[1],w[2]-229
+        units=[h for h in range(1,229) if pow(h,76,229)==1]
+        for k,h in enumerate(units):
+            b,top=raw(p*h%229,q*h%229,r*h%229)
+            if b!=base[k]:raise ValueError(('pentagon',w,h,b))
+            for u,a,m,dp,dm,vp,vm in tests:
+                x=16*229*linear(top,tuple(u))
+                if ((b+x)%81,(b-x)%81)!=(vp[k],vm[k]):raise ValueError(('variation',w,h,u))
+    dense=bytes(i for w in sorted(used) for i in (len(w),*w,lower(w)))
+    if len(sparse)!=1470 or not sparse.keys()<=used or len(used)!=16355 or hashlib.sha256(dense).hexdigest()!='729401a2e4a2b188fe274a2f400df27b2dd912de8f1461dbdc4edbe210eb3dc8':
+        raise ValueError('input domain')
+    Path('ref.bin').write_bytes(dense)
+    print('group replay',len(basis),'words',len(used),'inputs',len(sparse),'nonzero',len(rows)*76*13,'values')
+if __name__=='__main__':run()
+END903
+cat > check.py <<'END903'
+# Checker. No import of residual.py or the producer.
+import sys,json,hashlib
+from formula import N,H,chi,need,formula,norm,templates,shifts
+bases=('fe9e828d7c5b27faf1b5c74d3e5b35a0a1674fe92884862c13d36c34942792a8',
+       '979937226157dd3690c2af1f64c577391c1a7e2735459e7befb0ac58d7884960')
+def unique(pairs):
+    d=dict(pairs);need(len(d)==len(pairs),'duplicate');return d
+def seq(v,n):
+    need(type(v) is list and len(v)==n,'length')
+    return v
+def integers(v):
+    if type(v) is list:
+        for z in v:integers(z)
+    else:need(type(v) is int,'integer')
+def projected(v):
+    need(all(0<=a<81 for a in seq(v,76)),'range')
+    return -52*sum(chi(h)*a for h,a in zip(H,v,strict=True))%81
+def check(data):
+    need(type(data) is dict and set(data)=={'schema','rows'} and data['schema']=='astra-w2/1','schema')
+    rows=seq(data['rows'],2);integers(rows)
+    need(76*16%81==1 and 16*N%81==19 and 52*76*19%81==1 and len(H)==76 and chi(8)==-1,'units')
+    for index,(p,q,r,d0) in enumerate([(0,1,3,35),(1,2,5,40)]):
+        word,d,base,cols,tests=seq(rows[index],5)
+        need(word==[p,q,N+r,458,458],'word')
+        need(d==projected(base)==d0,'rhs')
+        need(hashlib.sha256(bytes(base)).hexdigest()==bases[index],'baseline')
+        C=formula(p,q,r)
+        need(len(C)==34 and cols==sorted([*k,v] for k,v in C.items()),'support')
+        raw={}
+        for h in H:
+            ts=shifts(h*p%N,h*q%N,h*r%N)
+            for s,t,c in templates((0,0,2)):
+                a=ts[s]+(N,)
+                k=h,tuple(a[j] for j in t)
+                raw[k]=raw.get(k,0)+c
+        a,b,_=shifts(p,q,r)
+        words=[(N,N,p,q,r),(N,N,p,r,q),(*b[:2],N,N,b[2]),(*a[:2],N,N,a[2]),
+               (N,N,p,q,r+1),(N,N,8*p,8*q,8*r)]
+        for j,test in enumerate(seq(tests,6)):
+            word,amp,m,dp,dm,vp,vm=seq(test,7)
+            u=words[j];need(word==list(u),'probe')
+            coeff=[raw.get((h,u),0) for h in H]
+            need([(h,c) for h,c in zip(H,coeff) if c]==[[(1,-1)],[(1,1)],[(1,-1)],[(1,-1)],[],[(8,-1)]][j],'canary')
+            u0,s=norm(u)
+            need(amp==s*C.get(u0,0)==sum(chi(h)*c for h,c in zip(H,coeff)),'amplitude')
+            need(m==16*amp%81,'average')
+            for sign,v,t in [(1,vp,dp),(-1,vm,dm)]:
+                need(t==projected(v)==(d-sign*m)%81,'shift')
+                need(v==[(b+sign*19*c)%81 for b,c in zip(base,coeff)],'trace')
+if __name__=='__main__':
+    try:check(json.loads(sys.stdin.buffer.read(),object_pairs_hook=unique))
+    except (ValueError,RecursionError) as e:
+        print('REJECT',('json' if isinstance(e,(json.JSONDecodeError,RecursionError,UnicodeError)) else str(e)),file=sys.stderr)
+        sys.exit(2)
+    print('PASS W2 2x6')
+END903
+cat > make.py <<'END903'
+# Producer. Run from the frozen Delta903 A directory.
+from pathlib import Path
+import json,sys
+import residual as r
+N,Z,Q=229,229,458
+old=r.at
+seen={}
+def capture(w):
+    v=old(w);seen[w]=v%81
+    return v
+r.at=capture
+out=[]
+for p,q,t in [(0,1,3),(1,2,5)]:
+    w=(p,q,N+t,Q,Q)
+    base=[r.pmix(r.scale(w,h)) for h in r.units]
+    C=r.row('W',w,True)
+    D=r.rhs('W',w)
+    tests=[]
+    for u in [(Z,Z,p,q,t),(Z,Z,p,t,q),(p,q,Z,Z,(q-t)%N),((q-t)%N,(p-t)%N,Z,Z,p),
+              (Z,Z,p,q,t+1),(Z,Z,8*p,8*q,8*t)]:
+        c=r.bracket(u)
+        a,s=r.canonical(u)
+        amp=s*C.get(a,0)
+        def run(k):
+            def H(z):return (r.h(z)+k*16*N*c.get(z,0))%81
+            return [r.pmix(r.scale(w,h),H) for h in r.units]
+        arrays=[run(1),run(-1)]
+        d=[-pow(16*N*76,-1,81)*sum(r.chi(h)*v for h,v in zip(r.units,vec,strict=True))%81 for vec in arrays]
+        tests.append([u,amp,r.entry('W',w,u),*d,*arrays])
+    out.append([w,D,base,sorted([list(a)+[v] for a,v in C.items() if a.count(Z)==2]),tests])
+    print('producer',w,D,len(out[-1][3]),[a[1:5] for a in tests],file=sys.stderr,flush=True)
+print(json.dumps({'schema':'astra-w2/1','rows':out},separators=(',',':')))
+if __name__=='__main__':Path('lower.bin').write_bytes(bytes(i for w in sorted(seen) for i in (len(w),*w,seen[w])))
+END903
+cat > neg.py <<'END903'
+import json,subprocess,sys
+from pathlib import Path
+from copy import deepcopy
+from collections import Counter
+def test(label,buf,reason=''):
+    for flags in [[],['-O']]:
+        p=subprocess.run([sys.executable,'-B',*flags,'check.py'],input=buf,capture_output=True,text=True)
+        expected=(2,'','REJECT '+reason+'\n') if reason else (0,'PASS W2 2x6\n','')
+        if (p.returncode,p.stdout,p.stderr)!=expected:
+            raise SystemExit((label,flags,expected,p.returncode,p.stdout,p.stderr))
+    hits[reason or 'valid']+=1
+hits=Counter()
+text=Path('anchor.json').read_text()
+good=json.loads(text)
+def send(label,x,reason):
+    test(label,json.dumps(x),reason)
+test('original',text)
+send('keys reversed',dict(reversed(list(good.items()))),'')
+test('truncated',text.rstrip()[:-1],'json')
+test('duplicate','{"schema":"astra-w2/1",'+text[1:],'duplicate')
+send('version',dict(good,schema='astra-w2/0'),'schema')
+send('unknown field',dict(good,extra=0),'schema')
+send('missing row',dict(good,rows=good['rows'][:1]),'length')
+for i in (0,1):
+    def edit(label,reason,change):
+        x=deepcopy(good);row=x['rows'][i];change(row,row[4])
+        send(label+str(i),x,reason)
+    edit('W to Y','word',lambda r,t:r[0].__setitem__(4,0))
+    edit('boolean','integer',lambda r,t:r[0].__setitem__(0,bool(i)))
+    edit('noncanonical','range',lambda r,t:r[2].__setitem__(0,r[2][0]+81))
+    edit('short trace','length',lambda r,t:t[0][5].pop())
+    edit('rhs sign','rhs',lambda r,t:r.__setitem__(1,-r[1]%81))
+    edit('column sign','support',lambda r,t:r[3][0].__setitem__(-1,-r[3][0][-1]))
+    edit('missing column','support',lambda r,t:r[3].pop())
+    edit('reverse tail only','probe',lambda r,t:t[0].__setitem__(0,t[1][0]))
+    edit('omit average','average',lambda r,t:t[0].__setitem__(2,80))
+    edit('untwisted','amplitude',lambda r,t:t[5].__setitem__(slice(1,3),[-1,65]))
+    edit('false positive','amplitude',lambda r,t:t[4].__setitem__(slice(1,3),[1,16]))
+    edit('false zero','amplitude',lambda r,t:t[0].__setitem__(slice(1,3),[0,0]))
+    edit('swap shifts','shift',lambda r,t:t[0].__setitem__(slice(3,7),[t[0][4],t[0][3],t[0][6],t[0][5]]))
+    edit('coherent flip','amplitude',lambda r,t:t[0].__setitem__(slice(1,7),t[1][1:]))
+    def cancel(a):
+        # chi(1)+chi(2)=0. The projected sum does not see this pair.
+        for j in (0,1):a[j]=(a[j]+1)%81
+    edit('base cancellation','baseline',lambda r,t:cancel(r[2]))
+    edit('shift cancellation','trace',lambda r,t:cancel(t[0][5]))
+print('normal and -O, each',dict(hits),'rejected',sum(hits.values())-hits['valid'])
+if sys.argv[1:]==['live']:
+    src=Path('residual.py').read_text()
+    for label,key,mut,why in [
+        ('rhs','return -project(lambda u:residual(kind,u),w)','return project(lambda u:residual(kind,u),w)','rhs'),
+        ('factor4','inc(d,k,-c if s==4 else c)','inc(d,k,c)','support'),
+        ('scaling','return project(lambda u:residual(kind,u,A),w)','return 76*project(lambda u:residual(kind,u,A),w)%81','average')]:
+        if src.count(key)!=1:raise SystemExit(label+' ambiguous site')
+        Path('mut.py').write_text(src.replace(key,mut))
+        p=subprocess.run([sys.executable,'-B','-c',
+            'import mut,sys;sys.modules["residual"]=mut;import make'],capture_output=True,text=True,check=True)
+        test(label,p.stdout,why)
+        print('producer mutation',label,'rejected',why)
+END903
+cat > rows.py <<'END903'
+from formula import *
+import sys,subprocess,hashlib,struct
+from pathlib import Path
+def run():
+    data=Path('Wselect').read_bytes()
+    need(hashlib.sha256(data).hexdigest()=='31336a2ce2a913741cbe9737b7e38ece8762d8b7ace0bb9faa0b78732e1a1748','selector')
+    rows=data.decode().splitlines()
+    need(len(rows)==40023 and len(set(rows))==40023,'rows')
+    vals=Path('Wvalues').read_bytes()
+    need(len(vals)==len(rows) and vals[15]==35 and vals[1081]==40,'selected rhs')
+    need(rows[15]=='W 0 1 232 458 458' and rows[1081]=='W 1 2 234 458 458','anchors')
+    old=Path('replay/stage1').read_text().splitlines()
+    need(old[169184]==rows[15],'stage1')
+    old=dict(zip(old,Path('replay/data.bin').read_bytes(),strict=True))
+    both=[(v,old[n]) for n,v in zip(rows,vals,strict=True) if n in old]
+    need(len(both)==1377 and all(a==b for a,b in both),'shared rhs')
+    proc=subprocess.Popen(['./matrix','Wselect','Wvalues'],stdout=subprocess.PIPE,text=True)
+    v=Counter();digest=hashlib.sha256()
+    for i,(name,line) in enumerate(zip(rows,proc.stdout,strict=True)):
+        w=list(map(int,name.split()[1:]))
+        slots=[j for j,k in enumerate(w) if k<458]
+        a,b,c=slots
+        need(a==0 and max(w[a],w[b])<229<=w[c]<458,'shape')
+        e=b-a-1,c-b-1,4-c
+        f=formula(w[a],w[b],w[c]-229,e)
+        terms=line.split();need(len(terms)%2==0,'pair')
+        full={}
+        for key,value in zip(terms[::2],terms[1::2]):
+            u=tuple(int(key).to_bytes(5,'big'))
+            need(u not in full and int(value)!=0,'column')
+            full[u]=int(value)
+        x={w:k for w,k in full.items() if w.count(N)==2}
+        if f!=x:
+            print('mismatch',i,name,e,list(set(f.items())^set(x.items()))[:5],flush=True)
+            proc.terminate();proc.wait();raise ValueError('row')
+        v[e]+=1;v['terms']+=len(x)
+        digest.update(struct.pack('>II',i,len(f)))
+        for u,h in sorted(f.items()):digest.update(struct.pack('>5Bi',*u,h))
+    need(proc.wait()==0,'matrix exit')
+    need(digest.hexdigest()=='3c3acdb7ef884444c8a5119174ba075f750993a9344efbf784f977646fdb3db0','digest')
+    print('stage1 overlaps',len(both))
+    print('ordered rows',len(rows),v,'sha256',digest.hexdigest())
+if __name__=='__main__':run()
+END903
+cat > anchor.json <<'END903'
+{"schema":"astra-w2/1","rows":[[[0,1,232,458,458],35,[32,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2],[[0,1,229,3,229,1],[0,1,229,114,229,1],[0,1,229,116,229,1],[0,1,229,227,229,1],[0,1,229,229,3,-1],[0,1,229,229,114,-1],[0,1,229,229,116,-1],[0,1,229,229,227,-1],[0,229,1,3,229,1],[0,229,1,116,229,1],[0,229,1,229,3,-1],[0,229,1,229,116,-1],[0,229,229,1,3,-1],[0,229,229,1,116,-1],[0,229,229,3,1,1],[0,229,229,3,2,-1],[1,0,229,114,229,1],[1,0,229,116,229,1],[1,0,229,229,114,-1],[1,0,229,229,116,-1],[1,116,229,0,229,-1],[1,116,229,229,0,1],[1,229,0,114,229,1],[1,229,0,229,114,-1],[1,229,229,0,114,-1],[1,229,229,114,0,1],[229,0,1,3,229,1],[229,0,1,229,3,-1],[229,0,229,1,3,-1],[229,0,229,3,1,1],[229,229,0,1,3,-1],[229,229,0,3,1,1],[229,229,3,0,1,1],[229,229,3,1,0,-1]],[[[229,229,0,1,3],-1,65,51,19,[13,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2],[51,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2]],[[229,229,0,3,1],1,16,19,51,[51,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2],[13,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2]],[[0,1,229,229,227],-1,65,51,19,[13,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2],[51,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2]],[[227,226,229,229,0],-1,65,51,19,[13,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2],[51,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2]],[[229,229,0,1,4],0,0,35,35,[32,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2],[32,0,80,69,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2]],[[229,229,0,8,24],1,16,19,51,[32,0,80,50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2],[32,0,80,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,75,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,54,6,0,2]]]],[[1,2,234,458,458],40,[48,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45],[[1,2,229,5,229,1],[1,2,229,226,229,1],[1,2,229,229,5,-1],[1,2,229,229,226,-1],[1,226,229,2,229,-1],[1,226,229,225,229,-1],[1,226,229,229,2,1],[1,226,229,229,225,1],[1,229,2,5,229,1],[1,229,2,229,5,-1],[1,229,226,225,229,-1],[1,229,226,229,225,1],[1,229,229,2,5,-1],[1,229,229,5,2,1],[1,229,229,225,226,-1],[1,229,229,226,225,1],[3,4,229,228,229,1],[3,4,229,229,228,-1],[3,228,229,4,229,-1],[3,228,229,227,229,-1],[3,228,229,229,4,1],[3,228,229,229,227,1],[3,229,228,227,229,-1],[3,229,228,229,227,1],[3,229,229,227,228,-1],[3,229,229,228,227,1],[229,1,2,5,229,1],[229,1,2,229,5,-1],[229,1,229,2,5,-1],[229,1,229,5,2,1],[229,229,1,2,5,-1],[229,229,1,5,2,1],[229,229,5,1,2,1],[229,229,5,2,1,-1]],[[[229,229,1,2,5],-1,65,56,24,[29,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45],[67,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45]],[[229,229,1,5,2],1,16,24,56,[67,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45],[29,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45]],[[1,2,229,229,226],-1,65,56,24,[29,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45],[67,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45]],[[226,225,229,229,1],-1,65,56,24,[29,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45],[67,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45]],[[229,229,1,2,6],0,0,40,40,[48,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45],[48,50,14,71,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45]],[[229,229,8,16,40],1,16,24,56,[48,50,14,52,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45],[48,50,14,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,80,0,0,0,0,0,0,0,0,0,0,0,0,0,0,63,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,79,19,23,45]]]]]}
+END903
+cat > lower.b64 <<'END903'
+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
+X6MkwZxvgX9WgxXHjzSt/wHOQSpm
+END903
+cat > W.sha256 <<'END903'
+5686d3e7bf18f2a38c6ff62a999ce8ace9ac059e6028ff8bdbbe5b3352fafcf8  formula.py
+17efeca7e00e22ef4b7fa26f1b500f448467bcbd04cc1cf648ec80cc2b92e7c5  tiny.py
+742210bce310efc99e89184d6fea9b96e0efa2bbcbf77b1d52bdd9cbaa3c73fd  check.py
+ff6bae852e81bc1985c405d85d6e4d890e15e0a542811f3277820a2db0c6b9b6  make.py
+2298a9ae1fbdedc90589292e208feae85106dce3adce8d197ba1fe5164446afd  neg.py
+2c475d717374d1aa0b89e82107eab1aa316b2db4d222e88df029bedce4b7d618  rows.py
+b95e6e6be193407a59b249ae61fff56dc62220f4fe74664ca78b5f0a75d97de0  anchor.json
+ba08f4c67e36dbb0419014af9ba5bd6bb3557fef39c446e730fa1e7aadfafb10  lower.b64
+END903
+shasum -a 256 -c W.sha256
+"$py" -B check.py <anchor.json
+"$py" -B tiny.py
+if test "${1:-quick}" = quick; then
+    "$py" -B neg.py
+    exit 0
+fi
+"$py" -c 'import sys;sys.exit(int(sys.version_info[:2]!=(3,12)))'
+base=c33da682c7e93d6f0bd82a9ff717ecf9c42aea51
+git -C "${REPO:?absolute repo path}" show "$base:sol/sol_reply_163_onboarding_astra_delta.md" >origin.md
+awk '/^# BEGIN DELTA903A$/{p=1}p{print}/^# END DELTA903A$/{exit}' origin.md >A.sh
+awk '/^# BEGIN DELTA903C$/{p=1}p{print}/^# END DELTA903C$/{exit}' origin.md >C.sh
+awk '/^cat > select.cpp /{p=1;next}p&&/^END903$/{exit}p{print}' origin.md >select.cpp
+shasum -a 256 -c - <<'PIN'
+3d73060e2f008559814b285d609dd36eb57c7c2ead8b228748d5cfed5a399fd5  A.sh
+43acfa4f34162d5f0c51031ec3afa280aabc7f01c58362000918fc88d07358ef  C.sh
+5cc1b913be856bbeb3e448b2d2077319dd6b2eee0bee5e71c19650fc30bb0be1  select.cpp
+PIN
+if test -z "${INPUT903:-}"; then
+    mkdir a
+    (cd a && sh ../A.sh)
+    INPUT903="$PWD/a"
+fi
+(cd "$INPUT903" && shasum -a 256 -c - <<'PIN'
+a67d1a57a8a7b34bb9ac2bb88e9e52b8885c3a5bdb05a3e2e75a5e1d15497637  freeze.sha256
+b3bff9c4daa546745dcf4e42dc6d74b8fa5e28dcb2e22c7e7da799bce085b148  stage1.sha256
+0e353fa85229378770a160d3d12af8709f8f8e6d3e8810e832f016a42092125d  lowq
+PIN
+shasum -a 256 -c freeze.sha256
+shasum -a 256 -c stage1.sha256)
+for i in lowq h4-??? residual.py matrix.cpp engine.cpp h.cpp;do
+    for j in "$INPUT903"/$i;do ln -s "$j" .;done
+done
+"$py" - <<'PY'
+import hashlib
+h=hashlib.sha256()
+for i in range(230):
+    with open('h4-%03d'%i,'rb') as f:h.update(f.read())
+if h.hexdigest()!='b697b46b3303cf3aca50fa0dafc1169ad0aacbdccba6585b0df85b087b8f8562':raise SystemExit('h4')
+PY
+"$py" -B make.py >new.json
+cmp anchor.json new.json
+cmp ref.bin lower.bin
+"$py" -B neg.py live
+mkdir replay
+export FILE="$PWD/origin.md"
+(cd replay && sh ../C.sh)
+for t in matrix select engine;do clang++ -std=c++17 -O3 -ftrapv "$t.cpp" -o "$t";done
+./select
+./engine Wselect Wvalues 8
+shasum -a 256 -c - <<'PIN'
+31336a2ce2a913741cbe9737b7e38ece8762d8b7ace0bb9faa0b78732e1a1748  Wselect
+c9e00fcd46b9d50d63e1600dfaae4a275d069ee66451b900850b4150c7b900b9  Wvalues
+PIN
+"$py" -B rows.py
+# END DELTA904W
+~~~
+
+**記帳。** astra/delta904-w-control-20261220、基点 c33da682c7e93d6f0bd82a9ff717ecf9c42aea51。ローカル実行のみ。新規 GHA・run ID なし。
+
+**v220 内進捗**　CLOSED の追加なし。ADVANCED は W 二文字の符号と対照、入力の切り出し、Z 二文字の列生成。UNCHANGED は (901.12) 全域・δ・ℓ UNKNOWN、A0 actual 0/1、grade 2 NOT_DECIDED、その他の完了数。前提パッケージ相対の candidate、独立審査前、verified=false。
+
+CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; DELTA900=W_ONE_TWO_SATURATED_RANK40023_PAPER_SYMBOLIC_PURE_RESIDUAL_UNKNOWN; DELTA899_REVIEW=PASS_PACKAGE_RELATIVE; DELTA901=FIFTH_YYTTT_INSERTION_C3_REDUCTION_PAPER_SYMBOLIC_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA900_REVIEW=PASS_PACKAGE_RELATIVE; DELTA902=CLASS4_DENSE_MOD81_RESIDUAL_ORACLE_8751_ROWS_CANDIDATE_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA903A=FROZEN_353292_ROWS_TWO_PARTIAL_REPLAYS_GLOBAL_UNKNOWN; DELTA903B=644520_ROWS_RANK241823_PARTIAL_CANDIDATE_GLOBAL_UNKNOWN_CUBIC_STEP0; DELTA904=R4_NECESSARY_200_P70_MOD81_PARTIAL_GLOBAL_UNKNOWN; DELTA904W=W2_CONTROLS_CANDIDATE_GLOBAL_UNKNOWN; verified=false
+
 AUDIT_163_VERDICT: 条件付き
