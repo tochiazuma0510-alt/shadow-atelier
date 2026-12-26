@@ -78105,3 +78105,154 @@ cat check
 END905FILE
 # END DELTA905P
 ~~~
+
+#### 数値予測の固定　$Y=X\cup I_{23}$
+
+手順登録 018aa34c12f3ad2e38231f491c4bdd4962661f7b の後、通常消去を開始する前の記録。旧1,810,691行、追加211,881行、合計2,022,572行。追加単独純階数211,881。共有純列313,010、専用単元149,612、境界62,269、純一致18,420。混合単元184。共通値は法3で18,393、法9から戻るもの18,357。予測する五整数を次で固定する。
+
+|法3左核|旧93からの残存|消滅|新生|例外次元|
+|---:|---:|---:|---:|---:|
+|118,067|72|21|36|108|
+
+下の kernel は ctstage/projX_0 から 92 の順に旧例外基底を取り、消滅する関係を法3の簡約階段形で並べたもの。1行93文字、各行末に LF。予測後の変更をしない。通常消去との比較は数とこの部分空間の双方で行う。斉次計算であり、この時点で Y の新生分の内積は未判定。全域・δ・ℓ は UNKNOWN。
+
+~~~sh
+# BEGIN DELTA905F
+set -eu
+cat >prediction <<'END905FILE'
+survive 72 die 21 born 36 e 108 relations 992c2d98c9bb43df780d3da76aa5331df05400721d903545a9469f516e6efc4c
+END905FILE
+cat >kernel <<'END905FILE'
+000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000
+END905FILE
+cat >Yproof <<'END905FILE'
+5eb952f9b51615dd334c96e6e060e5d691dece031087f2e71e13625472e650c5  Y/cert
+bb737decd95330087be59d3b882576caffb6599f4be62e22b3a3433350a35fc7  Y/ob
+992c2d98c9bb43df780d3da76aa5331df05400721d903545a9469f516e6efc4c  Y/kernel
+df5131dd4f2d1f99af87c654ec97ba3934b029729fbfd61b806ccfed136e5f40  Y/image
+3b4fa75263f7d15950011b10f8267992101ec72e032f6f17bae6d6c2096edf72  Y/result
+45810aa2fcbf9d844dfaf36fcb494f062b30a7bb612d3f7e3745689eb1d26efc  Y/check
+END905FILE
+cat >finger.py <<'END905FILE'
+"""Read a forward map on the 93 old generators, return canonical relations on them."""
+from pathlib import Path
+import sys,hashlib
+def rref(rows):
+    r=[w.copy() for w in rows]
+    i=0
+    for j in range(len(r[0])):
+        k=next((k for k in range(i,len(r)) if r[k][j]),None)
+        if k is None: continue
+        r[i],r[k]=r[k],r[i]
+        r[i]=[v*r[i][j]%3 for v in r[i]]
+        for l in range(len(r)):
+            if l!=i and r[l][j]:
+                r[l]=[(v-r[l][j]*u)%3 for v,u in zip(r[l],r[i])]
+        i+=1
+    return r[:i]
+def read(name):
+    path=Path(name)
+    ids=[int(line.split(b' ',1)[0]) for line in open(path/'comb','rb')]
+    assert len(ids)==len(set(ids))
+    ids={j:i for i,j in enumerate(ids)}
+    c=(path/'cert').open()
+    n,m,d=map(int,next(c).split())
+    assert n==len(ids)
+    units=[int(next(c).split()[0]) for _ in range(m)]
+    assert units[:157]==[ids[-j-1] for j in range(157)]
+    free={};t={}
+    for line in c:
+        i,k,nz,*terms=map(int,line.split())
+        coeff=dict(zip(terms[::2],terms[1::2],strict=True))
+        assert len(coeff)==nz and coeff[i]==1
+        if k>=0:free[i]=len(free)
+        else:t[i]=coeff
+    assert len(t)+len(free)+m==n
+    trans=[]
+    for j in range(93):
+        i=ids[-158-j]
+        if i in free:r=[int(l==i) for l in free]
+        else:r=[-t[i].get(l,0)%3 for l in free]
+        trans.append(r)
+    killed=[v[len(free):] for v in rref([w+[int(j==k) for k in range(93)] for j,w in enumerate(trans)]) if not any(v[:len(free)])]
+    assert len(killed)+len(rref(trans))==93
+    data=''.join(''.join(map(str,r))+'\n' for r in killed)
+    print('survive',93-len(killed),'die',len(killed),'born',len(free)-93+len(killed),'e',len(free),'relations',hashlib.sha256(data.encode()).hexdigest())
+    (path/'kernel').write_text(data)
+    (path/'image').write_text(''.join(''.join(map(str,r))+'\n' for r in trans))
+    return data
+if __name__=='__main__':
+    assert len(set(read(t) for t in sys.argv[1:]))==1
+END905FILE
+cat >ordinary.py <<'END905FILE'
+from pathlib import Path
+import sys
+p=Path(sys.argv[1],'union.cpp').read_text()
+# Original Delta904 full pure pivot loop through rank, with no interface or new-side reduction.
+p=p[:p.index('    ofstream out("tail");')]
+p=p.replace('    Sparse x(countcol),rev(countcol),y(inputs.size());','    Sparse x(countcol);')
+p=p[:p.index('    auto back=')]+p[p.index('    vector<Pairs> paths;'):]
+post=Path('interface.inc').read_text()
+p=p+'''
+    int a=0;
+    while(a<int(inputs.size()) && inputs[a].level<last)++a;
+    vector<int> refs;vector<Pairs> rel;
+    for(int l=0;l<(int)dep.size();l++)if(inputs[dep[l]].level==last){
+        rel.emplace_back(std::move(paths[l]));refs.push_back(dep[l]);
+    }
+    cerr<<"new "<<refs.size()<<" old null "<<dep.size()-refs.size()<<" sec "<<now()<<endl;
+    auto& p=pivot;
+'''+post[post.index('    vector<Pairs> old;'):]
+Path('ordinary.cpp').write_text('#include <thread>\n#include <charconv>\n'+p)
+END905FILE
+cat >run.sh <<'END905FILE'
+set -eu
+: "${O:?}" "${PYTHON:?}"
+case "$1" in
+    I) n=21;JOBS=5;;
+    C) n=36;JOBS=5;;
+    Y) n=37;JOBS=7;;
+    ordinary) n=37;JOBS=7;;
+    *) exit 1;;
+esac
+export JOBS
+if test "$1" = ordinary;then
+    "$PYTHON" ordinary.py "$O"
+    clang++ -std=c++17 -O3 -ftrapv -I"$O" ordinary.cpp -o plain
+    mkdir ordinary
+    cd ordinary
+    ln -s ../Y/carry ../Y/scope ../Y/delta .
+    ln -s "$O"/Wselect "$O"/Wvalues .
+    ln -s "$O"/fast mix
+    /usr/bin/time -l ../plain "$n" <scope 2>log
+else
+    cd "$1"
+    ../solo <delta 2>standalone
+    grep 'null 0 ' standalone
+    /usr/bin/time -l ../interface "$n" <scope 2>log
+fi
+/usr/bin/time -l sh ../final.sh >result 2>time
+cat result
+END905FILE
+# END DELTA905F
+~~~
