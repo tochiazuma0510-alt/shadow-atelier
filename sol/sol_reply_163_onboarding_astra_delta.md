@@ -99390,3 +99390,424 @@ fcc8c867d94f363bc933f72d7e1d01216fbb67c51533bee0bbf7ad38369a0365  shapes
 END905FILE
 # END DELTA905Z
 ~~~
+
+### F8.375 / Delta906 — 2026-12-26　旧消去表を再利用した一ブロック予測
+
+#### 1　通常消去前の固定
+
+基点は F8.374 最終版 5add87ffa3abcc0db1525bafe8a4f1bf5e8c0928。前提パッケージ相対の candidate、verified=false。$Z=Y\cup I_{24}$、旧 $Y$ の2,022,572行を先頭に残し、既存の六差ブロックを除いた $I_{24}$ の追加8,277ブロック228,930行を段38として末尾に足す。計2,251,502行。前段と同じく、六差の正規化後の多重集合が等しければ同じブロック。親の版、列、符号、基底を固定し、配列添字は0始まり。これは全域判定の一部分。
+
+$A=(A_p,A_m)$ は (901.12) の行を純列、混合列に分けたもの。$E_U=\ker_3(A_U^t)/\operatorname{red}_3\ker_9(A_U^t)$ とする。$Y$ の純消去の階段と係数経路は一度だけ再構成して保存。F8.374 の境界順序、分割7、id 全列を照合し、混合単元184、例外108に対応する補正前の純関係だけを再生。例外代表は親 ob の混合単元補正を含む同じ108本、順序も ob 通り。旧側で既に持ち上がった関係は零延長でも持ち上がるので省略できる。新規の純関係に対する法9補正には旧階段の全ピボットを使用する。
+
+旧代表 $y$ の整数代表を $\tilde y$ とし、$b(y)=(\tilde y^t A_p)/3$ を法3に落とし、さらに旧純行空間で割る。代表の取り方によらない線形写像となる。実際、3倍の変更は旧純行の和を足すだけで、法9に持ち上がる旧関係の像は零。新しい一ブロック $B$ だけで旧方向が消えるなら、$b(y)$ は $B$ の純行が張る像に入る。
+
+そこで旧階段の自由列に mt19937_64、seed 229906 で192座標を割り当て、逆代入で線形写像 $H$ を作った。全旧行で $H A_p^t=0$ を再代入、$H b(E_Y)$ の階数108を確認。各座標は一様分布を仮定しない。$H b(E_Y)\cap H\langle B_p\rangle$ が非零のブロックを取り、位数3作用で閉じ、その全行を採る。階数108なので、単独で非零の旧方向を消すブロックはこの試験を必ず通る。逆は射影による偶然の交叉や混合補正の失敗があり得る。二ブロックがそれぞれ $u,u+v$ を供給し旧障害が $v$ なら、$u,v$ 独立でも差で初めて消せる。これが単独試験の具体的な反例の型。
+
+交叉次元0が8,265組、1が12組。閉包後も12組、270行。fixed.idx の各行は追加ブロック番号、追加先頭行からのオフセット、連続行数、六差。親階段を再利用してこの範囲 $L$ だけを厳密に消去する。128行が専用ピボット、142照会から純関係51。混合を含めて $K_L=\ker(E_Y\to E_{Y\cup L})$ を求め、これを $K_Z=\ker(E_Y\to E_Z)$ の予測値とする。全範囲の通常消去はここまで未実施。
+
+~~~text
+direct replay 343 units 184 lifted 60 exceptional 99 terms 13009
+survive 99 die 9 born 0 e 99 relations b8cc14ea9e1791ae8c8c1e9d4f6a64b6540c496ee7595660fcb8ee735fb24ee9
+compressed 343 pure 51 mixed 184 D3 118118
+~~~
+
+predicted は $K_L$ の簡約行列を108桁の三進ベクトルで全行固定。$K_L\subset K_Z$ が零延長で従うので偽陽性が一つでもあれば実装か前提を再点検する。見落としは $\dim K_Z-\dim(K_L\cap K_Z)$、偽陽性は $\dim K_L-\dim(K_L\cap K_Z)$。新生は別項目 $\dim E_Z-108+\dim K_Z$、部分範囲での新生をそのまま外挿しない。通常消去は全行を親の ordinary.py で純消去し、旧単元と例外だけを同じ基底で受け取る。時刻は入力生成、旧階段再構成、射影選抜、候補厳密計算、通常計算、事後照合で区別する。新生を網羅できない候補計算の速さを全域判定の短縮率に算入しない。
+
+~~~sh
+# BEGIN DELTA906P
+set -eu
+cat >prepare906.sh <<'END905FILE'
+set -eu
+: "${REPO:?}" "${BASE:?}" "${PYTHON:?}"
+test ! -e "$BASE"
+mkdir "$BASE"
+cd "$BASE"
+git -C "$REPO" show 5add87ffa3abcc0db1525bafe8a4f1bf5e8c0928:sol/sol_reply_163_onboarding_astra_delta.md >reply
+for name in P F T Z;do
+    awk -v s="DELTA905$name" '$0=="# BEGIN "s {p=1; n++} p {print} $0=="# END "s {p=0; e++} END{if(n!=1||e!=1||p)exit 1}' reply >"$name.sh"
+    sh "$name.sh"
+done
+if test ! -s "$O/ctstage/next";then
+    test "$O" = "$BASE/replay/R"
+    mkdir replay
+    (cd replay && sh ../prepare.sh)
+fi
+shasum -a 256 -c frozen
+shasum -a 256 -c bundle.sha
+r=$PWD
+(cd "$O" && shasum -a 256 -c "$r/sources" && shasum -a 256 -c "$r/aux")
+sed '/^ln -s /,$d' small905.sh >scope905.sh
+sh scope905.sh
+cp "$O/ctstage/next" Y/carry
+"$PYTHON" archive905.py open >observed
+cmp observed data905
+for src in ordinary solo;do
+    "$PYTHON" "$src.py" "$O"
+    out=plain
+    if test "$src" = solo;then out=solo;fi
+    clang++ -std=c++17 -O3 -ftrapv -I"$O" "$src.cpp" -o "$out"
+done
+END905FILE
+cat >parent.sha <<'END905FILE'
+9380fbcc0c9fa513f6ec1f816d03175e82ee02c64a34fb4d2266b061559982c1  Y/id
+5eb952f9b51615dd334c96e6e060e5d691dece031087f2e71e13625472e650c5  Y/cert
+bb737decd95330087be59d3b882576caffb6599f4be62e22b3a3433350a35fc7  Y/ob
+1162d6afe5b05cb8d2dda4cd941358b45ee3624f5caa72f74edc86370e56b6b8  Y/carry
+65706039c92884ffb64dc1ed1760322e297be2c486340d08e60884d7f54a9e20  Y/scope
+c9588ecc7328265010028a8aa1786ff79af3a9b83bd338b665932b0d8a6bb3fb  interface.inc
+3457b9430c5141a600e587e0806c1a3cd59c40733e0ffab9075f577c3464220c  ordinary.py
+3b3c26f91cf4114b74560baf512958dce4471224683af38bd2f43ed059c3bd30  final.sh
+374e4f5bb0de22426f3e4d5506c959ade83bac9a0d9de4fc4f0c5d9d34265265  finger.py
+577541e296d5e92c8c2071af41aacca1f81e9ae194dd3edbdce304ffc80736e8  fresh.py
+d0c39c3b9cdffb3b082fdb3426ddf8581a8ad67b73948a417ec92cad3678b2d3  score905.py
+END905FILE
+cat >scope.py <<'END905FILE'
+from pathlib import Path as P
+import os,sys
+sys.path.insert(0,os.environ["O"])
+from join import chunks
+from bgen import emit,ladder,move,group,S
+from contextlib import redirect_stdout
+parent=P(os.environ['BASE'],'Y','scope')
+def put(f,m,t,v):
+    f.write((' '.join(map(str,[38,t,len(v),*m]))+'\n').encode());f.writelines(v)
+if __name__=='__main__':
+    if sys.argv[1]=='add':
+        with open('i24','w') as f,redirect_stdout(f):emit(ladder(24))
+        seen=set();n=0
+        for l,t,m,j,v in chunks(parent,37):
+            assert m not in seen;seen.add(m);n+=len(v)
+        assert n==2022572
+        r=a=0
+        with open('delta','wb') as f:
+            for l,t,m,j,v in chunks('i24',24):
+                if m in seen:continue
+                assert l==24;seen.add(m);r+=len(v);a+=1
+                put(f,m,t,v)
+        print('Y, blocks added, rows added, total',n,a,r,n+r)
+    elif sys.argv[1]=='pick':
+        chosen=set(map(int,P('hits').read_text().split()))
+        data=list(chunks('delta',38))
+        names={m:i for i,(_,t,m,j,v) in enumerate(data)}
+        assert len(names)==len(data)
+        closed={names[group(tuple(sorted(move(data[i][2],h))))[0]] for h in [1,S,S*S%229] for i in chosen}
+        assert chosen<=closed
+        with open('picked','wb') as f,open('picked.idx','w') as ix:
+            for i in sorted(closed):
+                l,t,m,j,v=data[i]
+                put(f,m,t,v)
+                print(i,j,len(v),*m,file=ix)
+        print('blocks, picked after closure, rows',len(chosen),len(closed),sum(len(data[i][-1]) for i in closed))
+    else:raise ValueError
+END905FILE
+cat >old.sh <<'END905FILE'
+set -eu
+mkdir old
+"$PYTHON" buildold.py
+clang++ -O3 -std=c++17 -ftrapv -I"$O" buildold.cpp -o buildold
+cd old
+ln -s "$BASE"/Y/scope "$BASE"/Y/id "$BASE"/Y/cert "$BASE"/Y/ob "$BASE"/Y/carry .
+/usr/bin/time -l ../buildold <scope 2>log
+head -6 log
+shasum -a 256 next stairs
+END905FILE
+cat >buildold.py <<'END905FILE'
+from pathlib import Path as P
+import os
+B=P(os.environ["BASE"])
+s=(P(os.environ['O'])/'union.cpp').read_text().split('    Sparse x(countcol)')[0]+(B/'interface.inc').read_text()
+p=s[:s.index('    int threads=')]
+P('buildold.cpp').write_text(p+P('old.inc').read_text())
+END905FILE
+cat >old.inc <<'END905FILE'
+    assert(a==1810691 && b==211881 && oldnull==99831 && rel.size()==18420);
+    ofstream file("stairs",ios::binary);
+    auto put=[&](int i){file.write((char*)&i,4);};
+    put(countcol);put(inputs.size());put(inputs.size()-dep.size());
+    for(int i=0;i<countcol;i++)if(p[i].id>=0){
+        const auto& t=p[i];put(perm[i]);put(t.id);put(t.mult);
+        for(const Pairs* q:{&t.a,&t.path}){
+            put(q->size());for(auto [k,c]:*q){put(perm[k]);put(c);}
+        }
+    }
+    file.flush();assert(file);file.close();
+    map<int,int> which;
+    for(int j=0;j<(int)refs.size();j++)assert(which.emplace(refs[j],j).second);
+    ifstream ids("id");int v;
+    vector<int> labels;
+    while(ids>>v){assert(which.count(v));labels.push_back(v);}
+    assert(ids.eof()&&labels.size()==refs.size());
+    for(int t=0;t<7;t++){
+        int base=0;for(int s=0;s<t;s++)base+=(int(refs.size())+6-s)/7;
+        for(int j=t;j<(int)refs.size();j+=7)assert(labels[base+j/7]==refs[j]);
+    }
+    ifstream cert("cert"),ob("ob");int nr,m,d;cert>>nr>>m>>d;
+    assert(nr==18670&&m==184);
+    vector<int> taken;
+    string rest;
+    for(int i=0;i<m;i++){int r,j;cert>>r>>j;taken.push_back(r);}
+    while(getline(ob,rest)){istringstream ss(rest);int r;ss>>r;assert(ss);taken.push_back(r);}
+    assert(taken.size()==292);
+    ofstream next("next");next<<taken.size()<<'\n';
+    Sparse rev(countcol),y(inputs.size());
+    for(int r:taken){
+        int id=labels.at(r);
+        if(id<0){for(auto [j,c]:old.at(-1-id))y.add(j,c);}
+        else {
+            y.add(id,1);
+            for(auto [j,c]:rel.at(which.at(id)))rev.add(countcol-1-j,c);
+            int k;
+            while((k=rev.first())>=0){
+                const auto& t=p[countcol-1-k];int f=t.mult*rev.pop(k);
+                y.add(t.id,f);for(auto [j,c]:t.path)rev.add(countcol-1-j,f*c);
+            }
+        }
+        int i;Pairs row;
+        while((i=y.first())>=0)row.emplace_back(i,y.pop(i));
+        next<<row.size();
+        for(auto [k,c]:row){
+            next<<' '<<c;
+            for(int j=0;j<5;j++)next<<' '<<inputs[k].w[j];
+        }
+        next<<'\n';
+    }
+    next.flush();assert(next);
+    cerr<<"saved pivots and 292 selected generators, sec "<<now()<<endl;
+}
+int main(){init();prep(37);eliminate(37);}
+END905FILE
+cat >cache.hpp <<'END905FILE'
+#include <cassert>
+#include <vector>
+#include <sys/mman.h>
+#include <fcntl.h>
+#include <sys/stat.h>
+#include <unistd.h>
+struct Archive {
+    int fd;
+    size_t bytes;
+    const int *data;
+    std::vector<const int*> records;
+    Archive(const char* path){
+        fd=open(path,O_RDONLY);assert(fd>=0);
+        struct stat s; int ok=fstat(fd,&s);assert(ok==0);
+        bytes=s.st_size;data=(const int*)mmap(nullptr,bytes,PROT_READ,MAP_PRIVATE,fd,0);
+        assert(data!=MAP_FAILED&&bytes%4==0&&sizeof(int)==4);
+        assert(data[0]==8039448&&data[1]==2022572&&data[2]==1904321);
+        const int *v=data+3;
+        for(int i=0;i<data[2];i++){
+            records.push_back(v);v+=3;v+=1+2*(*v);v+=1+2*(*v);
+        }
+        assert(v==data+bytes/4);
+    }
+    ~Archive(){munmap((void*)data,bytes);close(fd);}
+};
+END905FILE
+cat >scan.cpp <<'END905FILE'
+#include "initial.hpp"
+#include "cache.hpp"
+#include <random>
+struct Sig{
+    uint64_t a[3]{},b[3]{};
+    void add(const Sig& t,int c){
+        assert(c==1||c==2);
+        for(int k=0;k<3;k++){
+            uint64_t u=a[k],v=b[k],x=(c==1?t.a:t.b)[k],y=(c==1?t.b:t.a)[k];
+            uint64_t z=~(u|v),w=~(x|y);
+            a[k]=(u&w)|(x&z)|(v&y);
+            b[k]=(v&w)|(y&z)|(u&x);
+        }
+    }
+    int first()const{
+        for(int i=0;i<3;i++)if(a[i]|b[i])return 64*i+__builtin_ctzll(a[i]|b[i]);
+        return -1;
+    }
+};
+struct Space{
+    Sig rows[192];bool occupied[192]{};int n=0;
+    void insert(Sig v){
+        while(true){
+            int j=v.first();if(j<0)return;
+            int c=(v.a[j/64]>>(j%64)&1)?1:2;
+            if(occupied[j])v.add(rows[j],3-c);
+            else{occupied[j]=true;rows[j].add(v,c);n++;return;}
+        }
+    }
+};
+int main(){
+    init();prep(38);assert(inputs.size()==2251502);
+    vector<Sig> h(countcol);
+    {
+        mt19937_64 g(229906);
+        for(auto& x:h)for(int k=0;k<3;k++){x.a[k]=g();x.b[k]=g()&~x.a[k];}
+        Archive data("old/stairs");
+        for(auto it=data.records.rbegin();it!=data.records.rend();it++){
+            const int* v=*it;int k=v[0],n=v[3];assert(n&&v[4]==k&&v[5]==1);
+            h[k]=Sig();
+            for(int j=1;j<n;j++)h[k].add(h[v[4+2*j]],3-v[5+2*j]);
+        }
+    }
+    auto score=[&](int r){
+        Sig s;for(auto [j,c]:inputs[r].a)if(c%3)s.add(h[j],c%3);
+        return s;
+    };
+    unordered_map<K,int> lookup;
+    for(int i=0;i<2022572;i++){
+        assert(score(i).first()<0);
+        assert(lookup.emplace(pack(inputs[i].w),i).second);
+    }
+    cerr<<"old rows annihilated "<<lookup.size()<<" sec "<<now()<<endl;
+    ifstream in("old/next"),cert("old/cert"),ob("old/ob");
+    int m,l,r,d;in>>m;cert>>l>>r>>d;assert(m==292&&r==184);
+    vector<int> ix;
+    for(int j=0;j<184;j++){int i,k;cert>>i>>k;ix.push_back(i);}
+    map<int,Pairs> obrows;
+    for(int j=0;j<108;j++){
+        int i,k,b;ob>>i>>k>>b;ix.push_back(i);
+        while(b--){int a,c;ob>>a>>c;obrows[i].emplace_back(a,c);}
+    }
+    vector<Pairs> rec(18670);
+    for(int i:ix){
+        int k;in>>k;
+        while(k--){int c;Word w{};in>>c;for(int j=0;j<5;j++)in>>w[j];
+            assert(in&&c>=1&&c<=2);rec.at(i).emplace_back(lookup.at(pack(w)),c);}
+    }
+    Space defects;vector<unsigned char> z(countcol);
+    for(int j=184;j<292;j++){
+        vector<int> seen;
+        for(auto [a,c]:obrows.at(ix[j]))for(auto [idx,w]:rec.at(a))
+            for(auto [k,v]:inputs[idx].a){
+                z[k]=(z[k]+c*w*v)%9;seen.push_back(k);
+            }
+        Sig s;
+        for(int k:seen)if(z[k]){assert(z[k]%3==0);s.add(h[k],z[k]/3);z[k]=0;}
+        defects.insert(s);
+    }
+    cout<<"pure signatures of 108 old obstructions have rank "<<defects.n<<endl;
+    ifstream f("delta");ofstream hits("hits");
+    int pos=2022572,blocks=0,match=0,rows=0;map<int,int> hist;
+    while(f>>l>>r>>m){
+        assert(l==38);int v;for(int i=0;i<6+6*m;i++)f>>v;assert(f);
+        Space block,joined=defects;
+        for(int i=0;i<m;i++){Sig s=score(pos++);block.insert(s);joined.insert(s);}
+        int t=block.n+defects.n-joined.n;assert(t>=0);
+        hist[t]++;
+        if(t){hits<<blocks<<'\n';match++;rows+=m;}
+        ++blocks;
+    }
+    assert(f.eof()&&pos==(int)inputs.size());
+    cout<<"blocks "<<blocks<<" hits "<<match<<" rows "<<rows<<" sec "<<now()<<endl;
+    for(auto [i,n]:hist)cout<<"intersection "<<i<<" count "<<n<<endl;
+}
+END905FILE
+cat >cached.py <<'END905FILE'
+from pathlib import Path as P
+import os
+B=P(os.environ['BASE'])
+s=(P(os.environ['O'])/'union.cpp').read_text().split('    Sparse x(countcol)')[0]+(B/'interface.inc').read_text()
+s=s[:s.index('    for(int i:order)if(inputs[i].level<last){')]+"""
+    a=2022572;
+    dep.resize(118251,-1);
+    {
+        Archive data("../old/stairs"); int previous=-1;
+        for(auto v:data.records){
+            int k=inv[v[0]]; assert(k>=cut&&k>previous);previous=k;
+            auto&t=p[k];t.id=v[1];t.mult=v[2];v+=3;
+            for(Pairs* w:{&t.a,&t.path}){
+                int n=*v++;w->reserve(n);
+                while(n--){w->emplace_back(inv[v[0]],v[1]);v+=2;}
+            }
+            assert(t.a.front()==make_pair(k,1));
+        }
+    }
+"""+s[s.index('    cerr<<"old "'):];P("cached.cpp").write_text('#include <thread>\n#include <charconv>\n#include "cache.hpp"\n'+s)
+s=(B/'finger.py').read_text().replace('93','108').replace('157','184').replace('158','185')
+s=s.replace('    assert len(ids)==len(set(ids))','''    assert len(ids)==len(set(ids))
+    (path/'id').write_text(''.join(str(i)+chr(10) for i in ids))''').replace("    (path/'kernel')","    print('compressed',n,'pure',n-292,'mixed',m,'D3',118251+n-292-m)\n    (path/'kernel')")
+P('finger906.py').write_text(s)
+P('finish.sh').write_text((B/'final.sh').read_text().split('"$PYTHON" ../result.py')[0])
+END905FILE
+cat >run.sh <<'END905FILE'
+set -eu
+export JOBS=7
+mkdir "$1"
+if test "$1" = pilot;then
+    cat "$BASE/Y/scope" picked >pilot/scope
+    exe=../cached
+else
+    test "$1" = ordinary
+    ln -s ../whole ordinary/scope
+    exe="$BASE/plain"
+fi
+cd "$1"
+ln -s ../old/next carry
+ln -s ../delta "$O"/Wselect "$O"/Wvalues .
+ln -s "$O"/fast mix
+/usr/bin/time -l "$exe" 38 <scope 2>log
+/usr/bin/time -l sh ../finish.sh >result 2>time
+cat result
+cd ..
+"$PYTHON" finger906.py "$1"
+END905FILE
+cat >predict906.sh <<'END905FILE'
+set -eu
+export LC_ALL=C
+: "${BASE:?}" "${O:?}" "${PYTHON:?}"
+(cd "$BASE" && shasum -a 256 -c "$OLDPWD/parent.sha")
+"$PYTHON" scope.py add
+sh old.sh
+sed '/^void eliminate(/,$d' "$O/union.cpp" >initial.hpp
+clang++ -std=c++17 -O3 -ftrapv -I"$O" scan.cpp -o scan
+cat "$BASE/Y/scope" delta >whole
+/usr/bin/time -l ./scan <whole >scan.out 2>scan.time
+"$PYTHON" scope.py pick
+cmp picked.idx fixed.idx
+"$PYTHON" cached.py
+clang++ -std=c++17 -O3 -ftrapv -I"$O" cached.cpp -o cached
+/usr/bin/time -l sh run.sh pilot >pilot.out 2>pilot.time
+cmp pilot/kernel predicted
+shasum -a 256 -c predict.sha
+END905FILE
+cat >fixed.idx <<'END905FILE'
+1875 48156 36 1 4 5 14 215 219
+1876 48192 36 1 16 49 196 197 228
+1877 48228 36 3 48 130 133 147 226
+3294 92184 18 1 9 14 215 224 224
+3295 92202 18 1 1 43 44 183 186
+3296 92220 18 3 3 91 100 129 132
+4629 128484 18 1 111 111 116 124 224
+4630 128502 18 1 1 30 65 165 196
+4631 128520 18 1 73 74 74 77 159
+6882 191688 18 3 7 14 219 222 222
+6883 191706 18 1 1 65 165 227 228
+6884 191724 18 1 73 74 74 81 155
+END905FILE
+cat >predicted <<'END905FILE'
+000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000100000002000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000
+END905FILE
+cat >predict.sha <<'END905FILE'
+417eabf00ed200103ce4d9ea5673d94a8fbaccf876cd69abcaf4ac045ebfab7e  i24
+a5d4be6dc85d3a9db7c656c1c5b6d88010019891835e369a3b8cbe8fef5e9f84  delta
+f9391a203f07d216ae43a596e8da2679b693d403f3507dd4e75480f11c0e0eab  whole
+58e620f9d4dc9e15efaa7cdee628e88de3bc7ae97108996aa877c19a0073450e  old/stairs
+9c37430ec86ba4a4a1c34b3b61dce0fd7d206e76330f1e35b0bc148fecf008b4  old/next
+64329c1d663c6b19dd4264329fb630ff89d246e8ab4e96c34be672e63bfb9d77  hits
+121cc8cd2f6cb5b9093b2666ff1db5d19aca0e3205426b21b2c39ecf5a961699  picked.idx
+4146294be499b03dbb21bff26d3c763dbc6a33a1b8c5e2bc1f8577a299bc0ddc  picked
+c0abf396fdb36787fafb4d1d1f100d54e70b446df527406e6c661af075b40c64  pilot/cert
+474d6571d1c504b37d4f605ab64a89c92fc035dda67c8f4a9e4ab69be7f198ef  pilot/ob
+b8cc14ea9e1791ae8c8c1e9d4f6a64b6540c496ee7595660fcb8ee735fb24ee9  pilot/kernel
+2dd387c4b5e369b8b99984e2276052b245afc67c9d58bee2c4676cb445fbf7a4  pilot/image
+054d993a05b931ede3c947f71695e91d103293ec30a3fdc9dd87bfdd4629446f  pilot/id
+d146fe87689f9ddf79c569d4edd06fc3dc0ddabda0e3bade39c196894c1debae  pilot/check
+END905FILE
+# END DELTA906P
+~~~
