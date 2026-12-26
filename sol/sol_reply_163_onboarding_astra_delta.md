@@ -78256,3 +78256,748 @@ cat result
 END905FILE
 # END DELTA905F
 ~~~
+
+#### 1　共有条件の階数と持ち上げ
+
+行集合を互いに素な旧側 $A$、追加側 $B$ に分け、同じ文字で整数係数行列も表す。入力は同じ有限自由 $\mathbf Z_3$ 加群。行加群を $S_n=\operatorname{im}(A^t\bmod 3^n)$、$T_n=\operatorname{im}(B^t\bmod 3^n)$、共通値を
+$$H_n=\operatorname{red}_3(S_n\cap T_n)$$
+と書く。$E_A$ などは F8.373 の法3左核を法9から戻る左核で割った空間。以下は有限行列についての証明案。算術的な右辺の仮定は不要。
+
+$$
+ E_A\oplus E_B\longrightarrow E_{A\cup B}\longrightarrow H_1/H_2\longrightarrow0,
+ \qquad H_1/H_2\simeq (3S_2\cap3T_2)/3(S_2\cap T_2).              \tag{905.1}
+$$
+
+左の写像は零延長の和。法3の左関係 $(a,-b)$ に共通値 $A^ta=B^tb$ を対応させる。全射で、共通値零は両側の内部関係の和。法9から還元された関係の共通値はちょうど $H_2$ だから、商を取ればよい。最後は $v\mapsto3\tilde v$。純行だけで追加側が独立なら $E_B=0$。このとき右端の次元が旧像を法とした新生数である。
+
+$W_A=\{v:3\tilde v\in S_2\}$ とすると、$E_A\to W_A/S_1$ は $a\mapsto A^t\tilde a/3\bmod3$ による同型。持ち上げを替えた差が $S_1$、値がこの空間に入れば3倍の補正ができる。全射は定義から従う。合併による旧像の消滅は
+$$
+ \ker(E_A\to E_{A\cup B})\simeq
+ (W_A\cap T_1)/(S_1\cap T_1).                               \tag{905.2}
+$$
+実際、$W_A$ の値が $S_1+T_1$ に入ることが消滅と同値であり、$S_1\subset W_A$。単なる次元差では消滅と新生が相殺してしまう。
+
+**二階テンソルのランク。** 局所的に解ける法3右辺 $b\in\operatorname{im}\bar A,c\in\operatorname{im}\bar B$ 全てを二つの添字とする。$M_n(b,c)$ は $Az=3^{n-1}\tilde b, Bz=3^{n-1}\tilde c\pmod{3^n}$ が同じ $z$ で解ける時に1、それ以外は0。任意の体上で
+$$
+ \operatorname{rank}M_n=3^{\dim H_n},\qquad
+ \log_3(\operatorname{rank}M_n/\operatorname{rank}M_{n+1})
+ =\dim(H_n/H_{n+1}).                                        \tag{905.3}
+$$
+局所解 $x_b,x_c$ の $H_n$ への評価をラベルにする。$H_n\subset S_1\cap T_1$ だから解の選択には依存せず、全てのラベルが現れる。二ラベルが等しい条件は法 $3^n$ の左関係全てで右辺を殺す条件に等しい。これが可解性と同値なことは Smith 形で各対角について確かめられる。従ってラベルごとの全1ブロックとなる。巨大な $M_n$ を出力する必要はない。このランクは全局所右辺を変えたときの量で、指定した一右辺の可否や実行時間の下界ではない。
+
+**整数までの条件。** $H_1\supset H_2\supset\cdots$ の共通部分は整数上の共通値の法3還元。各段の原像対を $\mathbf Z_3$ 上の閉集合として取り、入れ子とコンパクト性を使う。より具体的には $[A^t,-B^t]$ の非零 Smith 係数の最大3進付値が $v$ なら $n>v$ で整数核の還元しか残らない。全零の場合は初段から一定。$A=(1,0), B=(1,9)$ は階数列 $3,3,1$。隣接二段が同じでも停止できない。(905.3) の右辺は精度とともにスケールさせており、固定した整数右辺での所属と混同しない。導手229の $\delta$ には (901.13–15) が別途必要。
+
+**復元の次数。** 有限巡回群の忠実な有限置換表現は、全ての二添字軌道テンソルを個別に固定する置換群として復元できる。各軌道を長さ $m_i$ の巡回集合とすれば、対角と一歩の有向辺を保存する置換は各軌道上の並進 $a_i$。異なる軌道の対の色を保存する条件は $a_i=a_j\bmod\gcd(m_i,m_j)$ で、一般の中国剰余定理により一つの並進に統合できる。一次だけの安定化群は各軌道の対称群の直積。導手229の $\Delta$ が $\mathbf F_{229}^{\times}/\{\pm1\}$ に正則に作用するときは次数2が最小。生成元6の有向辺114本だけでもよい。算術像をこの作用から決めたという主張は含まない。
+
+**小例。** tensor.py は上の有向閉路を114通りの起点で復元し、整数代表0–8の $2\times2$ 行列6,561個について、局所右辺全対の判定行列の法3階数を直接計算、法3・9・27の行加群の共通値数に一致。階数列 $(1,1,1),(3,1,1),(3,3,1),(3,3,3)$ が各5,265、864、190、242個。第三段の法27で初めて落ちる190例は、二段の一致だけで整数判定を止める規則への負の対照。
+
+#### 2　境界予測の実装と射程
+
+* 段別に点の純列を生成。法3で追加側にだけ出る純列を先頭に、旧側の純列順は旧段だけの規則で固定。旧入力は追加側を使わず階段化する。追加側はその専用列だけで先に単元を消す。残った照会の純支持が双方で非零の列だけであることを assert。混合39,333列は全て共有し得るものとして後から戻す。
+* 照会を支持数順に並べ、旧空間の商へ写す。旧ピボットの中身は不変。旧側で未使用のスロットに商のピボットを格納し、必要になった旧ピボットの消去を遅延する。照会ごとの相殺経路を原行へ戻す。法9では専用列上にも3の倍数が残るため、法3での境界ベクトルだけを保存する方式では足りない。両側の持ち上げの差を3で割って同じ階段で補正し、自由列への余りを保存。元の純列への再代入と余りの一致を全出力行で確認する。つまり境界の値に加え、各側の内部を消去する写像と法9への戻し方を使う。旧側の再構築費も時間に含める。
+* 旧左核で既に法9零のものは零延長できるので F8.372 §2 通り省略。旧混合単元と旧例外の生成行を合わせ、混合列を fast.cpp で再生成。speed.cpp は先に旧単元、次に旧例外の順を保ち、追加分を含めて全単元を決めてから3の倍数を消す。旧例外から先に独立方向を採る。verify.cpp が各法9関係と二種のピボットの可逆性を照合。共通値の次元は追加側独立のため新純関係数から混合単元増分を引いたもの。法9で共有できる次元はさらに新生を引く。
+* finger.py では旧単元を除く旧93本に関し、証明書の法9零行に現れた例外係数の負値を読み、独立ならその単位ベクトルを置く。これが写像になるのは、旧例外行で元々必要な旧単元補正が商で零となるからである。写像行列に単位行列を横に加えたものを行簡約し、左側零の行の右側を取得。kernel は旧基底順で簡約済みの消滅関係、各行は93桁の三進数字と改行。image は各旧基底の像。
+* 比較対象は通常の全純行消去。union.cpp の prep、並べ替え、入力順のピボット選択ループをそのまま使う。通常版は境界で並べ替えない。経路復元以降の並列化、親の旧情報、列生成・混合・証明書の再代入は共用。従って二順序の照合であり第三者の独立審査ではない。X の終点から未来の行を削った (904.11) による後ろ向きの計算は今回の予測に用いていない。
+
+#### 3　Stickelberger 型の余不変類
+
+$\sigma$ は134倍、$\chi$ は二次指標、$H$ は76乗根の群。$a\in\{1,\ldots,228\}$ に対し $a\sigma^{j(a)}\in H$ で $j(a)\in\{0,1,2\}$ を取る。逆元の規約。重み $f$ に
+$$
+ T(f)=\sum_a\chi(a)f(a)\sigma^{j(a)}
+$$
+を対応させる。$\mathbf F_3[C_3]$ の余不変への作用は係数和で決まる。$\chi$ は偶なので $T(a)=0$。さらに $a\bmod3$ ごとの $\chi$ の和は順に $6,6,-12$。従って一変数の重みで法3値が $a\bmod3$ の関数に限られるものは全部、余不変上零となる。これは合同類依存の仮定を外すと成立しない。
+
+$q=a(a-229)$ と置き、二次・四次 Bernoulli 多項式の定数項を除いて尺度を揃える。$T(q)/229=(268,-36,92)=\theta_2$、$T(q^2)/229=(-4849336,1189800,-1680536)=\theta_4$。いずれも係数和は法3零。$(\sigma-1)D=\theta_2-324$ に対し $D=56+92\sigma$ が取れ、係数和148は法3で1。解の差はノルムの倍数で余不変上の作用は不変。別の候補は
+$$
+ \Omega=\frac{\theta_4+\theta_2}3
+ =(-1616356,396588,-560148)\equiv(2,0,0)\bmod3.
+$$
+$q$ は法3で0または2なので $q(q+1)/3$ は各 $a$ で整数となる。法3への還元前に割る。対称化した整数値多項式 $\binom ak+\binom{229-a}k$ でも $k=0,1,2,3,4$ の係数和は法3で順に0,0,0,0,2。この族での最初の通過が4。
+
+F8.373 の旧像を割った84次元で、原係数から再生した28軌道の差の階数は56、新生分の余不変は28次元。$\theta_2,\theta_4$ とノルムは各々像の階数28でも余不変階数0。$D,\Omega$ は各28。これで余不変が非零になる算術重みを構成できた。ただし (901.14) の下で $D$ は元の内積を保ち、$\Omega$ は2倍するだけ。既報の28測定値から両候補とも全て零。重みだけで同一の巡回軌道内から新しい分離を生むことは不可能。これは任意の群環元について、内積が係数和倍になることから従う。異なる範囲から新しい例外の生成元を得るか、より高精度の持ち上げを調べる必要がある。Stickelberger の類群消滅定理は用いず、二次指標付きの重みの明示計算に留める。
+
+#### 4　境界から特定した補正と、70行内の全ての部分集合に対する規則
+
+**予測の内訳。** $X$ の基底は F8.373 の ctstage/projX 番号を使用。旧例外の一部にだけ制限した試験ではなく、旧93本全ての像を計算した。消滅空間の簡約行列は全21行が標準単位ベクトル。作用の軌道を、係数2を負号として書く。
+$$
+ (3,-5,-4),\ (16,22,26),\ (19,33,40),\ (57,87,-66),
+ \ (64,-76,72),\ (65,-68,71),\ (67,69,80).
+$$
+最初の組は F8.372 (904.10) の混合像の交わりから来た3次元。残り六組は二型由来。前回の新生の由来が違っても、今回の追加で両方とも消え得る。
+
+**作用の取り直し。** X.json の coeff は合併前の9次元を法とする座標の読み出しに使える。今回それを93次元全体へ直接適用すると恒等写像の対照が落ちる。旧部を含めるには、X の旧単元157本・例外93本を保持し、元の P 係数で134倍して挿入行に戻した93本を追加。新しい差行は一つも足さない。343行の表で単元157、例外93、法9零93を照合。法9零の関係から旧基底への係数を読む。$S^3=1$、$t=S-1$ と $t^2$ の階数62,31、および新生商上の nstage とも一致。消滅空間は $S$ で閉じて $t,t^2$ の階数14,7。単なる次元の3可除性から正則性を推定していない。
+
+**補正の直接照合。** 各消滅行を Y の法9零の証明書から原 P 行へ展開した。法3へ戻すとそれぞれ X の指定済み代表そのもの。別に差を五つの部分和から復元し、元の点の挿入行の係数を算出。混合には fast でなく親版の mix.cpp を使った。合計21本、各本の純列全てと混合39,333列で法9零。direct905.cpp は Y に入ることと、追加の支持の和集合も照合する。列生成の局所表を親と共有している。次の順序は既存の番号、旧支持、法9支持、追加行数、そのブロック数。
+
+~~~text
+3 1363 10066 1 1
+4 2192 5904 4 1
+5 2261 4156 1 1
+16 970 4251 1 1
+19 1267 1648 5 1
+22 1674 3947 1 1
+26 1788 3253 1 1
+33 899 1542 4 1
+40 2882 3561 1 1
+57 5864 7019 2 1
+64 6462 7908 5 1
+65 6212 7837 3 1
+66 6753 8397 5 1
+67 6572 10608 5 2
+68 7129 8967 10 1
+69 7236 8981 4 1
+71 7310 8891 1 1
+72 7578 9556 1 1
+76 7864 9717 9 1
+80 8208 10270 5 1
+87 9716 12251 1 1
+support 70 70 22 blocks contain 468 rows
+~~~
+
+**追加70行の中での必要十分条件。** $R$ を上の追加支持の和集合、$R_i$ を旧基底 $i$ の証明書が使った追加支持とする。$\sum|R_i|=|R|=70$、従って互いに素。形の集計 shapes.py で $R$ の中の新純非ピボットが0であることを確認した。すなわち $R$ の各純行は旧純行の張る空間を法として独立。混合列を合わせても独立性が保たれる。
+
+任意の $J\subset R$ に対し
+$$
+ \ker(E_X\to E_{X\cup J})=
+ \bigoplus_{i:R_i\subset J}\mathbf F_3 e_i,\qquad
+ e_{X\cup J}=93-\#\{i:R_i\subset J\}.                        \tag{905.4}
+$$
+実際、消えるものは Y でも消えるので上の21本に限る。$R$ の法3独立性により、旧空間を法とした各障害値 (905.2) の $R$ による座標表示は一意。その係数は補正における新規項を $-3$ で割ったもので、非零の位置は $R_i$ と一致する。互いに素だから異なる $i$ の相殺もない。逆は明示補正。法3左核自体が変わらず、新生は無い。これで70行から任意に選ぶ $2^{70}$ 範囲を数え上げなしに処理できる。一行だけで消える基底は9本。全70行を含めても新生36次元は説明できず、これは Y の残りの行の役割である。他の行の利用も許した全211,881行の中での最小性は主張しない。
+
+この70行は22ブロック、全行を足せば468行。134倍まで閉じた30ブロックは702行で、重複型は全異なるもの9、一つの二重を持つもの21。$X\cup R$ と Y の間なら旧部の消滅は同じ21次元。全ブロックまで広げると新純非ピボットも入るため (905.4) の新生零をそのまま適用しない。70行の選択には Y の実計算を使った。これは内訳を説明する事後の規則であり、予測値の固定とは区別する。次の段を測る前にこれだけで支持を推定できるかは未決。
+
+**Y の作用。** 新純非ピボット行の係数はその関係の自由座標なので、証明書で旧像を法として36本の座標を読む。新基底を元の P 行へ戻し、134倍した二つの像も戻す。新生商の $t,t^2$ の階数24,12、余不変次元12。境界版の例外基底番号 76,73,75,89,85,82,100,91,90,93,96,99 の順に選んだ12軌道で36次元を張る。番号は X の旧基底番号と異なる。$R_3=\mathbf F_3[t]/(t^3)$ とすると、消えた $R_3^7$ は $R_3^{31}$ の直和因子である。生成元を $t^2$ 倍して独立だから $t$ を法として独立であり、基底へ延長できる。新生商 $R_3^{12}$ も自由ゆえ生成元を持ち上げれば分裂。従って $E_Y\simeq R_3^{36}$。全域での自由性や消滅の主張はしない。
+
+#### 中間記録
+
+前節の数値は境界版の結果。予測固定は 7819fe26acb16186fdec578c17366d08f3ca62a1。通常の消去による照合と実右辺の値はこの後に別記する。
+
+~~~sh
+# BEGIN DELTA905T
+set -eu
+cat >tensor.py <<'END905FILE'
+"""Small independent examples for tensor order and rank at successive precisions."""
+from itertools import product
+from collections import Counter
+def root():
+    def canon(x):return min(x%229,-x%229)
+    X=set(range(1,115))
+    g=next(a for a in sorted(X) if {canon(pow(a,k,229)) for k in range(114)}==X)
+    directed={(a,canon(a*g)) for a in X}
+    translations={tuple(canon(h*i) for i in sorted(X)) for h in X}
+    # The image of 1 fixes every entry on the directed cycle.
+    found=set()
+    for h in X:
+        m={1:h}
+        x=1
+        for _ in range(114):
+            y=canon(g*x)
+            z=canon(g*m[x])
+            assert m.setdefault(y,z)==z
+            x=y
+        assert len(m)==114 and set(m.values())==X
+        assert {(m[a],m[b]) for a,b in directed}==directed
+        found.add(tuple(m[i] for i in sorted(X)))
+    assert found==translations
+    print('generator mod sign',g,'directed edges',len(directed),'automorphisms',len(found))
+def rank(R):
+    piv={}
+    for v in R:
+        w=list(v)
+        for j in range(len(w)):
+            a=w[j]
+            if not a: continue
+            if j not in piv:
+                piv[j]=[u*a%3 for u in w];break
+            w=[(u-a*b)%3 for u,b in zip(w,piv[j])]
+    return len(piv)
+def test():
+    # Two one-row local problems. Enumerate joint images over Z/27 and row modules independently.
+    pairs=list(product(range(9),repeat=2))
+    for a,b in product(pairs,repeat=2):
+        metrics=[]
+        for n in (1,2,3):
+            q=3**n
+            f=lambda z,x:sum(i*j for i,j in zip(z,x))%q
+            vals={(f(a,x),f(b,x)) for x in product(range(q),repeat=2)}
+            U=sorted({i%3 for i,j in vals});V=sorted({j%3 for i,j in vals})
+            r=rank([[int((u*(q//3),v*(q//3)) in vals) for v in V] for u in U])
+            def module(z):return {tuple(i*k%q for i in z) for k in range(q)}
+            common={tuple(i%3 for i in z) for z in module(a)&module(b)}
+            assert r==len(common)
+            metrics.append(r)
+        assert metrics==sorted(metrics,reverse=True)
+        yield tuple(metrics)
+if __name__=='__main__':
+    root()
+    print('rank triples',sorted(Counter(test()).items()))
+    a=(1,0);b=(1,9)
+    assert [len({(j%3,0) for j in range(q) if (9*j)%q==0}) for q in (3,9,27)]==[3,3,1]
+    print('plateau 3,3,1')
+END905FILE
+cat >tensor.out <<'END905FILE'
+generator mod sign 6 directed edges 114 automorphisms 114
+rank triples [((1, 1, 1), 5265), ((3, 1, 1), 864), ((3, 3, 1), 190), ((3, 3, 3), 242)]
+plateau 3,3,1
+END905FILE
+cat >stick.out <<'END905FILE'
+residue sums [6, 6, -12] B1 zero B2 [268, -36, 92] augmentation 324
+divided difference [56, 92, 0] augmentation 148 binom3 [6965722, -935694, 2391218] augmentation 0
+B4 [-4849336, 1189800, -1680536] omega [-1616356, 396588, -560148] aug -1779916 mod3 [2, 0, 0]
+B2 rank 28 coinvariant rank 0
+B4 rank 28 coinvariant rank 0
+omega rank 28 coinvariant rank 28
+D rank 28 coinvariant rank 28
+norm rank 28 coinvariant rank 0
+binom3 rank 28 coinvariant rank 0
+D and omega using class invariance (901.14): 28 pairings, nonzero 0
+END905FILE
+cat >fullturn.py <<'END905FILE'
+from pathlib import Path
+import sys
+root=Path(sys.argv[1]).resolve()
+sys.path.insert(0,str(root))
+from link import turn
+sys.argv=sys.argv[:1]
+from reduce import read
+items=(root/'ctstage/next').read_bytes().splitlines()
+assert int(items[0])==len(items)-1==250
+with open('actionX/carry','wb') as f:
+    f.write(b'343\n'+b'\n'.join(items[1:])+b'\n')
+    for j in range(93):
+        row=read(root/('ctstage/projX_%d'%j))
+        w=turn(row)
+        a=turn(w)
+        assert turn(a)==row
+        f.write((str(len(w))+' '+' '.join(' '.join(map(str,(c,*q))) for q,c in sorted(w.items()))+'\n').encode())
+END905FILE
+cat >fullturn.sh <<'END905FILE'
+set -eu
+"$PYTHON" fullturn.py "$O"
+cd actionX
+ln -s "$O"/Wselect "$O"/Wvalues .
+ln -s "$O"/fast mix
+export JOBS=4
+/usr/bin/time -l ../interface 37 <"$O"/ct 2>log
+sed '/^"\$PYTHON" ..\/result.py/d' ../final.sh >post.sh
+/usr/bin/time -l sh post.sh >result 2>time
+cat result
+END905FILE
+cat >action.py <<'END905FILE'
+from pathlib import Path
+from finger import rref
+from ast import literal_eval
+import sys
+root=Path(sys.argv[1]).resolve()
+p=Path('actionX')
+ids={int(l.split(b' ',1)[0]):i for i,l in enumerate(open(p/'comb','rb'))}
+c=(p/'cert').open()
+n,b,d=map(int,next(c).split())
+assert n==343 and b==157
+assert [int(next(c).split()[0]) for _ in range(157)]==[ids[-1-j] for j in range(157)]
+free=[];proj={}
+for line in c:
+    i,k,nz,*v=map(int,line.split())
+    if k>=0:free.append(i)
+    else:proj[i]=dict(zip(v[::2],v[1::2],strict=True))
+assert free==[ids[-158-j] for j in range(93)] and len(proj)==93
+S=[[-proj[ids[-251-i]].get(j,0)%3 for j in free] for i in range(93)]
+def mv(v):
+    return [sum(a*b for a,b in zip(w,v))%3 for w in zip(*S)]
+I=[[int(i==j) for j in range(93)] for i in range(93)]
+D=list(map(mv,S))
+assert list(map(mv,D))==I
+assert not any(any(r[9:]) for r in S[:9])
+for line in (root/'nstage').read_text().splitlines():
+    if not line.startswith('X '):continue
+    _,j,w=line.split(' ',2)
+    tri=literal_eval(w.rsplit(' ',1)[0])
+    assert [r[int(j)][9:] for r in [I,S,D]]==[[dict(h).get(k,0) for k in range(9,93)] for h in tri]
+T=[[(b-a)%3 for a,b in zip(u,v)] for u,v in zip(I,S)]
+N=[[(a+b+c)%3 for a,b,c in zip(u,v,w)] for u,v,w in zip(I,S,D)]
+assert (len(rref(T)),len(rref(N)))==(62,31)
+Path('action').write_text(''.join(''.join(map(str,v))+'\n' for v in S))
+print('action ok: 93,62,31')
+END905FILE
+cat >checkSigma.py <<'END905FILE'
+from pathlib import Path
+from finger import rref
+import sys
+def read(path):
+    return [list(map(int,row)) for row in Path(path).read_text().splitlines()]
+def rank(r):
+    return len(rref(r)) if r else 0
+S=read('action')
+def diff(v):
+    return [(sum(x*y for x,y in zip(c,v))-a)%3 for a,c in zip(v,zip(*S))]
+for path in sys.argv[1:]:
+    d=read(path+'/kernel')
+    u=[diff(v) for v in d]
+    assert rank(d+u)==len(d)
+    r=[rank(d),rank(u),rank([diff(v) for v in u])]
+    print('dim, rank t, rank t^2 on lost directions',r)
+    image=read(path+'/image')
+    assert all(not any(sum(x*y for x,y in zip(c,v))%3 for c in zip(*image)) for v in d)
+    assert len(d)+rank(image)==93
+    print('zero old axes',[j for j,v in enumerate(image) if not any(v)])
+END905FILE
+cat >lost.py <<'END905FILE'
+from pathlib import Path
+from finger import rref
+S=[list(map(int,v)) for v in Path('action').read_text().splitlines()]
+q=[list(map(int,v)) for v in Path('Y/kernel').read_text().splitlines()]
+def act(w):return [sum(a*b for a,b in zip(w,z))%3 for z in zip(*S)]
+out=[]
+for r in q:
+    w=[r,act(r),act(act(r))]
+    if len(rref(out+w))==len(out):continue
+    assert len(rref(out+w))==len(out)+3
+    out+=w
+    print([(i,c) for v in w for i,c in enumerate(v) if c])
+assert rref(out)==q and len(out)==21
+END905FILE
+cat >lost <<'END905FILE'
+[(3, 1), (5, 2), (4, 2)]
+[(16, 1), (22, 1), (26, 1)]
+[(19, 1), (33, 1), (40, 1)]
+[(57, 1), (87, 1), (66, 2)]
+[(64, 1), (76, 2), (72, 1)]
+[(65, 1), (68, 2), (71, 1)]
+[(67, 1), (69, 1), (80, 1)]
+END905FILE
+cat >action <<'END905FILE'
+001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000020000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000002000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000
+000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000
+000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000
+000000000000000000100000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000
+000000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000101000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000
+000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000000
+000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000
+000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000
+000000000000000000000200000000000000000000000000000000000000000000000000000000000000000000000
+000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000002000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000001000000001000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000
+000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000
+000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000
+000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000
+000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000
+000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000
+000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002
+000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000
+000200000000000000000000000000000000000000000000000000000000000000000000000000000000000020000
+000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000
+000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000
+000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000
+000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000
+000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000
+000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000
+000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000200
+000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000
+000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010
+000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000
+000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000
+000010000000000000000000000000000000000000000000000000000000002000000000000000000000000000000
+000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000
+END905FILE
+cat >fresh.py <<'END905FILE'
+"""Rebuild P representatives of the new quotient and compute its C3 presentation."""
+from pathlib import Path
+from collections import Counter
+import sys
+from ast import literal_eval
+sys.path.insert(0,sys.argv[1])
+from link import rank,orbit
+cmdline=sys.argv;sys.argv=sys.argv[:1]
+from reduce import columns
+sys.argv=cmdline
+path=Path(sys.argv[2])
+f=(path/'cert').open()
+n,m,d=map(int,next(f).split())
+units=[int(next(f).split()[0]) for _ in range(m)]
+free={};lifts={}
+for line in f:
+    i,k,nz,*w=map(int,line.split())
+    if k>=0:free[i]=len(free)
+    else:lifts[i]=dict(zip(w[::2],w[1::2],strict=True))
+ob={}
+for line in (path/'ob').read_text().splitlines():
+    i,k,nz,*w=map(int,line.split())
+    ob[i]=dict(zip(w[::2],w[1::2],strict=True))
+assert list(ob)==list(free)
+# Select the orbit basis in the quotient by inherited classes. Old units are first.
+saved={};q={};ids={}
+for i,line in enumerate(open(path/'comb','rb')):
+    j=int(line[:line.index(b' ')])
+    ids[i]=j
+    if j<0:continue
+    if i in free:q[j]={i:1}
+    elif i in lifts:
+        t={h:(-z)%3 for h,z in lifts[i].items() if h in free and z%3}
+        if t:q[j]=t
+assert len(ids)==n==len(set(ids.values()))
+new=[i for i in free if ids[i]>=0]
+need=set(h for i in new for h in ob[i])
+print('new indices',new,'inputs',len(need),flush=True)
+if not new:
+    (path/'gens').write_text('')
+    sys.exit()
+for i,line in enumerate(open(path/'comb','rb')):
+    if i not in need:continue
+    _,_,nr,*v=map(int,line.split())
+    assert len(v)==6*nr
+    saved[i]={tuple(v[j+1:j+6]):v[j]%3 for j in range(0,len(v),6) if v[j]%3}
+rows={}
+for i in new:
+    a=Counter()
+    for h,c in ob[i].items():
+        for w,z in saved[h].items():a[w]+=c*z
+    rows[i]={w:z%3 for w,z in a.items() if z%3}
+    with open(path/('P%d'%free[i]),'w') as f:
+        for w,z in sorted(rows[i].items()):print(z,*w,file=f)
+    print('axis',free[i],len(rows[i]),flush=True)
+# Support in the added range alone suffices for projection modulo the old image.
+coeff={j-1810691:[d.get(h,0) for h in new] for j,d in q.items() if any(h in d for h in new)}
+assert min(coeff)>=0
+_,x=columns(path/'delta',37,set(),coeff)
+def project(u):
+    a=[0]*len(new)
+    for w,v in u.items():
+        if w in x:a=[(z+v*c)%3 for z,c in zip(a,x[w])]
+    return a
+V=[];chosen=[];T={};N={}
+for i in sorted(new,key=lambda h:(len(rows[h]),h)):
+    tri=list(map(project,orbit(rows[i])))
+    assert tri[0]==[int(i==j) for j in new]
+    T[i]=[(b-a)%3 for a,b in zip(*tri[:2])]
+    N[i]=[sum(z)%3 for z in zip(*tri)]
+    add=rank(V+tri)-rank(V)
+    if add:
+        chosen.append(free[i]);V+=tri
+        print('generator',free[i],add,tri,flush=True)
+assert rank(V)==len(new)
+print('dim, rank(t), rank(t^2), coinvariant',len(new),rank(T.values()),rank(N.values()),len(new)-rank(T.values()))
+(path/'gens').write_text(''.join(str(j)+'\n' for j in chosen))
+END905FILE
+cat >small905.py <<'END905FILE'
+"""Project the 12 representatives on the quotient from the short certificate."""
+import sys
+from pathlib import Path
+root=Path(sys.argv[1])
+sys.path.insert(0,str(root))
+sys.argv=sys.argv[:1]
+from link import rank,orbit
+from reduce import columns,read
+p=Path('Y')
+r=[int(j) for j in (p/'id').read_text().splitlines()]
+f=(p/'cert').open()
+n,m,d=map(int,next(f).split())
+assert n==len(set(r))==len(r)==18670 and m==184
+unit=[int(next(f).split()[0]) for _ in range(m)]
+assert [r[i] for i in unit[:157]]==list(range(-1,-158,-1))
+free=[];lift={}
+for line in f:
+    i,k,b,*w=map(int,line.split())
+    c=dict(zip(w[::2],w[1::2],strict=True))
+    assert c[i]==1 and len(c)==b
+    if k<0:lift[i]=c
+    else:free.append(i)
+assert len(free)==108 and len(lift)==18378
+new=[i for i in free if r[i]>=0]
+assert len(new)==36 and new==free[72:]
+def coordinates(i):
+    if i in new:return [int(i==j) for j in new]
+    return [-lift.get(i,{}).get(j,0)%3 for j in new]
+c={t-1810691:coordinates(i) for i,t in enumerate(r) if t>=0}
+n,x=columns(p/'delta',37,set(),{k:v for k,v in c.items() if any(v)})
+assert n==211881
+def proj(a):
+    w=[0]*36
+    for u,v in a.items():
+        if u in x:w=[(b+v*d)%3 for b,d in zip(w,x[u])]
+    return w
+gens=list(map(int,(p/'gens').read_text().split()))
+w=[]
+for j in gens:
+    t=list(map(proj,orbit(read(p/('P%d'%j)))))
+    assert t[0]==[int(i==j-72) for i in range(36)]
+    w+=t
+assert rank(w)==36==len(w)
+print('new quotient',len(gens),'regular triples',rank(w))
+END905FILE
+cat >shapes.py <<'END905FILE'
+"""Distribution of support of death certificates, including the closure under C3."""
+from pathlib import Path
+from collections import Counter
+import sys
+sys.path.insert(0,sys.argv[1])
+from bgen import group,move,lift,path, S
+from triples import signature
+from join import chunks
+X=Path(sys.argv[2])
+def zone():
+    out={};rem={}
+    for l,t,m,j,seq in chunks(X/'delta',37):
+        rem[m]=len(seq)
+        for v in seq:
+            w=lift(path(tuple(map(int,v.split()))))
+            assert w not in out
+            out[w]=m
+    return out,rem
+x,size=zone()
+def printstats(file):
+    hit=Counter(x[tuple(map(int,w.split()))] for w in (X/file).read_text().splitlines())
+    closed={group(tuple(sorted(move(m,h))))[0] for m in hit for h in [1,S,S*S%229]}
+    print('used',len(hit),sum(hit.values()),sum(size[m] for m in hit),sorted(Counter(signature(m) for m in hit).items()))
+    print('closed',len(closed),sum(size[m] for m in closed),sorted(Counter(signature(m) for m in closed).items()))
+    print('all',len(size),sum(size.values()),sorted(Counter(signature(m) for m in size).items()))
+    for m in sorted(hit):print(signature(m),*m,hit[m],size[m])
+printstats('supports')
+dep={int(i)-1810691 for i in (X/'id').read_text().splitlines() if int(i)>=0}
+assert len(dep)==18420 and len(x)==211881
+support={tuple(map(int,w.split())) for w in (X/'supports').read_text().splitlines()}
+hit={x[w] for w in support}
+closed={group(tuple(sorted(move(m,h))))[0] for m in hit for h in [1,S,S*S%229]}
+print('new pure nonpivots within supports, whole blocks, closure',
+      sum(w in support for j,w in enumerate(x) if j in dep),
+      sum(x[w] in hit for j,w in enumerate(x) if j in dep),
+      sum(x[w] in closed for j,w in enumerate(x) if j in dep))
+END905FILE
+cat >dying.py <<'END905FILE'
+"""Lift old representatives explicitly, keeping only their added supports for the report."""
+from pathlib import Path
+from collections import Counter
+import sys
+root=Path(sys.argv[1])
+sys.path.insert(0,str(root))
+from bgen import lift,path
+d=Path(sys.argv[2])
+def new():
+    f=(d/'delta').open()
+    for line in f:
+        _,_,r,*m=map(int,line.split())
+        for _ in range(r):yield lift(path(tuple(map(int,next(f).split())))),tuple(m)
+idx=dict(new())
+assert len(idx)==211881
+dead=[]
+for line in (d/'kernel').read_text().splitlines():
+    assert line.count('1')==1 and not line.count('2')
+    dead.append(line.index('1'))
+f=(d/'cert').open()
+n,b,_=map(int,next(f).split())
+for _ in range(b):next(f)
+ptr=[];rows={}
+with open(d/'comb','rb') as comb:
+    for j in range(n):
+        ptr.append(comb.tell())
+        v=int(comb.readline().split(b' ',1)[0])
+        if v<0:rows[-1-v]=j
+    rev={rows[j+157]:j for j in dead}
+    witnesses={}
+    for line in f:
+        i,k,m,*seq=map(int,line.split())
+        if i not in rev:continue
+        assert k==-1 and len(seq)==2*m
+        j=rev[i];w=Counter()
+        for l,c in zip(seq[::2],seq[1::2],strict=True):
+            comb.seek(ptr[l])
+            _,_,sz,*a=map(int,comb.readline().split())
+            assert sz*6==len(a)
+            for t in range(0,len(a),6):w[tuple(a[t+1:t+6])]+=c*a[t]
+        base={}
+        for s in open(root/('ctstage/projX_%d'%j)):
+            a,*x=map(int,s.split());base[tuple(x)]=a
+        assert {z:v%3 for z,v in w.items() if v%3}==base
+        small={z:v%9 for z,v in w.items() if v%9 and z in idx}
+        assert small and all(v in (3,6) for v in small.values())
+        witnesses[j]=small
+        (d/('lifted_%d'%j)).write_text(''.join(str(v%9)+' '+' '.join(map(str,z))+'\n' for z,v in sorted(w.items()) if v%9))
+        print(j,len(base),sum(v%9!=0 for v in w.values()),len(small),len({idx[z] for z in small}),flush=True)
+    assert set(witnesses)==set(dead)
+    hit=set().union(*witnesses.values())
+    bs={idx[z] for z in hit}
+    print('support',sum(map(len,witnesses.values())),len(hit),len(bs),'blocks contain',sum(m in bs for m in idx.values()),'rows')
+    (d/'supports').write_text(''.join(' '.join(map(str,z))+'\n' for z in sorted(hit)))
+END905FILE
+cat >direct905.cpp <<'END905FILE'
+#include "lead905.hpp"
+int main(){
+    init();int i,k,n,m=0;Word w{};map<Word,int> levels;
+    ifstream in("ext"),mix("mm",ios::binary);
+    set<Word> extra;
+    while(in>>i>>k>>n){
+        Vec x;map<Word,int> row;
+        for(int j=0;j<n;j++){
+            int c;in>>c;for(int r=0;r<5;r++)in>>w[r];
+            assert(in&&0<c&&c<9&&row.emplace(w,c).second);
+            Word q{};int b=0;
+            for(int r=0;r<5;r++){
+                int a=w[r]-(r>=2)*229;assert(0<=a&&a<N);
+                q[r]=(a-b+N)%N;b=a;
+            }
+            q[5]=(N-b)%N;
+            Vec u;for(int r=1;r<=5;r++)addpoint(u,center(slot(q,r)));
+            ax9(x,u,c);levels[w]=-1;
+        }
+        assert(x.empty());
+        ifstream old(string(getenv("O"))+"/ctstage/projX_"+to_string(i));
+        int c;map<Word,int> ref;
+        while(old>>c){for(int r=0;r<5;r++)old>>w[r];assert(old&&ref.emplace(w,c).second);}
+        assert(old.eof());
+        for(auto [z,t]:row)if(t%3){assert(ref.at(z)==t%3);ref.erase(z);}
+        assert(ref.empty());
+        for(int j=0;j<39333;j++){int v=mix.get();assert(v>=0&&v<81&&v%9==0);}
+        ++m;
+    }
+    assert(in.eof()&&m==21&&mix.get()==EOF);
+    ifstream scope("scope");
+    int b;
+    while(scope>>k>>b>>n){
+        int a;
+        for(int j=0;j<6;j++)scope>>a;
+        while(n--){
+            int z=0;
+            for(int j=0;j<6;j++){scope>>a;z=(z+a)%N;if(j<5)w[j]=z+N*(j>=2);}
+            assert(scope&&z==0);
+            if(levels.count(w)){assert(levels.at(w)==-1);levels.at(w)=k;}
+        }
+    }
+    assert(scope.eof());
+    for(auto [w,k]:levels){assert(k>=0&&k<=37);if(k==37)extra.insert(w);}
+    ifstream f("supports");
+    while(f>>w[0]){for(int j=1;j<5;j++)f>>w[j];assert(f&&extra.erase(w));}
+    assert(f.eof()&&extra.empty());
+    cout<<"all 21 lifts agree modulo 3 and vanish modulo 9 on pure and mixed columns"<<endl;
+}
+END905FILE
+cat >direct905.sh <<'END905FILE'
+set -eu
+sed "/^void eliminate(/,\$d" "$O/union.cpp" >lead905.hpp
+clang++ -O3 -std=c++17 -ftrapv -I"$O" direct905.cpp -o direct905
+cd Y
+"$PYTHON" - <<'PY'
+from pathlib import Path
+with open('ext','w') as f:
+    for s in Path('kernel').read_text().splitlines():
+        j=s.index('1')
+        rows=Path('lifted_%d'%j).read_text().splitlines()
+        print(j,37,len(rows),*rows,file=f)
+PY
+/usr/bin/time -l "$O"/mix mm 9 <ext >mixed.log 2>&1
+/usr/bin/time -l ../direct905 >pure.log 2>&1
+head -1 pure.log
+END905FILE
+cat >dying.out <<'END905FILE'
+3 1363 10066 1 1
+4 2192 5904 4 1
+5 2261 4156 1 1
+16 970 4251 1 1
+19 1267 1648 5 1
+22 1674 3947 1 1
+26 1788 3253 1 1
+33 899 1542 4 1
+40 2882 3561 1 1
+57 5864 7019 2 1
+64 6462 7908 5 1
+65 6212 7837 3 1
+66 6753 8397 5 1
+67 6572 10608 5 2
+68 7129 8967 10 1
+69 7236 8981 4 1
+71 7310 8891 1 1
+72 7578 9556 1 1
+76 7864 9717 9 1
+80 8208 10270 5 1
+87 9716 12251 1 1
+support 70 70 22 blocks contain 468 rows
+END905FILE
+cat >shapes <<'END905FILE'
+used 22 70 468 [('111111', 4), ('21111', 18)]
+closed 30 702 [('111111', 9), ('21111', 21)]
+all 7833 211881 [('111111', 4140), ('21111', 3432), ('2211', 246), ('411', 15)]
+21111 1 1 31 34 195 196 4 18
+21111 1 1 34 196 227 228 5 18
+21111 1 1 40 74 152 190 10 18
+21111 1 1 40 76 150 190 5 18
+21111 1 1 40 112 114 190 5 18
+21111 1 1 43 90 140 183 2 18
+21111 1 1 89 90 137 140 1 18
+111111 1 3 5 14 216 219 5 36
+21111 1 3 138 181 182 182 1 18
+111111 1 5 114 120 221 226 1 36
+21111 1 6 110 111 111 119 1 18
+21111 1 7 110 111 111 118 1 18
+21111 1 8 109 117 226 226 4 18
+111111 1 18 53 193 194 228 1 36
+21111 1 33 65 65 81 213 3 18
+21111 1 46 137 137 153 213 9 18
+21111 1 49 92 181 182 182 4 18
+21111 1 58 133 133 171 191 1 18
+21111 1 62 63 63 82 187 1 18
+111111 1 72 73 77 78 157 1 36
+21111 3 3 41 91 129 191 1 18
+21111 3 3 102 130 223 226 4 18
+new pure nonpivots within supports, whole blocks, closure 0 71 100
+END905FILE
+# END DELTA905T
+~~~
