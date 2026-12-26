@@ -77721,3 +77721,387 @@ fi
 CAMPAIGN_STATUS: V11_REPAIR2_ACCEPTED_RULING2317; BATCH_RUN=34756692935/1; BATCH_STATUS=CROSS_CHECKED_LIMITED_8; LAST_RUN=34756692935/1; LAST_COMMIT=efa99f04d84f16df8d0930a55b7051145e78e455; CURRENT_ACCEPTED_RANK=2602; GENERATION=9307; STATE_HEAD=b180ec9401b830d835aa005174b3c4906d0333999f4b1afafb52875dc79bbde0; V11_TASK1195_LOCAL_RECEIPTS=UNCONFIRMED; FRESH_LAMBDA_2602_ORACLE=UNKNOWN; GRADE2=NOT_DECIDED; A0_ACTUAL=0/1; RUNG_2016_TO_54432_GRADES=1/6; FULL_A0=false; V12_PREPARATION=APPROVED_RULING2317; REVIEW_20261212=PAPER_ONLY; DELTA826=J_EQUALS_A_INDEPENDENTLY_REVIEWED_PACKAGE_RELATIVE; A0_FURTHER_BATCHES=STOPPED_BY_USER; DELTA827=METABELIAN_IMAGE_REDUCTION_CANDIDATE; DELTA828=H6_EQUAL_ORDER18_PAPER_CANDIDATE; DELTA829=CYCLIC_COVER_DETERMINANT_PAPER_CANDIDATE; DELTA830=CONDUCTOR229_FORMAL_OBSTRUCTION_GT_LIFT_UNKNOWN; DELTA831=ALL_METABELIAN_PENTAGON_PAPER_CANDIDATE; DELTA832=CYCLIC_CLASS2_PAPER_CANDIDATE; DELTA833=RANK3_INDEX3_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA834=EXPLICIT_CLASS3_INPUT_PAPER_CANDIDATE; DELTA835=PROJECTED_53363_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA836=C3_INTEGRAL_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA837=FIXED_OBSTRUCTION_FINITE_GLUE_PAPER_CANDIDATE_OMEGA_UNKNOWN; DELTA838=CYCLOTOMIC4_MOD3_REPRESENTATIVE_CANDIDATE_OMEGA_UNKNOWN; DELTA839=EXPLICIT_PURE_CUBIC_REPRESENTATIVE_PAPER_OMEGA_UNKNOWN; DELTA840=SIGN_CORRECTION_U_ONLY_LIFT_EXCLUDED_PAPER_OMEGA_UNKNOWN; DELTA841=THREE_MIXED_PARAMETERS_MOD9_PAPER_OMEGA_UNKNOWN; DELTA842=PROJECTED_SATURATION_OMEGA_ZERO_PAPER_PENDING_REVIEW; DELTA843=CLASS3_ONE_WORD_THREE_COVERS_PAPER_PENDING_REVIEW; DELTA844=CLASS4_ONE_WORD_CYCLOTOMIC_PAPER_PENDING_REVIEW; DELTA845=CLASS5_OBSTRUCTION_KILLED_BY_9_PAPER_VALUE_UNKNOWN; DELTA846=REDUCTION_RELATIONS_GQ_RECONSTRUCTION_PAPER; DELTA847=UNMARKED_FINITE_NUMBER_FIELD_RIGIDITY_PAPER; DELTA848=ABSOLUTE_FINITE_MARKS_BACK_AND_FORTH_PAPER; DELTA849=UNLABELED_DIRECTED_REDUCTION_GQ_PAPER; DELTA850=ANY_INFINITE_PRIME_SET_GQ_PAPER; DELTA851=SIMULTANEOUS_REDUCTION_FINITE_QUOTIENTS_PAPER; DELTA852=DIRECTED_GRAPH_HOM_FIELD_EMBEDDING_PAPER; DELTA853=ANY_INFINITE_PRIMES_ENDOMORPHISM_RIGIDITY_PAPER; DELTA854=UNMARKED_GRAPH_FAMILY_GQ_FORWARD_MAPS_PAPER; DELTA855=OAI_ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA856=CONDUCTOR_229_RANK_REFORMULATION_ONLY; DELTA857=PLACEWISE_MATRIX_RANK_BOUND_PAPER; DELTA858=FOURIER_PRECISION_POSITION_TEST_PAPER; DELTA859=CHOICE_INDEPENDENT_DEGREE_FIVE_OBSTRUCTION_PAPER; DELTA860=MOD3_FIFTH_DEGREE_FORMULA_PAPER; DELTA861=DEGREE5_SQUARE_FORMULA_SIGN_CORRECTED_PAPER; DELTA862=DEGREE5_112_LINEAR_CORRECTIONS_PAPER_UNKNOWN; DELTA863=DEGREE5_SINGLE_COLUMN_112_CORRECTIONS_KILLED_PAPER_UNKNOWN; DELTA864=FIFTH_DEGREE_ORDER_NINE_TEST_PAPER_UNKNOWN; DELTA865=ARITHMETIC_CANCELLATION_EQUAL_STEPS_PAPER_UNKNOWN; DELTA866=PURE_CUBIC_REDUCTION_6496_BEFORE_BRACKETS_PAPER_UNKNOWN; DELTA867=FULL_FIFTH_OBSTRUCTION_DUAL_TEST_PAPER_UNKNOWN; DELTA868=PRO2_V1_READING_SUBFIELD_ACTION_CONDITIONAL; DELTA869=PRO2_RATIONAL_RADICAL_COMPOSITUM_PAPER_CONDITIONAL; DELTA870=RIGID_BELYI_EVEN_DEGREE_SYMMETRIC_ACTION_PAPER; DELTA871=SIMULTANEOUS_SYMMETRIC_FIELDS_PAPER; DELTA872=MIXED_CUBIC_AND_THREE_DETERMINANTS_PAPER; DELTA873=S3_TOWER_SIGN_GLUE_PAPER; DELTA874=ALL_CUBICS_SIMULTANEOUS_RESTRICTION_PAPER; DELTA875=CROSS_RATIO_DESCENT_PAPER_CONDITIONAL; DELTA876=TRINOMIAL_SYMMETRIC_FIELDS_TWO_LEVEL_SIGN_PAPER; DELTA877=TREE_KUMMER_TRIANGLE_GAP_PAPER; DELTA878=TREE_KUMMER_EXACT_TRIANGLE_COST_PAPER; DELTA879=TREE_EQUAL_CUT_RANK_MODULAR_TEST_PAPER_CONDITIONAL; DELTA880=DESSIN_EDGE_AND_EQUIVARIANT_MATCHINGS_PAPER; DELTA881=DESSIN_SPARSE_RELATION_GEOMETRIC_OBSTRUCTION_PAPER; DELTA882=DESSIN_CYCLIC_ORBIT_CROSS_RATIO_PAPER; DELTA883=TREE_KERNEL_AND_IHARA_EQUIVALENCE_PAPER; DELTA884=POWER_POSTCOMPOSITION_MARKED_TREE_PAPER; DELTA885=ARITHMETIC_TENSOR_GEOMETRY_READING_ONLY; DELTA886=ARITHMETIC_TENSOR_TEXTBOOK_ED1_READING_ONLY; DELTA887=LOCAL_MAPS_SUPPLEMENT_READING_ONLY; DELTA888=CONTRACTION_SUPPLEMENT_READING_ONLY; DELTA889=ADELIC_COMPARISON_SUPPLEMENT_READING_ONLY; DELTA890=ADELIC_MATRIX_GAP_GALOIS_RECONSTRUCTION_PAPER; DELTA891=TENSOR_TRACE_RAMIFICATION_PAPER; DELTA892=TRACE_TENSOR_RECOGNITION_PAPER; DELTA893=GT_TENSOR_ACTION_WITNESS_PAPER; DELTA894=CONDUCTOR229_EXACT_STEP_IMAGE_REVIEW_PASS_PACKAGE_RELATIVE; DELTA895=CONDUCTOR229_STEP_ETA_ZERO_REVIEW_PASS_PACKAGE_RELATIVE; DELTA896=RESEARCH_AND_TEACHING_MATERIALS_GIT_RECORD; DELTA897=MAC_HANDOFF_RECORDED_NO_NEW_RUN; DELTA898=DELTA826_REVIEW_PASS_972_ROOF_SETTLED_PACKAGE_RELATIVE_MAIN_FRONT_CONDUCTOR229; DELTA899=PURE_CUBICS_GENERATED_I_ZERO_THETA_ZERO_PAPER_PENTAGON_CLASS_UNKNOWN; DELTA900=W_ONE_TWO_SATURATED_RANK40023_PAPER_SYMBOLIC_PURE_RESIDUAL_UNKNOWN; DELTA899_REVIEW=PASS_PACKAGE_RELATIVE; DELTA901=FIFTH_YYTTT_INSERTION_C3_REDUCTION_PAPER_SYMBOLIC_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA900_REVIEW=PASS_PACKAGE_RELATIVE; DELTA902=CLASS4_DENSE_MOD81_RESIDUAL_ORACLE_8751_ROWS_CANDIDATE_GLOBAL_MEMBERSHIP_UNKNOWN; DELTA903A=FROZEN_353292_ROWS_TWO_PARTIAL_REPLAYS_GLOBAL_UNKNOWN; DELTA903B=644520_ROWS_RANK241823_PARTIAL_CANDIDATE_GLOBAL_UNKNOWN_CUBIC_STEP0; DELTA904=R4_NECESSARY_200_P70_MOD81_PARTIAL_GLOBAL_UNKNOWN; DELTA904R=LOCAL_370232_MOD3_LIFT_CANDIDATE_GLOBAL_UNKNOWN; DELTA904S=I21_706467_D56171_LIFT56168_E3_PAIR0_GLOBAL_UNKNOWN; DELTA904T=UNION_1674263_D99119_LIFT99110_E9_PAIR0_MIXED_INTERSECTION55_OVER52_GLOBAL_UNKNOWN; DELTA904V=TRIPLES_1810691_D99674_LIFT99581_E93_NEW84_REGULAR28_ZERO_GLOBAL_UNKNOWN; verified=false
 
 AUDIT_163_VERDICT: 条件付き
+
+### F8.374 / Delta905 — 2026-12-26　境界の前向き試験、登録と既知二例
+
+基点 astra/delta904-orbits-20261220 の c7e8e548272ed106fc2026c4d6e98b917d3fee70、親 F8.373。正本はこの返書。前提パッケージ相対の candidate、verified=false。全域・δ・ℓ は UNKNOWN。新しい試験は $Y=X\cup I_{23}$、X は二型を全て加えた F8.373 の終点。$I_k$ は F8.370 の整数六差系列。$A_k$ や $X_{23}$ との取り違えを避ける。既存の行を全て保ち、重複を除いた $I_{23}$ の新規 211,881 行を段37に付ける。計 2,022,572 行。列は F8.370 §2 の点変数と $-JP$ の混合39,333列、差の読み方も同じ。
+
+**試験の規則。** 旧純行から得る商への射影と、追加側の専用列を除いた境界情報から予測する。法3での専用列判定を用い、法9の3倍成分は捨てずに戻す。斉次のみ。$Y$ の通常消去を実行する前に法3左核次元、旧93次元の残存、消滅、新生、例外次元の五整数をこのブランチの別コミットで固定して push する。通常消去では Delta904 の union.cpp の全純行ピボット順を使い、同じ混合列と旧引き継ぎを使う。五整数全ての一致を成功とする。旧例外からどの方向が消えるかは旧基底での写像の核を比較する。後者は追加の照合。ブロック列挙だけによる外挿や全域の主張を含まない。
+
+**既知例。** I は $I_{20}\to I_{21}$、C は $C\to X$。追加側だけの純階数はそれぞれ152,034と136,428で全行独立。法3で双方が使う純列は202,714と42,036。追加側で専用の単元を消した後の境界行は42,085と3,283。純の一致は12,279と597。旧混合単元・旧例外を足した12,339と721行に混合を戻し、単元90と157、法9零12,246と471、例外3と93。verify.cpp で再代入。旧6の全て、旧9のうち零が消滅。新生3と84。新しい純関係の基底の順序は前便と異なる。既知例の値を次段の入力にしない。
+
+**凍結記録。** 次は入力、コード、既知二例の出力の SHA-256。今回のスクリプトはこの返書中の DELTA905P に固定。入力生成に必要な親版と再現コマンドは後段に記す。
+
+~~~sh
+# BEGIN DELTA905P
+set -eu
+cat >inputs <<'END905FILE'
+24b02fa9b8ad3251a3a90090a472df3c777adc6801844a50d1875559b381d2e7  I/scope
+7fe9ad92cd698e293d321bd155c1aa10e1af55d9625d35c9e6cf1bd178b2e280  I/carry
+1a0dfccafd7d8152ef139662c731a350a75255730685fdc709f84bf426c9afa0  I/delta
+4a2af07e3b402200692ca1991198422841ac62bba3428936b2f4bfac9c83c791  C/scope
+098974851df95cb347c40dc7fff70998d193f74ed4d989642bdd70d9b5049344  C/carry
+bf6f5afd82191b0f48a5a602c0122a6fff9297181803e0c67c7369f3750ba0d1  C/delta
+65706039c92884ffb64dc1ed1760322e297be2c486340d08e60884d7f54a9e20  Y/scope
+1162d6afe5b05cb8d2dda4cd941358b45ee3624f5caa72f74edc86370e56b6b8  Y/carry
+52c4fcceaafbce7424b7a5a1d036feca1bf264f0b0207348a054f1a2be0b901a  Y/delta
+END905FILE
+cat >sources <<'END905FILE'
+181acdc78fc2149c92548223354f3847633937bbeb7fdef489f30dfe81ebaf43  union.cpp
+a0ce9d10b671a71cbc20d398f8351cb1d8cc9bbe40b5280d127834bdc1e63de2  matrix.cpp
+9dca5a0eba5b9221e5569f220b4716f20427e0f48451b63d6da9e1c19a7d78c5  fast.cpp
+576c37f35e61c8a8f780601fa9fa8a7a7054ae53473555c858729c58dfcf38a1  speed.cpp
+fc8365c58325875590b849e279c189381a91af2171a44c0274428e69e5f673a2  verify.cpp
+END905FILE
+cat >frozen <<'END905FILE'
+5f4438b375f41a1dfc36168ff6ded5acc0d028577f6974e7fd63327e65049f89  old.py
+c1db3b8e79e39ca1a1e288f694313517c10bf7d32c64fb2de2912818ec3631fd  scopes.py
+7578f8bb4049b805afcedb9c5528a09c273947751c50a59f7e11199d81fec937  make.py
+3e609893b078db82dc13e25c2ce7978ff6d15c39367f11f190b2ddadf3e4fb3c  solo.py
+b2e059356e8b503c5785c468bd645499be9d09977d46165331a3a8a6a6dcb8b4  result.py
+ec89109fa3b53452caecbc4ed8351ec731ea1582dcf4f31d5f2cd7f99998b944  stick.py
+c9588ecc7328265010028a8aa1786ff79af3a9b83bd338b665932b0d8a6bb3fb  interface.inc
+3b3c26f91cf4114b74560baf512958dce4471224683af38bd2f43ed059c3bd30  final.sh
+END905FILE
+cat >before <<'END905FILE'
+b4e348a0c0a78a850b1142111b6206211f80e1ba4fdb8d8c8a6e8360074e4bd3  I/cert
+7d7d5db9efe9283348f357ccdd6dbd19c4eac1b4132c3b703deae8d070ed261c  I/ob
+315e9a581dc2ef0c33edb813949b1ded42f6225e17550fc7e1703f76c56d06ea  I/result
+5e21c0feca19741f04d3be84f52d3f2ef9493ae43e165292149c6db9d254c9cb  I/check
+6d2966144f5a53f1dfc6965a1f07b1f5c33fe7f735aa61aef2bda6a03e935acd  C/cert
+18c351cc10184880d30322c0fa3bb51e2da7dc1be8712fef5462216515ee1f56  C/ob
+e1c32efb19e536c00fb1884b30b63369494fbe7358c5bcd04a3b51f1c3e5fb85  C/result
+72e9f26e7a79d711324a565337b53012aad79e7efbab47074ac2c043e1344ba1  C/check
+END905FILE
+cat >old.py <<'END905FILE'
+from pathlib import Path
+import sys
+p=Path(sys.argv[1],'union.cpp').read_text()
+p=p[:p.index('    ofstream out("tail");')]+r'''
+    ifstream cert("cert20"),obs("ob20");
+    int n,b,d,l,k;
+    cert>>n>>b>>d;
+    assert(n==43982 && n==dep.size() && b==54);
+    vector<int> want;
+    for(int a=0;a<b;++a){cert>>l>>k;want.push_back(l);}
+    string line;
+    while(getline(obs,line)){istringstream ss(line);ss>>l;want.push_back(l);}
+    assert(want.size()==60);cout<<want.size()<<'\n';
+    for(int j:want){
+        back(paths.at(j));y.add(dep[j],1);
+        Pairs v;int i;
+        while((i=y.first())>=0)v.emplace_back(i,y.pop(i));
+        cout<<v.size();
+        for(auto [q,c]:v){cout<<" "<<c;for(int a=0;a<5;a++)cout<<" "<<inputs[q].w[a];}
+        cout<<'\n';
+    }
+}
+int main(){init();prep(20);eliminate(20);}
+'''
+Path('old.cpp').write_text(p)
+END905FILE
+cat >scopes.py <<'END905FILE'
+from pathlib import Path
+from sys import argv
+sysdir=Path(argv[1]).resolve()
+import sys
+sys.path.insert(0,str(sysdir))
+from join import chunks
+def pack(f,k,t,m,v):
+    f.write((' '.join(str(x) for x in [k,t,len(v),*m])+'\n').encode())
+    f.writelines(v)
+def make(d,src,lim,new,limit,end,oldcount):
+    seen=set();n=r=0
+    with open(d+'/scope','wb') as total,open(d+'/delta','wb') as extra:
+        for l,t,m,_,v in chunks(src,lim):
+            assert m not in seen
+            seen.add(m);n+=len(v)
+            pack(total,l,t,m,v)
+        assert n==oldcount
+        for l,t,m,_,v in chunks(new,limit):
+            if m in seen: continue
+            assert l==limit
+            seen.add(m);r+=len(v)
+            pack(total,end,t,m,v);pack(extra,end,t,m,v)
+    print(d,n,r,n+r,len(seen))
+make('I','I/s21',20,'I/s21',21,21,554433)
+make('C',sysdir/'ct',35,sysdir/'ct',36,36,1674263)
+make('Y',sysdir/'ct',36,'I/s23',23,37,1810691)
+END905FILE
+cat >make.py <<'END905FILE'
+from pathlib import Path
+import sys
+p=Path(sys.argv[1],'union.cpp').read_text()
+prefix=p[:p.index('    Sparse x(countcol)')]
+code=prefix+Path('interface.inc').read_text()
+Path('interface.cpp').write_text('#include <thread>\n#include <charconv>\n'+code)
+END905FILE
+cat >solo.py <<'END905FILE'
+from pathlib import Path
+import sys
+p=Path(sys.argv[1],'union.cpp').read_text()
+Path('solo.cpp').write_text(p[:p.index('    ofstream out("tail");')]+'''
+}
+int main(){init();prep(99);eliminate(99);}
+''')
+END905FILE
+cat >result.py <<'END905FILE'
+from pathlib import Path
+import re
+def find(pattern):
+    return tuple(map(int,re.search(pattern,Path('log').read_text()).groups()))
+name=Path.cwd().name
+old_units,old_e={'I':(54,6),'C':(115,9),'Y':(157,93),'ordinary':(157,93)}[name]
+if name=='ordinary':
+    (added,before)=find('new (\\d+) old null (\\d+)')
+else:
+    _,before=find('old (\\d+) kernel (\\d+)')
+    added,=find('pure matches (\\d+)')
+c=open('cert')
+n,r,d=map(int,next(c).split())
+ids=[int(s.split(b' ',1)[0]) for s in open('comb','rb')]
+assert n==len(ids)==old_units+old_e+added
+units=[ids[int(next(c).split()[0])] for _ in range(r)]
+assert units[:old_units]==[-1-i for i in range(old_units)]
+exceptions=[ids[int(l.split()[0])] for l in open('ob')]
+survived=sum(i<0 for i in exceptions)
+assert all(i>=0 or i< -old_units for i in exceptions)
+assert [i<0 for i in exceptions]==sorted([i<0 for i in exceptions],reverse=True)
+print('d3',before+added-r,'e',len(exceptions),'old survivors',survived,'deaths',old_e-survived,'births',len(exceptions)-survived)
+print('old surviving indices',[-1-i-old_units for i in exceptions if i<0])
+END905FILE
+cat >stick.py <<'END905FILE'
+"""Quadratic twisted C3 weights, convention sigma_a^{-1}. Prime 229 only."""
+from pathlib import Path
+from ast import literal_eval
+import sys
+from math import comb
+p=229
+s=134
+def chi(a):
+    j=pow(a,114,p)
+    assert j in (1,228)
+    return 1 if j==1 else -1
+def weight(f):
+    v=[0]*3
+    for a in range(1,p):
+        j,=[i for i in range(3) if pow(a*pow(s,i,p),76,p)==1]
+        v[j]+=chi(a)*f(a)
+    return v
+def second():
+    raw=weight(lambda a:a*(a-p))
+    assert all(t%p==0 for t in raw)
+    return [t//p for t in raw]
+def boundary(v):
+    return [v[i-1]-v[i] for i in range(3)]
+def rank(M):
+    piv={}
+    for w in M:
+        q=[x%3 for x in w]
+        for i in range(len(w)):
+            if not q[i]:continue
+            t=q[i]
+            if i not in piv:
+                piv[i]=[t*x%3 for x in q]
+                break
+            q=[(x-t*y)%3 for x,y in zip(q,piv[i])]
+    return len(piv)
+def combine(w,v):
+    return [sum(x*y for x,y in zip(t,v))%3 for t in zip(*w)]
+if __name__=='__main__':
+    sums=[sum(chi(a) for a in range(1,p) if a%3==j) for j in range(3)]
+    assert sums==[6,6,-12] and weight(lambda a:a)==[0,0,0]
+    theta=second();print('residue sums',sums,'B1 zero','B2',theta,'augmentation',sum(theta))
+    D=[theta[1]+theta[2],theta[2],0]
+    assert boundary(D)==[theta[0]-sum(theta),*theta[1:]] and sum(D)%3==1
+    # integer-valued polynomial contrast, using the same inverse convention
+    other=weight(lambda a:comb(a,3)+comb(p-a,3))
+    print('divided difference',D,'augmentation',sum(D),'binom3',other,'augmentation',sum(other)%3)
+    def divided(a):
+        q=a*(a-p)
+        assert q*(q+1)%3==0
+        return q*(q+1)//3
+    fourth=weight(lambda a:a*a*(a-p)**2)
+    assert all(x%p==0 for x in fourth)
+    fourth=[x//p for x in fourth]
+    raw=weight(divided)
+    assert all(x%p==0 for x in raw)
+    omega=[x//p for x in raw]
+    assert [3*x for x in omega]==[a+b for a,b in zip(theta,fourth)]
+    assert sum(omega)%3==2
+    print('B4',fourth,'omega',omega,'aug',sum(omega),'mod3',[x%3 for x in omega])
+    for k in range(5):
+        c=weight(lambda a:comb(a,k)+comb(p-a,k))
+        assert sum(c)%3==[0,0,0,0,2][k]
+    root=Path(sys.argv[1])
+    O={}
+    for line in (root/'nstage').read_text().splitlines():
+        if not line.startswith('X '):continue
+        _,j,terms=line.split(' ',2)
+        O[int(j)]=[[dict(v).get(i,0) for i in range(9,93)] for v in literal_eval(terms.rsplit(' ',1)[0])]
+    ids=list(map(int,(root/'ids').read_text().split()))
+    triples=[O[j] for j in ids]
+    t=[[(b-a)%3 for a,b in zip(w[i],w[i+1])] for w in triples for i in (0,1)]
+    assert len(ids)==28 and rank(sum(triples,[]))==84 and rank(t)==56
+    for key,f in [('B2',theta),('B4',fourth),('omega',omega),('D',D),('norm',[1,1,1]),('binom3',other)]:
+        v=[combine(w,f) for w in triples];r=rank(t+v)-rank(t)
+        print(key,'rank',rank(v),'coinvariant rank',r)
+        assert r==(28 if sum(f)%3 else 0)
+    rhs={int(w[0]):int(w[-1]) for w in map(str.split,(root/'resultV').read_text().splitlines()) if w and w[0].isdigit() and w[-2]=='wd'}
+    assert set(ids)==set(rhs) and not any(rhs.values())
+    print('D and omega using class invariance (901.14):',len(ids),'pairings, nonzero',sum(bool(sum(D)*rhs[j]%3) for j in ids))
+    assert sum(D)%3==1
+END905FILE
+cat >interface.inc <<'END905FILE'
+    // Private pivots of the fresh block have no occurrence on the old side mod 3.
+    int cut=0;
+    while(cut<countcol && level[perm[cut]]>=last)++cut;
+    vector<unsigned char> side(countcol);
+    for(auto& r:inputs)for(auto [j,c]:r.a)if(c%3)side[j]|=r.level==last?2:1;
+    vector<Step> p(countcol);
+    vector<Pairs> rel;
+    struct Query{int i;Pairs path,u;};
+    vector<Query> queries;
+    Sparse x(countcol);
+    auto apply=[&](int k,Pairs& path){
+        int f=3-x.c[k];path.emplace_back(k,f);
+        for(auto [j,v]:p[k].a)x.add(j,f*v);
+        ops+=p[k].a.size();
+        assert(ops<300000000000LL);
+    };
+    auto step=[&](int i,int k,Pairs& path){
+        if(k<0){if(inputs[i].level==last)rel.push_back(move(path));dep.push_back(i);return;}
+        auto& t=p[k];t.id=i;t.mult=x.c[k];t.path.swap(path);
+        while((k=x.first())>=0)t.a.emplace_back(k,t.mult*x.pop(k)%3);
+    };
+    int a=0,b=0;
+    for(int i:order)if(inputs[i].level<last){
+        ++a;Pairs path;int k;
+        for(auto [j,v]:inputs[i].a)x.add(j,v);
+        while((k=x.first())>=0&&p[k].id>=0)apply(k,path);
+        step(i,k,path);
+    }
+    cerr<<"old "<<a<<" kernel "<<dep.size()<<" shared "<<count(side.begin(),side.end(),3)<<" sec "<<now()<<endl;
+    const int oldnull=dep.size();
+    for(int i:order)if(inputs[i].level==last){
+        ++b;Pairs path;int k;
+        for(auto [j,v]:inputs[i].a)x.add(j,v);
+        while((k=x.first())>=0&&k<cut&&p[k].id>=0)apply(k,path);
+        if(k>=0&&k<cut){step(i,k,path);continue;}
+        Query q{i,move(path),{}};
+        while((k=x.first())>=0){assert(side[k]==3);q.u.emplace_back(k,x.pop(k));}
+        queries.push_back(move(q));
+    }
+    cerr<<"fresh "<<b<<" private "<<b-queries.size()<<" interface "<<queries.size()<<" sec "<<now()<<endl;
+    // Only query signatures cross the cut. Do not insert a pivot into the old basis.
+    // Unoccupied pivot slots now stand for a separate basis of the quotient.
+    // Small-support queries first. Original input order breaks ties.
+    stable_sort(queries.begin(),queries.end(),[](auto& a,auto& b){return a.u.size()<b.u.size();});
+    for(auto& q:queries){
+        for(auto [j,v]:q.u)x.add(j,v);
+        int k;
+        while((k=x.first())>=0&&p[k].id>=0)apply(k,q.path);
+        step(q.i,k,q.path);
+    }
+    cerr<<"pure matches "<<rel.size()<<" ops "<<ops<<" sec "<<now()<<endl;
+    vector<int> refs(dep.begin()+oldnull,dep.end());
+    vector<Pairs> old;
+    {
+        unordered_map<K,int> idx;
+        for(int i=0;i<a;i++)assert(idx.emplace(pack(inputs[i].w),i).second);
+        ifstream in("carry");int n;in>>n;assert(in&&n>0);
+        for(int h=0;h<n;h++){
+            int m;in>>m;assert(in&&m>0);
+            Pairs u;
+            while(m--){
+                int c;Word w{};in>>c;for(int j=0;j<5;j++)in>>w[j];
+                assert(in&&c>=1&&c<=2);u.emplace_back(idx.at(pack(w)),c);
+            }
+            old.emplace_back(move(u));refs.push_back(-1-h);
+        }
+        string rest;assert(!(in>>rest)&&in.eof());
+    }
+    int threads=stoi(getenv("JOBS"));
+    auto work=[&](int h){
+        Sparse x(countcol),rev(countcol),y(inputs.size());
+        vector<unsigned char> z(countcol),co(inputs.size());
+        ofstream out("lift"+to_string(h)),tail("tail"+to_string(h));assert(out&&tail);
+        vector<int> supp,seen;
+        string line;
+        auto put=[&](int i){char buf[20];auto r=to_chars(buf,buf+20,i);line.push_back(' ');line.append(buf,r.ptr);};
+        auto back=[&](const Pairs& path){
+            for(auto [j,c]:path)rev.add(countcol-1-j,c);
+            int k;
+            while((k=rev.first())>=0){
+                const auto& t=p[countcol-1-k];int f=t.mult*rev.pop(k);
+                y.add(t.id,f);
+                for(auto [j,c]:t.path)rev.add(countcol-1-j,f*c);
+            }
+        };
+        for(int l=h;l<(int)refs.size();l+=threads){
+            int i=refs[l],j;
+            if(i>=0){back(rel[l]);y.add(i,1);}
+            else for(auto [q,c]:old[-1-i])y.add(q,c);
+            supp.clear();seen.clear();
+            while((j=y.first())>=0){
+                int c=y.pop(j);co[j]=c;supp.push_back(j);
+                for(auto [k,v]:inputs[j].a){z[k]=(z[k]+v*c)%9;seen.push_back(k);}
+            }
+            for(int k:seen)if(z[k]){assert(z[k]%3==0);x.add(k,z[k]/3);z[k]=0;}
+            Pairs path,rem;
+            while((j=x.first())>=0){
+                const auto& t=p[j];
+                if(t.id<0){rem.emplace_back(j,x.pop(j));continue;}
+                int f=3-x.c[j];path.emplace_back(j,f);
+                for(auto [k,v]:t.a)x.add(k,f*v);
+            }
+            back(path);
+            while((j=y.first())>=0){
+                if(!co[j])supp.push_back(j);
+                co[j]+=3*y.pop(j);
+            }
+            line.clear();put(i);put(i<0?0:last);put(supp.size());
+            for(int q:supp){
+                int c=co[q];assert(c>0&&c<9);co[q]=0;
+                put(c);for(int k=0;k<5;k++)put(inputs[q].w[k]);
+                for(auto [k,v]:inputs[q].a){z[k]=(z[k]+v*c)%9;seen.push_back(k);}
+            }
+            out<<(line.c_str()+1)<<'\n';
+            line.clear();put(rem.size());
+            for(auto [k,v]:rem){assert(z[k]==3*v&&p[k].id<0);z[k]=0;put(k);put(v);}
+            for(int k:seen)assert(!z[k]);
+            tail<<(line.c_str()+1)<<'\n';
+        }
+        out.flush();tail.flush();assert(out&&tail);
+    };
+    vector<thread> jobs;
+    for(int j=0;j<threads;j++)jobs.emplace_back(work,j);
+    for(auto& t:jobs)t.join();
+    cerr<<"compressed "<<refs.size()<<" sec "<<now()<<endl;
+}
+int main(int argc,char** argv){
+    assert(argc==2);init();prep(atoi(argv[1]));eliminate(atoi(argv[1]));
+}
+END905FILE
+cat >final.sh <<'END905FILE'
+set -eu
+: "${O:?}" "${JOBS:?}"
+rm0=""
+for i in $(seq 0 $((JOBS-1)));do
+    /usr/bin/time -l ./mix "x$i" 9 <"lift$i" >"m$i" 2>&1 &
+    rm0="$rm0 $!"
+done
+for pid in $rm0;do wait "$pid";done
+: >comb; : >tails; : >table
+for i in $(seq 0 $((JOBS-1)));do
+    cat "lift$i" >>comb
+    cat "tail$i" >>tails
+    cat "x$i" >>table
+done
+/usr/bin/time -l "$O/speed" tails table comb >ob 2>p
+/usr/bin/time -l "$O/verify" cert tails table ob >check 2>v
+cat check
+"$PYTHON" ../result.py
+END905FILE
+# END DELTA905P
+~~~
